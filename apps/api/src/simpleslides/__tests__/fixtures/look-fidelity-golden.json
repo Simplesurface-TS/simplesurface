@@ -1,0 +1,756 @@
+{
+  "classic:battery-v2": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "f2984661e3d77afd4ab6e0e353439317bb343503c4448e7002a5cb61c1d0b0a3"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "93aef12aaa1b51e05f1d157b9c411f3280fb550d98ca8b5224528086dbf7fb6c"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "280576de273a7ba13dd35fa59315847cb8b44169745c13e6b287f418c1fcb69e"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "82f303d5db327775b08a8aaec84d3abe4ee6584d4fe023f88055b07203a03ee9"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "97601a1cd8f133ee03e1160fc146e49db9bd6003910bcf936c4c5154b41eec70"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "9a4e61dfdcabff9f1e72b60eda8f64f93bb924ba093e82bc7c71ff5da950d0db"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "419cdbde00a08d21342d7d752dbe9a4bd76c94efff6f65525b0c50f808a85669",
+        "c783f43490330a800cbf2962d38dc4ae9b08823dd33178eaa43279ebe10cd788",
+        "0243dac2176c94c91ef1bc96f079d2964ecd0b3ff0e2011deb092b38981727c6",
+        "39ab6feb929d7318097411e7fb7b96bea6302259f13a8c131c611ed5931fbeaa",
+        "df2235ce9f3ae0d7a83e61a6fcd6966de3b596449b8df7768abf9c2e6ce864b0",
+        "03f22d3f4da70cb78568670648f719d3ab903964bdfbfee147fb75a4e2253677"
+      ],
+      "charts": [
+        "c1618f3df6221bc0471800d9313d1585e832047be251137d8219c57cc96ce6a6",
+        "9f2ebf2b5b8c03376e692942eef2a0190ea31479eef62ed612e5cc3720a5e465",
+        "e6557a8dafaaa1929ce4fd3730d6f0e6a1d496f369841b4f7711c5c36c9ff454"
+      ],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:battery-laid-out": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "8f3fb7c486ffc50d97c4d772a8026ac4359b356eff3df0ee9128bb64da172b8f"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "1033359352467c80840f739d998554f3e93c9288a05f7fbabd660c43101f6c5e"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "75c0ef85ff8e14cdcbe4084a7521005e5b6feb44d4f22874e21223d6563eff97"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "6e35a61095709759cd32b5e1026771e55144a47d6147451b5f4cbc5d0d47e6f8"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "d969460bd3b0caff6edf8543a93e9f1f31fcc908eeb106b1dc9960f98b185124"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "2d491165d129ac2857054ba49d5f817bc0eec018495057d76c5ffac95265c332"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "067bb11c4b31f4f978e3b752084088502b551b1540b22d8d96d907e661aa663b"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "54d7dc5f8901083eb5ad8804ac0da8062fcdd201e37558f43022bd63ed59e673",
+        "1891d5a1a040ae78df3950cde775c243c9ef46c3639740975940f9cb19e28c88",
+        "9b2a702f811ac8601b18473fc13520a8199a6bb3471884f8de88c4461ef148ee",
+        "980f33c0538d10d80a886cc52f2d1bb7cbcc3ec60d964b2cd7676de13c789fdf",
+        "62d2a292d4f6d018dc127a864e0c35f5025d5244b3da43e3207c77e9353a55d0",
+        "13c99bde381ab3e94dbf031415666fd3bba73335116846295023fa793216d4a5",
+        "6b39ee49c8d4b4186e3a50d51b7b01e4d1fb425c77591830fdbb5e6a50115607"
+      ],
+      "charts": [
+        "c1618f3df6221bc0471800d9313d1585e832047be251137d8219c57cc96ce6a6",
+        "9f2ebf2b5b8c03376e692942eef2a0190ea31479eef62ed612e5cc3720a5e465",
+        "e6557a8dafaaa1929ce4fd3730d6f0e6a1d496f369841b4f7711c5c36c9ff454"
+      ],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:battery-15nov": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "bcfef4b208199e8e1a53c95a7afa7885a542b75cdd5bcab8b8fc13128dd582d8"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "1033359352467c80840f739d998554f3e93c9288a05f7fbabd660c43101f6c5e"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "75c0ef85ff8e14cdcbe4084a7521005e5b6feb44d4f22874e21223d6563eff97"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "6e35a61095709759cd32b5e1026771e55144a47d6147451b5f4cbc5d0d47e6f8"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "d969460bd3b0caff6edf8543a93e9f1f31fcc908eeb106b1dc9960f98b185124"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "2d491165d129ac2857054ba49d5f817bc0eec018495057d76c5ffac95265c332"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "067bb11c4b31f4f978e3b752084088502b551b1540b22d8d96d907e661aa663b"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "f7c2ffe29adcf96ed4ec522732fa9f332787c6571938d5d40139c91c7e4a3b35",
+        "7586ca2e7651bba8aeae49f2668a81a9af5e50298c249e3e4ae8db3fc69b1bd7",
+        "960b6ed0d3e6c5071921c1943137c8d51da07838554c89b0f371f1ea67be2af1",
+        "a5baedb67c4f18caa142c300f2fc9ff908d7daca038818799e6e961093352123",
+        "86b5572d4e16da725e5c762e67a2af7e290cae063ae470d9f46b57dd352688c9",
+        "810f435dd93e825118b07661317eb570d653cf9ed5503c220becea52fadcfe67",
+        "d85966f3b358895b73aa88b47d80b3ffaff823a065ba9032bb0de12bb52b659a"
+      ],
+      "charts": [
+        "c1618f3df6221bc0471800d9313d1585e832047be251137d8219c57cc96ce6a6",
+        "9f2ebf2b5b8c03376e692942eef2a0190ea31479eef62ed612e5cc3720a5e465",
+        "e6557a8dafaaa1929ce4fd3730d6f0e6a1d496f369841b4f7711c5c36c9ff454"
+      ],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:battery-16nov-A": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "e8db8eec7a1f66c24f53b888730a006b5dac0f34514ceff9b1d070cdcad0ddca"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "4790c7fd7d58e5fc212dd43add40d396d6ee789d3d1d9c9f070988c22c7f5f69"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "2c9330453d3ad45247160438fb42be6d33591aafa6eff66434664ca24578576a"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "2a2f680db26834d7461aa1cdc52b6d94b0e616fcb9b436e6be665098fd64ca26",
+        "ef4eda35129c2a11ee9543ce788e9b88a11136c8d010ac7457cf0f126d4da622",
+        "a6e862fb8e1fd73b15b65b9a96f45d46e286eff0367b577478f5ffa57d7d9409"
+      ],
+      "charts": ["d158e4172607e6507e72c40b1deed7bcfa520b204ac71e9db60c6210d7485318"],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:heatpump-16nov-B": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "80194f811ddba1b78145cfb21df4ee283066e0d30184ba59d8f7a7481a61488c"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "50348a4bd1845b6971f25d12c358d9bfc6ae3f05ee5133e8ab75bb13c2cf29d8"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "d12eba327977e6a5bb12a13dc0813da7ae022239c979b0af5e903388397936ab"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "aff8b2eb00618747d3c060f663761d651c036336c608affe6241e42c25476d49"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "c183d69340c939531a7e8f65a2fd305e4954e3e363efcdb6e28d671265327159"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "930c06229e51eff7511b3431fa18f306ab7e9745dcd0ae8bc7c44cfc5cfb9bec"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "14a0bd8893ee55829a1045dee94d1f27712aef8aee0a2063d7dbfe100b106f1b",
+        "ab895674792ef542b4f2d3c434b68dbda0ea2c4892747d0484e97f2d905a99fe",
+        "3d9c904ee5040313b5e581b9d6fa47b68ded5ece87e7d0f830aa09a20c0e1d3e",
+        "e1dcaf312fdbd75d8111c68f7d1554255142b51e1ec4a179e19efc636a27ba10",
+        "3ca22dbd88c42f5fc6332eeac66b8bb11262c64e0dd15730766d5a735cab3d72",
+        "21fc27153c3129d57959aab8afecbed36fdc92056532fbbe56eaf4fadfa7c34f"
+      ],
+      "charts": [
+        "47cfac8086deae1d561ea339cdb3ddd45f4afcff8ec101fdff23d58c958d04d4",
+        "20516d3c4b507515ab3d4a5a3cdd4acd16b5f054c8dda6ee225251f102b2b890"
+      ],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:spanish-tourism": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "b5176ddc9afd76775eae829a858d19ce8dd1f9cd2ffd69d5aeb4e60ae37d8442"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "2e924d58d962fc63eb6ca5d87723f7351ef15a48ecaeec51763c657b59c0d3f2"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "a8cf9f5fa58917359855ea7b53bb3b0a47ab4c89e10ae1529bba68dea7d94d37"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "31a625a61ca5b2e17c4d4a018fbc0eb674427e9623a058ad4bec6bab9343b1ad"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "8e49f24f6b18a01ab0bde0d33ba450e2b9477c240e3b140200d6184164d6a7ba"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "6ed0424803c0e5721df31b6466628eb497bfc7607acf52cdf4ee9277a57e6886",
+        "071f6ab081255755dc05171af5b586604581ebee6df64474832ec91f285e6682",
+        "ade717bb2df3a4716c4c35bed325cf8fdcb4f9173a721a28662b0cf02f21b966",
+        "8fb64de4fa3c1c840563edb06b4a6046f1cf9cf092aa3faf1c934b649f6eb9f2",
+        "9a1c18086d9678ff646e0b62f2fca1a53f0794edc437919a1f6c7bb8607d3eaf"
+      ],
+      "charts": ["330e7c8bb54912a4a080180e1543f0c6f2a15ffe8760d4abf7ff916aa0559b51"],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:grocery-retail": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "e5a2fb1ce21bc173568de549c7fa03e02b9fa346ee84080b7226b5ebe73ff47d"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "76ff793d289c13d7d15975b2a2f9d4fecdf001142dc2781293c008dbc8840fa0"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "32c0149e16bfc95ff49044886a0764acfc77362ef85a0abf920176626a2f7b61"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "a44e622f20ed2263db87cb059e5fe8222b8e96a3800ccac45ac423170dfbaf28"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "8bca1d98e9522a2b8f13b0ab9eeb210ca201ef072b66aff7e83c8bb423a0e0a3"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "32b019d74439fc5877c2253710e8615904856f0c43f8bc025d417fb711b4ddc9",
+        "fe6ec68872ad0b8a43f8473447e5d4266b888c84ea24657ed26c3672511a4ba4",
+        "bee8e5ec6405ce8240d20669faf6880d75c052418571e9431e5a13b68bda064f",
+        "fe100a4913222884f23d31a481c1dff86ff65ebeafa3fea2d2bbaf27ff615cf3",
+        "b393273fef6f558e54809e56aefc48e2984d99ec7a31bd9e95fd0c064c8150ca"
+      ],
+      "charts": [
+        "54a8ddff08a8b83dc81b59ce5a230b17467f21086419d65626069c63160f02a2",
+        "e1eff228ecf1e2a52e2ee59a6dc345e6593ae2a18e0308a3d635d3e7050a593b"
+      ],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:words-only-planning": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "709dd6a41c1be27f6183d761205d6dd89a782f9bf48adf52f65a5b6b74afee63"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "cc7b2aab6caef1eb084d67b23244830347b2c6fc6779b94ddf0345021910a787"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "0aa6920e046585d2fc501de6ba0f09f84eb4d2e01836f4ac543785d0ce424807"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "6036597c355cf2d81de324bebd9f359864fea98995df96b3b976ee95ba24777b"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "23ca278b9e9f197ce10006151986bef82ea22fab1ee59b27e04454b7fb955e8a",
+        "09ca3b171d60ea3385668898c7bc35c3f842fdcf41a03f277445138e270b0b66",
+        "c0df2dac274d897ef2984ecee74ccb8799196e89320952fd3aa2d84a39542dea",
+        "67480b54d69300c4db2d4d1436855cbf19f95e45c4ed22e660651ac1accd5764"
+      ],
+      "charts": [],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "classic:energy-housing-17nov": {
+    "cssSha": "78f30edbbff795a0e86b56615dcf728aa84c727caef0f1ca76f63860f769d531",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "d6d12dee769504cd9550e1429509b688fe7f0dc8de0a91761f37b71abadcf04b"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "f2beddb6a1f70b14b2972f06037b28f51cd3cdff7d4fcc74a853bed113fd12d6"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "0611d8779cd2943678ec6851603bcbb083b075f1b4718c417a7d315de287cb40"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "f9ac26416bf8e40009d567fc954dac5fb3bc16b79f1e75e7e417c2914e1faa7f"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "874369db485410a9c483f58ec6664b1d11152af3b6a1d91fc4bfd2fa56169744"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "3cb3dbd77d63a692dba826d2146b7c9cf8c125ee1e1cf8d628e52bb28c6f7bd8"
+      },
+      {
+        "id": "s_00000015",
+        "sha": "383a45220ab62f144d2fea63539157852c7718217273b8d5684654b2662045b1"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "f75634676d0f6c84ffd5faa307b0ffeefcb74e51400969e1b293195488016a38"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "0d120e4486c503f9b14dd4697f1007e010f25f4558c997e74a0fbf0122f6bc2f",
+        "c840d9c2efa8d302f58723c9fd17592b03224d53ccdb2170b8d3bc227c90411b",
+        "20af8a80bcace9814e6ff78f7c987938d1eef1e71ead4cfc38f87653501316a7",
+        "d858d640fe61772fbbc85e215f14c26d4f2c77ded2f9455cca1f0751783d00f9",
+        "35e84f559557872616b33ada262e1f64c2ed3183b6afcf66061b4f356c0f0c09",
+        "cdee2ae808ee0f928be685cc3bdbfe3b9611e4dde2977aa52b74e27c454b1950",
+        "df6803caae6c1742a8262e82167680bb6c634a19dad639686cbc50354e5bcf0a",
+        "a621f696094d05c24a5b900d6d7a876170c849331e42f982c271247304177e12"
+      ],
+      "charts": [
+        "e9c1e6251dd62aeaf30663695b405af8d6d415a9d18f757aefbfcf83992bd06f",
+        "18abf70948443c80b1fd90d699c68badb2f4ed8a7f943a4eb7fd355bb54defad",
+        "275ca661e22df88913d61cb2ab5b964770a45e754a4d226026281d8e509600a1",
+        "330bcf544907c018c70cb138c472e1bbfee9e7434fec4a688a6c256c4727ab74"
+      ],
+      "theme": "eeba8465f6510ae58d64432ca90ad0aa1d5311a40b381f199e4c3a5ba594b7e0"
+    }
+  },
+  "editorial:battery-v2": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "f2984661e3d77afd4ab6e0e353439317bb343503c4448e7002a5cb61c1d0b0a3"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "93aef12aaa1b51e05f1d157b9c411f3280fb550d98ca8b5224528086dbf7fb6c"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "280576de273a7ba13dd35fa59315847cb8b44169745c13e6b287f418c1fcb69e"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "82f303d5db327775b08a8aaec84d3abe4ee6584d4fe023f88055b07203a03ee9"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "97601a1cd8f133ee03e1160fc146e49db9bd6003910bcf936c4c5154b41eec70"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "9a4e61dfdcabff9f1e72b60eda8f64f93bb924ba093e82bc7c71ff5da950d0db"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "c2ab89560589639196faa1bd7d7b9b68974f09454b6d24bff01a888b037a8f31",
+        "69275c81cf12cc9b988e215245b0b6e67ca2c0274f2e2ed237d5a202a1c96ad7",
+        "3a8a6c2bce138ae1a418f18eed0a33607ea27d6dd1c407dffcb126a652644472",
+        "7e80a711a5e3f0e09260160f7992e32b9a5827a3c7a7487120f756924a7759de",
+        "6c5d0eb6155aa2d0d855aa74a692d898e96774ac252f189dc19915351278616b",
+        "a3fd6a1c80c423a63a48f642b5b392e1966f818b83e7c91a9b4b0f9e15e2d3d3"
+      ],
+      "charts": [
+        "0695a1b9c4e071b3186f5a5658dec3a471694652d514899009a6f6b907e362c5",
+        "9f2ebf2b5b8c03376e692942eef2a0190ea31479eef62ed612e5cc3720a5e465",
+        "4fd8aa910586680b2da1f9215dfce6c9ff2cab0895292ae6572c2dd7573a4825"
+      ],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:battery-laid-out": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "8f3fb7c486ffc50d97c4d772a8026ac4359b356eff3df0ee9128bb64da172b8f"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "1033359352467c80840f739d998554f3e93c9288a05f7fbabd660c43101f6c5e"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "75c0ef85ff8e14cdcbe4084a7521005e5b6feb44d4f22874e21223d6563eff97"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "6e35a61095709759cd32b5e1026771e55144a47d6147451b5f4cbc5d0d47e6f8"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "d969460bd3b0caff6edf8543a93e9f1f31fcc908eeb106b1dc9960f98b185124"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "2d491165d129ac2857054ba49d5f817bc0eec018495057d76c5ffac95265c332"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "067bb11c4b31f4f978e3b752084088502b551b1540b22d8d96d907e661aa663b"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "54d7dc5f8901083eb5ad8804ac0da8062fcdd201e37558f43022bd63ed59e673",
+        "1891d5a1a040ae78df3950cde775c243c9ef46c3639740975940f9cb19e28c88",
+        "9fe82fa7e989197c600400eadde6debae68b6ac23169d9cd5cc935d6bf64328e",
+        "980f33c0538d10d80a886cc52f2d1bb7cbcc3ec60d964b2cd7676de13c789fdf",
+        "1515e43ab71bf17618d6dc45fcd2caee6a943b15deaf7c7320edd41889ec52e3",
+        "13c99bde381ab3e94dbf031415666fd3bba73335116846295023fa793216d4a5",
+        "a648dc8c519cbc7be4eb0b1cdc5d8376776f27eeced760e22512b907ee4d3422"
+      ],
+      "charts": [
+        "0695a1b9c4e071b3186f5a5658dec3a471694652d514899009a6f6b907e362c5",
+        "9f2ebf2b5b8c03376e692942eef2a0190ea31479eef62ed612e5cc3720a5e465",
+        "4fd8aa910586680b2da1f9215dfce6c9ff2cab0895292ae6572c2dd7573a4825"
+      ],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:battery-15nov": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "bcfef4b208199e8e1a53c95a7afa7885a542b75cdd5bcab8b8fc13128dd582d8"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "1033359352467c80840f739d998554f3e93c9288a05f7fbabd660c43101f6c5e"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "75c0ef85ff8e14cdcbe4084a7521005e5b6feb44d4f22874e21223d6563eff97"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "6e35a61095709759cd32b5e1026771e55144a47d6147451b5f4cbc5d0d47e6f8"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "d969460bd3b0caff6edf8543a93e9f1f31fcc908eeb106b1dc9960f98b185124"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "2d491165d129ac2857054ba49d5f817bc0eec018495057d76c5ffac95265c332"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "067bb11c4b31f4f978e3b752084088502b551b1540b22d8d96d907e661aa663b"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "8ad1c540706fc53b977613e23ec2d2d86232fd83f21542842a62971939a9b181",
+        "d50e58c35f698fbf444cc6605606025480ed18ef5ca3c29cf9c2e4e73d5a7005",
+        "e40edc6f0d37b7d110c9001afdd086f6de65850f5c2264cc87bc3886e26b6ffe",
+        "e693e97d617a3a2dda024073043bd67547bc4a534d18e6c2cf5a9e7e2f3fafcf",
+        "42625d0c907be492614d6aa284327286c9cc00e9baa4ce1e364f706e8a5e2508",
+        "88d1445125ada7798f5bf62ecafee18358716ac13343ac3aa1096d2772877026",
+        "129fc8af8b22fea8010821b18e391166a98bd53cd7d795e9fbc0a02b8e9c9810"
+      ],
+      "charts": [
+        "0695a1b9c4e071b3186f5a5658dec3a471694652d514899009a6f6b907e362c5",
+        "9f2ebf2b5b8c03376e692942eef2a0190ea31479eef62ed612e5cc3720a5e465",
+        "4fd8aa910586680b2da1f9215dfce6c9ff2cab0895292ae6572c2dd7573a4825"
+      ],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:battery-16nov-A": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "e8db8eec7a1f66c24f53b888730a006b5dac0f34514ceff9b1d070cdcad0ddca"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "4790c7fd7d58e5fc212dd43add40d396d6ee789d3d1d9c9f070988c22c7f5f69"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "2c9330453d3ad45247160438fb42be6d33591aafa6eff66434664ca24578576a"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "860f7d7704ab8b15bbe9175549e9102f163d870b7198529766a274cf1423c2a3",
+        "c0ea457292b1cbf821ca117cce8711aabf859e54e34487754928a179afe9c2a7",
+        "8567a3a19d82c6dada2e9331eed4bac897a65eea4dccd2c2f727641623e7c237"
+      ],
+      "charts": ["d158e4172607e6507e72c40b1deed7bcfa520b204ac71e9db60c6210d7485318"],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:heatpump-16nov-B": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "80194f811ddba1b78145cfb21df4ee283066e0d30184ba59d8f7a7481a61488c"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "50348a4bd1845b6971f25d12c358d9bfc6ae3f05ee5133e8ab75bb13c2cf29d8"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "d12eba327977e6a5bb12a13dc0813da7ae022239c979b0af5e903388397936ab"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "aff8b2eb00618747d3c060f663761d651c036336c608affe6241e42c25476d49"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "c183d69340c939531a7e8f65a2fd305e4954e3e363efcdb6e28d671265327159"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "930c06229e51eff7511b3431fa18f306ab7e9745dcd0ae8bc7c44cfc5cfb9bec"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "1986f21880f6dd7d1faa508c75e22f45fd9546995f76a7762cc8a45c61c8c07b",
+        "4a3ac6d18a28924e62728c7d37b5aa36ae934e0dac0967c441e0140b216d6724",
+        "6f2260e67807b1d103167edb7bdfdabca19a624b2fb6bfe40ed59fbc013f39fa",
+        "b227879e472cde5654cda3b029e246058efd97ff55793e41a72ad8a0d0d3db15",
+        "7a52f5758afe14ae9342f8ceba7a0716f047cc077ce8683997b3753d80f78228",
+        "8e8a1b8d01eb181ec234c69d43f137390a02a66be3ea917374ffd5f56a7ded30"
+      ],
+      "charts": [
+        "47cfac8086deae1d561ea339cdb3ddd45f4afcff8ec101fdff23d58c958d04d4",
+        "7f190919de93a212d5619516b4645417cbad5171845109c2c3cc6545d1b04c7e"
+      ],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:spanish-tourism": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "b5176ddc9afd76775eae829a858d19ce8dd1f9cd2ffd69d5aeb4e60ae37d8442"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "2e924d58d962fc63eb6ca5d87723f7351ef15a48ecaeec51763c657b59c0d3f2"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "a8cf9f5fa58917359855ea7b53bb3b0a47ab4c89e10ae1529bba68dea7d94d37"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "31a625a61ca5b2e17c4d4a018fbc0eb674427e9623a058ad4bec6bab9343b1ad"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "8e49f24f6b18a01ab0bde0d33ba450e2b9477c240e3b140200d6184164d6a7ba"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "946185cf3b7da3e2bb2defb03bce6413f59a49ad025790de9f4125a1835aa77b",
+        "f60676f897984bccdb0013dd472df06a500a9a809d42bdc6348a2646c15f1ddd",
+        "d271d4010cd9b62c5a4bfa2499d047250b84d7115ecd99a87a53670e842367ec",
+        "1002dd886db994257e2b6943bb6727d97037413a6141ce93dda811f13b6e11ef",
+        "f11c8b4deb6982a77ddcdf0810cd3fe54575d286e3a06c496483d3f08fc78eb0"
+      ],
+      "charts": ["9bd566fd30b3674dae8bd6faffb597b9573dff8218987f6cb35b5e3716288fd1"],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:grocery-retail": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "e5a2fb1ce21bc173568de549c7fa03e02b9fa346ee84080b7226b5ebe73ff47d"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "76ff793d289c13d7d15975b2a2f9d4fecdf001142dc2781293c008dbc8840fa0"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "32c0149e16bfc95ff49044886a0764acfc77362ef85a0abf920176626a2f7b61"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "a44e622f20ed2263db87cb059e5fe8222b8e96a3800ccac45ac423170dfbaf28"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "8bca1d98e9522a2b8f13b0ab9eeb210ca201ef072b66aff7e83c8bb423a0e0a3"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "ad985690dcf33ef9eec35f2becb3da5a76433eb957c5821c0a811253918d53b2",
+        "99ccdfedd245db4d89a4a26a76ca47d55bb44cc44f3091f64201c7a649fdb877",
+        "007ffac1aa1f4523c5bb98acdd8544a38feaf765c23b6774cd15d69c0ebab90f",
+        "24a57edd81ab90a71662500c5f982dc4cc0c507f271bb2b3a0034b35fdc8ca63",
+        "dcb997509bd5aab635dd78891562fffc49d82651308ddd7d138fb6865cfa2249"
+      ],
+      "charts": [
+        "54a8ddff08a8b83dc81b59ce5a230b17467f21086419d65626069c63160f02a2",
+        "b602b4d196d56be3c5bff1845ce1cdaf0ef474e3026a624edff16af05df3e850"
+      ],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:words-only-planning": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "709dd6a41c1be27f6183d761205d6dd89a782f9bf48adf52f65a5b6b74afee63"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "cc7b2aab6caef1eb084d67b23244830347b2c6fc6779b94ddf0345021910a787"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "0aa6920e046585d2fc501de6ba0f09f84eb4d2e01836f4ac543785d0ce424807"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "6036597c355cf2d81de324bebd9f359864fea98995df96b3b976ee95ba24777b"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "2d220983b058f796d055536ff92e79e5be5201f3217c09487ecd5fe938126445",
+        "22a0c230c6c43f99173bf772ead0dcbcaaf6e4dfd0cb71315b1e2e9ef99ed33e",
+        "1c8e35a5fc52e4404b7215c80e750c8e13f7f4786ab324b11800390357d033a6",
+        "2bb90dc1a347248bd4e02f356c1e17e8cde2fa3c2a83dd97add4f26795c00cd6"
+      ],
+      "charts": [],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  },
+  "editorial:energy-housing-17nov": {
+    "cssSha": "f04650258477dc2e6db054a7bb45c7817e8261a1d49617413ae545adcc95e4b2",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "sha": "d6d12dee769504cd9550e1429509b688fe7f0dc8de0a91761f37b71abadcf04b"
+      },
+      {
+        "id": "s_00000010",
+        "sha": "f2beddb6a1f70b14b2972f06037b28f51cd3cdff7d4fcc74a853bed113fd12d6"
+      },
+      {
+        "id": "s_00000011",
+        "sha": "a2a1858267510cae23cd591cd969c014b930c5de5ea85a7fb2a769d99cf9c618"
+      },
+      {
+        "id": "s_00000012",
+        "sha": "f9ac26416bf8e40009d567fc954dac5fb3bc16b79f1e75e7e417c2914e1faa7f"
+      },
+      {
+        "id": "s_00000013",
+        "sha": "a2c2c02ddd3f0de948b1bcb30e9fbbfd60082fc76049b597e1911233157ae5c2"
+      },
+      {
+        "id": "s_00000014",
+        "sha": "cde1afab7fc556572adf2983aae7f85231150b7fece32d25d5558c82f08682b8"
+      },
+      {
+        "id": "s_00000015",
+        "sha": "383a45220ab62f144d2fea63539157852c7718217273b8d5684654b2662045b1"
+      },
+      {
+        "id": "s_sources0",
+        "sha": "f75634676d0f6c84ffd5faa307b0ffeefcb74e51400969e1b293195488016a38"
+      }
+    ],
+    "pptx": {
+      "slides": [
+        "f8f812a43211793b5bea4380eb9045e0f9dc6ab2cec82c0dcccb522c31de1f50",
+        "08cd98feeb48197daef43730837ff0d587e99d041e0be86a6653bf1e089721bc",
+        "3eec9be07dc65896a8b5d783093ecb4f0af60c330add5c9346cbc7921ad817fe",
+        "33a3094ff33892f8df495ae2fa36082901937370f728863e24c172250928e1b2",
+        "cdd9339d7476e139ba0b0572fcea6e63be62990da278fa618b790049d27149b6",
+        "f4442605d583b81299baf296c15f01f225de2a62983684f7748fc445ffaa1fcd",
+        "3667e2457ba479353c0399482aab52f665bcd28cb6c4704ebb557eb67b2a28a0",
+        "2340cbc4013ec1302023c8d83272cd7a9ac3d65db49085d7be24657e0d2013da"
+      ],
+      "charts": [
+        "3bd1c9da0727efb364ff491f9b0af66492a0ed2d447e2e4ad576d6014bc02c55",
+        "e3f65d983cd7ae7b0bb9b12423c9dbf7a03de6a87d2b6cb10290d22eb345b937",
+        "b0c5af2a81deb7e26e64ad46ecf3a792bb24bc5731d6db8299e8ac6ea33a6483",
+        "d089846c5d7fca64add87ffb513304700892965db0e4903b840f2ccbebc4a179"
+      ],
+      "theme": "e2ace706a2e36e520d69e8bc0818c57281384dde1abc68c5c04ac04bc29de836"
+    }
+  }
+}

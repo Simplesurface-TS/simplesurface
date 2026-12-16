@@ -1,0 +1,401 @@
+{
+  "_comment": "Global pet food market, drafted blind on 2026-09-26 for probe0's stress test: no search, page or number was looked at; words come from general knowledge of how market studies, industry trackers, trade press and the companies' own filings write about the market. Report type: a consultant's market overview (lenient where a study leaves its basis unstated). English (languages ['en']). Concept keys as sections A-C: a key, or '<key>_<component>' (petfood_animal_share_dog, company_petfood_sales_hills). Share words (share, accounted for, segment) are family words of the component concepts, so they are neutral for every field whose own word they are not; the regional split is one concept told apart by the region dimension (section A's cost shares per region). Company sales are worldwide totals with region 'global': most filings never say 'global', so those values bind no region and come out amber at best. Nestlé reports PetCare in CHF, so its fields are CHF bn; a USD conversion binds USD and is refused. General Mills (North America Pet) and J.M. Smucker (Pet Foods) are left out: their fiscal years end in May and April, and the engine only knows India's April-March fiscal year (en-in); under 'en', 'fiscal 2025' would bind as calendar 2025. Mass is Mt (million tonnes), mirroring section A's family and its Mt/MT case rule. Source groups: the publishers this topic will likely hit go to data/sources.json (the task asked for the global list), so sourceGroups is empty here.",
+  "languages": ["en"],
+  "regions": {
+    "global": ["global", "globally", "worldwide", "world"],
+    "north_america": ["North America", "North American"],
+    "europe": ["Europe", "European"],
+    "asia_pacific": ["Asia Pacific", "Asia-Pacific", "APAC", "Asia"],
+    "latin_america": ["Latin America", "South America", "LATAM"],
+    "middle_east_africa": ["Middle East & Africa", "Middle East and Africa", "MEA"]
+  },
+  "otherRegions": [
+    "United States",
+    "US",
+    "USA",
+    "U.S.",
+    "Canada",
+    "Mexico",
+    "Brazil",
+    "Argentina",
+    "China",
+    "Japan",
+    "India",
+    "Australia",
+    "Thailand",
+    "Germany",
+    "United Kingdom",
+    "UK",
+    "France",
+    "Italy",
+    "Spain",
+    "Russia",
+    "Western Europe",
+    "Eastern Europe",
+    "EU",
+    "Southeast Asia",
+    "Middle East",
+    "Africa"
+  ],
+  "concepts": {
+    "petfood_market_value": {
+      "cueWords": [
+        "market size",
+        "market value",
+        "valued at",
+        "market was valued",
+        "market revenue",
+        "worth",
+        "size of the market",
+        "pet food sales",
+        "global pet food sales",
+        "retail sales"
+      ],
+      "confusables": ["volume", "tonnes", "metric tons", "production", "CAGR", "units"],
+      "otherProducts": [
+        "pet care market",
+        "pet industry",
+        "pet supplies",
+        "pet products",
+        "pet economy",
+        "veterinary",
+        "vet care",
+        "pet services",
+        "pet insurance",
+        "pet food ingredients",
+        "palatants",
+        "pet food packaging",
+        "animal feed",
+        "compound feed",
+        "dog food market",
+        "cat food market",
+        "pet treats market",
+        "wet pet food",
+        "dry pet food",
+        "premium pet food",
+        "natural pet food",
+        "organic pet food",
+        "fresh pet food",
+        "raw pet food",
+        "pet supplements"
+      ],
+      "ownProduct": ["pet food", "petfood", "pet foods"]
+    },
+    "petfood_production": {
+      "cueWords": ["production", "produced", "pet food production", "output", "tonnage", "feed production"],
+      "confusables": ["sales", "consumption", "exports", "imports", "value"],
+      "otherProducts": [
+        "compound feed",
+        "livestock feed",
+        "poultry feed",
+        "broiler feed",
+        "layer feed",
+        "pig feed",
+        "aqua feed",
+        "aquafeed",
+        "ruminant feed",
+        "dairy feed",
+        "beef feed",
+        "equine feed",
+        "total feed"
+      ],
+      "ownProduct": ["pet food", "petfood", "pet feed"]
+    },
+    "petfood_animal_share": {
+      "cueWords": [
+        "share",
+        "market share",
+        "revenue share",
+        "accounted for",
+        "segment",
+        "held",
+        "of the market",
+        "by pet type",
+        "by animal type",
+        "by animal"
+      ],
+      "confusables": [
+        "volume",
+        "tonnes",
+        "pet population",
+        "households",
+        "ownership",
+        "CAGR",
+        "growth",
+        "percentage points"
+      ],
+      "ownProduct": ["pet food", "petfood", "pet foods"],
+      "components": {
+        "dog": { "cueWords": ["dog food", "dog", "dogs", "canine"] },
+        "cat": { "cueWords": ["cat food", "cat", "cats", "feline"] },
+        "other": {
+          "cueWords": ["other pets", "other animals", "other pet food", "small mammals"],
+          "residual": {
+            "rowLabels": ["others", "other", "other pets", "other animals", "others (fish, birds, small mammals)"]
+          }
+        }
+      }
+    },
+    "petfood_type_share": {
+      "cueWords": [
+        "share",
+        "market share",
+        "revenue share",
+        "accounted for",
+        "segment",
+        "held",
+        "of the market",
+        "by product type",
+        "by food type",
+        "by type"
+      ],
+      "confusables": [
+        "volume",
+        "tonnes",
+        "pet population",
+        "households",
+        "ownership",
+        "CAGR",
+        "growth",
+        "percentage points"
+      ],
+      "ownProduct": ["pet food", "petfood", "pet foods"],
+      "components": {
+        "dry": { "cueWords": ["dry food", "dry pet food", "dry", "kibble", "extruded"] },
+        "wet": { "cueWords": ["wet food", "wet pet food", "wet", "canned", "pouches", "pouch"] },
+        "treats": {
+          "cueWords": [
+            "treats",
+            "snacks",
+            "treats and snacks",
+            "snacks and treats",
+            "treats & snacks",
+            "chews",
+            "dental chews"
+          ]
+        }
+      }
+    },
+    "petfood_region_share": {
+      "cueWords": [
+        "share",
+        "market share",
+        "revenue share",
+        "accounted for",
+        "held",
+        "dominated",
+        "of the market",
+        "largest share"
+      ],
+      "confusables": [
+        "volume",
+        "tonnes",
+        "pet population",
+        "households",
+        "ownership",
+        "CAGR",
+        "growth",
+        "percentage points"
+      ],
+      "ownProduct": ["pet food", "petfood", "pet foods"]
+    },
+    "company_petfood_sales": {
+      "cueWords": [
+        "sales",
+        "net sales",
+        "revenue",
+        "revenues",
+        "turnover",
+        "reported sales",
+        "pet food revenue",
+        "pet food sales"
+      ],
+      "confusables": [
+        "operating profit",
+        "trading operating profit",
+        "EBIT",
+        "margin",
+        "organic growth",
+        "real internal growth",
+        "market share",
+        "profit"
+      ],
+      "components": {
+        "nestle": {
+          "cueWords": ["Nestlé Purina", "Nestle Purina", "Purina PetCare", "Purina", "PetCare", "Nestlé", "Nestle"]
+        },
+        "hills": {
+          "cueWords": ["Hill's Pet Nutrition", "Hill’s Pet Nutrition", "Hills Pet Nutrition", "Hill's", "Hill’s"]
+        },
+        "mars": { "cueWords": ["Mars Petcare", "Mars Pet Care", "Mars, Incorporated", "Mars Inc", "Mars"] }
+      }
+    }
+  },
+  "conceptPhrases": {
+    "petfood_market_value": "global pet food market value",
+    "petfood_production": "global pet food production",
+    "petfood_animal_share_dog": "dog food's share of the global pet food market",
+    "petfood_animal_share_cat": "cat food's share of the global pet food market",
+    "petfood_animal_share_other": "other pets' food share of the global pet food market",
+    "petfood_type_share_dry": "dry food's share of the global pet food market",
+    "petfood_type_share_wet": "wet food's share of the global pet food market",
+    "petfood_type_share_treats": "treats' and snacks' share of the global pet food market",
+    "petfood_region_share": "a region's share of the global pet food market",
+    "company_petfood_sales_nestle": "Nestlé's PetCare (Purina) sales",
+    "company_petfood_sales_hills": "Hill's Pet Nutrition's net sales",
+    "company_petfood_sales_mars": "Mars Petcare's pet food sales"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/bps)",
+        "percentage point": "'{token}' is not '%' (percentage points/pp/bps)",
+        "pp": "'{token}' is not '%' (percentage points/pp/bps)",
+        "bps": "'{token}' is not '%' (percentage points/pp/bps)",
+        "basis points": "'{token}' is not '%' (percentage points/pp/bps)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "mass": {
+      "kind": "mass",
+      "for": ["Mt"],
+      "accept": {
+        "t": 1,
+        "kt": 1000,
+        "Mt": 1000000,
+        "million tonnes": 1000000,
+        "million metric tons": 1000000,
+        "million metric tonnes": 1000000,
+        "thousand tonnes": 1000,
+        "metric tons": 1,
+        "MT": 1,
+        "tonne": 1,
+        "tonnes": 1
+      },
+      "shortTons": { "words": ["tons", "ton"], "readAs": "metric tons", "reason": "'tons' on a US page (short tons)" },
+      "scalable": ["t", "ton", "tons", "tonne", "tonnes", "MT"],
+      "scalablePrefixes": ["metric"],
+      "refuse": {
+        "per tonne": "'{token}' is a price per tonne, not a mass",
+        "per ton": "'{token}' is a price per tonne, not a mass",
+        "/tonne": "'{token}' is a price per tonne, not a mass",
+        "/ton": "'{token}' is a price per tonne, not a mass",
+        "/t": "'{token}' is a price per tonne, not a mass"
+      },
+      "otherwise": "'{token}' does not convert to the field unit '{canonical}'"
+    },
+    "usd_amount": {
+      "kind": "amount",
+      "for": ["USD bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, million, m)"
+    },
+    "chf_amount": {
+      "kind": "amount",
+      "for": ["CHF bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, million, m)"
+    }
+  },
+  "unitCase": {
+    "Mt": { "forms": ["Mt", "MT"], "reason": "'mt': metric tonnes (MT) or megatonnes (Mt)? -- not accepted" }
+  },
+  "scaleWords": {
+    "m": 1,
+    "M": 1,
+    "B": 1000,
+    "trillion": 1000000
+  },
+  "currencies": {
+    "USD": ["USD", "US$", "$", "dollars", "dollar", "US dollars"],
+    "CHF": ["CHF", "Swiss francs", "francs"],
+    "EUR": ["EUR", "€", "euros"],
+    "GBP": ["GBP", "£"]
+  },
+  "signWords": {
+    "up": ["surged", "jumped", "soared", "climbed"],
+    "down": ["slipped", "dipped", "plunged", "slumped"]
+  },
+  "measurePatterns": {
+    "shareInClause": [
+      "\\bmarket\\s+shares?\\b",
+      "\\brevenue\\s+shares?\\b",
+      "%\\s*of\\s+(?:the\\s+)?(?:global\\s+|total\\s+|overall\\s+|worldwide\\s+)?(?:pet\\s*food\\s+)?(?:market|sales|revenue)\\b"
+    ]
+  },
+  "usPageRule": {
+    "hostSuffixes": [".us", ".gov"],
+    "textMarkers": ["short ton", "short tons"]
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "statistics offices and intergovernmental bodies",
+      "hostPatterns": [".gov", "europa.eu", "fao.org"]
+    },
+    "2": {
+      "label": "industry associations and company filings",
+      "hostPatterns": [
+        "europeanpetfood.org",
+        "americanpetproducts.org",
+        "petfoodinstitute.org",
+        "ukpetfood.org",
+        "nestle.com",
+        "colgatepalmolive.com",
+        "hillspet.com",
+        "mars.com",
+        "alltech.com"
+      ]
+    },
+    "3": {
+      "label": "trade press",
+      "hostPatterns": ["petfoodindustry.com", "petfoodprocessing.net", "feednavigator.com", "petfoodinsights.com"]
+    },
+    "4": { "label": "other", "hostPatterns": [] }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "global pet food market size 2025 2024 2023 2022 USD billion forecast 2030",
+      "B": "worldwide pet food sales value 2024 2025 growth Euromonitor Petfood Industry global pet food market billion"
+    },
+    "T2": {
+      "A": "global pet food production 2025 2024 million metric tons Alltech Agri-Food Outlook",
+      "B": "Alltech Agri-Food Outlook 2026 2025 pet food feed production million tonnes world"
+    },
+    "T3": {
+      "A": "global pet food market share by pet type dog food cat food others 2024 %",
+      "B": "pet food market by animal type dog cat other pets revenue share 2024 global"
+    },
+    "T4": {
+      "A": "global pet food market share by pet type dog food cat food others 2025 %",
+      "B": "pet food market by animal type dog cat other pets revenue share 2025 global"
+    },
+    "T5": {
+      "A": "global pet food market share by product type dry food wet food treats and snacks 2024 %",
+      "B": "pet food market segmentation dry wet snacks treats revenue share 2024 global"
+    },
+    "T6": {
+      "A": "global pet food market share by product type dry food wet food treats and snacks 2025 %",
+      "B": "pet food market segmentation dry wet snacks treats revenue share 2025 global"
+    },
+    "T7": {
+      "A": "global pet food market share by region North America Europe Asia Pacific Latin America Middle East Africa 2025 %",
+      "B": "pet food market regional analysis revenue share 2025 North America Europe Asia Pacific Latin America MEA"
+    },
+    "T8": {
+      "A": "Nestlé PetCare Purina sales CHF billion 2025 2024 2023 2022 annual report",
+      "B": "Nestlé full-year results PetCare sales CHF 2025 2024 Purina PetCare product category"
+    },
+    "T9": {
+      "A": "Hill's Pet Nutrition net sales 2025 2024 2023 2022 Colgate-Palmolive annual report 10-K",
+      "B": "Colgate-Palmolive Hill's Pet Nutrition segment net sales million 2025 2024"
+    },
+    "T10": {
+      "A": "Mars Petcare pet food revenue 2025 2024 2023 USD billion top pet food companies Petfood Industry",
+      "B": "largest pet food companies revenue Mars Petcare Nestlé Purina Hill's billion 2024 2025 ranking"
+    }
+  },
+  "knownUrls": []
+}

@@ -1,0 +1,434 @@
+name: CI
+
+# Runs on every pull request into main. Cancels superseded runs on the
+# same branch.
+
+on:
+  pull_request:
+    branches:
+      - main
+    # GitHub's defaults (opened/synchronize/reopened) plus
+    # ready_for_review — without it, marking a draft PR ready starts no
+    # run, so the draft-gated e2e job stays skipped until the next push
+    # (hit on #827). The other jobs re-run on that event too, on
+    # purpose: the workflow-level concurrency group cancels any
+    # in-flight run for the PR, so skipping them here would leave the
+    # required checks cancelled rather than re-proven.
+    types: [opened, synchronize, reopened, ready_for_review]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# Default permissions — read-only unless explicitly expanded
+# by downstream deploy workflows. Keeps our CI surface small.
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Typecheck · Lint · Build
+    runs-on: ubuntu-latest
+    # 30, not 15: staging-based runs of this job took 12-13 min on 8 Oct, and the suites keep growing; a run cut by
+    # the clock reads as red code.
+    timeout-minutes: 30
+
+    env:
+      # Stable Turbo cache key so future runs hit warm cache.
+      TURBO_TELEMETRY_DISABLED: "1"
+      # Next.js build doesn't need a real API URL, but we still
+      # pass one so NEXT_PUBLIC_* resolution doesn't emit a warning.
+      NEXT_PUBLIC_API_URL: "http://localhost:8080"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.4
+          run_install: false
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Format check
+        run: pnpm format:check
+
+      - name: Lint
+        run: pnpm lint
+
+      # Build runs before Typecheck, with Next's own lint and type check off (NEXT_SKIP_BUILD_CHECKS, read in
+      # apps/web/next.config.ts). The Lint step above already linted the web app, and Typecheck below runs after
+      # the build, so it also covers the route types `next build` writes to apps/web/.next/types (the web tsconfig
+      # includes them). Before 2026-10-22 the build repeated both checks, about 1.2 min a run.
+      - name: Build
+        env:
+          NEXT_SKIP_BUILD_CHECKS: "1"
+        run: pnpm build
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      # Phase 9 flotsam guard — knip blocks on dead files + dead
+      # dependencies (the categories that bloat install/image and rot
+      # the tree). Unused *exports* are warn-level (non-blocking) in
+      # knip.json: most are intentional public API / zod schemas / test
+      # helpers and tree-shake away. When adding a new dynamically-loaded
+      # entry point (e.g. another registry-tool dir or skill), update the
+      # `entry` globs in knip.json — same discipline as the registry.
+      - name: Dead-code check (knip)
+        run: pnpm knip
+
+  # ── unit-tests ─────────────────────────────────────────────
+  #
+  # 2026-10-22: the unit suites moved out of `quality` into this job, which runs beside it. Every package except
+  # api and simple-data: those two run in db-tests, against Postgres, and nowhere else. Until now `quality` ran the
+  # whole api suite a second time without a DB (566 files, ~14 min of the run's 2 cores, its DB specs skipped), so
+  # each run tested the api twice. No api or simple-data spec runs only without a DB (every DB gate is "run when a
+  # DB is set"), so the db-tests run is a superset. turbo's `test → ^build` still builds the packages these import.
+  unit-tests:
+    name: Unit tests (all but api, simple-data)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    env:
+      TURBO_TELEMETRY_DISABLED: "1"
+      # Same env the tests had in `quality`.
+      NEXT_PUBLIC_API_URL: "http://localhost:8080"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.4
+          run_install: false
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Test
+        run: pnpm exec turbo test --filter='!@simplesurface/api' --filter='!@simplesurface/simple-data'
+
+  # ── db-tests (DB-integration: RLS + credits) ──────────────
+  #
+  # Go-live hardening (2026-06-15) — stands up an ephemeral Postgres
+  # so the DB-integration suite actually RUNS in CI. Those specs gate
+  # on `DATABASE_URL` (db/__tests__/*-rls.test.ts, lib/credits/__tests__,
+  # routes/admin/__tests__, plugins/__tests__/*-rls, ...) via vitest
+  # `describe.runIf(...)` / `test.skip(!DATABASE_URL)`. Before this job
+  # they short-circuited in CI (no Postgres), so tenant-isolation +
+  # RLS-enforcement + credit-ledger regressions could only be caught
+  # locally. They're now a gating signal on every PR.
+  #
+  # # The RLS-must-actually-fire requirement
+  #
+  # RLS policies are bypassed by superusers and (without FORCE) by table
+  # owners. If this job ran the suite as the migrating superuser, the RLS
+  # specs would pass *trivially* — a green no-op that asserts nothing.
+  # So we replicate prod's two-role split (migration 0012):
+  #
+  #   1. Migrate as the image superuser `postgres`. This creates the
+  #      `blitz_api_app` (NOBYPASSRLS) + `blitz_migrator` roles and the
+  #      FORCE-RLS tenant tables. `postgres` is a TRUE superuser here
+  #      (unlike Cloud SQL's cloudsqlsuperuser), so it also serves as the
+  #      BYPASSRLS fixture-seed connection the specs use via
+  #      MIGRATIONS_DATABASE_URL.
+  #   2. `ALTER ROLE blitz_api_app WITH LOGIN PASSWORD` so the runtime
+  #      role can connect over the network. The specs drive RLS through
+  #      DATABASE_URL=blitz_api_app, a NOBYPASSRLS / non-owner role — so
+  #      FORCE policies genuinely evaluate. Each RLS spec also has a
+  #      defensive bypass-detect that fails loudly if it ever finds itself
+  #      running on a BYPASSRLS connection.
+  #
+  # # Image pin
+  #
+  # `pgvector/pgvector:pg15` — NOT stock `postgres:15`. Migration 0025
+  # runs `CREATE EXTENSION IF NOT EXISTS vector`; a fresh-DB migration
+  # replay would die on stock postgres. pg15 + vector also matches the
+  # Cloud SQL prod surface (PG15, vector on the allowlist). When the
+  # Cloud SQL major bumps, bump this tag in lockstep.
+  #
+  # Independent of `quality` (no `needs:`) — runs in parallel. This is
+  # the only place the api and simple-data suites run (2026-10-22): the
+  # whole api suite, pure-unit specs and DB-gated ones, with the DB wired.
+  db-tests:
+    name: DB integration (RLS + credits)
+    runs-on: ubuntu-latest
+    # 25, not 15: it runs the whole api suite against Postgres (about 7 min locally on staging code).
+    # 2026-12-05: 45, not 25: on PR #1390 the suite (~1,700 files, no failures) was cancelled at the 25-min limit.
+    timeout-minutes: 45
+
+    env:
+      TURBO_TELEMETRY_DISABLED: "1"
+      # Runtime role — NOBYPASSRLS, non-owner — so FORCE RLS fires.
+      DATABASE_URL: postgresql://blitz_api_app:app_ci_pw@localhost:5432/blitz_test
+      # Migrator/superuser — BYPASSRLS — for migrations + fixture seeding.
+      MIGRATIONS_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/blitz_test
+
+    services:
+      postgres:
+        image: pgvector/pgvector:pg15
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: blitz_test
+        ports:
+          - 5432:5432
+        # Block the job's steps until Postgres accepts connections.
+        options: >-
+          --health-cmd "pg_isready -U postgres -d blitz_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.4
+          run_install: false
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      # 0. Pre-create the LEGACY runtime role `blitz_app`. It predates
+      #    `blitz_api_app` (migration 0012) and lives out-of-band in dev/
+      #    prod, so several migrations (0018/0024/0068) do an UNCONDITIONAL
+      #    `GRANT ... TO blitz_app` that assumes it already exists. On a
+      #    fresh DB it doesn't, so the replay dies with `role "blitz_app"
+      #    does not exist`. Creating it here mirrors the real environments
+      #    rather than editing immutable migration history.
+      #    ($$-free existence guard: `$$` would expand to the shell PID
+      #    inside this run-block, mangling any dollar-quoted DO body.)
+      - name: Bootstrap legacy blitz_app role
+        run: |
+          set -e
+          export PGPASSWORD=postgres
+          if ! psql -h localhost -U postgres -d blitz_test -tAc \
+                "SELECT 1 FROM pg_roles WHERE rolname='blitz_app'" | grep -q 1; then
+            psql -h localhost -U postgres -d blitz_test -v ON_ERROR_STOP=1 \
+              -c "CREATE ROLE blitz_app NOLOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOBYPASSRLS INHERIT;"
+          fi
+
+      # 1. Apply the full migration history as the superuser. Creates the
+      #    blitz_api_app + blitz_migrator roles + FORCE-RLS tenant tables
+      #    (migration 0012) and the pgvector extension (0025). The post-
+      #    migrate journal-count assert in migrate.ts doubles as a "did
+      #    every migration apply" check.
+      - name: Run migrations
+        run: pnpm --filter @simplesurface/api db:migrate
+
+      # 2. Activate the least-privilege runtime role for network login.
+      #    Mirrors the out-of-band `ALTER ROLE ... LOGIN PASSWORD` that
+      #    prod provisioning does via Secret Manager (migration 0012's
+      #    role is created NOLOGIN by design). psql ships on ubuntu-latest.
+      - name: Enable runtime role login
+        run: |
+          set -e
+          PGPASSWORD=postgres psql -h localhost -U postgres -d blitz_test -v ON_ERROR_STOP=1 \
+            -c "ALTER ROLE blitz_api_app WITH LOGIN PASSWORD 'app_ci_pw';"
+
+      # 3. Build the api's workspace dependencies (@simplesurface/shared,
+      #    knowledge, registry, ui, ...). Their `exports.import` resolve to
+      #    `dist/`, so without a build the api suite fails to even load with
+      #    `Cannot find package '@simplesurface/knowledge'`. A turbo
+      #    `test` run gets this for free via turbo's
+      #    `test → ^build` dependency; a direct `--filter` run does not, so
+      #    we build the deps explicitly. `^...` = dependencies only, not api
+      #    itself (vitest transforms api's own source).
+      - name: Build workspace deps
+        run: pnpm --filter "@simplesurface/api^..." build
+
+      # 4. Run the api suite with the DB wired. DB-gated specs now execute
+      #    (RLS enforcement, tenant isolation, credit ledger); pure-unit
+      #    specs re-pass. A real RLS regression now turns this job red.
+      #    DATABASE_URL / MIGRATIONS_DATABASE_URL come from the job env.
+      - name: Test (api, DB-backed)
+        run: pnpm --filter @simplesurface/api test
+
+      # 5. packages/simple-data's own DB-backed suite (39 tests, incl.
+      #    integration.test.ts's real-WB-fixture "money test" for search()
+      #    ranking) — Gate 1 review finding, 2026-08-20: this package has its
+      #    own bespoke migration runner and database, entirely separate from
+      #    apps/api/drizzle, and was previously exercised by NO CI job at
+      #    all (only apps/api's own RLS/credit suite ran here). A schema
+      #    change to this package's series-identity model — exactly what
+      #    Gate 1 does — could regress search ranking with nothing to catch
+      #    it before Gate 3 built more search logic on top. Reuses this
+      #    job's already-running Postgres service rather than a second
+      #    service container; a fresh `databank_test` database keeps its
+      #    tables (indicators, observations, ...) isolated from blitz_test's
+      #    schema. `postgres` (the true superuser here, see the role-split
+      #    note above) is sufficient — this package has no RLS to bypass.
+      - name: Create simple-data test database
+        run: |
+          set -e
+          PGPASSWORD=postgres psql -h localhost -U postgres -d postgres -v ON_ERROR_STOP=1 \
+            -c "CREATE DATABASE databank_test;"
+
+      - name: Migrate (simple-data)
+        env:
+          SIMPLE_DATA_MIGRATIONS_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/databank_test
+        run: pnpm --filter @simplesurface/simple-data migrate
+
+      # SIMPLE_DATA_REQUIRE_DB=1 (Gate 1 review, 2026-08-21): the guard every
+      # DB-backed spec uses (test/db-test-guard.ts) skips silently when
+      # TEST_DATABASE_URL is absent — indistinguishable from every test
+      # passing. This makes that absence a hard failure here instead, so a
+      # future refactor of this job can't quietly return the suite to "39
+      # skipped, green tick" with nothing to notice. Unset locally, where a
+      # silent skip is still the right default.
+      - name: Test (simple-data, DB-backed)
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/databank_test
+          SIMPLE_DATA_REQUIRE_DB: "1"
+        run: pnpm --filter @simplesurface/simple-data test
+
+  # ── license-gate (production dependency licences) ──────────
+  #
+  # Licence gate: every production dependency's declared
+  # licence must be permissive (or allow-listed). Fails on GPL, AGPL,
+  # LGPL, SSPL, or unknown. See scripts/check-licenses.mjs.
+  license-gate:
+    name: Licence gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.4
+          run_install: false
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Check production dependency licences
+        run: pnpm check:licenses -- --report
+
+  # ── trivy-fs (PR validation) ───────────────────────────────
+  #
+  # Sprint 39I (2026-05-08) — replaces the deprecated GCP Container
+  # Analysis API scanning. Two layers of Trivy ship in this sprint:
+  #   1. THIS job — `fs` mode against the repo on every PR. Scans
+  #      pnpm-lock.yaml + Dockerfiles for known CVEs without needing
+  #      to actually build images. Catches dependency-level findings
+  #      at the PR boundary so a noisy lockfile bump can't slip in.
+  #   2. `trivy-image-scan` step in deploy/cloudbuild.yaml — scans
+  #      the built api + web container images post-push, pre-deploy.
+  #      Catches anything baked into the image (base-image CVEs,
+  #      apt-installed binaries) that the fs scan would miss.
+  #
+  # Independent of `quality` and `e2e` (no `needs:`) — a CVE finding
+  # is orthogonal to typecheck/build/e2e signal, so we want the
+  # Trivy result to land independently in the CI dashboard.
+  #
+  # Pin discipline:
+  #   - aquasecurity/trivy-action pinned to a release tag (NOT @master)
+  #     so a malicious or accidental upstream change can't silently
+  #     run on PRs from forks or change scan semantics overnight.
+  #   - When upstream releases a new stable, bump deliberately (same
+  #     rule the deploy-config-guard job enforces for :latest tags
+  #     in cloudbuild files).
+  trivy-fs:
+    name: Trivy filesystem scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # 4 Nov 2026: the action's own installer (setup-trivy) pulls aquasecurity/trivy's contrib/install.sh from a
+      # moving upstream commit, and a change there ("add client option", #9962) made it exit 6 on every run that
+      # missed the binary cache. So we install the Trivy binary ourselves: a pinned release tarball, checked against
+      # a SHA-256 kept here, and the action runs with skip-setup-trivy. Bump TRIVY_VERSION and TRIVY_SHA256 together
+      # (the hash is in trivy_<version>_checksums.txt on the release page); see the lockstep note in deploy/cloudbuild.yaml.
+      - name: Install Trivy (pinned release, checksum verified)
+        env:
+          TRIVY_VERSION: "0.70.0"
+          TRIVY_SHA256: "8b4376d5d6befe5c24d503f10ff136d9e0c49f9127a4279fd110b727929a5aa9"
+        run: |
+          set -euo pipefail
+          tarball="trivy_${TRIVY_VERSION}_Linux-64bit.tar.gz"
+          curl --fail --silent --show-error --location --retry 4 --retry-delay 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/$tarball" \
+            "https://github.com/aquasecurity/trivy/releases/download/v${TRIVY_VERSION}/${tarball}"
+          echo "${TRIVY_SHA256}  $RUNNER_TEMP/$tarball" | sha256sum --check --strict -
+          mkdir -p "$HOME/.local/bin/trivy-bin"
+          tar -xzf "$RUNNER_TEMP/$tarball" -C "$HOME/.local/bin/trivy-bin" trivy
+          echo "$HOME/.local/bin/trivy-bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/trivy-bin/trivy" --version
+
+      - name: Trivy filesystem scan (CRITICAL,HIGH)
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          # Trivy is installed by the step above; the action's own installer is the part that broke.
+          skip-setup-trivy: true
+          scan-type: fs
+          scan-ref: .
+          # CRITICAL,HIGH only — MEDIUM/LOW would drown signal in
+          # noise and block PRs on findings we'd never patch in
+          # practice. If a sprint needs to tighten this, do so in
+          # one place (here + the cloudbuild step) so both layers
+          # stay in lockstep.
+          severity: CRITICAL,HIGH
+          # Block PR merge on findings.
+          exit-code: "1"
+          # --ignore-unfixed so we don't block forever on CVEs in
+          # transitive deps that have no patch published yet. The
+          # cloudbuild image-scan layer applies the same flag for
+          # the same reason; locked findings we explicitly accept
+          # belong in .trivyignore (with a per-line justification),
+          # NOT here.
+          ignore-unfixed: true
+          # Skip generated output / vendored trees that would
+          # otherwise produce duplicate or irrelevant findings.
+          skip-dirs: node_modules,.next,dist,build,.git,.turbo
+          # SARIF + table to logs — table is human-readable in the
+          # Actions log; SARIF could be uploaded to GitHub code
+          # scanning in a future sprint (advanced security would
+          # need to be enabled on the repo first).
+          format: table
+          # Trivy auto-detects .trivyignore at the working directory
+          # root, so no explicit `trivyignores:` reference needed —
+          # we just keep one at repo root if/when we have CVEs to
+          # explicitly accept (each entry MUST carry a per-line
+          # comment explaining why; never blanket-ignore).
+

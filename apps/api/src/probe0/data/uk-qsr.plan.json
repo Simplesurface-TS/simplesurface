@@ -1,0 +1,882 @@
+{
+  "asOf": "2026-09-24",
+  "title": "UK quick-service restaurants (market-overview template)",
+  "section": "market",
+  "definitions": {
+    "qsr_sales:level": {
+      "definition": "Consumer sales at quick-service restaurants in the UK -- restaurants where customers order and pay at a counter, kiosk, app or delivery platform (burger, chicken, pizza, sandwich and bakery, coffee and other fast-food and takeaway outlets) -- over the calendar year, in GBP bn. A Great Britain figure counts as the UK.",
+      "notThis": [
+        "the whole eating-out, foodservice or hospitality market (full-service restaurants, pubs and hotels included)",
+        "full-service or casual-dining restaurants alone",
+        "a figure for the UK and Ireland, Europe or England alone",
+        "one chain's sales",
+        "the delivery or takeaway market alone",
+        "the coffee-shop market alone",
+        "the number of visits, transactions or meals (traffic)",
+        "the global fast-food market",
+        "a forecast or projected value",
+        "a single quarter's or month's sales"
+      ]
+    },
+    "qsr_sales:growth": {
+      "definition": "The % change on the previous calendar year in the value of consumer sales at UK quick-service restaurants, in %.",
+      "notThis": [
+        "growth in visits, transactions or traffic",
+        "a volume or real (inflation-adjusted) change",
+        "one chain's sales or like-for-like growth",
+        "growth of all eating out or foodservice",
+        "menu price inflation",
+        "a quarter-on-quarter or year-to-date change",
+        "a multi-year CAGR",
+        "a forecast growth rate"
+      ]
+    },
+    "segment_share_burger": {
+      "definition": "Burger restaurants' (e.g. McDonald's, Burger King, Five Guys) share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of outlets (number of sites) rather than sales",
+        "a share of visits, orders or transactions",
+        "a share of all eating out or foodservice",
+        "one brand's share",
+        "a change in share (percentage points)",
+        "the segment's growth rate",
+        "a share of delivery sales only",
+        "a share of a single quarter or month"
+      ]
+    },
+    "segment_share_chicken": {
+      "definition": "Chicken restaurants' (e.g. KFC, Popeyes, Wingstop and independent chicken shops) share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of outlets (number of sites) rather than sales",
+        "a share of visits, orders or transactions",
+        "a share of all eating out or foodservice",
+        "one brand's share",
+        "a change in share (percentage points)",
+        "the segment's growth rate",
+        "a share of delivery sales only",
+        "a share of a single quarter or month"
+      ]
+    },
+    "segment_share_pizza": {
+      "definition": "Pizza delivery and takeaway outlets' (e.g. Domino's, Papa John's, Pizza Hut Delivery) share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of outlets (number of sites) rather than sales",
+        "a share of visits, orders or transactions",
+        "a share of all eating out or foodservice",
+        "one brand's share",
+        "a change in share (percentage points)",
+        "the segment's growth rate",
+        "a share of delivery sales only",
+        "a share of a single quarter or month"
+      ]
+    },
+    "segment_share_sandwich": {
+      "definition": "Sandwich and bakery outlets' (e.g. Greggs, Subway, Pret A Manger) share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of outlets (number of sites) rather than sales",
+        "a share of visits, orders or transactions",
+        "a share of all eating out or foodservice",
+        "one brand's share",
+        "a change in share (percentage points)",
+        "the segment's growth rate",
+        "a share of delivery sales only",
+        "a share of a single quarter or month"
+      ]
+    },
+    "segment_share_coffee": {
+      "definition": "Coffee shops' (e.g. Costa, Starbucks, Caffè Nero) share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of outlets (number of sites) rather than sales",
+        "a share of visits, orders or transactions",
+        "a share of all eating out or foodservice",
+        "one brand's share",
+        "a change in share (percentage points)",
+        "the segment's growth rate",
+        "a share of delivery sales only",
+        "a share of a single quarter or month"
+      ]
+    },
+    "segment_share_other": {
+      "definition": "The share of UK quick-service restaurant sales value in 2024 taken by every outlet type other than burger, chicken, pizza, sandwich and bakery, and coffee (fish and chips, kebab, Asian and other takeaways), in %.",
+      "notThis": [
+        "one other segment's share (e.g. fish and chips alone)",
+        "an 'other' figure from a split that puts one of the five named segments inside 'other'",
+        "a share of outlets (number of sites) rather than sales",
+        "a share of visits, orders or transactions",
+        "a share of all eating out or foodservice",
+        "a change in share (percentage points)",
+        "the segment's growth rate",
+        "a share of delivery sales only",
+        "a share of a single quarter or month"
+      ]
+    },
+    "qsr_outlets": {
+      "definition": "The number of quick-service restaurant outlets (sites) operating in the UK in the calendar year, counted at the year end or as the source's annual count, in outlets.",
+      "notThis": [
+        "all eating-out, hospitality or licensed venues (pubs and full-service restaurants included)",
+        "all food businesses registered with local authorities",
+        "the number of QSR businesses or companies (one business may run many outlets)",
+        "one chain's outlets",
+        "net openings or closures in the year",
+        "outlets in England, London or another part of the UK alone",
+        "outlets in the UK and Ireland",
+        "a target or pipeline"
+      ]
+    },
+    "delivery_share": {
+      "definition": "Delivery's share of UK quick-service restaurant sales value in the calendar year -- food delivered to the customer, through aggregators (Just Eat, Deliveroo, Uber Eats) or the brand's own delivery -- in %.",
+      "notThis": [
+        "a share of orders, visits or transactions rather than sales value",
+        "takeaway or off-premise's share (collection, drive-thru and delivery together)",
+        "digital or online ordering's share (click-and-collect and in-store kiosks included)",
+        "delivery's share of all eating out, foodservice or restaurant sales",
+        "one brand's delivery mix (e.g. Domino's)",
+        "the delivery market's size in GBP",
+        "a change in percentage points",
+        "a share of a single quarter or month"
+      ]
+    },
+    "player_sales_mcdonalds": {
+      "definition": "McDonald's UK's sales in the UK in 2024 -- system sales across all its UK restaurants, company-run and franchised (or its total sales where nearly all shops are company-run) -- in GBP m.",
+      "notThis": [
+        "McDonald's Restaurants Ltd's own revenue or turnover (company-run restaurants' sales plus franchise rent and fees)",
+        "McDonald's International Operated Markets or global sales",
+        "sales in the UK and Ireland, Europe or worldwide",
+        "sales growth or like-for-like growth",
+        "a single quarter's or half-year's sales",
+        "profit, EBITDA or operating profit"
+      ]
+    },
+    "player_sales_kfc": {
+      "definition": "KFC UK's sales in the UK in 2024 -- system sales across all its UK restaurants, company-run and franchised (or its total sales where nearly all shops are company-run) -- in GBP m.",
+      "notThis": [
+        "KFC UK & Ireland sales",
+        "Yum! Brands' or KFC's global system sales",
+        "one franchisee's revenue",
+        "sales in the UK and Ireland, Europe or worldwide",
+        "sales growth or like-for-like growth",
+        "a single quarter's or half-year's sales",
+        "profit, EBITDA or operating profit"
+      ]
+    },
+    "player_sales_greggs": {
+      "definition": "Greggs's sales in the UK in 2024 -- system sales across all its UK restaurants, company-run and franchised (or its total sales where nearly all shops are company-run) -- in GBP m.",
+      "notThis": [
+        "company-managed shops' sales alone",
+        "Greggs' like-for-like sales growth",
+        "sales in the UK and Ireland, Europe or worldwide",
+        "sales growth or like-for-like growth",
+        "a single quarter's or half-year's sales",
+        "profit, EBITDA or operating profit"
+      ]
+    },
+    "player_sales_dominos": {
+      "definition": "Domino's Pizza Group (UK)'s sales in the UK in 2024 -- system sales across all its UK restaurants, company-run and franchised (or its total sales where nearly all shops are company-run) -- in GBP m.",
+      "notThis": [
+        "Domino's Pizza Group's own revenue (food sales to franchisees and royalties)",
+        "UK & Ireland system sales",
+        "Domino's Pizza Inc.'s global retail sales",
+        "sales in the UK and Ireland, Europe or worldwide",
+        "sales growth or like-for-like growth",
+        "a single quarter's or half-year's sales",
+        "profit, EBITDA or operating profit"
+      ]
+    },
+    "player_sales_subway": {
+      "definition": "Subway UK's sales in the UK in 2024 -- system sales across all its UK restaurants, company-run and franchised (or its total sales where nearly all shops are company-run) -- in GBP m.",
+      "notThis": [
+        "Subway's UK & Ireland sales",
+        "Subway's global sales",
+        "one franchisee's revenue",
+        "sales in the UK and Ireland, Europe or worldwide",
+        "sales growth or like-for-like growth",
+        "a single quarter's or half-year's sales",
+        "profit, EBITDA or operating profit"
+      ]
+    },
+    "player_sales_burger_king": {
+      "definition": "Burger King UK's sales in the UK in 2024 -- system sales across all its UK restaurants, company-run and franchised (or its total sales where nearly all shops are company-run) -- in GBP m.",
+      "notThis": [
+        "Burger King UK's company revenue when franchised restaurants' sales are left out",
+        "Restaurant Brands International's global sales",
+        "sales in the UK and Ireland, Europe or worldwide",
+        "sales growth or like-for-like growth",
+        "a single quarter's or half-year's sales",
+        "profit, EBITDA or operating profit"
+      ]
+    },
+    "player_share_mcdonalds": {
+      "definition": "McDonald's UK's share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of visits, orders or transactions (traffic share)",
+        "a share of all eating out or foodservice",
+        "a share of its own segment only (e.g. of burger sales)",
+        "a share of outlets (number of sites)",
+        "a share of delivery sales only",
+        "a change in share (percentage points)",
+        "a share of a single quarter or month"
+      ]
+    },
+    "player_share_kfc": {
+      "definition": "KFC UK's share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of visits, orders or transactions (traffic share)",
+        "a share of all eating out or foodservice",
+        "a share of its own segment only (e.g. of burger sales)",
+        "a share of outlets (number of sites)",
+        "a share of delivery sales only",
+        "a change in share (percentage points)",
+        "a share of a single quarter or month"
+      ]
+    },
+    "player_share_greggs": {
+      "definition": "Greggs's share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of visits, orders or transactions (traffic share)",
+        "a share of all eating out or foodservice",
+        "a share of its own segment only (e.g. of burger sales)",
+        "a share of outlets (number of sites)",
+        "a share of delivery sales only",
+        "a change in share (percentage points)",
+        "a share of a single quarter or month"
+      ]
+    },
+    "player_share_dominos": {
+      "definition": "Domino's Pizza Group (UK)'s share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of visits, orders or transactions (traffic share)",
+        "a share of all eating out or foodservice",
+        "a share of its own segment only (e.g. of burger sales)",
+        "a share of outlets (number of sites)",
+        "a share of delivery sales only",
+        "a change in share (percentage points)",
+        "a share of a single quarter or month"
+      ]
+    },
+    "player_share_subway": {
+      "definition": "Subway UK's share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of visits, orders or transactions (traffic share)",
+        "a share of all eating out or foodservice",
+        "a share of its own segment only (e.g. of burger sales)",
+        "a share of outlets (number of sites)",
+        "a share of delivery sales only",
+        "a change in share (percentage points)",
+        "a share of a single quarter or month"
+      ]
+    },
+    "player_share_burger_king": {
+      "definition": "Burger King UK's share of UK quick-service restaurant sales value in 2024, in %.",
+      "notThis": [
+        "a share of visits, orders or transactions (traffic share)",
+        "a share of all eating out or foodservice",
+        "a share of its own segment only (e.g. of burger sales)",
+        "a share of outlets (number of sites)",
+        "a share of delivery sales only",
+        "a change in share (percentage points)",
+        "a share of a single quarter or month"
+      ]
+    },
+    "qsr_avg_transaction": {
+      "definition": "The average amount spent per transaction (one order or bill, whatever the number of people) at UK quick-service restaurants in 2024, in GBP.",
+      "notThis": [
+        "spend per person or per head",
+        "a delivery order's average value alone",
+        "one chain's average transaction value",
+        "average spend per visit across all eating out",
+        "an annual spend per household or per person",
+        "a single menu item's price (e.g. a Big Mac)",
+        "a change in the average (% or GBP)"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.size:sales:2022",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "UK quick-service restaurant market · Sales value (GBP bn) · 2022",
+      "concept": "qsr_sales",
+      "measure": "level",
+      "units": ["GBP bn", "GBP m", "£bn", "£m", "billion pounds", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:2023",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "UK quick-service restaurant market · Sales value (GBP bn) · 2023",
+      "concept": "qsr_sales",
+      "measure": "level",
+      "units": ["GBP bn", "GBP m", "£bn", "£m", "billion pounds", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "UK quick-service restaurant market · Sales value (GBP bn) · 2024",
+      "concept": "qsr_sales",
+      "measure": "level",
+      "units": ["GBP bn", "GBP m", "£bn", "£m", "billion pounds", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "UK quick-service restaurant market · Sales value (GBP bn) · 2025",
+      "concept": "qsr_sales",
+      "measure": "level",
+      "units": ["GBP bn", "GBP m", "£bn", "£m", "billion pounds", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales_growth:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "UK quick-service restaurant market · Sales growth (% y/y) · 2024",
+      "concept": "qsr_sales",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:sales_growth:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "UK quick-service restaurant market · Sales growth (% y/y) · 2025",
+      "concept": "qsr_sales",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:burger:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "UK QSR sales by segment · Burger (% of sales) · 2024",
+      "concept": "segment_share_burger",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:chicken:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "UK QSR sales by segment · Chicken (% of sales) · 2024",
+      "concept": "segment_share_chicken",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:pizza:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "UK QSR sales by segment · Pizza (% of sales) · 2024",
+      "concept": "segment_share_pizza",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:sandwich:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "UK QSR sales by segment · Sandwich and bakery (% of sales) · 2024",
+      "concept": "segment_share_sandwich",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:coffee:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "UK QSR sales by segment · Coffee (% of sales) · 2024",
+      "concept": "segment_share_coffee",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:other:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "UK QSR sales by segment · Other (% of sales) · 2024",
+      "concept": "segment_share_other",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.outlets:count:2023",
+      "exhibitId": "market.outlets",
+      "targetId": "T3",
+      "label": "UK QSR outlets · Number of outlets · 2023",
+      "concept": "qsr_outlets",
+      "measure": "level",
+      "units": ["outlets", "sites", "restaurants"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.outlets:count:2024",
+      "exhibitId": "market.outlets",
+      "targetId": "T3",
+      "label": "UK QSR outlets · Number of outlets · 2024",
+      "concept": "qsr_outlets",
+      "measure": "level",
+      "units": ["outlets", "sites", "restaurants"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.delivery:share:2023",
+      "exhibitId": "market.delivery",
+      "targetId": "T4",
+      "label": "UK QSR delivery · Delivery's share of QSR sales (%) · 2023",
+      "concept": "delivery_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.delivery:share:2024",
+      "exhibitId": "market.delivery",
+      "targetId": "T4",
+      "label": "UK QSR delivery · Delivery's share of QSR sales (%) · 2024",
+      "concept": "delivery_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:mcdonalds:sales:2024",
+      "exhibitId": "market.players",
+      "targetId": "T5",
+      "label": "UK QSR top players · McDonald's UK UK sales (GBP m) · 2024",
+      "concept": "player_sales_mcdonalds",
+      "measure": "level",
+      "units": ["GBP m", "GBP bn", "£m", "£bn", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:kfc:sales:2024",
+      "exhibitId": "market.players",
+      "targetId": "T5",
+      "label": "UK QSR top players · KFC UK UK sales (GBP m) · 2024",
+      "concept": "player_sales_kfc",
+      "measure": "level",
+      "units": ["GBP m", "GBP bn", "£m", "£bn", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:greggs:sales:2024",
+      "exhibitId": "market.players",
+      "targetId": "T5",
+      "label": "UK QSR top players · Greggs UK sales (GBP m) · 2024",
+      "concept": "player_sales_greggs",
+      "measure": "level",
+      "units": ["GBP m", "GBP bn", "£m", "£bn", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:dominos:sales:2024",
+      "exhibitId": "market.players",
+      "targetId": "T5",
+      "label": "UK QSR top players · Domino's Pizza Group (UK) UK sales (GBP m) · 2024",
+      "concept": "player_sales_dominos",
+      "measure": "level",
+      "units": ["GBP m", "GBP bn", "£m", "£bn", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:subway:sales:2024",
+      "exhibitId": "market.players",
+      "targetId": "T5",
+      "label": "UK QSR top players · Subway UK UK sales (GBP m) · 2024",
+      "concept": "player_sales_subway",
+      "measure": "level",
+      "units": ["GBP m", "GBP bn", "£m", "£bn", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:burger_king:sales:2024",
+      "exhibitId": "market.players",
+      "targetId": "T5",
+      "label": "UK QSR top players · Burger King UK UK sales (GBP m) · 2024",
+      "concept": "player_sales_burger_king",
+      "measure": "level",
+      "units": ["GBP m", "GBP bn", "£m", "£bn", "million pounds"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:mcdonalds:share:2024",
+      "exhibitId": "market.players",
+      "targetId": "T6",
+      "label": "UK QSR top players · McDonald's UK share of UK QSR sales (%) · 2024",
+      "concept": "player_share_mcdonalds",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:kfc:share:2024",
+      "exhibitId": "market.players",
+      "targetId": "T6",
+      "label": "UK QSR top players · KFC UK share of UK QSR sales (%) · 2024",
+      "concept": "player_share_kfc",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:greggs:share:2024",
+      "exhibitId": "market.players",
+      "targetId": "T6",
+      "label": "UK QSR top players · Greggs share of UK QSR sales (%) · 2024",
+      "concept": "player_share_greggs",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:dominos:share:2024",
+      "exhibitId": "market.players",
+      "targetId": "T6",
+      "label": "UK QSR top players · Domino's Pizza Group (UK) share of UK QSR sales (%) · 2024",
+      "concept": "player_share_dominos",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:subway:share:2024",
+      "exhibitId": "market.players",
+      "targetId": "T6",
+      "label": "UK QSR top players · Subway UK share of UK QSR sales (%) · 2024",
+      "concept": "player_share_subway",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.players:burger_king:share:2024",
+      "exhibitId": "market.players",
+      "targetId": "T6",
+      "label": "UK QSR top players · Burger King UK share of UK QSR sales (%) · 2024",
+      "concept": "player_share_burger_king",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:atv:2024",
+      "exhibitId": "market.spend",
+      "targetId": "T7",
+      "label": "UK QSR spend · Average transaction value (GBP) · 2024",
+      "concept": "qsr_avg_transaction",
+      "measure": "price",
+      "units": ["GBP/transaction", "£ per transaction", "£ per visit"],
+      "currencies": ["GBP"],
+      "region": "uk",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.size:sales:2022",
+        "market.size:sales:2023",
+        "market.size:sales:2024",
+        "market.size:sales:2025",
+        "market.size:sales_growth:2024",
+        "market.size:sales_growth:2025"
+      ],
+      "queries": [
+        "UK quick service restaurant market size 2025 2024 2023 2022 £bn sales annual growth Circana Lumina Intelligence",
+        "UK fast food market value 2022-2025 GBP billion QSR consumer spending growth Kantar MCA Statista"
+      ],
+      "highlightQuery": "UK quick service restaurant market worth £bn 2025 2024 2023 2022 growth %"
+    },
+    {
+      "id": "T2",
+      "fieldIds": [
+        "market.segments:burger:2024",
+        "market.segments:chicken:2024",
+        "market.segments:pizza:2024",
+        "market.segments:sandwich:2024",
+        "market.segments:coffee:2024",
+        "market.segments:other:2024"
+      ],
+      "queries": [
+        "UK QSR market by segment 2024 share of sales burger chicken pizza sandwich bakery coffee",
+        "UK fast food sales split by category 2024 burger chicken pizza coffee shops bakery percentage of QSR market Lumina Circana"
+      ],
+      "highlightQuery": "share of UK QSR sales 2024 burger chicken pizza sandwich bakery coffee other %"
+    },
+    {
+      "id": "T3",
+      "fieldIds": ["market.outlets:count:2023", "market.outlets:count:2024"],
+      "queries": [
+        "number of quick service restaurant outlets UK 2024 2023 fast food sites count CGA Lumina Intelligence",
+        "UK fast food outlets total 2024 2023 number of QSR sites takeaway outlets ONS business counts"
+      ],
+      "highlightQuery": "number of QSR outlets in the UK 2024 2023"
+    },
+    {
+      "id": "T4",
+      "fieldIds": ["market.delivery:share:2023", "market.delivery:share:2024"],
+      "queries": [
+        "delivery share of UK QSR sales 2024 2023 percentage of quick service restaurant sales delivered Just Eat Deliveroo Uber Eats",
+        "UK fast food delivery as a share of sales 2023 2024 Circana Kantar delivery channel % of QSR spend"
+      ],
+      "highlightQuery": "delivery share of UK QSR sales % 2024 2023"
+    },
+    {
+      "id": "T5",
+      "fieldIds": [
+        "market.players:mcdonalds:sales:2024",
+        "market.players:kfc:sales:2024",
+        "market.players:greggs:sales:2024",
+        "market.players:dominos:sales:2024",
+        "market.players:subway:sales:2024",
+        "market.players:burger_king:sales:2024"
+      ],
+      "queries": [
+        "McDonald's UK sales 2024 KFC UK system sales Greggs total sales 2024 Domino's Pizza Group UK system sales Subway UK Burger King UK sales",
+        "UK fast food chains ranked by sales 2024 McDonald's KFC Greggs Domino's Subway Burger King £m annual results Companies House accounts"
+      ],
+      "highlightQuery": "UK sales 2024 £m McDonald's KFC Greggs Domino's Subway Burger King"
+    },
+    {
+      "id": "T6",
+      "fieldIds": [
+        "market.players:mcdonalds:share:2024",
+        "market.players:kfc:share:2024",
+        "market.players:greggs:share:2024",
+        "market.players:dominos:share:2024",
+        "market.players:subway:share:2024",
+        "market.players:burger_king:share:2024"
+      ],
+      "queries": [
+        "UK QSR market share 2024 McDonald's KFC Greggs Domino's Subway Burger King",
+        "share of UK fast food market 2024 by brand McDonald's Greggs KFC Domino's Subway Burger King % Kantar Circana"
+      ],
+      "highlightQuery": "market share UK QSR 2024 McDonald's KFC Greggs Domino's Subway Burger King %"
+    },
+    {
+      "id": "T7",
+      "fieldIds": ["market.spend:atv:2024"],
+      "queries": [
+        "average transaction value UK quick service restaurants 2024 average spend per visit fast food £",
+        "UK QSR average spend per transaction 2024 fast food average ticket GBP Circana CREST"
+      ],
+      "highlightQuery": "average transaction value UK QSR 2024 £"
+    }
+  ],
+  "exhibits": ["market.size", "market.segments", "market.outlets", "market.delivery", "market.players", "market.spend"]
+}

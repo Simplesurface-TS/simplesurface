@@ -1,0 +1,78 @@
+{
+  "$comment": "The docs drift guard's map (packages/shared/src/help/drift.ts, docs/DOCS-SYSTEM.md): a PR into staging that changes a file under a feature's paths (tests aside) must change one of its pages, or carry the no-docs label. Paths are folder prefixes from the repository root; pages are help page slugs.",
+  "features": [
+    {
+      "name": "Asking Moe and his answers",
+      "paths": ["apps/web/components/moe/"],
+      "pages": [
+        "asking-moe",
+        "sources-and-citations",
+        "giving-moe-your-files",
+        "past-conversations",
+        "how-moe-adds-to-the-simpledoc",
+        "files-made-from-the-simpledoc"
+      ]
+    },
+    {
+      "name": "Citations",
+      "paths": ["apps/web/components/citation/"],
+      "pages": ["sources-and-citations"]
+    },
+    {
+      "name": "The canvas",
+      "paths": ["apps/web/components/canvas/"],
+      "pages": ["the-canvas"]
+    },
+    {
+      "name": "Workspaces, files and the simpledoc",
+      "paths": ["apps/web/components/workspace/", "apps/web/app/(app)/workspace/"],
+      "pages": ["workspaces", "files-and-sources", "the-simpledoc", "office-files-and-pdfs"]
+    },
+    {
+      "name": "The app's frame: sidebar, header, account menu",
+      "paths": ["apps/web/components/shell/"],
+      "pages": ["what-simplesurface-is", "workspaces", "your-settings", "paying-and-what-things-cost"]
+    },
+    {
+      "name": "Home and first steps",
+      "paths": ["apps/web/components/home/", "apps/web/components/guides/"],
+      "pages": ["what-simplesurface-is", "your-first-simpledoc"]
+    },
+    {
+      "name": "Decks",
+      "paths": ["apps/web/components/simpleslides/", "apps/web/components/slide-design/"],
+      "pages": [
+        "files-made-from-the-simpledoc",
+        "downloading-and-sharing",
+        "office-files-and-pdfs",
+        "styles",
+        "your-own-template"
+      ]
+    },
+    {
+      "name": "Spreadsheets",
+      "paths": ["apps/web/components/simplesheets/"],
+      "pages": ["files-made-from-the-simpledoc", "office-files-and-pdfs"]
+    },
+    {
+      "name": "Share links and the reader",
+      "paths": ["apps/web/components/reader/"],
+      "pages": ["downloading-and-sharing"]
+    },
+    {
+      "name": "Working with colleagues",
+      "paths": ["apps/web/components/collab/", "apps/web/app/(app)/join/", "apps/web/app/join/"],
+      "pages": ["people-and-roles"]
+    },
+    {
+      "name": "Settings and billing",
+      "paths": ["apps/web/app/(app)/settings/"],
+      "pages": ["your-settings", "paying-and-what-things-cost"]
+    },
+    {
+      "name": "Balance, funds and prices",
+      "paths": ["apps/web/components/credits/", "apps/api/src/lib/credits/"],
+      "pages": ["paying-and-what-things-cost"]
+    }
+  ]
+}

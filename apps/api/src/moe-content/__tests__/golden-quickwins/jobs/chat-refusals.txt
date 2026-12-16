@@ -1,0 +1,37 @@
+{
+  "xlsxNoMaker": {
+    "status": 422,
+    "error": "format_unavailable",
+    "message": "Spreadsheets can't be made on this server yet."
+  },
+  "xlsxRunning": {
+    "status": 409,
+    "error": "running",
+    "message": "This spreadsheet is already being made. Its card shows how far it has got."
+  },
+  "slidesNoMaterial": {
+    "status": 422,
+    "error": "format_unavailable",
+    "message": "Slides from the chat can't be made on this server yet."
+  },
+  "slidesRunning": {
+    "status": 409,
+    "error": "running",
+    "message": "These slides are already being made. Their card shows how far they have got."
+  },
+  "outlineEmpty": {
+    "status": 422,
+    "error": "outline_empty",
+    "message": "Keep at least one slide on the outline."
+  },
+  "outlineFlagged": {
+    "status": 422,
+    "error": "outline_flagged",
+    "message": "Slide 2 has nothing to draw on yet. Remove it from the outline, or ask Moe to write it."
+  },
+  "outlineNeeded": {
+    "status": 422,
+    "error": "outline_needed",
+    "message": "Ask Moe for the slides: he agrees the outline with you first."
+  }
+}

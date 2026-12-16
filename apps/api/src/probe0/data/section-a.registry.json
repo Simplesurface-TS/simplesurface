@@ -1,0 +1,286 @@
+{
+  "_comment": "PROBE-0-BRIEF-2026-09-24.md §5 'Registry file'. Drafted by the builder; the CTPO reviews and signs it off before any live run (§14 open question 3, §15 ruling 3). Nothing here was invented beyond what §5 states. 2026-09-25 (topic-independent check layer): this file is now the only place section A vocabulary lives -- languages, unit families (tokens, factors, refusal reasons), the Mt/MT case rule, currency words, the cost-share clause pattern, the residual 'other' component, the own-product exemption and the audit page phrases were moved here from bind.ts, check.ts and audit.ts unchanged. Currency words are exactly the ones code read (EUR, €, USD, US$, $); the never-read euro/euros/dollar/dollars were dropped so the file says what the check does.",
+  "languages": ["en"],
+  "regions": {
+    "global": ["global", "world", "worldwide", "globally"],
+    "europe": ["Europe", "European", "CEPI countries", "CEPI member countries", "CEPI members"],
+    "north_america": ["North America", "North American"],
+    "asia": ["Asia", "Asian"],
+    "latin_america": ["Latin America"],
+    "africa": ["Africa", "African"],
+    "united_states": ["United States", "US", "USA", "U.S.", "U.S.A."]
+  },
+  "otherRegions": [
+    "EU",
+    "EU-27",
+    "EU27",
+    "Eurozone",
+    "Western Europe",
+    "Canada",
+    "Mexico",
+    "China",
+    "Japan",
+    "India",
+    "Asia-Pacific",
+    "APAC",
+    "Germany",
+    "UK",
+    "France"
+  ],
+  "concepts": {
+    "demand": {
+      "cueWords": ["containerboard demand", "containerboard consumption", "demand", "consumption"],
+      "confusables": [
+        "production",
+        "capacity",
+        "shipments",
+        "shipping",
+        "export",
+        "exports",
+        "paper and board",
+        "paper & board",
+        "paper & paperboard",
+        "paper and paperboard",
+        "corrugated boxes"
+      ],
+      "otherProducts": [
+        "sack",
+        "sack kraft",
+        "kraft paper",
+        "cartonboard",
+        "boxboard",
+        "folding boxboard",
+        "tissue",
+        "newsprint",
+        "graphic paper",
+        "graphic papers",
+        "specialty paper",
+        "specialty papers",
+        "packaging paper",
+        "packaging papers",
+        "packaging-paper"
+      ],
+      "ownProduct": ["containerboard"]
+    },
+    "cost_share": {
+      "cueWords": ["cost", "costs", "cost structure", "cost breakdown"],
+      "confusables": ["revenue", "sales", "turnover"],
+      "components": {
+        "fibre": {
+          "cueWords": ["fibre", "fiber", "recovered paper", "OCC", "wood", "pulp"]
+        },
+        "energy": {
+          "cueWords": ["energy", "power", "gas", "fuel", "electricity"]
+        },
+        "labour": {
+          "cueWords": ["labour", "labor", "personnel", "wages"]
+        },
+        "chemicals": {
+          "cueWords": ["chemicals", "starch"]
+        },
+        "freight": {
+          "cueWords": ["freight", "transport", "logistics"]
+        },
+        "other": {
+          "cueWords": ["other costs", "other cost", "other cost items", "other expenses", "other items"],
+          "residual": {
+            "rowLabels": ["other", "others", "other cost", "other costs", "others cost", "others costs"]
+          }
+        }
+      }
+    },
+    "trade": {
+      "cueWords": ["exports", "imports", "trade", "shipped", "containerboard", "kraftliner", "testliner"],
+      "confusables": [],
+      "otherProducts": [
+        "sack",
+        "sack kraft",
+        "kraft paper",
+        "cartonboard",
+        "boxboard",
+        "folding boxboard",
+        "tissue",
+        "newsprint",
+        "graphic paper",
+        "graphic papers",
+        "specialty paper",
+        "specialty papers",
+        "packaging paper",
+        "packaging papers",
+        "packaging-paper"
+      ],
+      "ownProduct": ["containerboard"]
+    },
+    "gas": {
+      "cueWords": ["TTF", "natural gas", "gas price"],
+      "confusables": []
+    },
+    "occ": {
+      "cueWords": ["OCC", "old corrugated containers", "recovered paper", "recovered fibre", "1.04", "1.05"],
+      "confusables": []
+    }
+  },
+  "conceptPhrases": {
+    "demand": "containerboard demand",
+    "trade_volume": "containerboard trade volume",
+    "trade_volume_change": "containerboard trade volume, change from a year earlier",
+    "gas_price": "natural gas price",
+    "occ_price": "recovered fibre (OCC) price",
+    "cost_share_fibre": "fibre share of cost",
+    "cost_share_energy": "energy share of cost",
+    "cost_share_labour": "labour share of cost",
+    "cost_share_chemicals": "chemicals share of cost",
+    "cost_share_freight": "freight share of cost",
+    "cost_share_other": "other share of cost"
+  },
+  "units": {
+    "mass": {
+      "kind": "mass",
+      "for": ["Mt", "kt"],
+      "accept": {
+        "t": 1,
+        "kt": 1000,
+        "Mt": 1000000,
+        "million tonnes": 1000000,
+        "million metric tons": 1000000,
+        "Mio. t": 1000000,
+        "Mio t": 1000000,
+        "metric tons": 1,
+        "thousand tonnes": 1000,
+        "MT": 1,
+        "tonne": 1,
+        "tonnes": 1
+      },
+      "shortTons": {
+        "words": ["tons", "ton"],
+        "readAs": "metric tons",
+        "reason": "'tons' on a US page (short tons, §5)"
+      },
+      "scalable": ["t", "ton", "tons", "tonne", "tonnes", "MT"],
+      "scalablePrefixes": ["metric"],
+      "refuse": {
+        "per tonne": "'{token}' is a price per tonne, not a mass (B)",
+        "per ton": "'{token}' is a price per tonne, not a mass (B)",
+        "/tonne": "'{token}' is a price per tonne, not a mass (B)",
+        "/tonnes": "'{token}' is a price per tonne, not a mass (B)",
+        "/ton": "'{token}' is a price per tonne, not a mass (B)",
+        "/tons": "'{token}' is a price per tonne, not a mass (B)",
+        "/t": "'{token}' is a price per tonne, not a mass (B)"
+      },
+      "otherwise": "'{token}' does not convert to the field unit '{canonical}'"
+    },
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/index)",
+        "pp": "'{token}' is not '%' (percentage points/pp/index)",
+        "index": "'{token}' is not '%' (percentage points/pp/index)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "gas_price": {
+      "kind": "price",
+      "for": ["EUR/MWh", "USD/MMBtu"],
+      "accept": {
+        "EUR/MWh": "MWh",
+        "USD/MMBtu": "MMBtu",
+        "per MWh": "MWh",
+        "MWh": "MWh",
+        "per MMBtu": "MMBtu",
+        "MMBtu": "MMBtu",
+        "USD/MBtu": "MMBtu",
+        "per MBtu": "MMBtu",
+        "MBtu": "MMBtu"
+      },
+      "otherwise": "'{token}' is not a gas price unit (MWh/MMBtu)"
+    },
+    "occ_price": {
+      "kind": "price",
+      "for": ["EUR/t", "USD/t"],
+      "accept": {
+        "EUR/t": "t",
+        "USD/t": "t",
+        "tonne": "t",
+        "/tonne": "t",
+        "/tonnes": "t",
+        "/ton": "t",
+        "/tons": "t",
+        "/t": "t",
+        "per tonne": "t",
+        "per ton": "t"
+      },
+      "otherwise": "'{token}' is not an OCC price unit (per tonne)"
+    }
+  },
+  "unitCase": {
+    "Mt": {
+      "forms": ["Mt", "MT"],
+      "reason": "'mt': metric tonnes (MT) or megatonnes (Mt)? -- not accepted (S5)"
+    }
+  },
+  "scaleWords": {
+    "thousand": 0.001,
+    "kt": 0.001,
+    "million": 1,
+    "Mt": 1,
+    "Mio": 1,
+    "Mn": 1,
+    "k": 0.001,
+    "bn": 1000,
+    "billion": 1000
+  },
+  "currencies": {
+    "EUR": ["EUR", "€"],
+    "USD": ["USD", "US$", "$"]
+  },
+  "measurePatterns": {
+    "shareInClause": ["%\\s*of\\s*(?:total\\s+)?(?:production|converting|manufacturing)\\s+costs?"]
+  },
+  "usPageRule": {
+    "hostSuffixes": [".us", ".gov"],
+    "textMarkers": ["short ton", "short tons"]
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "statistics offices and intergovernmental bodies",
+      "hostPatterns": [".gov", "ec.europa.eu", "worldbank.org", "fao.org", "comtrade.un.org"]
+    },
+    "2": {
+      "label": "associations and company filings",
+      "hostPatterns": []
+    },
+    "3": {
+      "label": "trade press",
+      "hostPatterns": []
+    },
+    "4": {
+      "label": "other",
+      "hostPatterns": []
+    }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "global containerboard demand million tonnes 2021 2025 forecast 2027",
+      "B": "world containerboard consumption outlook 2026 2027"
+    },
+    "T2-T4": {
+      "A": "containerboard {region} production cost breakdown fibre energy labour share 2025",
+      "B": "corrugated {region} cost structure percent of total cost 2025"
+    },
+    "T5-T8": {
+      "A": "containerboard exports {from} to {to} 2025 thousand tonnes",
+      "B": "kraftliner testliner trade {from} {to} 2025 change"
+    },
+    "T9": {
+      "A": "TTF natural gas price quarterly average 2025 2026",
+      "B": "European gas price Q3 2026 average EUR/MWh"
+    },
+    "T10": {
+      "A": "OCC recovered paper price Europe quarterly 2025 2026",
+      "B": "old corrugated containers price Europe 2026 EUR per tonne"
+    }
+  },
+  "knownUrls": []
+}

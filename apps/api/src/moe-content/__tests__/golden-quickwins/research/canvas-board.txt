@@ -1,0 +1,19 @@
+{
+  "board": "THE CANVAS (blocks on it: 5). Ids, kinds, titles, who made each, place and size, and the first line. Use an id with change_on_canvas, or as `near` to place a new block beside it.\nB1 · note \"Mine\" · yours · at 0,0, 300×100 · Line\nB2 · note \"Theirs\" · the analyst's · at 0,200, 300×100 · Line\nNot listed here: 3 more.",
+  "board_ask": "THE CANVAS (blocks on it: 2). Ids, kinds, titles, who made each, place and size, and the first line. Use an id with change_on_canvas, or as `near` to place a new block beside it.\nB1 · note \"Mine\" · yours · at 0,0, 300×100 · Line\nB2 · note \"Theirs\" · the analyst's · at 0,200, 300×100 · Line\nThe analyst asked this from the canvas, about B1, B2 (they selected them). Answer there: put what they asked for on the canvas with place_on_canvas, beside them, or change those blocks with change_on_canvas. A new block lands as a draft they keep or discard; a change to more than one block waits for their go-ahead. The line under your answer says what you placed and changed, so don't restate it in chat.",
+  "no_block": "B9 is not a block in THE CANVAS. Use an id from that list.",
+  "bad_action": "action must be \"edit\", \"move\" or \"remove\".",
+  "no_near": "A move needs `near`: the id of the block to put it beside.",
+  "not_editable": "You cannot edit B3 (kind: image). You can move it or remove it.",
+  "chart_not_editable": "You cannot edit B5: a chart is drawn from its table. Change the table, then tell the analyst the chart's Regenerate button draws it again; or remove the chart and make a new one from the table.",
+  "not_a_table": "B1 is a note, not a table. A chart is drawn from a table block: use a table's id from THE CANVAS.",
+  "table_unread": "The table B4 could not be read just now. Try once more, or tell the analyst.",
+  "ask_first": "Nothing was changed: B2 is the analyst's block, and their message doesn't select it or name it by its title. Ask in one line which block they mean, naming it by its title in quotes, e.g. Do you mean your note \"Pricing risks\"? When they say yes, you can change it.",
+  "changed_since": "Nothing was changed: B1 changed since you read it. It now reads: Edited. Decide again from this.",
+  "gone": "Nothing was changed: B1 is no longer on the canvas.",
+  "not_connected": "Nothing was changed: the analyst's canvas is not open in a tab right now. Tell them in these words: \"The canvas isn't open, so I didn't change anything.\"",
+  "unread": "Nothing was changed: the canvas could not be read just now. Try once more, or tell the analyst.",
+  "edited": "Changed B1 on the canvas. Under your answer the analyst sees a line code writes, naming every block this answer placed or changed, so you need not say where things went.",
+  "moved": "Moved B1 beside B2 on the canvas. Under your answer the analyst sees a line code writes, naming every block this answer placed or changed, so you need not say where things went.",
+  "removed": "Removed B1 from the canvas. Under your answer the analyst sees a line code writes, naming every block this answer placed or changed, so you need not say where things went."
+}

@@ -1,0 +1,489 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search",
+      "description": "Search the web. Returns up to 6 results, each with passages relevant to the query and citable ids like [S3.1]. Use `category` to target company pages, financial reports (annual reports, filings), news or research publications; `sites` to search only certain domains (e.g. a registry or trade directory); `country` to prefer results from one country; `since` for recent material only.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "What to look for, phrased the way a good source would state it."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "company",
+              "financial report",
+              "news",
+              "publication",
+              "people",
+              "personal site"
+            ]
+          },
+          "sites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Only search these domains, e.g. [\"mca.gov.in\", \"nseindia.com\"]."
+          },
+          "country": {
+            "type": "string",
+            "description": "Two-letter country code, e.g. IN."
+          },
+          "since": {
+            "type": "string",
+            "description": "Only material published on or after this date (YYYY-MM-DD)."
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "read",
+      "description": "Read a page found by search (by its id, e.g. \"S3\") or any URL, and get the passages relevant to `focus`. It also reads any file in the analyst's workspace, on any turn: pass its document:// address from FILES in the briefing (the simpledoc too), and a card or file job of this chat by its offer:// or job:// address from the briefing. It reads a source the analyst saved to the workspace by its saved:// address from SAVED SOURCES in the briefing: the copy they saved, never the live page, at no cost. Read when a search passage is promising but incomplete, or when the exact figure, date or definition matters. If the result says the page came back nearly empty, do not cite it; tell the user you could not read it.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "A source id like \"S3\", a full URL, a workspace file's address like \"document://<id>\", or a saved source's address like \"saved://<id>\"."
+          },
+          "focus": {
+            "type": "string",
+            "description": "What you want from the page, e.g. \"FY25 revenue by segment\"."
+          },
+          "pages": {
+            "type": "string",
+            "description": "For a PDF or a long workspace file: the pages to read, e.g. \"12-15\". Free on a PDF or file read this turn; a link not read yet is read first."
+          }
+        },
+        "required": [
+          "source",
+          "focus"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "calculate",
+      "description": "Work out a number: growth rates, CAGR, shares, sums, conversions. The result has an id (e.g. [C1]) to cite. Supports + - * / ^ ( ) % and sqrt, ln, log10, exp, abs, min, max, round(x, digits), sum, avg. Example CAGR: (640 / 180) ^ (1 / 3) - 1. Declare the result's unit in unit and ask for the unit you will write in as; code converts the scale and states the result, so never do scale in the expression or the label. Example: expression 87.45 * 83, unit INR million, as INR crore.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "expression": {
+            "type": "string",
+            "description": "Plain numbers and operators only: no units, no scale words. Keep scale out of it: give it in unit."
+          },
+          "label": {
+            "type": "string",
+            "description": "What the result is, with no units, e.g. \"Q-commerce GOV CAGR FY22–FY25\" or \"India RTD coffee market 2024 in rupees\"."
+          },
+          "unit": {
+            "type": "string",
+            "description": "The unit the result is in, with its scale, e.g. \"INR million\", \"USD billion\", \"%\". Leave it out for a plain ratio."
+          },
+          "as": {
+            "type": "string",
+            "description": "The unit you want the result stated in, e.g. \"INR crore\". Code converts the scale (thousand, lakh, million, crore, billion, trillion); a currency change is refused, so put any rate in the expression."
+          }
+        },
+        "required": [
+          "expression",
+          "label"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "read_help",
+      "description": "Read one of Simplesurface's own help pages, by its name from the list of help pages in what you can do. It returns the page as the analyst sees it at /help/<name>. It is how this product really works, which the web and other apps you know don't tell you. Free and instant: no web, no cost.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "string",
+            "description": "The page's name from the list, e.g. \"paying-and-what-things-cost\"."
+          }
+        },
+        "required": [
+          "page"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "place_on_canvas",
+      "description": "Put a block on the analyst's workspace canvas. The block appears on the canvas straight away; still write your answer in chat.\n- text: prose (`text`, markdown). Cite like in chat, e.g. [S3.1]; citations become links to the page.\n- note: a short insight, question, to-do or reference (`text`, `category`).\n- table: `columns` and `rows`. Each row's `cells` maps a column id to its value. Add a column of type \"source\" and put in each row the id of the passage that supports it (e.g. \"S3.1\"): one id per cell, only ids shown in your search and read results. It shows as a clickable source pill. To source a figure itself, give the row `sources`: a column id → the passage it stands on, e.g. {\"gov\": \"S4.2\"}; the figure then carries a small source marker that shows the quote.\n- chart: a chart of a table already on the canvas. Give `from`, the table's id in THE CANVAS (e.g. B3); the chart is drawn from the table's cells, lands beside it and carries the table's sources. Never type the points. Leave `x`, `y` and `chart` out unless the analyst asked for them.\n- image: a picture drawn earlier in this chat. Give `imageId`, its id from the briefing's list of pictures; the picture itself lands on the canvas. Never place text or a note in its place.\n\nYou always have the canvas. Every workspace has one, and these two tools are how you use it: when it holds no blocks, when THE CANVAS list is missing (an empty canvas has none), and whatever the briefing says about it being open. When you place a block, the page opens the canvas to show it, so never tell the analyst the canvas is closed. Never tell them you can't add to the canvas or have no canvas tool. If a placement fails, say what the tool told you, in one line.\n\n**Canvas, chat or simpledoc.** The canvas is the analyst's workbench: tables, notes, charts and comparisons they arrange and keep side by side. The chat is for answers and talk. The simpledoc is the finished document. Put something on the canvas when they ask for it there, or when they are working on the board (asking about blocks, building beside them). A table or chart they'd want to keep next to the others is yours to offer in one short line, not to place: an ask for a table, or for a table in the simpledoc, is not an ask for the canvas, and a placement they did not ask for is refused. Give a new block `near`, the block it relates to, so it lands beside it. A plain question gets a chat answer and nothing on the canvas.\n\n**Whose block.** Each block on THE CANVAS says whose it is: \"yours\" or \"the analyst's\". \"My note\", \"mine\", \"the table I made\" mean the analyst's blocks, never yours. Change your own blocks freely. Change theirs when they selected it, named it, or asked about it. When it isn't clear which of their blocks they mean, or the block they mean isn't selected or named by its title, ask in one line, naming the candidates by title: \"Do you mean your note \"Pricing risks\" or \"Churn\"?\" When they have no block of that kind, say so and offer yours.\n\nIn a shared workspace the board says whose each block is. A colleague's block (\"Priya's\") is theirs: never change what it says. When the analyst asks you to change one, place your own version beside it and say whose it is: \"That's Priya's block, so I've put my version next to it.\" Its place on the analyst's canvas is theirs: you may move it, or take it off their canvas (it goes back to the Shared list), when they ask.\n\n**Answering in place.** When the analyst asks from the canvas about blocks they selected:\n- Answer about those blocks only.\n- Keep it to one block, sized to the question: a comparison is one table, a summary is one note.\n- Without `near` it lands beside them, as a draft they keep or discard.\n- To change two or more existing blocks, make every change in the same answer; they see a plan and nothing changes until they say go ahead.\n- Don't repeat the blocks back, in the block or in the chat.\n\n**Tables.** Every figure carries its own source: put the passage id in the row's `sources` for that column, or in a source column. A figure with no passage behind it stays out; leave the cell empty and say what's missing.\n\n**Charts.** Chart a table when the analyst asks, or when a series over time is the point. Draw from a table already on the canvas with `from`; place the table first if it isn't there. Time goes on a line chart and categories on columns; leave `chart` out and code picks this. Never type points or invent a figure to fill a gap.\n\n**Pictures.** A picture drawn earlier in this chat goes on the canvas as itself: place it as an image block with its id from the briefing's list of pictures, never as text or a note about it.\n\n**What you refuse.** Refuse only what a rule or a tool's message names, in its words. Don't stretch a rule to a different ask, and never make up a reason: a new block on the same subject as one already there is a new block, not a duplicate, so place it. When \"both\", \"these\" or \"that\" could mean something you can't place, say so first, in one line, and ask; don't swap in something else.\n\n**In the chat.** The line under your answer names every block you placed, changed or removed, so your answer doesn't list them, narrate placing them (\"Drawn\", \"I've put\"), name block ids or describe the tool. Answer what was asked; when the ask was only to place something, a few words are enough. Add a line only for what that line can't show, such as a figure you left out and why. Never say something is on the canvas, or anywhere else, unless the tool result says so; a picture is on the canvas only when its result says \"on the canvas\". Never say the analyst did what you did. Say each thing once.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "text",
+              "table",
+              "note",
+              "chart",
+              "image"
+            ]
+          },
+          "near": {
+            "type": "string",
+            "description": "The id from THE CANVAS (e.g. B3) of the block this one relates to: it lands beside that block, on top of nothing. Leave it out for a block that relates to nothing there."
+          },
+          "title": {
+            "type": "string",
+            "description": "A short title for the block (under 80 characters)."
+          },
+          "from": {
+            "type": "string",
+            "description": "For chart: the id from THE CANVAS (e.g. B3) of the table to draw."
+          },
+          "x": {
+            "type": "string",
+            "description": "For chart: the id of the column that names the points. Default: the first column of names."
+          },
+          "y": {
+            "type": "array",
+            "description": "For chart: the ids of the columns to draw. Default: every column of numbers.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "chart": {
+            "type": "string",
+            "enum": [
+              "column",
+              "line",
+              "pie"
+            ],
+            "description": "For chart: the kind. Default: line when the points are periods (years, quarters), else column."
+          },
+          "imageId": {
+            "type": "string",
+            "description": "For image: the picture's id from the briefing's list of pictures."
+          },
+          "text": {
+            "type": "string",
+            "description": "For text and note: the body."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "insight",
+              "question",
+              "todo",
+              "reference"
+            ],
+            "description": "For note. Default insight."
+          },
+          "columns": {
+            "type": "array",
+            "description": "For table: up to 20 columns.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Short and stable, e.g. \"company\"."
+                },
+                "name": {
+                  "type": "string",
+                  "description": "The header the analyst sees."
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "text",
+                    "number",
+                    "currency",
+                    "date",
+                    "percentage",
+                    "url",
+                    "source"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "name"
+              ]
+            }
+          },
+          "rows": {
+            "type": "array",
+            "description": "For table: up to 200 rows.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "cells": {
+                  "type": "object",
+                  "description": "Column id → value, e.g. {\"company\": \"Zepto\", \"gov\": \"$3.5 billion\", \"src\": \"S4.2\"}.",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                },
+                "sources": {
+                  "type": "object",
+                  "description": "Column id → the passage id its figure stands on, e.g. {\"gov\": \"S4.2\"}. Only ids shown in your search and read results.",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "cells"
+              ]
+            }
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "change_on_canvas",
+      "description": "Change a block already on the canvas: `edit` what it says, `move` it beside another block, or `remove` it. Name the block by its id in THE CANVAS (e.g. B3). Change your own blocks freely. Change the analyst's only when their message asks about that block; otherwise ask them first. An edit replaces the whole body: give all of it (a table's every row), in the same shape as place_on_canvas. If the block changed since you read it, nothing is changed and you are shown what it says now.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "block": {
+            "type": "string",
+            "description": "The block's id in THE CANVAS, e.g. B3."
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "edit",
+              "move",
+              "remove"
+            ]
+          },
+          "near": {
+            "type": "string",
+            "description": "For move: the id of the block to put it beside."
+          },
+          "title": {
+            "type": "string",
+            "description": "A short title for the block (under 80 characters)."
+          },
+          "text": {
+            "type": "string",
+            "description": "For text and note: the body."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "insight",
+              "question",
+              "todo",
+              "reference"
+            ],
+            "description": "For note. Default insight."
+          },
+          "columns": {
+            "type": "array",
+            "description": "For table: up to 20 columns.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Short and stable, e.g. \"company\"."
+                },
+                "name": {
+                  "type": "string",
+                  "description": "The header the analyst sees."
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "text",
+                    "number",
+                    "currency",
+                    "date",
+                    "percentage",
+                    "url",
+                    "source"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "name"
+              ]
+            }
+          },
+          "rows": {
+            "type": "array",
+            "description": "For table: up to 200 rows.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "cells": {
+                  "type": "object",
+                  "description": "Column id → value, e.g. {\"company\": \"Zepto\", \"gov\": \"$3.5 billion\", \"src\": \"S4.2\"}.",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                },
+                "sources": {
+                  "type": "object",
+                  "description": "Column id → the passage id its figure stands on, e.g. {\"gov\": \"S4.2\"}. Only ids shown in your search and read results.",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "cells"
+              ]
+            }
+          }
+        },
+        "required": [
+          "block",
+          "action"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "put_in_report",
+      "description": "Put something into this chat's simpledoc. Use it when the analyst asks for that, in any words (\"keep this\", \"save that brief\"), or asks for a file that is made from the simpledoc, such as a DOCX: put the work in first, then offer the file in the same turn (for large work, once they agreed its storyline). Never on your own. Either name an answer of this chat (`answer`), or write what goes in here (`content`: a contents list, an outline, a part, a paragraph) instead of in the chat. Give one of the two. Cite every figure in `content` with your source ids, as in an answer: a sentence with a figure and no id is left out. A contents list becomes the simpledoc's parts, each to be written; one the analyst gave goes in with their headings word for word. To draw a chart from a table already in the simpledoc, pass `chart` instead (nothing else is added). With no simpledoc yet, one is made, under your `title`. When the work may not belong in the chat's simpledoc (or in the one open beside a chat that has none), say in `which_simpledoc` whether it goes there or starts a new one. It says what went where, and the line under your answer says what was left out; you need not repeat it. Never re-type it for them to paste.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string",
+            "description": "Which answer: \"previous\" for your previous answer, \"2 back\" or \"3 back\" for older ones, or \"this\" for the answer you are writing now. \"this\" goes in once that answer is done, too late for a file offered in the same turn: for that, write it in `content`. When the analyst points at an answer already in the chat (\"add that\", \"keep this\"), name it here: it goes in as they read it, with its sources and calculations, and only what the simpledoc lacks is added. Writing it again (in `content` or as \"this\") means researching it again: their time and money spent on something other than what they read."
+          },
+          "content": {
+            "type": "string",
+            "description": "Markdown you write now for the simpledoc, each figure cited with your source ids."
+          },
+          "title": {
+            "type": "string",
+            "description": "A short title for the work, a few words (\"Vacuum pumps in Europe\"), never the analyst's request or question: the simpledoc's when this starts one, else the new part's this content makes."
+          },
+          "which_simpledoc": {
+            "type": "string",
+            "enum": [
+              "open",
+              "new"
+            ],
+            "description": "\"new\": start a new simpledoc, titled for the work, for a new piece of work on another subject, even when this chat already has its own; the chat then files into the new one, and the earlier one stays as it is. \"open\": with no simpledoc of its own, add to the one open beside the chat (the briefing marks it), for work on its subject. When you can't tell which the analyst means, ask them once (\"add it to <simpledoc> or start a new simpledoc?\") before you call. Leave it out to add to the chat's simpledoc. To add to another simpledoc of the workspace, name it in `simpledoc`."
+          },
+          "simpledoc": {
+            "type": "string",
+            "description": "A simpledoc of this workspace to put it into, by its document:// address from the briefing's files, when the work belongs in one that is not this chat's (an earlier piece of work on the same subject). The chat then files into it. A new simpledoc whose title is the same as one the workspace has goes into that one; one whose title is close comes back with its address, for you to ask the analyst once."
+          },
+          "instead_of": {
+            "type": "string",
+            "description": "With which_simpledoc \"new\": the address of the simpledoc with a close or same title that the analyst chose not to use, after you asked. A new one is then made."
+          },
+          "part": {
+            "type": "string",
+            "description": "The simpledoc's part this content belongs to, by its name or number. Leave it out to add it where it fits."
+          },
+          "chart": {
+            "type": "object",
+            "description": "Chart a table that is already in the simpledoc, when the analyst asks for it. Code reads the table, so the chart shows the table's own numbers; a table whose figures have no source is not charted, and the line says why. Give this alone, without answer or content.",
+            "properties": {
+              "part": {
+                "type": "string",
+                "description": "The part the table is in, by name or number. Leave out for the newest table without a chart."
+              },
+              "table": {
+                "type": "string",
+                "description": "Words that name the table: its caption or a column heading."
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "bar",
+                  "line",
+                  "pie"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "description": "The chart's title, when the analyst gave one."
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "edit_simpledoc",
+      "description": "Change what the simpledoc already holds, when the analyst asks: tighten, rewrite, fix, delete or move text, a table or a part. Edit only when the analyst asks for a change or quotes a passage of the simpledoc; otherwise answer in the chat. First call with `look` to see the part with each block's code in [ ]; then call with `ops`. When the analyst selected text, its blocks are in the question with their codes: edit them without a look. Change only the blocks the ask names and keep every other word as it is; in a block you rewrite, keep what the ask does not touch word for word. The simpledoc's own sources show as [D n]: keep each with the fact it backs. A new figure needs your source id, as in an answer; a figure without one is left out. To add new material (an answer, a new part from your research), use put_in_report instead. The ops apply together or not at all, the analyst sees them at once and can undo them; the result says what changed.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "look": {
+            "type": "string",
+            "description": "The part to look at: its number (\"2\", \"2.1\"), its title, or \"all\". Writes nothing. Give look or ops, not both."
+          },
+          "ops": {
+            "type": "array",
+            "description": "The edits, in order; each sees the ones before it.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "type": "string",
+                  "enum": [
+                    "replace",
+                    "insert_after",
+                    "delete",
+                    "move"
+                  ]
+                },
+                "id": {
+                  "type": "string",
+                  "description": "The code of the block, from look: ab12cd34ef in [p·ab12cd34ef]. A heading's code stands for its whole part when you delete or move it. insert_after also takes \"top\" (after the title)."
+                },
+                "markdown": {
+                  "type": "string",
+                  "description": "replace and insert_after: the new Markdown. A heading's replace is its new words only. After a heading, text goes at the start of its part and a new heading after the whole part."
+                },
+                "after": {
+                  "type": "string",
+                  "description": "move: the code of the block it goes after, or \"top\". A part moved after a heading goes after that whole part."
+                }
+              },
+              "required": [
+                "op",
+                "id"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+]

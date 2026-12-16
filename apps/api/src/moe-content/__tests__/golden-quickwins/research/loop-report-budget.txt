@@ -1,0 +1,27 @@
+{
+  "turn": {
+    "answer": "Short answer.",
+    "stats": {
+      "rounds": 0,
+      "searches": 0,
+      "reads": 0,
+      "forcedWrite": true
+    },
+    "activity": [
+      "note: This chat is at its budget, so I'm answering from what I have"
+    ]
+  },
+  "calls": [
+    {
+      "max_tokens": 16000,
+      "temperature": 0.6,
+      "tool_choice": "none",
+      "after": [
+        {
+          "role": "user",
+          "content": "Stop researching. Write the final answer now from the evidence above, following the answer rules. This chat has used its budget: say so plainly in one line, with no amounts, and say what you could not look into."
+        }
+      ]
+    }
+  ]
+}

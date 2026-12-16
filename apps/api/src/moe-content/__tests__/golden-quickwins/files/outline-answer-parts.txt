@@ -1,0 +1,10 @@
+[
+  {
+    "fromLabel": "From: answer 1’s “The market”",
+    "flag": null
+  },
+  {
+    "fromLabel": "From: this answer’s “The players”",
+    "flag": null
+  }
+]

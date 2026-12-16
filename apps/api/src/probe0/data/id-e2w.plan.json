@@ -1,0 +1,914 @@
+{
+  "asOf": "2026-09-24",
+  "title": "Indonesia electric two-wheelers (copy of the India report)",
+  "section": "market",
+  "definitions": {
+    "e2w_sales:level": {
+      "definition": "Domestic sales of electric two-wheelers in Indonesia (electric motorcycles and scooters that must be registered; sepeda motor listrik), counted as the industry reports domestic sales (AISI, AISMOLI or the Ministry of Industry) or as new registrations, over the calendar year (January to December), in units (vehicles).",
+      "notThis": [
+        "production or manufacturing output",
+        "exports",
+        "the number of units that received the IDR 7 million government purchase aid (aid claims or quota used), given as that count rather than as sales",
+        "petrol motorcycles converted to electric (konversi)",
+        "the registered electric-motorcycle population on the road (a cumulative stock)",
+        "sales of all electric vehicles (cars and buses included)",
+        "total motorcycle sales (petrol models included)",
+        "low-speed electric bicycles or scooters needing no registration (sepeda listrik)",
+        "one company's sales",
+        "a single month's or quarter's sales",
+        "bookings, orders or a forecast"
+      ]
+    },
+    "e2w_sales:growth": {
+      "definition": "The % change on the previous calendar year in domestic sales of electric two-wheelers in Indonesia, in units.",
+      "notThis": [
+        "growth in sales value (rupiah or dollars)",
+        "growth of all EV sales or of total motorcycle sales",
+        "a month-on-month, quarter-on-quarter or year-to-date change",
+        "a multi-year CAGR",
+        "growth in the registered population on the road (stock)",
+        "a forecast growth rate"
+      ]
+    },
+    "e2w_market_value": {
+      "definition": "The size of the Indonesian electric two-wheeler market by value (the sales value of electric two-wheelers sold in Indonesia) for the calendar year, in USD bn.",
+      "notThis": [
+        "the market volume in units",
+        "a forecast value for a later year",
+        "the global or Southeast Asian electric two-wheeler market",
+        "the whole Indonesian EV market (all vehicle types)",
+        "the battery, nickel, charging or components market",
+        "a value stated in rupiah only",
+        "a CAGR"
+      ]
+    },
+    "e2w_penetration": {
+      "definition": "Electric two-wheelers' share of all two-wheeler (motorcycle) sales in Indonesia over the calendar year, in %.",
+      "notThis": [
+        "EVs' share of all vehicle sales (cars included)",
+        "electric cars' penetration",
+        "electric motorcycles' share of the motorcycle population on the road (stock)",
+        "a single month's or quarter's penetration",
+        "a change in percentage points",
+        "a target or forecast (e.g. for 2030)",
+        "one company's share of the electric two-wheeler market"
+      ]
+    },
+    "oem_share_united": {
+      "definition": "United E-Motor (PT Terang Dunia Internusa)'s share of all electric two-wheeler sales in Indonesia in the calendar year, in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of only the units that received the government purchase aid",
+        "a share among AISI members only (Honda, Yamaha and the other petrol-motorcycle makers)",
+        "a share of all motorcycle sales (petrol models included)",
+        "a share of revenue rather than units"
+      ]
+    },
+    "oem_share_polytron": {
+      "definition": "Polytron's share of all electric two-wheeler sales in Indonesia in the calendar year, in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of only the units that received the government purchase aid",
+        "a share among AISI members only (Honda, Yamaha and the other petrol-motorcycle makers)",
+        "a share of all motorcycle sales (petrol models included)",
+        "a share of revenue rather than units"
+      ]
+    },
+    "oem_share_alva": {
+      "definition": "Alva (Ilectra Motor Group)'s share of all electric two-wheeler sales in Indonesia in the calendar year, in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of only the units that received the government purchase aid",
+        "a share among AISI members only (Honda, Yamaha and the other petrol-motorcycle makers)",
+        "a share of all motorcycle sales (petrol models included)",
+        "a share of revenue rather than units"
+      ]
+    },
+    "oem_share_gesits": {
+      "definition": "Gesits's share of all electric two-wheeler sales in Indonesia in the calendar year, in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of only the units that received the government purchase aid",
+        "a share among AISI members only (Honda, Yamaha and the other petrol-motorcycle makers)",
+        "a share of all motorcycle sales (petrol models included)",
+        "a share of revenue rather than units"
+      ]
+    },
+    "oem_share_volta": {
+      "definition": "Volta's share of all electric two-wheeler sales in Indonesia in the calendar year, in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of only the units that received the government purchase aid",
+        "a share among AISI members only (Honda, Yamaha and the other petrol-motorcycle makers)",
+        "a share of all motorcycle sales (petrol models included)",
+        "a share of revenue rather than units"
+      ]
+    },
+    "oem_share_others": {
+      "definition": "The combined share of all electric two-wheeler makers other than United E-Motor, Polytron, Alva, Gesits and Volta in Indonesia's electric two-wheeler sales in the calendar year, in %.",
+      "notThis": [
+        "one other maker's share (e.g. Selis, Yadea, Honda, Viar, Uwinfly)",
+        "an 'others' figure from a list that names further makers separately",
+        "the top five's combined share",
+        "a share of a single month or quarter",
+        "a share of only the units that received the government purchase aid"
+      ]
+    },
+    "aid_budget": {
+      "definition": "The total budget of the Government of Indonesia's purchase aid for electric two-wheelers (bantuan pemerintah: IDR 7 million off each new electric motorcycle with at least 40% local content) for the calendar year, as set when that year's programme was launched, in IDR bn.",
+      "notThis": [
+        "the amount actually paid out (realisation) or the number of units aided",
+        "the aid per unit (IDR 7 million)",
+        "a later revised, cut or enlarged budget",
+        "the aid for converting petrol motorcycles to electric (konversi)",
+        "the budget of the VAT incentive for electric cars or buses",
+        "another year's budget"
+      ]
+    },
+    "e2w_aid_per_unit": {
+      "definition": "The Government of Indonesia's purchase aid per new electric two-wheeler (a price cut at the dealer for models meeting the local-content rule), as in force in the calendar year, in IDR m per unit.",
+      "notThis": [
+        "the programme's total budget",
+        "the aid for converting a petrol motorcycle to electric",
+        "a provincial incentive or a road-tax exemption (PKB, BBNKB)",
+        "a maker's own discount",
+        "the VAT incentive",
+        "an incentive for electric cars or buses",
+        "a proposal not yet in force"
+      ]
+    },
+    "e2w_vat_incentive": {
+      "definition": "The part of the VAT on a new electric two-wheeler's selling price that the Government of Indonesia bears (VAT borne by the government, PPN DTP) in the calendar year, in % of the selling price.",
+      "notThis": [
+        "the VAT incentive for electric cars or buses",
+        "the full VAT rate (11% or 12%)",
+        "the VAT the buyer still pays",
+        "the luxury-goods sales tax (PPnBM) or import-duty relief",
+        "the IDR 7 million purchase aid",
+        "a proposal not yet in force"
+      ]
+    },
+    "public_charging_stations": {
+      "definition": "The number of public electric-vehicle charging stations (SPKLU) operational in Indonesia at the end of the calendar year (31 December), in stations.",
+      "notThis": [
+        "charging points, chargers or connectors (a station has several)",
+        "private, captive or home chargers",
+        "battery swap stations (SPBKLU)",
+        "stations planned or targeted but not yet operational",
+        "a target or forecast",
+        "a count for one province, city or toll road"
+      ]
+    },
+    "battery_swap_stations": {
+      "definition": "The number of public battery swap stations for electric two-wheelers (SPBKLU) operational in Indonesia at the end of the calendar year (31 December), in stations.",
+      "notThis": [
+        "charging stations (SPKLU)",
+        "battery cabinets, slots or batteries in circulation (a station has several)",
+        "one operator's network alone when a national total is asked",
+        "stations planned or targeted but not yet operational",
+        "a target or forecast",
+        "a count for one province or city"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.size:sales:2021",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Indonesia electric two-wheeler market · Sales volume (units) · 2021",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "thousand units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2021",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:2022",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Indonesia electric two-wheeler market · Sales volume (units) · 2022",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "thousand units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:2023",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Indonesia electric two-wheeler market · Sales volume (units) · 2023",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "thousand units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Indonesia electric two-wheeler market · Sales volume (units) · 2024",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "thousand units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Indonesia electric two-wheeler market · Sales volume (units) · 2025",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "thousand units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales_growth:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Indonesia electric two-wheeler market · Sales growth (% y/y) · 2024",
+      "concept": "e2w_sales",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:sales_growth:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Indonesia electric two-wheeler market · Sales growth (% y/y) · 2025",
+      "concept": "e2w_sales",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:value:2024",
+      "exhibitId": "market.size",
+      "targetId": "T2",
+      "label": "Indonesia electric two-wheeler market · Market value (USD bn) · 2024",
+      "concept": "e2w_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2025",
+      "exhibitId": "market.size",
+      "targetId": "T2",
+      "label": "Indonesia electric two-wheeler market · Market value (USD bn) · 2025",
+      "concept": "e2w_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:calendar:2021",
+      "exhibitId": "market.penetration",
+      "targetId": "T3",
+      "label": "Indonesia electric two-wheeler penetration · Share of all two-wheeler sales (%) · 2021",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2021",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:calendar:2022",
+      "exhibitId": "market.penetration",
+      "targetId": "T3",
+      "label": "Indonesia electric two-wheeler penetration · Share of all two-wheeler sales (%) · 2022",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:calendar:2023",
+      "exhibitId": "market.penetration",
+      "targetId": "T3",
+      "label": "Indonesia electric two-wheeler penetration · Share of all two-wheeler sales (%) · 2023",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:calendar:2024",
+      "exhibitId": "market.penetration",
+      "targetId": "T3",
+      "label": "Indonesia electric two-wheeler penetration · Share of all two-wheeler sales (%) · 2024",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:calendar:2025",
+      "exhibitId": "market.penetration",
+      "targetId": "T3",
+      "label": "Indonesia electric two-wheeler penetration · Share of all two-wheeler sales (%) · 2025",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:united:2025",
+      "exhibitId": "market.oems",
+      "targetId": "T4",
+      "label": "Indonesia electric two-wheeler makers · United E-Motor (PT Terang Dunia Internusa) share of sales (%) · 2025",
+      "concept": "oem_share_united",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:polytron:2025",
+      "exhibitId": "market.oems",
+      "targetId": "T4",
+      "label": "Indonesia electric two-wheeler makers · Polytron share of sales (%) · 2025",
+      "concept": "oem_share_polytron",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:alva:2025",
+      "exhibitId": "market.oems",
+      "targetId": "T4",
+      "label": "Indonesia electric two-wheeler makers · Alva (Ilectra Motor Group) share of sales (%) · 2025",
+      "concept": "oem_share_alva",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:gesits:2025",
+      "exhibitId": "market.oems",
+      "targetId": "T4",
+      "label": "Indonesia electric two-wheeler makers · Gesits share of sales (%) · 2025",
+      "concept": "oem_share_gesits",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:volta:2025",
+      "exhibitId": "market.oems",
+      "targetId": "T4",
+      "label": "Indonesia electric two-wheeler makers · Volta share of sales (%) · 2025",
+      "concept": "oem_share_volta",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:others:2025",
+      "exhibitId": "market.oems",
+      "targetId": "T4",
+      "label": "Indonesia electric two-wheeler makers · Others share of sales (%) · 2025",
+      "concept": "oem_share_others",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:united:2024",
+      "exhibitId": "market.oems",
+      "targetId": "T5",
+      "label": "Indonesia electric two-wheeler makers · United E-Motor (PT Terang Dunia Internusa) share of sales (%) · 2024",
+      "concept": "oem_share_united",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:polytron:2024",
+      "exhibitId": "market.oems",
+      "targetId": "T5",
+      "label": "Indonesia electric two-wheeler makers · Polytron share of sales (%) · 2024",
+      "concept": "oem_share_polytron",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:alva:2024",
+      "exhibitId": "market.oems",
+      "targetId": "T5",
+      "label": "Indonesia electric two-wheeler makers · Alva (Ilectra Motor Group) share of sales (%) · 2024",
+      "concept": "oem_share_alva",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:gesits:2024",
+      "exhibitId": "market.oems",
+      "targetId": "T5",
+      "label": "Indonesia electric two-wheeler makers · Gesits share of sales (%) · 2024",
+      "concept": "oem_share_gesits",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:volta:2024",
+      "exhibitId": "market.oems",
+      "targetId": "T5",
+      "label": "Indonesia electric two-wheeler makers · Volta share of sales (%) · 2024",
+      "concept": "oem_share_volta",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:others:2024",
+      "exhibitId": "market.oems",
+      "targetId": "T5",
+      "label": "Indonesia electric two-wheeler makers · Others share of sales (%) · 2024",
+      "concept": "oem_share_others",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:aid_budget:2023",
+      "exhibitId": "market.policy",
+      "targetId": "T6",
+      "label": "Government purchase aid for electric two-wheelers · Programme budget (IDR bn) · 2023",
+      "concept": "aid_budget",
+      "measure": "level",
+      "units": ["IDR bn", "IDR trillion", "Rp miliar", "Rp triliun"],
+      "currencies": ["IDR"],
+      "region": "indonesia",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:aid_budget:2024",
+      "exhibitId": "market.policy",
+      "targetId": "T6",
+      "label": "Government purchase aid for electric two-wheelers · Programme budget (IDR bn) · 2024",
+      "concept": "aid_budget",
+      "measure": "level",
+      "units": ["IDR bn", "IDR trillion", "Rp miliar", "Rp triliun"],
+      "currencies": ["IDR"],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:aid_per_unit:2024",
+      "exhibitId": "market.policy",
+      "targetId": "T7",
+      "label": "Government purchase aid for electric two-wheelers · Aid per unit (IDR m) · 2024",
+      "concept": "e2w_aid_per_unit",
+      "measure": "price",
+      "units": ["IDR m", "IDR million", "Rp juta"],
+      "currencies": ["IDR"],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:aid_per_unit:2025",
+      "exhibitId": "market.policy",
+      "targetId": "T7",
+      "label": "Government purchase aid for electric two-wheelers · Aid per unit (IDR m) · 2025",
+      "concept": "e2w_aid_per_unit",
+      "measure": "price",
+      "units": ["IDR m", "IDR million", "Rp juta"],
+      "currencies": ["IDR"],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:vat_incentive:2024",
+      "exhibitId": "market.policy",
+      "targetId": "T8",
+      "label": "VAT incentive for electric two-wheelers · VAT borne by the government (% of price) · 2024",
+      "concept": "e2w_vat_incentive",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:vat_incentive:2025",
+      "exhibitId": "market.policy",
+      "targetId": "T8",
+      "label": "VAT incentive for electric two-wheelers · VAT borne by the government (% of price) · 2025",
+      "concept": "e2w_vat_incentive",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.infrastructure:charging_stations:2024",
+      "exhibitId": "market.infrastructure",
+      "targetId": "T9",
+      "label": "Charging infrastructure · Public EV charging stations (SPKLU) at year end · 2024",
+      "concept": "public_charging_stations",
+      "measure": "level",
+      "units": ["stations", "charging stations", "SPKLU"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.infrastructure:charging_stations:2025",
+      "exhibitId": "market.infrastructure",
+      "targetId": "T9",
+      "label": "Charging infrastructure · Public EV charging stations (SPKLU) at year end · 2025",
+      "concept": "public_charging_stations",
+      "measure": "level",
+      "units": ["stations", "charging stations", "SPKLU"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.infrastructure:swap_stations:2024",
+      "exhibitId": "market.infrastructure",
+      "targetId": "T10",
+      "label": "Charging infrastructure · Battery swap stations (SPBKLU) at year end · 2024",
+      "concept": "battery_swap_stations",
+      "measure": "level",
+      "units": ["swap stations", "battery swap stations", "SPBKLU"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.infrastructure:swap_stations:2025",
+      "exhibitId": "market.infrastructure",
+      "targetId": "T10",
+      "label": "Charging infrastructure · Battery swap stations (SPBKLU) at year end · 2025",
+      "concept": "battery_swap_stations",
+      "measure": "level",
+      "units": ["swap stations", "battery swap stations", "SPBKLU"],
+      "currencies": [],
+      "region": "indonesia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.size:sales:2021",
+        "market.size:sales:2022",
+        "market.size:sales:2023",
+        "market.size:sales:2024",
+        "market.size:sales:2025",
+        "market.size:sales_growth:2024",
+        "market.size:sales_growth:2025"
+      ],
+      "queries": [
+        "Indonesia electric motorcycle sales 2025 2024 2023 2022 2021 units annual growth AISMOLI AISI Ministry of Industry",
+        "penjualan sepeda motor listrik Indonesia 2025 2024 2023 unit AISMOLI Kemenperin year-on-year growth e-motorcycle"
+      ],
+      "highlightQuery": "electric motorcycle sales Indonesia units 2025 2024 2023 2022 2021 growth %"
+    },
+    {
+      "id": "T2",
+      "fieldIds": ["market.size:value:2024", "market.size:value:2025"],
+      "queries": [
+        "Indonesia electric two-wheeler market size 2025 2024 USD million billion",
+        "Indonesia electric motorcycle market value 2024 2025 revenue USD market overview"
+      ],
+      "highlightQuery": "Indonesia electric motorcycle market size valued at USD 2024 2025"
+    },
+    {
+      "id": "T3",
+      "fieldIds": [
+        "market.penetration:calendar:2021",
+        "market.penetration:calendar:2022",
+        "market.penetration:calendar:2023",
+        "market.penetration:calendar:2024",
+        "market.penetration:calendar:2025"
+      ],
+      "queries": [
+        "electric motorcycle penetration Indonesia share of total motorcycle sales 2025 2024 2023 2022 2021 AISI",
+        "Indonesia e-motorcycle share of two-wheeler sales EV penetration rate 2024 2025 per cent"
+      ],
+      "highlightQuery": "electric motorcycle share of total motorcycle sales Indonesia % 2025 2024 2023 2022 2021"
+    },
+    {
+      "id": "T4",
+      "fieldIds": [
+        "market.oems:united:2025",
+        "market.oems:polytron:2025",
+        "market.oems:alva:2025",
+        "market.oems:gesits:2025",
+        "market.oems:volta:2025",
+        "market.oems:others:2025"
+      ],
+      "queries": [
+        "Indonesia electric motorcycle market share 2025 by brand United E-Motor Polytron Alva Gesits Volta",
+        "motor listrik terlaris 2025 pangsa pasar merek Indonesia United Polytron Alva Gesits Volta market share"
+      ],
+      "highlightQuery": "market share 2025 electric motorcycle Indonesia United Polytron Alva Gesits Volta others %"
+    },
+    {
+      "id": "T5",
+      "fieldIds": [
+        "market.oems:united:2024",
+        "market.oems:polytron:2024",
+        "market.oems:alva:2024",
+        "market.oems:gesits:2024",
+        "market.oems:volta:2024",
+        "market.oems:others:2024"
+      ],
+      "queries": [
+        "Indonesia electric motorcycle market share 2024 by brand United E-Motor Polytron Alva Gesits Volta",
+        "motor listrik terlaris 2024 pangsa pasar merek Indonesia United Polytron Alva Gesits Volta market share"
+      ],
+      "highlightQuery": "market share 2024 electric motorcycle Indonesia United Polytron Alva Gesits Volta others %"
+    },
+    {
+      "id": "T6",
+      "fieldIds": ["market.policy:aid_budget:2023", "market.policy:aid_budget:2024"],
+      "queries": [
+        "Indonesia electric motorcycle purchase subsidy IDR 7 million budget 2023 2024 trillion Ministry of Industry quota units",
+        "anggaran bantuan pemerintah motor listrik Rp7 juta 2023 2024 triliun Kemenperin kuota unit"
+      ],
+      "highlightQuery": "budget IDR trillion electric motorcycle subsidy 2023 2024 units"
+    },
+    {
+      "id": "T7",
+      "fieldIds": ["market.policy:aid_per_unit:2024", "market.policy:aid_per_unit:2025"],
+      "queries": [
+        "Indonesia electric motorcycle subsidy per unit IDR 7 million 2024 2025 Ministry of Industry regulation local content 40%",
+        "bantuan Rp7 juta per unit motor listrik 2025 2024 Permenperin TKDN 40 persen lanjut"
+      ],
+      "highlightQuery": "IDR 7 million per unit electric motorcycle subsidy 2024 2025"
+    },
+    {
+      "id": "T8",
+      "fieldIds": ["market.policy:vat_incentive:2024", "market.policy:vat_incentive:2025"],
+      "queries": [
+        "Indonesia VAT incentive electric motorcycle PPN DTP 2025 2024 Ministry of Finance regulation government-borne VAT",
+        "insentif PPN DTP motor listrik 2025 2024 PMK Kemenkeu VAT borne by government electric two-wheeler"
+      ],
+      "highlightQuery": "VAT borne by the government PPN DTP electric motorcycle % 2024 2025"
+    },
+    {
+      "id": "T9",
+      "fieldIds": ["market.infrastructure:charging_stations:2024", "market.infrastructure:charging_stations:2025"],
+      "queries": [
+        "number of public EV charging stations SPKLU Indonesia end of 2025 2024 PLN Ministry of Energy ESDM",
+        "jumlah SPKLU Indonesia 2025 2024 unit PLN ESDM public charging stations operational"
+      ],
+      "highlightQuery": "SPKLU public charging stations Indonesia 2025 2024 number"
+    },
+    {
+      "id": "T10",
+      "fieldIds": ["market.infrastructure:swap_stations:2024", "market.infrastructure:swap_stations:2025"],
+      "queries": [
+        "number of battery swap stations SPBKLU Indonesia end of 2025 2024 electric motorcycle Ministry of Energy ESDM",
+        "jumlah SPBKLU Indonesia 2025 2024 unit battery swapping stations electric motorcycle"
+      ],
+      "highlightQuery": "SPBKLU battery swap stations Indonesia 2025 2024 number"
+    }
+  ],
+  "exhibits": ["market.size", "market.penetration", "market.oems", "market.policy", "market.infrastructure"]
+}

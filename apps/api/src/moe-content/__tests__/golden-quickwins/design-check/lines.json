@@ -1,0 +1,47 @@
+{
+  "fixed_and_left": [
+    "Design check: 5 found, 3 fixed on slides 2, 4, 6; 2 left: slides 4, 7.",
+    "Its fix round changed slides 2, 4, 6.",
+    "Slide 4: The right half of slide 4 is empty. Fix: Move the chart to the right half.",
+    "Slide 7: The right half of slide 7 is empty."
+  ],
+  "none_fixed": [
+    "Design check: 1 found, none fixed; 1 left: slide 2.",
+    "Slide 2: The right half of slide 2 is empty."
+  ],
+  "no_fix_round": [
+    "Design check: 1 found, no fix round; 1 left: slide 3.",
+    "Slide 3: The right half of slide 3 is empty."
+  ],
+  "all_fixed": [
+    "Design check: 1 found, 1 fixed on slide 3; none left.",
+    "Its fix round changed slide 3."
+  ],
+  "not_looked_at": [
+    "Design check: 0 found; not looked at: slides 3, 4."
+  ],
+  "clean": [
+    "Design check: nothing to fix."
+  ],
+  "more": [
+    "Design check: 10 found, no fix round; 10 left: slides 2, 3, 4, 5, 6, 7, 8, 9, 10, 11.",
+    "Slide 2: The right half of slide 2 is empty.",
+    "Slide 3: The right half of slide 3 is empty.",
+    "Slide 4: The right half of slide 4 is empty.",
+    "Slide 5: The right half of slide 5 is empty.",
+    "Slide 6: The right half of slide 6 is empty.",
+    "Slide 7: The right half of slide 7 is empty.",
+    "Slide 8: The right half of slide 8 is empty.",
+    "Slide 9: The right half of slide 9 is empty.",
+    "2 more not listed."
+  ],
+  "renderer": [
+    "Design check did not run: the slides could not be drawn."
+  ],
+  "budget": [
+    "Design check did not run: the job had reached its cost or time limit."
+  ],
+  "failed": [
+    "Design check did not run: the check's model call failed."
+  ]
+}

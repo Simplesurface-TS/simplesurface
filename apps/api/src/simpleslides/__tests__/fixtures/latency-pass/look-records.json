@@ -1,0 +1,833 @@
+{
+  "from": "ops/notes inbox/latency-pass/fixtures (staging, 10 Dec): each job's outcome.look and its look and fix steps",
+  "jobs": [
+    {
+      "deck": "1f4bf9e9",
+      "arm": "A0",
+      "tier": "casual",
+      "look": {
+        "how": ["one call"],
+        "stop": "rounds",
+        "left": [3, 5, 6, 7, 8, 9],
+        "found": [
+          {
+            "page": 3,
+            "issues": 1
+          },
+          {
+            "page": 5,
+            "issues": 2
+          },
+          {
+            "page": 6,
+            "issues": 1
+          },
+          {
+            "page": 7,
+            "issues": 2
+          },
+          {
+            "page": 8,
+            "issues": 1
+          },
+          {
+            "page": 9,
+            "issues": 4
+          }
+        ],
+        "rounds": []
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 46284,
+          "usd": 0.097764,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "deck": "1f4bf9e9",
+      "arm": "A1",
+      "tier": "casual",
+      "look": {
+        "how": ["one call"],
+        "stop": "rounds",
+        "left": [2, 3, 4, 5, 6, 7, 8, 9],
+        "found": [
+          {
+            "page": 2,
+            "issues": 3
+          },
+          {
+            "page": 3,
+            "issues": 2
+          },
+          {
+            "page": 4,
+            "issues": 2
+          },
+          {
+            "page": 5,
+            "issues": 2
+          },
+          {
+            "page": 6,
+            "issues": 1
+          },
+          {
+            "page": 7,
+            "issues": 2
+          },
+          {
+            "page": 8,
+            "issues": 5
+          },
+          {
+            "page": 9,
+            "issues": 6
+          }
+        ],
+        "rounds": []
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 26719,
+          "usd": 0.06762,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "deck": "64be8718",
+      "arm": "A0",
+      "tier": "serious",
+      "look": {
+        "how": ["one call", "one call", "one call"],
+        "stop": "rounds",
+        "left": [2, 4, 7],
+        "found": [
+          {
+            "page": 2,
+            "issues": 2
+          },
+          {
+            "page": 4,
+            "issues": 2
+          },
+          {
+            "page": 6,
+            "issues": 2
+          },
+          {
+            "page": 7,
+            "issues": 2
+          },
+          {
+            "page": 8,
+            "issues": 2
+          }
+        ],
+        "rounds": [
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "lost a figure",
+                "keep": "current",
+                "page": 4
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 6
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 7
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 8
+              }
+            ],
+            "kept": [8],
+            "asked": [2, 4, 8, 6, 7],
+            "round": 1,
+            "failing": [2, 4, 6, 7, 8]
+          },
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 4
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 6
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 7
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 8
+              }
+            ],
+            "kept": [6, 8],
+            "asked": [2, 4, 6, 7, 8],
+            "round": 2,
+            "failing": [2, 4, 6, 7, 8]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 35541,
+          "usd": 0.075016,
+          "calls": 1
+        },
+        {
+          "step": "fix round 1",
+          "ms": 42318,
+          "usd": 0.137738,
+          "calls": 5
+        },
+        {
+          "step": "look round 1",
+          "ms": 15752,
+          "usd": 0.03907,
+          "calls": 1
+        },
+        {
+          "step": "fix round 2",
+          "ms": 36534,
+          "usd": 0.124078,
+          "calls": 5
+        },
+        {
+          "step": "look round 2",
+          "ms": 29473,
+          "usd": 0.060188,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "deck": "64be8718",
+      "arm": "A1",
+      "tier": "serious",
+      "look": {
+        "how": ["one call", "one call", "one call"],
+        "stop": "rounds",
+        "left": [2, 4, 8],
+        "found": [
+          {
+            "page": 2,
+            "issues": 3
+          },
+          {
+            "page": 4,
+            "issues": 2
+          },
+          {
+            "page": 5,
+            "issues": 2
+          },
+          {
+            "page": 6,
+            "issues": 2
+          },
+          {
+            "page": 7,
+            "issues": 3
+          },
+          {
+            "page": 8,
+            "issues": 1
+          }
+        ],
+        "rounds": [
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 4
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 5
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 6
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 7
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 8
+              }
+            ],
+            "kept": [5, 7, 6],
+            "asked": [2, 5, 7, 6, 4, 8],
+            "round": 1,
+            "failing": [2, 4, 5, 6, 7, 8]
+          },
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 4
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 5
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 8
+              }
+            ],
+            "kept": [4, 5],
+            "asked": [2, 4, 5, 8],
+            "round": 2,
+            "failing": [2, 4, 5, 8]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 33587,
+          "usd": 0.073766,
+          "calls": 1
+        },
+        {
+          "step": "fix round 1",
+          "ms": 18902,
+          "usd": 0.118987,
+          "calls": 6
+        },
+        {
+          "step": "look round 1",
+          "ms": 31095,
+          "usd": 0.064032,
+          "calls": 1
+        },
+        {
+          "step": "fix round 2",
+          "ms": 18189,
+          "usd": 0.081365,
+          "calls": 4
+        },
+        {
+          "step": "look round 2",
+          "ms": 21282,
+          "usd": 0.044766,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "deck": "e5c3624f",
+      "arm": "A0",
+      "tier": "casual",
+      "look": {
+        "how": ["one call"],
+        "stop": "rounds",
+        "left": [2, 3, 4, 6],
+        "found": [
+          {
+            "page": 2,
+            "issues": 1
+          },
+          {
+            "page": 3,
+            "issues": 3
+          },
+          {
+            "page": 4,
+            "issues": 3
+          },
+          {
+            "page": 6,
+            "issues": 3
+          }
+        ],
+        "rounds": []
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 35672,
+          "usd": 0.067538,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6]
+    },
+    {
+      "deck": "e5c3624f",
+      "arm": "A1",
+      "tier": "casual",
+      "look": {
+        "how": ["one call"],
+        "stop": "rounds",
+        "left": [2, 3, 4, 5, 6],
+        "found": [
+          {
+            "page": 2,
+            "issues": 2
+          },
+          {
+            "page": 3,
+            "issues": 3
+          },
+          {
+            "page": 4,
+            "issues": 3
+          },
+          {
+            "page": 5,
+            "issues": 3
+          },
+          {
+            "page": 6,
+            "issues": 3
+          }
+        ],
+        "rounds": []
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 19989,
+          "usd": 0.04802,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6]
+    },
+    {
+      "deck": "e6b27c05",
+      "arm": "A0",
+      "tier": "serious",
+      "look": {
+        "how": ["one call", "one call", "one call"],
+        "stop": "rounds",
+        "left": [2, 3, 5, 6, 7, 8, 9],
+        "found": [
+          {
+            "page": 2,
+            "issues": 3
+          },
+          {
+            "page": 3,
+            "issues": 3
+          },
+          {
+            "page": 4,
+            "issues": 3
+          },
+          {
+            "page": 5,
+            "issues": 4
+          },
+          {
+            "page": 6,
+            "issues": 1
+          },
+          {
+            "page": 7,
+            "issues": 2
+          },
+          {
+            "page": 8,
+            "issues": 3
+          },
+          {
+            "page": 9,
+            "issues": 3
+          }
+        ],
+        "rounds": [
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 3
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 4
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 5
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 6
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 7
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 8
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 9
+              }
+            ],
+            "kept": [5, 9, 4],
+            "asked": [5, 8, 9, 3, 2, 4, 6, 7],
+            "round": 1,
+            "failing": [2, 3, 4, 5, 6, 7, 8, 9]
+          },
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 3
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 5
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 6
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 7
+              },
+              {
+                "got": true,
+                "why": "tie",
+                "keep": "current",
+                "page": 8
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 9
+              }
+            ],
+            "kept": [],
+            "asked": [5, 8, 3, 2, 6, 7, 9],
+            "round": 2,
+            "failing": [2, 3, 5, 6, 7, 8, 9]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 42493,
+          "usd": 0.088266,
+          "calls": 1
+        },
+        {
+          "step": "fix round 1",
+          "ms": 65200,
+          "usd": 0.235287,
+          "calls": 8
+        },
+        {
+          "step": "look round 1",
+          "ms": 51067,
+          "usd": 0.098864,
+          "calls": 1
+        },
+        {
+          "step": "fix round 2",
+          "ms": 59606,
+          "usd": 0.203007,
+          "calls": 7
+        },
+        {
+          "step": "look round 2",
+          "ms": 48131,
+          "usd": 0.090688,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "deck": "e6b27c05",
+      "arm": "A1",
+      "tier": "serious",
+      "look": {
+        "how": ["one call", "one call", "one call"],
+        "stop": "rounds",
+        "left": [2, 3, 7, 8],
+        "found": [
+          {
+            "page": 2,
+            "issues": 2
+          },
+          {
+            "page": 3,
+            "issues": 2
+          },
+          {
+            "page": 4,
+            "issues": 1
+          },
+          {
+            "page": 5,
+            "issues": 1
+          },
+          {
+            "page": 6,
+            "issues": 3
+          },
+          {
+            "page": 7,
+            "issues": 2
+          },
+          {
+            "page": 8,
+            "issues": 2
+          },
+          {
+            "page": 9,
+            "issues": 4
+          }
+        ],
+        "rounds": [
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 3
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 5
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 6
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 7
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 8
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 9
+              }
+            ],
+            "kept": [9, 6, 5],
+            "asked": [9, 6, 5, 8, 2, 3, 7],
+            "round": 1,
+            "failing": [2, 3, 5, 6, 7, 8, 9]
+          },
+          {
+            "why": [
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 2
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 3
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 6
+              },
+              {
+                "got": true,
+                "why": "figure check",
+                "keep": "current",
+                "page": 7
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "current",
+                "page": 8
+              },
+              {
+                "got": true,
+                "why": "review",
+                "keep": "candidate",
+                "page": 9
+              }
+            ],
+            "kept": [6, 9],
+            "asked": [8, 2, 3, 6, 7, 9],
+            "round": 2,
+            "failing": [2, 3, 6, 7, 8, 9]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "step": "look",
+          "ms": 31760,
+          "usd": 0.073,
+          "calls": 1
+        },
+        {
+          "step": "fix round 1",
+          "ms": 20881,
+          "usd": 0.146529,
+          "calls": 7
+        },
+        {
+          "step": "look round 1",
+          "ms": 45960,
+          "usd": 0.08936,
+          "calls": 1
+        },
+        {
+          "step": "fix round 2",
+          "ms": 18543,
+          "usd": 0.123448,
+          "calls": 6
+        },
+        {
+          "step": "look round 2",
+          "ms": 35157,
+          "usd": 0.071776,
+          "calls": 1
+        }
+      ],
+      "pages": [2, 3, 4, 5, 6, 7, 8, 9]
+    }
+  ]
+}

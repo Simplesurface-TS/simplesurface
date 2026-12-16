@@ -1,0 +1,433 @@
+{
+  "_comment": "Section C (India electric two-wheelers), drafted blind on 2026-09-25 as probe0's unseen third topic: no search, page or number was looked at; words come from general knowledge of how Indian industry bodies, government and press write about the market. Report type: a market report (strict), Ken Research's 'Market overview'. Read in Indian English (languages ['en-in'], lang.ts: lakh/crore, Indian digit grouping, fiscal years FY25 = 2024-25 = April 2024 to March 2025). Concept keys as sections A and B: a key, or '<key>_<component>' (oem_share_ola, scheme_outlay_pm_edrive). Generic words (sales, sold, registrations, share) are oem_share's family words, so they are neutral for every field whose own word they are not; product words (electric two-wheeler, E2W) are ownProduct, neutral everywhere. Units: vehicle and station counts use the 'mass' kind (a factor within one family: '11.5 lakh units' = 1,150,000 units); the engine has no separate count kind. A bare 'lakh' or 'million' is not accepted as a count ('Rs 1.2 lakh' is a price). Rupee amounts are an amount family with scale 'crore'; the subsidy is a price per kWh. Source groups: the publishers this topic will likely hit were added to data/sources.json (the task asked for the global list), so sourceGroups is empty here.",
+  "languages": ["en-in"],
+  "regions": {
+    "india": ["India", "Indian"]
+  },
+  "otherRegions": [
+    "global",
+    "globally",
+    "worldwide",
+    "China",
+    "Chinese",
+    "Indonesia",
+    "Vietnam",
+    "Thailand",
+    "Taiwan",
+    "Southeast Asia",
+    "ASEAN",
+    "Asia Pacific",
+    "Asia-Pacific",
+    "APAC",
+    "Europe",
+    "European",
+    "United States",
+    "Nepal",
+    "Bangladesh",
+    "Sri Lanka",
+    "Maharashtra",
+    "Karnataka",
+    "Tamil Nadu",
+    "Uttar Pradesh",
+    "Kerala",
+    "Gujarat",
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Odisha",
+    "Telangana",
+    "Andhra Pradesh"
+  ],
+  "concepts": {
+    "e2w_sales": {
+      "cueWords": [
+        "electric two-wheeler sales",
+        "E2W sales",
+        "e-2W sales",
+        "electric two-wheeler registrations",
+        "E2W registrations",
+        "e-2W registrations",
+        "sales",
+        "sold",
+        "registrations",
+        "registered",
+        "retail sales"
+      ],
+      "confusables": [
+        "production",
+        "produced",
+        "manufactured",
+        "exports",
+        "exported",
+        "dispatches",
+        "wholesales",
+        "bookings",
+        "orders",
+        "installed capacity"
+      ],
+      "otherProducts": [
+        "EV sales",
+        "electric vehicle sales",
+        "all EVs",
+        "total EV",
+        "overall EV",
+        "electric three-wheeler",
+        "e-3W",
+        "E3W",
+        "e-rickshaw",
+        "electric car",
+        "electric passenger vehicle",
+        "electric four-wheeler",
+        "E4W",
+        "e-4W",
+        "electric bus",
+        "e-bus",
+        "total two-wheeler",
+        "overall two-wheeler",
+        "two-wheeler industry",
+        "ICE two-wheeler",
+        "petrol two-wheeler",
+        "internal combustion"
+      ],
+      "ownProduct": [
+        "electric two-wheeler",
+        "electric two wheeler",
+        "electric 2-wheeler",
+        "E2W",
+        "e-2W",
+        "EV two-wheeler",
+        "electric scooter",
+        "e-scooter",
+        "electric motorcycle"
+      ]
+    },
+    "e2w_market_value": {
+      "cueWords": [
+        "market size",
+        "market value",
+        "valued at",
+        "market was valued",
+        "market revenue",
+        "worth",
+        "size of the market"
+      ],
+      "confusables": ["units", "volume", "CAGR", "battery market", "components market"],
+      "otherProducts": [
+        "electric three-wheeler",
+        "e-3W",
+        "electric car",
+        "electric passenger vehicle",
+        "electric bus",
+        "EV battery",
+        "lithium-ion",
+        "charging infrastructure market",
+        "EV market"
+      ],
+      "ownProduct": ["electric two-wheeler", "electric two wheeler", "E2W", "e-2W", "electric scooter"]
+    },
+    "e2w_penetration": {
+      "cueWords": [
+        "penetration",
+        "penetration rate",
+        "EV penetration",
+        "electrification rate",
+        "share of total two-wheeler sales",
+        "share of two-wheeler sales",
+        "of total two-wheeler sales",
+        "of all two-wheeler sales",
+        "of total two-wheeler registrations",
+        "EV share"
+      ],
+      "confusables": ["market share", "percentage points", "target", "by 2030"],
+      "otherProducts": [
+        "electric three-wheeler",
+        "e-3W",
+        "E3W",
+        "electric car",
+        "electric passenger vehicle",
+        "electric four-wheeler",
+        "E4W",
+        "electric bus",
+        "all vehicle",
+        "overall vehicle"
+      ],
+      "ownProduct": ["electric two-wheeler", "electric two wheeler", "E2W", "e-2W", "two-wheeler"]
+    },
+    "oem_share": {
+      "cueWords": ["market share", "share", "shares", "sales", "sold", "registrations", "volumes"],
+      "confusables": ["revenue share", "share price", "shareholding", "stake", "percentage points"],
+      "otherProducts": [
+        "electric three-wheeler",
+        "e-3W",
+        "electric car",
+        "electric passenger vehicle",
+        "petrol",
+        "ICE",
+        "total two-wheeler",
+        "overall two-wheeler"
+      ],
+      "ownProduct": ["electric two-wheeler", "electric two wheeler", "E2W", "e-2W", "electric scooter"],
+      "components": {
+        "ola": { "cueWords": ["Ola Electric", "Ola"] },
+        "tvs": { "cueWords": ["TVS Motor", "TVS", "iQube"] },
+        "bajaj": { "cueWords": ["Bajaj Auto", "Bajaj", "Chetak"] },
+        "ather": { "cueWords": ["Ather Energy", "Ather"] },
+        "hero": { "cueWords": ["Hero MotoCorp", "Vida", "Hero Vida"] },
+        "others": {
+          "cueWords": ["others", "other OEMs", "other players", "other manufacturers", "rest of the market"],
+          "residual": { "rowLabels": ["others", "other", "other OEMs", "other players", "others (combined)"] }
+        }
+      }
+    },
+    "scheme_outlay": {
+      "cueWords": ["outlay", "total outlay", "financial outlay", "budgetary outlay", "budget", "allocation", "corpus"],
+      "confusables": ["disbursed", "utilised", "utilized", "spent", "released", "claims", "expenditure"],
+      "components": {
+        "fame2": { "cueWords": ["FAME II", "FAME-II", "FAME 2", "FAME India Phase II", "second phase of FAME"] },
+        "emps": { "cueWords": ["EMPS", "EMPS 2024", "EMPS-2024", "Electric Mobility Promotion Scheme"] },
+        "pm_edrive": {
+          "cueWords": [
+            "PM E-DRIVE",
+            "PM e-Drive",
+            "PM E-Drive",
+            "PM Electric Drive Revolution in Innovative Vehicle Enhancement"
+          ]
+        }
+      }
+    },
+    "e2w_subsidy_per_kwh": {
+      "cueWords": ["subsidy", "demand incentive", "incentive", "per kWh", "per kilowatt-hour"],
+      "confusables": ["cap", "capped", "maximum", "ex-factory price", "per vehicle", "state subsidy", "road tax"],
+      "otherProducts": [
+        "electric three-wheeler",
+        "e-3W",
+        "E3W",
+        "e-rickshaw",
+        "e-cart",
+        "electric bus",
+        "e-bus",
+        "e-truck",
+        "e-ambulance",
+        "electric car"
+      ],
+      "ownProduct": ["electric two-wheeler", "electric two wheeler", "E2W", "e-2W"]
+    },
+    "public_charging_stations": {
+      "cueWords": [
+        "public charging stations",
+        "public EV charging stations",
+        "charging stations",
+        "PCS",
+        "public charging infrastructure"
+      ],
+      "confusables": [
+        "charging points",
+        "chargers",
+        "connectors",
+        "battery swapping",
+        "swapping stations",
+        "home charging",
+        "captive",
+        "sanctioned",
+        "planned",
+        "target"
+      ]
+    }
+  },
+  "conceptPhrases": {
+    "e2w_sales": "electric two-wheeler sales (registrations)",
+    "e2w_market_value": "electric two-wheeler market value",
+    "e2w_penetration": "electric two-wheelers' share of all two-wheeler sales",
+    "oem_share_ola": "Ola Electric's share of electric two-wheeler sales",
+    "oem_share_tvs": "TVS Motor's share of electric two-wheeler sales",
+    "oem_share_bajaj": "Bajaj Auto's share of electric two-wheeler sales",
+    "oem_share_ather": "Ather Energy's share of electric two-wheeler sales",
+    "oem_share_hero": "Hero MotoCorp's (Vida) share of electric two-wheeler sales",
+    "oem_share_others": "all other makers' share of electric two-wheeler sales",
+    "scheme_outlay_fame2": "FAME II scheme outlay",
+    "scheme_outlay_emps": "EMPS 2024 scheme outlay",
+    "scheme_outlay_pm_edrive": "PM E-DRIVE scheme outlay",
+    "e2w_subsidy_per_kwh": "central demand incentive for electric two-wheelers per kWh",
+    "public_charging_stations": "public EV charging stations"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/bps)",
+        "percentage point": "'{token}' is not '%' (percentage points/pp/bps)",
+        "pp": "'{token}' is not '%' (percentage points/pp/bps)",
+        "bps": "'{token}' is not '%' (percentage points/pp/bps)",
+        "basis points": "'{token}' is not '%' (percentage points/pp/bps)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "vehicles": {
+      "kind": "mass",
+      "for": ["units"],
+      "accept": {
+        "units": 1,
+        "unit": 1,
+        "vehicles": 1,
+        "electric two-wheelers": 1,
+        "E2Ws": 1,
+        "e-2Ws": 1,
+        "thousand units": 1000,
+        "lakh units": 100000,
+        "lakh vehicles": 100000,
+        "lakh electric two-wheelers": 100000,
+        "lakh E2Ws": 100000,
+        "lakh e-2Ws": 100000,
+        "million units": 1000000,
+        "million vehicles": 1000000,
+        "million electric two-wheelers": 1000000,
+        "crore units": 10000000
+      },
+      "scalable": ["units", "vehicles"],
+      "otherwise": "'{token}' is not a count of vehicles (units)"
+    },
+    "stations": {
+      "kind": "mass",
+      "for": ["stations"],
+      "accept": {
+        "stations": 1,
+        "charging stations": 1,
+        "public charging stations": 1,
+        "EV charging stations": 1,
+        "public EV charging stations": 1,
+        "PCS": 1
+      },
+      "refuse": {
+        "charging points": "'{token}' counts charging points, not stations (a station has several)",
+        "chargers": "'{token}' counts chargers, not stations (a station has several)",
+        "swapping stations": "'{token}' are battery swapping stations, not charging stations"
+      },
+      "scalable": ["stations"],
+      "otherwise": "'{token}' is not a count of charging stations"
+    },
+    "inr_amount": {
+      "kind": "amount",
+      "for": ["INR crore"],
+      "scale": "crore",
+      "otherwise": "'{token}' is not a scale for a rupee amount (crore, cr, lakh crore, lakh, million, bn)"
+    },
+    "usd_amount": {
+      "kind": "amount",
+      "for": ["USD bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, million, m)"
+    },
+    "inr_per_kwh": {
+      "kind": "price",
+      "for": ["INR/kWh"],
+      "accept": {
+        "INR/kWh": "kWh",
+        "Rs/kWh": "kWh",
+        "₹/kWh": "kWh",
+        "/kWh": "kWh",
+        "per kWh": "kWh",
+        "per kilowatt-hour": "kWh",
+        "per kilowatt hour": "kWh"
+      },
+      "refuse": {
+        "kWh": "'{token}' alone is a battery size, not a subsidy per kWh",
+        "per vehicle": "'{token}' is a cap per vehicle, not a rate per kWh"
+      },
+      "otherwise": "'{token}' is not a rupee rate per kWh"
+    }
+  },
+  "scaleWords": {
+    "m": 1,
+    "thousand": 0.001,
+    "lakh": 0.1,
+    "lakhs": 0.1,
+    "million": 1,
+    "mn": 1,
+    "crore": 10,
+    "crores": 10
+  },
+  "currencies": {
+    "INR": ["INR", "Rs", "Rs.", "₹", "rupees", "rupee"],
+    "USD": ["USD", "US$", "$", "dollars", "dollar"]
+  },
+  "signWords": {
+    "up": ["surged", "jumped", "soared", "climbed"],
+    "down": ["slipped", "dipped", "plunged", "slumped"]
+  },
+  "measurePatterns": {
+    "shareInClause": [
+      "\\bmarket\\s+shares?\\b",
+      "\\bpenetration\\b",
+      "%\\s*of\\s+(?:the\\s+)?(?:total|overall|all)\\s+(?:domestic\\s+)?(?:two-wheeler|two wheeler|2W)"
+    ]
+  },
+  "usPageRule": { "hostSuffixes": [], "textMarkers": [] },
+  "sourceTiers": {
+    "1": {
+      "label": "government ministries, statistics offices, regulators and parliament",
+      "hostPatterns": [".gov.in", ".nic.in", "sansad.in", "rbi.org.in"]
+    },
+    "2": {
+      "label": "industry associations and company filings",
+      "hostPatterns": [
+        "siam.in",
+        "smev.in",
+        "fada.in",
+        "acma.in",
+        "bseindia.com",
+        "nseindia.com",
+        "olaelectric.com",
+        "tvsmotor.com",
+        "bajajauto.com",
+        "atherenergy.com",
+        "heromotocorp.com"
+      ]
+    },
+    "3": { "label": "trade press", "hostPatterns": [] },
+    "4": { "label": "other", "hostPatterns": [] }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "India electric two-wheeler sales FY2025-26 FY2024-25 FY2023-24 FY2022-23 FY2021-22 lakh units Vahan SMEV annual growth",
+      "B": "India E2W sales FY26 FY25 FY24 FY23 FY22 registrations year-on-year growth Vahan dashboard"
+    },
+    "T2": {
+      "A": "India electric two-wheeler registrations calendar year 2025 2024 2023 Vahan units FADA",
+      "B": "E2W registrations India CY2025 CY2024 CY2023 annual Vahan data"
+    },
+    "T3": {
+      "A": "India electric two-wheeler market size 2025 2024 USD billion",
+      "B": "India electric two-wheeler market value 2024 2025 revenue USD billion market overview"
+    },
+    "T4": {
+      "A": "electric two-wheeler penetration India share of total two-wheeler sales FY26 FY25 FY24 FY23 FY22",
+      "B": "India E2W penetration rate FY2025-26 FY2024-25 SIAM Vahan two-wheeler sales EV share"
+    },
+    "T5": {
+      "A": "India electric two-wheeler penetration 2025 2024 calendar year share of two-wheeler registrations Vahan",
+      "B": "E2W share of two-wheeler registrations India CY2025 CY2024"
+    },
+    "T6": {
+      "A": "India electric two-wheeler market share FY26 Ola Electric TVS Motor Bajaj Auto Ather Energy Hero Vida Vahan",
+      "B": "E2W OEM market share FY2025-26 India Vahan registrations TVS Bajaj Ola Ather Vida others"
+    },
+    "T7": {
+      "A": "India electric two-wheeler market share FY25 Ola Electric TVS Motor Bajaj Auto Ather Energy Hero Vida Vahan",
+      "B": "E2W OEM market share FY2024-25 India Vahan registrations Ola TVS Bajaj Ather Vida others"
+    },
+    "T8": {
+      "A": "FAME II scheme outlay Rs crore EMPS 2024 outlay PM E-DRIVE scheme outlay Ministry of Heavy Industries PIB",
+      "B": "PM E-DRIVE scheme total outlay crore FAME II outlay EMPS 2024 outlay electric vehicles India"
+    },
+    "T9": {
+      "A": "PM E-DRIVE electric two-wheeler demand incentive per kWh FY2024-25 FY2025-26 Ministry of Heavy Industries notification",
+      "B": "EMPS 2024 PM E-DRIVE subsidy per kWh electric two-wheeler FY25 FY26"
+    },
+    "T10": {
+      "A": "number of public EV charging stations India March 2026 March 2025 Bureau of Energy Efficiency Ministry of Power",
+      "B": "public charging stations operational India FY2025-26 FY2024-25 Lok Sabha reply"
+    }
+  },
+  "knownUrls": []
+}

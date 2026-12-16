@@ -1,0 +1,21 @@
+-- Fix A1 — multi-turn settlement collision.
+--
+-- `credit_ledger_moe_run_debit_uidx` (migration 0080) enforced ONE debit
+-- ledger row per moe_run_id. That was correct only while a run was a single
+-- turn. A conversation is in fact ONE moe_runs row continued across turns
+-- (startOrContinueRun), and every turn settles its own usage into its own
+-- debit row — so the 2nd metered turn of any conversation hit this unique
+-- index and its settlement threw ("could not save the final run state"),
+-- stranding the turn's usage unsettled and the run errored. (Live since the
+-- 2026-06-29 metered-billing cutover: no multi-turn run had ever settled.)
+--
+-- Per-turn exactly-once no longer needs a per-run index: each metered event is
+-- claimed exactly once via `settled_ledger_id` (set at settlement), and
+-- settleUsageForRun now takes `FOR UPDATE` on the unsettled-event claim, so a
+-- concurrent same-turn double-settle blocks and then no-ops. Disjoint turns
+-- settle disjoint event sets into distinct debit rows — exactly what we want.
+--
+-- The non-unique `credit_ledger_moe_run_idx` (lookup by run) is retained.
+-- Replay-safe on a populated table: dropping an index is fast, no rewrite.
+
+DROP INDEX IF EXISTS credit_ledger_moe_run_debit_uidx;

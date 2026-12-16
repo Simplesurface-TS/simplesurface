@@ -1,0 +1,52 @@
+{
+  "built": {
+    "long_title": {
+      "ok": true,
+      "placement": {
+        "kind": "note",
+        "title": "Revenue by region Revenue by region Revenue by region Revenue by region Revenue by region Revenue by region Revenue by region Revenue by region Revenue by region Revenue by region Revenue by region Re",
+        "content": {
+          "text": "A note."
+        },
+        "sources": {}
+      }
+    },
+    "no_columns": {
+      "ok": false,
+      "message": "A table needs `columns`: [{ id, name, type? }]."
+    },
+    "no_rows": {
+      "ok": false,
+      "message": "A table needs `rows`: [{ cells }]."
+    },
+    "bad_cite_no_pages": {
+      "ok": false,
+      "message": "Nothing was placed on the canvas. \"S9.1\" is not an id you were shown. You have not found any pages yet; search or read first, or leave the source cells empty. Fix this and call place_on_canvas again."
+    },
+    "no_from": {
+      "ok": false,
+      "message": "A chart needs `from`: the id in THE CANVAS of the table to draw (e.g. B3)."
+    },
+    "bad_cite_column": {
+      "ok": false,
+      "message": "Nothing was placed on the canvas. Row 1: `sources` names \"z\", which is not a column of this table. You have not found any pages yet; search or read first, or leave the source cells empty. Fix this and call place_on_canvas again."
+    },
+    "cite_in_source_column": {
+      "ok": false,
+      "message": "Nothing was placed on the canvas. Row 1: \"a\" is a source column; put the passage id in the cell, and use `sources` for value columns. You have not found any pages yet; search or read first, or leave the source cells empty. Fix this and call place_on_canvas again."
+    }
+  },
+  "cites_with_a_page": {
+    "ok": false,
+    "message": "Nothing was placed on the canvas. \"S9.1\" is not an id you were shown. Pages you can cite: S1. Fix this and call place_on_canvas again."
+  },
+  "placer": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "5 blocks is the most for one answer.",
+    "5 blocks is the most for one answer."
+  ]
+}

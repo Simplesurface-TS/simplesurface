@@ -1,0 +1,16 @@
+{
+  "reader": [
+    "simplesurface",
+    "FOR THE BOARD",
+    "Coffee pods",
+    "Should we launch?",
+    "13 October 2026 · Prepared with Simplesurface"
+  ],
+  "none": [
+    "simplesurface",
+    "SLIDES",
+    "Coffee pods",
+    "Should we launch?",
+    "13 October 2026 · Prepared with Simplesurface"
+  ]
+}

@@ -1,0 +1,128 @@
+/* Broadsheet theme overrides for ReactFlow */
+
+/* Selection box */
+.react-flow__selection {
+  border: 1px solid var(--color-accent-amber) !important;
+  background: rgba(212, 168, 67, 0.08) !important;
+}
+
+/* Edge (connection line) defaults */
+.react-flow__edge-path {
+  stroke: var(--color-block-border) !important;
+  stroke-width: 1.5 !important;
+}
+
+/* Node selected state — handled in node components */
+.react-flow__node.selected {
+  box-shadow: none !important;
+}
+
+/* Controls panel — hide default, we use our own */
+.react-flow__controls {
+  display: none;
+}
+
+/* Connection line while dragging */
+.react-flow__connection-path {
+  stroke: var(--color-accent-amber) !important;
+  stroke-width: 1.5 !important;
+}
+
+/* Handle styling */
+.react-flow__handle {
+  transition: opacity 0.15s ease;
+}
+
+/*
+ * Sprint 3 (E-1) — corner-drag resize handles match the Grip
+ * drag-affordance's visual language instead of React Flow's tiny
+ * default squares. The Grip button (block-shell.tsx SlotButton) uses
+ * `--color-ink-medium` at rest with a `--color-paper-sand` hover fill
+ * and a 4px border-radius; this class mirrors those tokens on the
+ * NodeResizer's corner controls. Sizing/position stays on the
+ * `handleStyle` prop (inline styles win over class for width/height/
+ * background so the resize hit-target math is unaffected) — this
+ * class only carries the shape + hover treatment.
+ */
+.block-shell-resize-handle {
+  border-radius: 3px !important;
+  transition:
+    background-color 0.12s ease-out,
+    border-color 0.12s ease-out;
+}
+
+.block-shell-resize-handle:hover {
+  background: var(--color-ink-medium) !important;
+  border-color: var(--color-paper-white) !important;
+}
+
+/* Background dots — use CSS variable so dark mode works */
+.react-flow__background circle {
+  fill: var(--color-canvas-grid) !important;
+}
+
+/* Arrow markers */
+.react-flow__arrowhead polyline {
+  stroke: var(--color-block-border) !important;
+  fill: var(--color-block-border) !important;
+}
+
+/* Dark mode specific adjustments */
+.dark .react-flow__selection {
+  background: rgba(224, 184, 77, 0.1) !important;
+}
+
+/*
+ * Sprint 18.2 B3 — text selection inside AI result blocks.
+ *
+ * React Flow ships `user-select: none` on `.react-flow__node` so
+ * dragging the node doesn't accidentally select text mid-drag. That
+ * default makes sense for compact prompt blocks but breaks the
+ * analyst's copy-paste workflow on RESULT-TABLE blocks where the
+ * whole point is "find the data, copy it into a doc". Pre-18.2 a
+ * triple-click on a Research result row yielded `rangeCount: 0` and
+ * an empty clipboard — confirmed by the user's audit (T26).
+ *
+ * Override: re-enable text selection on the unified table node + the
+ * refusal block. Drag handles still work because they live in the
+ * BlockFrame chrome (top-right toolbar) outside the .react-flow__node-*
+ * scope, AND React Flow will start a drag from any pointerdown that
+ * wasn't on a `.nodrag` child. The text inside .nodrag containers stays
+ * selectable; React Flow doesn't intercept.
+ *
+ * Sprint 26.2 — the three bespoke result-table node selectors
+ * (researchResultTableBlock / marketSizingResultTableBlock /
+ * swotResultTableBlock) collapsed into the unified `tableBlock` selector
+ * since AI skill output now uses `type: "table" + aiProvenance`. Text
+ * selection is enabled on every tableBlock; analyst-built tables share
+ * the same behavior (copying out of a tableBlock is a first-class
+ * affordance regardless of provenance).
+ */
+.react-flow__node-tableBlock,
+.react-flow__node-skillRefusalBlock {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.react-flow__node-tableBlock *,
+.react-flow__node-skillRefusalBlock * {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* Public replica landing content is locked onto the canvas, not rendered
+ * as a screenshot. React Flow disables text selection on nodes by default,
+ * so re-enable selection for this static canvas content. */
+.react-flow__node-landingPageCanvasContent,
+.react-flow__node-landingPageCanvasContent * {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+/* The public landing replica has a presentation viewport (80% with Moe
+ * open, 90% closed). During initial hydration React Flow briefly paints
+ * at its default 100% before the computed viewport is applied; hiding only
+ * the transform layer avoids a visible scale snap while preserving chrome. */
+.landing-demo-canvas-fitting .react-flow__viewport {
+  opacity: 0;
+}

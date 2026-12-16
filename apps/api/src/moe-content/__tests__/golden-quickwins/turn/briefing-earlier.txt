@@ -1,0 +1,70 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (9)
+- "File 0 'quoted' name.docx" · DOCX · added 1 Oct · read by Moe · document://00000000-0000-4000-8000-000000000010
+- "File 1 'quoted' name.xlsx" · XLSX · added 2 Oct · not read yet · document://00000000-0000-4000-8000-000000000011
+- "File 2 'quoted' name.pptx" · PPTX · added 3 Oct · read by Moe · document://00000000-0000-4000-8000-000000000012
+- "File 3 'quoted' name.pdf" · PDF · added 4 Oct · not read yet · document://00000000-0000-4000-8000-000000000013
+- "File 4 'quoted' name.image" · image · added 5 Oct · read by Moe · document://00000000-0000-4000-8000-000000000014
+- "File 5 'quoted' name.simpledoc" · simpledoc · added 6 Oct · not read yet · document://00000000-0000-4000-8000-000000000015
+- "File 6 'quoted' name.simpleslides" · slide deck · added 7 Oct · read by Moe · document://00000000-0000-4000-8000-000000000016
+- "File 7 'quoted' name.other" · file · added 8 Oct · not read yet · document://00000000-0000-4000-8000-000000000017
+- "File 8 'quoted' name.csv" · file · added 9 Oct · read by Moe · document://00000000-0000-4000-8000-000000000018
+
+FILES MADE IN THIS CHAT (newest first)
+- Slides "Deck" · job://00000000-0000-4000-8000-000000000301 · document://00000000-0000-4000-8000-000000000012: made; 8 slides.
+- XLSX workbook "Model" · job://00000000-0000-4000-8000-000000000302: not made (stopped).
+
+OPEN FILE OFFER
+- Slides "Market deck" · offer://00000000-0000-4000-8000-000000000201 · document://00000000-0000-4000-8000-000000000012: offered, not started.
+- XLSX workbook "Cold chain model" · offer://00000000-0000-4000-8000-000000000202: offered, not started.
+A file starts only from the "Change the title" button or the "Make …" button on its card. Asked for it again or to start it, offer it again this turn, after anything its line asks first: your answer shows the card or a link to it. Never point to a card you did not offer this turn.
+
+REPORT "India cold chain" · document://00000000-0000-4000-8000-000000000001
+This is the simpledoc as it stands now; an earlier message in this chat may describe it differently. The analyst took 1 filing back out of it.
+Earlier simpledocs of this chat: "Earlier 'simpledoc' 4", "Earlier 'simpledoc' 3", "Earlier 'simpledoc' 2". Filings no longer go there; to add to one, the analyst opens it and asks in a new chat beside it.
+Aim: "Size the market and name who leads it"
+- "1 · Part 1" · To come
+- "2 · Part 2" · 120 words · 1 cite · 1 table · 2 new, unseen
+- "3 · Part 3" · 240 words · edited by the analyst
+- "4 · Part 4" · To come
+
+PLAN
+2 of 4 parts have material, 4000 words. First empty: "1 · Part 1". Last added to: "2 · Part 2".
+
+ATTENTION
+Open now: "File 1 'quoted' name.xlsx" (the document panel is closed).
+Open tabs: "File 1 'quoted' name.xlsx", a document, a document.
+Opened since the last question: a document, a document.
+The analyst has not opened the simpledoc since answers were last added to it.
+
+CANVAS
+Open · 3 blocks: "Revenue", "Players", "Prices".
+
+THREAD
+3 answers so far: 1 "Outline: Indian corporate law firms" · 2 "The market and its 'growth', a heading longer tha…" · 3. The analyst chose "Just exploring": no simpledoc for now.
+Suggestions Moe made: report at answer 2 (declined); file at answer 3 (pending).
+Moe is waiting on the analyst: "Which year should the totals use?".
+
+---
+
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (0)
+None.
+
+REPORT
+None yet.
+Earlier simpledocs of this chat: "Atlas Copco revenue model". Filings no longer go there; to add to one, the analyst opens it and asks in a new chat beside it.
+
+PLAN
+No simpledoc, so no plan.
+
+ATTENTION
+The document panel is open with nothing in it.
+
+CANVAS
+Closed · 1 block: "One".
+
+THREAD
+2 answers so far: 1 "Market size" · 2 "Who leads".

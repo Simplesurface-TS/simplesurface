@@ -1,0 +1,288 @@
+{
+  "id": "in-e2w-full",
+  "title": "India electric two-wheelers",
+  "brief": "This report gives an analyst a full picture of India's electric two-wheeler market from FY2020 through FY2030: how big it is and how fast it is growing, who makes and sells the vehicles, what it costs to build and to own one, what government support exists, and what is likely to change by 2030. It is written for an analyst or investor doing first-pass diligence on the sector who needs the market's shape and its numbers, not marketing claims.",
+  "region": "India",
+  "period": "FY2020–FY2030",
+  "currency": "INR",
+  "sections": [
+    {
+      "id": "market-size",
+      "title": "Market size and growth",
+      "covers": "domestic E2W sales volume; market value in USD; year-on-year growth; penetration of total two-wheeler sales",
+      "tables_wanted": [
+        "E2W sales volume and growth by fiscal year, FY2022-FY2026",
+        "E2W penetration of total two-wheeler sales by year"
+      ],
+      "must_include": [
+        "E2W domestic sales, units, FY2025",
+        "E2W domestic sales, units, FY2026",
+        "E2W sales growth %, FY2025 vs FY2024",
+        "E2W market value, USD bn, 2024",
+        "E2W penetration of total two-wheeler sales, %, FY2025"
+      ]
+    },
+    {
+      "id": "vehicle-type-segmentation",
+      "title": "Segmentation by vehicle type",
+      "covers": "electric scooters and mopeds; electric motorcycles; utility and cargo two-wheelers; share of sales by type",
+      "tables_wanted": ["E2W sales share by vehicle type, latest year"],
+      "must_include": [
+        "Electric scooter share of E2W sales, %",
+        "Electric motorcycle share of E2W sales, %",
+        "Number of electric scooter models on sale in India",
+        "Electric cargo two-wheeler sales, units"
+      ]
+    },
+    {
+      "id": "speed-class-segmentation",
+      "title": "Low-speed and high-speed segments",
+      "covers": "low-speed (below 25 km/h) vs high-speed E2W; registration requirement; share of volume; typical price",
+      "must_include": [
+        "Low-speed E2W share of total E2W sales, %",
+        "High-speed E2W share of total E2W sales, %",
+        "Low-speed E2W average price, INR",
+        "High-speed E2W average price, INR"
+      ]
+    },
+    {
+      "id": "price-band-segmentation",
+      "title": "Price bands",
+      "covers": "entry, mid and premium price bands; share of volume by band; typical ex-showroom prices",
+      "must_include": [
+        "E2W scooter price range, entry segment, INR",
+        "E2W scooter price range, premium segment, INR",
+        "Share of E2W sales under INR 1 lakh, %",
+        "Average E2W selling price, INR, FY2025"
+      ]
+    },
+    {
+      "id": "battery-chemistry",
+      "title": "Battery chemistry mix",
+      "covers": "lithium-ion vs lead-acid battery share; shift over time; typical battery pack size",
+      "must_include": [
+        "Lithium-ion battery share of E2W sales, %",
+        "Lead-acid battery share of E2W sales, %",
+        "Typical E2W battery pack capacity, kWh"
+      ]
+    },
+    {
+      "id": "battery-voltage-range",
+      "title": "Voltage class and range",
+      "covers": "voltage classes (48-60V, 60-72V, 72V and above); typical range per charge; range by segment",
+      "must_include": [
+        "Share of E2W sales by voltage class, 48-60V, %",
+        "Typical E2W range per charge, km",
+        "Typical E2W top speed, km/h"
+      ]
+    },
+    {
+      "id": "regional-distribution",
+      "title": "Regional distribution of sales",
+      "covers": "state-wise sales concentration; leading states; north/south/east/west split",
+      "tables_wanted": ["E2W sales share by state or region, latest year"],
+      "must_include": [
+        "Top-selling state for E2W, share of national sales, %",
+        "Maharashtra E2W sales share, %",
+        "South India E2W sales share, %",
+        "Number of states with an active E2W subsidy scheme"
+      ]
+    },
+    {
+      "id": "oem-market-share",
+      "title": "OEM market shares",
+      "covers": "leading manufacturers' share of E2W sales; year-on-year share changes; company sales volumes",
+      "tables_wanted": ["OEM market share by company, FY2025 and FY2026"],
+      "must_include": [
+        "Ola Electric share of E2W sales, %, FY2026",
+        "TVS Motor share of E2W sales, %, FY2026",
+        "Bajaj Auto share of E2W sales, %, FY2026",
+        "Ather Energy share of E2W sales, %, FY2026",
+        "Hero MotoCorp (Vida) share of E2W sales, %, FY2026",
+        "Others' combined share of E2W sales, %, FY2026"
+      ]
+    },
+    {
+      "id": "company-profiles",
+      "title": "Leading company profiles",
+      "covers": "flagship models; annual sales volumes; manufacturing capacity; revenue of top OEMs",
+      "must_include": [
+        "Ola Electric annual E2W sales, units, FY2026",
+        "Ather Energy manufacturing capacity, units per year",
+        "TVS iQube monthly sales, units",
+        "Bajaj Chetak annual sales, units"
+      ]
+    },
+    {
+      "id": "distribution-retail",
+      "title": "Distribution and retail network",
+      "covers": "dealership and showroom count; online direct sales; after-sales service network",
+      "must_include": [
+        "Number of Ola Electric showrooms or experience centres in India",
+        "Number of Ather Energy Experience Centres",
+        "Number of service touchpoints for a leading E2W OEM",
+        "Share of E2W sales through online channels, %"
+      ]
+    },
+    {
+      "id": "pricing-benchmarks",
+      "title": "Pricing benchmarks",
+      "covers": "ex-showroom prices of leading models; price trend over time; price gap to petrol two-wheelers",
+      "tables_wanted": ["Ex-showroom price by leading E2W model"],
+      "must_include": [
+        "Ola S1 Pro ex-showroom price, INR",
+        "Ather Rizta ex-showroom price, INR",
+        "TVS iQube ex-showroom price, INR",
+        "Average price premium of E2W over a comparable petrol scooter, %"
+      ]
+    },
+    {
+      "id": "total-cost-of-ownership",
+      "title": "Total cost of ownership",
+      "covers": "running cost per km; fuel savings vs petrol two-wheelers; maintenance cost; payback period",
+      "must_include": [
+        "E2W running cost per km, INR",
+        "Petrol scooter running cost per km, INR",
+        "Payback period for E2W vs petrol scooter, years",
+        "Annual fuel or electricity cost saving, INR"
+      ]
+    },
+    {
+      "id": "battery-swapping",
+      "title": "Battery swapping and battery-as-a-service",
+      "covers": "battery swapping network scale; BaaS pricing model; leading swapping operators",
+      "must_include": [
+        "Number of battery swapping stations in India",
+        "Battery swapping subscription cost, INR per month",
+        "Number of E2W models sold with swappable batteries"
+      ]
+    },
+    {
+      "id": "charging-infrastructure",
+      "title": "Charging infrastructure",
+      "covers": "public charging stations; growth over time; home charging share; fast-charging availability",
+      "tables_wanted": ["Public EV charging stations, FY2025 and FY2026"],
+      "must_include": [
+        "Public EV charging stations in India, FY2025",
+        "Public EV charging stations in India, FY2026",
+        "Share of E2W owners charging at home, %",
+        "Government target for public charging stations by 2030"
+      ]
+    },
+    {
+      "id": "manufacturing-supply-chain",
+      "title": "Manufacturing and supply chain",
+      "covers": "domestic manufacturing capacity; PLI scheme allocations; localisation levels; key component suppliers",
+      "must_include": [
+        "Total installed E2W manufacturing capacity, units per year",
+        "PLI (Production Linked Incentive) scheme outlay for advanced automotive cells, INR crore",
+        "Domestic value addition required under the PLI scheme, %",
+        "Number of E2W OEMs approved under the PLI scheme"
+      ]
+    },
+    {
+      "id": "battery-cell-localization",
+      "title": "Battery cell and pack localisation",
+      "covers": "share of battery cells imported vs made in India; giga-factory announcements; cell import value",
+      "must_include": [
+        "Share of lithium-ion cells imported into India, %",
+        "India lithium-ion cell import value, USD, latest year",
+        "Announced domestic battery cell manufacturing capacity, GWh"
+      ]
+    },
+    {
+      "id": "raw-materials-battery-costs",
+      "title": "Raw materials and battery costs",
+      "covers": "lithium and battery pack price trend; cost per kWh; exposure to critical mineral prices",
+      "must_include": [
+        "Global lithium-ion battery pack price, USD per kWh, latest year",
+        "Year-on-year change in battery pack price, %",
+        "India's lithium carbonate import dependence, %"
+      ]
+    },
+    {
+      "id": "central-government-policy",
+      "title": "Central government policy and subsidies",
+      "covers": "FAME II, EMPS 2024 and PM E-DRIVE scheme outlays; subsidy per kWh; scheme duration and eligibility",
+      "tables_wanted": ["Central EV scheme outlays: FAME II, EMPS 2024, PM E-DRIVE"],
+      "must_include": [
+        "FAME II total outlay, INR crore",
+        "EMPS 2024 total outlay, INR crore",
+        "PM E-DRIVE total outlay, INR crore",
+        "Central demand incentive per kWh, INR, FY2025",
+        "Central demand incentive per kWh, INR, FY2026"
+      ]
+    },
+    {
+      "id": "state-incentives",
+      "title": "State-level incentives",
+      "covers": "state EV policies; state subsidy amounts; road tax and registration fee waivers",
+      "must_include": [
+        "Number of Indian states with a dedicated EV policy",
+        "Delhi's E2W purchase subsidy, INR",
+        "Number of states offering a full road tax waiver for E2W"
+      ]
+    },
+    {
+      "id": "safety-standards-regulation",
+      "title": "Safety standards and regulation",
+      "covers": "AIS battery safety standards; fire incident record; recalls; testing and certification requirements",
+      "must_include": [
+        "Number of E2W battery fire incidents reported, latest year with data",
+        "Number of E2W units recalled for battery safety, latest year",
+        "AIS standard number governing E2W battery safety"
+      ]
+    },
+    {
+      "id": "commercial-fleet-electrification",
+      "title": "Commercial and fleet electrification",
+      "covers": "e-commerce and food-delivery fleet adoption; B2B leasing; fleet operator commitments",
+      "must_include": [
+        "Share of E2W sales to commercial or fleet buyers, %",
+        "Number of E2Ws committed by a major delivery platform",
+        "Size of the E2W fleet-leasing market, INR or USD"
+      ]
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "covers": "India's E2W exports; export destinations; export volume growth",
+      "must_include": [
+        "India E2W exports, units, latest fiscal year",
+        "India E2W export growth, %, year-on-year",
+        "Top export destination country for Indian E2Ws"
+      ]
+    },
+    {
+      "id": "investment-funding",
+      "title": "Investment and funding",
+      "covers": "venture capital and private equity funding into E2W OEMs and startups; IPOs; capital raised",
+      "must_include": [
+        "Total VC or PE funding into Indian E2W startups, USD, latest year",
+        "Ola Electric IPO size, INR crore",
+        "Largest single funding round for an Indian E2W company, USD"
+      ]
+    },
+    {
+      "id": "used-market-resale",
+      "title": "Used and resale market",
+      "covers": "secondary market size; resale value depreciation; battery health and warranty concerns affecting resale",
+      "must_include": [
+        "Size of India's used E2W market, units per year",
+        "Average resale value retention of an E2W after 3 years, %",
+        "Typical battery warranty period offered, years"
+      ]
+    },
+    {
+      "id": "outlook-2030",
+      "title": "Outlook to FY2030",
+      "covers": "sales and penetration forecasts to FY2030; scenarios; structural drivers and risks to the forecast",
+      "must_include": [
+        "Forecast E2W sales, units, FY2030",
+        "Forecast E2W penetration of two-wheeler sales, %, FY2030",
+        "Forecast E2W market value, USD bn, FY2030",
+        "Compound annual growth rate forecast, FY2025-FY2030, %"
+      ]
+    }
+  ]
+}

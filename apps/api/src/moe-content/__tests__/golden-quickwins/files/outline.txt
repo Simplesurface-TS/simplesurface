@@ -1,0 +1,18 @@
+[
+  {
+    "fromLabel": "From: the answer “The market” · simpledoc part “Pricing”",
+    "flag": null
+  },
+  {
+    "fromLabel": "From: answer 9 · simpledoc part “90-day decisions”",
+    "flag": "Nothing to draw on yet for answer 9 · simpledoc part “90-day decisions”: remove it, or ask Moe to write it."
+  },
+  {
+    "fromLabel": "Nothing named yet",
+    "flag": null
+  },
+  {
+    "fromLabel": "From: file “Nowhere.pdf”",
+    "flag": "Nothing to draw on yet: remove it, or ask Moe to write it."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  "Searching the web",
+  "Searching the web (2 searches)",
+  "Reading a page",
+  "Working out growth",
+  "Placing a table on the canvas",
+  "Placing a note on the canvas",
+  "Placing a block on the canvas",
+  "Changing a block on the canvas",
+  "Preparing a file offer",
+  "Putting it into the simpledoc",
+  "Changing the simpledoc",
+  "Drawing an image",
+  "Changing the file",
+  "Working in the simplesheet",
+  "Renaming the file",
+  "Reading our help pages"
+]

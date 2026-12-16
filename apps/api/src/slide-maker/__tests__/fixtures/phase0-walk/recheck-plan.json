@@ -1,0 +1,508 @@
+{
+  "plan": {
+    "version": 1,
+    "cover": true,
+    "title": "The Indian Cold-Chain Logistics Market",
+    "look": "classic",
+    "reader": null,
+    "question": null,
+    "date": "5 November 2026",
+    "asked": 6,
+    "sections": [],
+    "slides": [
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["kpi_tiles"],
+          "headline": "India's cold chain market is worth {A1:n1} and set to nearly triple by 2033",
+          "exhibit": "Market size now and projected 2033, with CAGR",
+          "from": ["A1.p2"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "India's cold chain market is worth {A1:n1} and set to nearly triple by 2033",
+          "blocks": [
+            {
+              "type": "points",
+              "items": [
+                {
+                  "heading": "",
+                  "text": "Market size — India's cold chain market stood at {A1:n1} ({A1:n2}) in 2024, and IMARC projects a {A1:n3} CAGR to {A1:n4} ({A1:n5}) by 2033."
+                },
+                {
+                  "heading": "",
+                  "text": "Mordor Intelligence puts it lower — {A1:n6} in 2026, growing to {A1:n7} by 2031 ({A1:n8} CAGR) — with cold chain transportation the fastest-growing segment at ~{A1:n9} CAGR."
+                },
+                { "heading": "", "text": "I've gathered the key facts." },
+                { "heading": "", "text": "Here's what I found, and the deck outline is on the card below." }
+              ]
+            }
+          ],
+          "from": ["A1.p2", "A1.p1"]
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["bar_ranked"],
+          "headline": "Snowman Logistics leads a fragmented market that is {A1:n12} unorganised",
+          "focus": "Snowman Logistics",
+          "exhibit": "Organised share of Snowman vs unorganised share of market",
+          "from": ["A1.p3"]
+        },
+        "slide": {
+          "skeleton": "panel",
+          "headline": "Snowman Logistics leads a fragmented market that is {A1:n12} unorganised",
+          "takeaways": [
+            {
+              "lead": "Leader's share",
+              "text": "Snowman holds over {A1:n10} of organised capacity, yet the wider market is {A1:n12} unorganised."
+            },
+            {
+              "lead": "Fragmentation",
+              "text": "The unorganised share of {A1:n12} leaves most cold-chain capacity outside organised players."
+            }
+          ],
+          "sowhat": "Scale and compliance gaps remain concentrated among smaller, unorganised operators.",
+          "blocks": [
+            {
+              "type": "kpi_tiles",
+              "title": "Organised share of Snowman vs unorganised share of market",
+              "tiles": [
+                { "value": { "ref": "A1:n10" }, "label": "Snowman Logistics share of organised capacity" },
+                { "value": { "ref": "A1:n12" }, "label": "Unorganised share of market" }
+              ]
+            }
+          ],
+          "from": ["A1.p3"],
+          "facts": [
+            {
+              "ref": "A1:n10",
+              "label": "Snowman Logistics share of organised capacity",
+              "period": "",
+              "unit": "%",
+              "quote": "Snowman Logistics is the market leader with over 30% of organised capacity"
+            },
+            {
+              "ref": "A1:n12",
+              "label": "Unorganised share of market",
+              "period": "",
+              "unit": "%",
+              "quote": "80–85% unorganised"
+            }
+          ]
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["timeline"],
+          "headline": "The central subsidy scheme that underwrote the build-out expired in March 2026",
+          "exhibit": "Scheme timeline: approvals, operational projects, expiry",
+          "from": ["A1.p4"]
+        },
+        "slide": {
+          "skeleton": "panel",
+          "headline": "The central subsidy scheme that underwrote the build-out expired in March 2026",
+          "takeaways": [
+            {
+              "lead": "Approvals vs operations",
+              "text": "Of {A1:n13} approved projects, {A1:n14} were operationalised before the scheme ended."
+            },
+            { "lead": "Expiry", "text": "The scheme ran through March 2026, leaving no new approvals after that date." }
+          ],
+          "sowhat": "Watch for replacement support or a slowdown in new cold-chain projects.",
+          "blocks": [
+            {
+              "type": "timeline",
+              "title": "Scheme timeline: approvals, operational projects, expiry",
+              "events": [
+                { "date": "Mar 2026", "text": "Scheme expires; no new approvals after this date" },
+                { "date": "2026", "text": "{A1:n13} projects approved under the scheme" },
+                { "date": "2026", "text": "{A1:n14} projects operationalised" }
+              ]
+            }
+          ],
+          "from": ["A1.p4"],
+          "facts": [
+            {
+              "ref": "A1:n13",
+              "label": "Projects approved",
+              "period": "through March 2026",
+              "unit": "projects",
+              "quote": "376 projects were approved"
+            },
+            {
+              "ref": "A1:n14",
+              "label": "Projects operationalised",
+              "period": "through March 2026",
+              "unit": "projects",
+              "quote": "268 operationalised"
+            }
+          ]
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["kpi_tiles"],
+          "headline": "Reefer transport is the widest gap: ~{A1:n15} trucks against a need of over {A1:n16}",
+          "exhibit": "Reefer trucks vs required, cold storage vs target",
+          "from": ["A1.p5"]
+        },
+        "slide": {
+          "skeleton": "panel",
+          "headline": "Reefer transport is the widest gap: ~{A1:n15} trucks against a need of over {A1:n16}",
+          "takeaways": [
+            { "lead": "Cold storage closer", "text": "Capacity is {A1:n17} tonnes against a target of {A1:n17}." },
+            { "lead": "Reefer gap", "text": "Roughly {A1:n15} trucks serve a need of over {A1:n16}." }
+          ],
+          "sowhat": "The reefer shortfall is the binding constraint on cold-chain growth.",
+          "blocks": [
+            {
+              "type": "kpi_tiles",
+              "title": "Reefer trucks vs required, cold storage vs target",
+              "tiles": [
+                { "value": { "ref": "A1:n15" }, "label": "Reefer trucks" },
+                { "value": { "ref": "A1:n16" }, "label": "Reefer trucks needed" },
+                { "value": { "ref": "A1:n17" }, "label": "Cold storage capacity" }
+              ]
+            }
+          ],
+          "from": ["A1.p5"],
+          "facts": [
+            {
+              "ref": "A1:n15",
+              "label": "Reefer trucks",
+              "period": "",
+              "unit": "trucks",
+              "quote": "roughly 9,000 [A1:n15] trucks"
+            },
+            {
+              "ref": "A1:n16",
+              "label": "Reefer trucks needed",
+              "period": "",
+              "unit": "trucks",
+              "quote": "a need of over 600,000 [A1:n16]"
+            },
+            {
+              "ref": "A1:n17",
+              "label": "Cold storage capacity",
+              "period": "",
+              "unit": "million tonnes",
+              "quote": "32 vs 35 million [A1:n17] tonnes"
+            }
+          ]
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["points"],
+          "headline": "Demand is broadening from pharma to dairy, fresh produce and quick commerce",
+          "exhibit": "Demand shifts across segments",
+          "from": ["A1.p6"]
+        },
+        "slide": {
+          "skeleton": "panel",
+          "headline": "Demand is broadening from pharma to dairy, fresh produce and quick commerce",
+          "takeaways": [
+            {
+              "lead": "Produce dominates",
+              "text": "Fruits and vegetables are {A1:n18} of agri output, with about a third lost annually."
+            },
+            {
+              "lead": "Pharma no longer sole",
+              "text": "Dairy, fresh produce, frozen foods and quick commerce now add to pharma demand."
+            }
+          ],
+          "sowhat": "Cold-chain providers should widen capacity beyond pharma to capture perishable food demand.",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Demand shifts across segments",
+              "items": [
+                {
+                  "icon": "leaf",
+                  "heading": "Fresh produce",
+                  "text": "Fruits and vegetables are {A1:n18} of agri output, with about a third lost annually."
+                },
+                {
+                  "icon": "package",
+                  "heading": "Dairy and frozen",
+                  "text": "Dairy, frozen foods and quick commerce are adding to pharma demand."
+                },
+                {
+                  "icon": "flask-conical",
+                  "heading": "Pharma",
+                  "text": "Pharma remains the traditional stronghold, but demand is broadening."
+                }
+              ]
+            }
+          ],
+          "from": ["A1.p6"],
+          "facts": [
+            {
+              "ref": "A1:n18",
+              "label": "Fruits and vegetables share of agri output",
+              "period": "",
+              "unit": "%",
+              "quote": "fruits and vegetables are ~33% [A1:n18] of agri output"
+            }
+          ]
+        }
+      }
+    ],
+    "countNote": "Slide 2 had nothing with a source behind it, so it shows its part's own sentences.",
+    "dropped": [
+      {
+        "headline": "India's cold chain market is worth Rs 2,28,700 crore and set to nearly triple by 2033",
+        "why": "The words give US$24.85 billion for 2026; its fact is for no period",
+        "cause": "label_mismatch",
+        "element": "slide",
+        "how": "sentences",
+        "slide": 2
+      }
+    ],
+    "untraced": [{ "figure": "80–85%", "page": 3 }],
+    "problems": [
+      {
+        "page": 2,
+        "text": "Bottom ~40% of the slide is empty; the two lower cards contain leftover assistant chat text ('I've gathered the key facts.', 'Here's what I found...') instead of content.",
+        "fix": "Delete the filler cards and expand real content (market-size figures, CAGR, sources) to fill the slide.",
+        "severity": "high"
+      },
+      {
+        "page": 3,
+        "text": "Roughly half the slide (below the two stat cards, above the 'SO WHAT' bar) is empty white space.",
+        "fix": "Add a chart or supporting detail (e.g., top organised players' shares) in the empty lower-left region.",
+        "severity": "high"
+      },
+      {
+        "page": 4,
+        "text": "Large empty area (~40% of slide) between the timeline labels and the 'SO WHAT' bar at the bottom.",
+        "fix": "Move the timeline down/center it vertically or add supporting detail cards beneath it.",
+        "severity": "high"
+      },
+      {
+        "page": 5,
+        "text": "Lower half of the slide is empty: stat cards end mid-page with blank space down to the 'SO WHAT' bar.",
+        "fix": "Enlarge the stat cards or add a comparison chart (9,000 vs 600,000 trucks) to fill the space.",
+        "severity": "high"
+      },
+      {
+        "page": 6,
+        "text": "Large empty band (~1/3 of slide) between the three segment cards and the SO WHAT bar, leaving the middle of the slide blank.",
+        "fix": "Enlarge/reposition the cards and takeaways to fill the vertical space, or add a supporting visual/statistic in the gap.",
+        "severity": "high"
+      },
+      {
+        "page": 2,
+        "text": "The two data cards carry equal visual weight, so no single figure stands out as the point.",
+        "fix": "Make the INR 2,28,700 crore → 6,06,100 crore projection the dominant element with a large number.",
+        "severity": "medium"
+      },
+      {
+        "page": 3,
+        "text": "Two bare percentage cards with no chart or comparison; the 30% vs 80–85% contrast is not visualised.",
+        "fix": "Replace or supplement the stat cards with a simple bar/donut chart showing the shares.",
+        "severity": "medium"
+      },
+      {
+        "page": 4,
+        "text": "Timeline nodes for '2026' and '2026' are undated and evenly spaced, hiding the actual time gaps between events.",
+        "fix": "Label nodes with months/years and space them proportionally on the timeline.",
+        "severity": "medium"
+      }
+    ]
+  },
+  "facts": {
+    "title": "The Indian Cold-Chain Logistics Market",
+    "sources": [
+      {
+        "id": "A1",
+        "title": "answer 1",
+        "text": "I've gathered the key facts. Here's what I found, and the deck outline is on the card below.\n\n**Market size** — India's cold chain market stood at Rs 2,28,700 crore (US$26.60 billion) in 2024, and IMARC projects a 10.86% CAGR to Rs 6,06,100 crore (US$70.50 billion) by 2033 [1]. Mordor Intelligence puts it lower — US$24.85 billion in 2026, growing to US$33.12 billion by 2031 (5.91% CAGR) — with cold chain transportation the fastest-growing segment at ~11% CAGR [2].\n\n**Companies** — Snowman Logistics is the market leader with over 30% of organised capacity, 31 temperature-controlled warehouses and 293 reefers [3]. The sector is highly fragmented, with 80–85% unorganised [4, 5].\n\n**Policy** — The Ministry of Food Processing's Integrated Cold Chain and Value Addition Infrastructure scheme underwrote much of the build-out but ran through March 2026; 376 projects were approved and 268 operationalised [2].\n\n**Gaps** — Reefer transport is the widest gap: roughly 9,000 trucks against a need of over 600,000 [6]. Cold storage is closer to target (32 vs 35 million tonnes) [7].\n\n**Demand** — Shifting from pharma's traditional stronghold to dairy, fresh produce, frozen foods and quick commerce [8]; fruits and vegetables are ~33% of agri output, with about a third lost annually [9].",
+        "publisher": ""
+      }
+    ],
+    "citations": [
+      {
+        "n": 1,
+        "title": "How Cold Chain Infrastructure Transforms Agriculture",
+        "url": "https://www.ibef.org/blogs/from-farms-to-fridges-how-cold-chain-infrastructure-is-transforming-india-s-agriculture"
+      },
+      {
+        "n": 2,
+        "title": "India cold chain hits US$24.85B as subsidy scheme expires",
+        "url": "https://valuechainasia.com/articles/logistics/india-cold-chain-logistics-2026-integrated-scheme-expiry"
+      },
+      {
+        "n": 3,
+        "title": "Adani Forays into Cold Chain Logistics with INR 296 Cr acquisition of Snowman Logistics",
+        "url": "https://www.adaniports.com/newsroom/media-releases/adani-forays-into-cold-chain-logistics-with-inr-296-cr-acquisition-of-snowman-logistics"
+      },
+      {
+        "n": 4,
+        "title": "Literature Review on Social Opportunities for the Solar Cold Chain System in India-An Exploratory Study",
+        "url": "https://doi.org/10.5281/zenodo.3795739"
+      },
+      {
+        "n": 5,
+        "title": "Cold Chain Supply in Dairy Industry in India",
+        "url": "https://doi.org/10.22214/ijraset.2021.36671"
+      },
+      {
+        "n": 6,
+        "title": "IEA/HPT Annex 53 Advanced Cooling/Refrigeration Technologies Development – Task 1 Report",
+        "url": "https://doi.org/10.2172/1649030"
+      },
+      {
+        "n": 7,
+        "title": "Indiaʼs Post-Harvest Paradox: Exploring Infrastructure Deficits and Opportunities for Food Security",
+        "url": "https://doi.org/10.59640/cbr.v15i1.117-132"
+      },
+      {
+        "n": 8,
+        "title": "Beyond vaccines, what’s next for India’s cold chain?",
+        "url": "https://www.itln.in/logistics/beyond-vaccines-whats-next-for-indias-cold-chain-1356467"
+      },
+      {
+        "n": 9,
+        "title": "Cold chain infrastructure for fruit and vegetable crops in India: Challenges and prospects",
+        "url": "https://doi.org/10.33545/26649845.2025.v7.i2e.368"
+      }
+    ],
+    "answer": "1. India's cold chain market is worth Rs 2,28,700 crore and set to nearly triple by 2033\n2. Snowman Logistics leads a fragmented market where 80–85% is unorganised\n3. The central subsidy scheme that underwrote the build-out expired in March 2026\n4. Reefer transport is the widest gap: ~9,000 trucks against a need of over 600,000\n5. Demand is broadening from pharma to dairy, fresh produce and quick commerce"
+  },
+  "made": [
+    "cc6b4e8cfedb4bd4d6be06d9e79fbc826e1d041ed54ebb03d066ed0efc4cae4f",
+    "3a94031994db6d2e9c4d7a6ee4c8c087d8cbcaabc992404e03f5119d98641c0c",
+    "3eb097f4c1ee4571ce1eebff79331ffd0e5f2f5404fdc47468169380b2842be9",
+    "00a825ac85aaa6ab519be4dfa6ca8c22b187db7d7dc966e05be14b5143a4dfd9",
+    "5404fed6e44380b519564b40bf248dfe7ac7858d5c2d1165d622dd54044b78b5",
+    "4ba4ded9900ad9b7dcb1e44590c7ca7029e1ded0b6d799943797435bafc16f1b"
+  ],
+  "drawn": [
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "India's cold chain market is worth INR 2,28,700 crore and set to nearly triple by 2033",
+        "Sources: How Cold Chain Infrastructure Transforms Agriculture; India cold chain hits US$24.85B as subsidy scheme expires.",
+        "The Indian Cold-Chain Logistics Market",
+        "simplesurface",
+        "2",
+        "Market size — India's cold chain market stood at INR 2,28,700 crore (USD 26.60 billion) in 2024, and IMARC projects a 10.86% CAGR to INR 6,06,100 crore (USD 70.50 billion) by 2033.",
+        "Mordor Intelligence puts it lower — USD 24.85 billion in 2026, growing to USD 33.12 billion by 2031 (5.91% CAGR) — with cold chain transportation the fastest-growing segment at ~11% CAGR.",
+        "I've gathered the key facts.",
+        "Here's what I found, and the deck outline is on the card below."
+      ],
+      "pictures": 0,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "Snowman Logistics leads a fragmented market that is 80–85% unorganised",
+        "SO WHAT",
+        "Scale and compliance gaps remain concentrated among smaller, unorganised operators.",
+        "Sources: Literature Review on Social Opportunities for the Solar Cold Chain System in India-An Exploratory Study; Cold Chain Supply in Dairy Industry in India; Adani Forays into Cold Chain Logistics with INR 296 Cr acquisition of Snowman Logistics.",
+        "The Indian Cold-Chain Logistics Market",
+        "simplesurface",
+        "3",
+        "Organised share of Snowman vs unorganised share of market",
+        "30%",
+        "Snowman Logistics share of organised capacity",
+        "80–85%",
+        "Unorganised share of market",
+        "KEY TAKEAWAYS",
+        "Leader's share. Snowman holds over 30% of organised capacity, yet the wider market is 80–85% unorganised.",
+        "Fragmentation. The unorganised share of 80–85% leaves most cold-chain capacity outside organised players."
+      ],
+      "pictures": 0,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "The central subsidy scheme that underwrote the build-out expired in March 2026",
+        "SO WHAT",
+        "Watch for replacement support or a slowdown in new cold-chain projects.",
+        "Source: India cold chain hits US$24.85B as subsidy scheme expires.",
+        "The Indian Cold-Chain Logistics Market",
+        "simplesurface",
+        "4",
+        "Scheme timeline: approvals, operational projects, expiry",
+        "2026",
+        "376 projects approved under the scheme",
+        "2026",
+        "268 projects operationalised",
+        "Mar 2026",
+        "Scheme expires; no new approvals after this date",
+        "KEY TAKEAWAYS",
+        "Approvals vs operations. Of 376 approved projects, 268 were operationalised before the scheme ended.",
+        "Expiry. The scheme ran through March 2026, leaving no new approvals after that date."
+      ],
+      "pictures": 0,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "Reefer transport is the widest gap: ~9,000 trucks against a need of over 600,000",
+        "SO WHAT",
+        "The reefer shortfall is the binding constraint on cold-chain growth.",
+        "Sources: IEA/HPT Annex 53 Advanced Cooling/Refrigeration Technologies Development – Task 1 Report; Indiaʼs Post-Harvest Paradox: Exploring Infrastructure Deficits and Opportunities for Food Security.",
+        "The Indian Cold-Chain Logistics Market",
+        "simplesurface",
+        "5",
+        "Reefer trucks vs required, cold storage vs target",
+        "9,000",
+        "Reefer trucks",
+        "600,000",
+        "Reefer trucks needed",
+        "35 million",
+        "Cold storage capacity",
+        "KEY TAKEAWAYS",
+        "Cold storage closer. Capacity is 35 million tonnes against a target of 35 million.",
+        "Reefer gap. Roughly 9,000 trucks serve a need of over 600,000."
+      ],
+      "pictures": 0,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "Demand is broadening from pharma to dairy, fresh produce and quick commerce",
+        "SO WHAT",
+        "Cold-chain providers should widen capacity beyond pharma to capture perishable food demand.",
+        "Sources: Beyond vaccines, what’s next for India’s cold chain?; Cold chain infrastructure for fruit and vegetable crops in India: Challenges and prospects.",
+        "The Indian Cold-Chain Logistics Market",
+        "simplesurface",
+        "6",
+        "Demand shifts across segments",
+        "Fresh produce",
+        "Fruits and vegetables are 33% of agri output, with about a third lost annually.",
+        "Dairy and frozen",
+        "Dairy, frozen foods and quick commerce are adding to pharma demand.",
+        "Pharma",
+        "Pharma remains the traditional stronghold, but demand is broadening.",
+        "KEY TAKEAWAYS",
+        "Produce dominates. Fruits and vegetables are 33% of agri output, with about a third lost annually.",
+        "Pharma no longer sole. Dairy, fresh produce, frozen foods and quick commerce now add to pharma demand."
+      ],
+      "pictures": 3,
+      "frames": 0
+    }
+  ]
+}

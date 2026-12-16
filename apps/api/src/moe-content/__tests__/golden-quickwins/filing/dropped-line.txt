@@ -1,0 +1,9 @@
+{
+  "none": "",
+  "oneSentence": " I left out 1 sentence: its figure had no source. What went: “a”.",
+  "twoSentences": " I left out 2 sentences: their figures had no source. What went: “a”; “b”.",
+  "oneOfEach": " I left out 1 sentence, 1 phrase, 1 table row and 1 table cell: their figures had no source. What went: “a”; “b”; “c”; 1 more.",
+  "twoOfEach": " I left out 2 sentences, 2 phrases, 2 table rows and 2 table cells: their figures had no source. What went: “a”; “b”.",
+  "clauseAndRow": " I left out 1 phrase and 2 table rows: their figures had no source. What went: “a”; “b”; “c”.",
+  "tableAndMore": " I left out 3 sentences and 1 table row: their figures had no source. What went: the table “Item · 2025”; “a”; “b”; 1 more."
+}

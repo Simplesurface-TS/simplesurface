@@ -1,0 +1,13 @@
+{
+  "underOffer": [
+    3
+  ],
+  "newest": [
+    3
+  ],
+  "named": [
+    1
+  ],
+  "fullReads": 12,
+  "sourcesKept": 14
+}

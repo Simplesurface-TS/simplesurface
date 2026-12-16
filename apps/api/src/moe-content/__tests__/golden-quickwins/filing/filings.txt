@@ -1,0 +1,42 @@
+{
+  "offered": {
+    "entries": [],
+    "offPlan": "Water use isn't part of the simpledoc's plan yet.",
+    "notAdded": null,
+    "notFiled": null,
+    "notes": [],
+    "line": "Water use isn't part of the simpledoc's plan yet. The line under that answer offers to add it as a part."
+  },
+  "notOffered": {
+    "entries": [],
+    "offPlan": null,
+    "notAdded": "Not added: fits no part",
+    "notFiled": null,
+    "notes": [],
+    "line": "Not added: fits no part."
+  },
+  "nothing": {
+    "entries": [],
+    "offPlan": null,
+    "notAdded": "Not added: nothing new for the simpledoc",
+    "notFiled": null,
+    "notes": [],
+    "line": "Not added: nothing new for the simpledoc."
+  },
+  "failed": {
+    "entries": [],
+    "offPlan": null,
+    "notAdded": null,
+    "notFiled": "Nothing was added: that part changed while Moe was writing; that part is no longer in the simpledoc; there was nothing to write; not written.",
+    "notes": [],
+    "line": "Nothing was added: that part changed while Moe was writing; that part is no longer in the simpledoc; there was nothing to write; not written."
+  },
+  "offPlanText": [
+    "Water use isn't part of the simpledoc's plan yet.",
+    "Pricing isn't part of the simpledoc's plan yet."
+  ],
+  "undone": {
+    "ok": false,
+    "reason": "That part changed since; use the version list"
+  }
+}

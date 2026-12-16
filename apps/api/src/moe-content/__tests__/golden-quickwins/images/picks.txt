@@ -1,0 +1,14 @@
+{
+  "defaultQuality": "medium",
+  "askedWide": "1536x1024",
+  "model": "gpt-image-1-mini",
+  "wideHigh": {
+    "size": "1536x1024",
+    "quality": "high",
+    "usd": 0.052
+  },
+  "failedLine": {
+    "text": "Drawing an image failed",
+    "line": "failed.generate_image"
+  }
+}

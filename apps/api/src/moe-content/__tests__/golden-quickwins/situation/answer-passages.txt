@@ -1,0 +1,25 @@
+The analyst is referring to this passage of an earlier answer of yours:
+<passage n="1" from="an earlier answer">
+Sales rose.
+</passage>
+Their message: Why?
+
+The analyst is referring to these 2 passages of earlier answers of yours:
+<passage n="1" from="an earlier answer">
+Sales rose.
+</passage>
+<passage n="2" from="an earlier answer">
+Costs fell.
+</passage>
+Their message: Compare these.
+
+The analyst is referring to these 2 passages of earlier answers of yours:
+<passage n="1" from="an earlier answer">
+Sales rose.
+</passage>
+Their comment on passage 1: By how much?
+<passage n="2" from="an earlier answer">
+Costs fell.
+</passage>
+Their comment on passage 2: (no comment)
+Their message: (nothing typed beyond the passages above)

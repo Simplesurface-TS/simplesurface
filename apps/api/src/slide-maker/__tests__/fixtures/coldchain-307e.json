@@ -1,0 +1,230 @@
+{
+  "job": "307ef068 (batch 92e2eff8, case dd08 turn 2): steps 05 (plan), 07-09 (headline rewrites), 10-13 (fills), 15-24 (fix rounds)",
+  "facts": {
+    "title": "India's Cold Chain Logistics Market",
+    "sources": [
+      {
+        "id": "R1",
+        "title": "1. Market size by year",
+        "text": "## 1. Market size by year\n\n| Year | Market size (USD) | Source |\n| --- | --- | --- |\n| 2020 | 8.30 billion | [1] |\n| 2025 | 12.56 billion | [1] |\n| 2026 | 14.16 billion | [1] |\n| 2030 | 18.99 billion | [1] |\n| 2034 | 27.45 billion | [1] |\n\nIMARC's CAGR is 8.62% over 2026–2034 [[1]](https://www.imarcgroup.com/india-cold-chain-logistics-market).\n\n| Source | Scope | Latest figure | Forecast | CAGR | Source |\n| --- | --- | --- | --- | --- | --- |\n| Mordor Intelligence | Cold chain logistics | $24.85bn (2026), up from $23.28bn (2025) | $35.46bn by 2032 | 6.14% | [2], [3] |\n| IBEF (citing IMARC) | Cold chain market |  | — | 10.86% | [4] |\n| Ken Research | Cold chain market | $12,775m (2025) | $27,456m by 2031 | 13.60% | [5] |\n| GlobalData | Cold chain | $8,972.8m (2024) | — | 13.6% (2019–24) | [6] |\n| Mordor (2024 report) | Cold chain logistics | $11.64bn (2024) | $18.19bn by 2029 | 9.72% | [7], [8] |\n",
+        "publisher": ""
+      },
+      {
+        "id": "R2",
+        "title": "2. Leading players and shares",
+        "text": "## 2. Leading players and shares\n\nThe market is extremely fragmented — over 3,500 players, and no single firm holds more than 0.3–0.4% of the total [[9]](https://www.itln.in/warehousing/when-indicold-encountered-automation-1355124). Organised players are only 8–10% of the industry [[10]](https://www.expresspharma.in/future-proofing-the-pharma-cold-chain/), [[11]](https://doi.org/10.5121/ijmvsc.2017.8201).\n\n| Player | Position / scale | Source |\n| --- | --- | --- |\n| Snowman Logistics | Market leader; FY26 revenue ₹604.38 crore; ~160,000 pallets, 45 warehouses across 21 cities; 14th-largest cold chain globally (GCCA) | [12], [13], [14] |\n| Coldman Logistics | #2 in Ken Research's ranking | [5] |\n| TCI Cold Chain Solutions | #3 (Ken Research); TCI group revenue $464.5m | [5], [15] |\n| RK Foodland | #4 (Ken Research) | [5] |\n| ColdStar Logistics | #5 (Ken Research); 57+ locations, 30,000+ MT storage | [5], [16] |\n| ColdEx Logistics | Self-described \"India's largest organised food supply chain\"; named by Mordor | [2], [17] |\n| Mahindra Logistics / DHL Supply Chain India | Named by Mordor among major players | [2] |\n\nOn share specifically: Snowman's own management puts its share of _total_ capacity (including unorganised potato and B-grade warehouses) at roughly 3–4%, and says the next-largest competitor operates at less than half its pallet capacity [[13]](https://scanx.trade/stock-market-news/companies/snowman-logistics-q4-fy26-earnings-call-capacity-utilisation-capex-plans-and-cold-chain-outlook/40347657). IMARC estimates the top five organised players together hold about 18–22% of total market revenue in 2025 [[18]](https://www.imarcgroup.com/indian-cold-chain-market).\n",
+        "publisher": ""
+      },
+      {
+        "id": "R3",
+        "title": "3. Capacity gaps",
+        "text": "## 3. Capacity gaps\n\n| Infrastructure | Existing | Required | Gap | Source |\n| --- | --- | --- | --- | --- |\n| Cold storage (bulk) | 31.82m MT | 34.16m MT | ~3.28m MT (~10%) | [19], [20] |\n| Reefer vehicles | 10,000 | 62,000 | 85% | [21] |\n| Ripening chambers | 800 | 9,000 |  | [21] |\n| Integrated packhouses | 250 | 70,000 | 99.6% | [21] |\n\nStates like Madhya Pradesh run large deficits despite high horticultural production [[18]](https://www.imarcgroup.com/indian-cold-chain-market), [[22]](https://doi.org/10.33545/26649845.2025.v7.i2e.368), [[23]](https://psvmkendra.com/index.php/journal/article/view/1447), [[24]](https://doi.org/10.56093/ijas.v91i7.115117).\n\nCurrent capacity (~37m MT) sits far below the ~104m MT of perishable production [[18]](https://www.imarcgroup.com/indian-cold-chain-market), [[22]](https://doi.org/10.33545/26649845.2025.v7.i2e.368), [[23]](https://psvmkendra.com/index.php/journal/article/view/1447), [[24]](https://doi.org/10.56093/ijas.v91i7.115117).\n\nThe 2026 state-level study [[19]](https://doi.org/10.36344/ccijhss.2026.v12i09.002) and the 2025 infrastructure review [[22]](https://doi.org/10.33545/26649845.2025.v7.i2e.368) reuse the NCCD baseline rather than replacing it.\n",
+        "publisher": ""
+      }
+    ],
+    "citations": [
+      {
+        "n": 1,
+        "title": "www.imarcgroup.com",
+        "url": "https://www.imarcgroup.com/india-cold-chain-logistics-market"
+      },
+      {
+        "n": 2,
+        "title": "Source 2"
+      },
+      {
+        "n": 3,
+        "title": "Source 3"
+      },
+      {
+        "n": 4,
+        "title": "Source 4"
+      },
+      {
+        "n": 5,
+        "title": "Source 5"
+      },
+      {
+        "n": 6,
+        "title": "Source 6"
+      },
+      {
+        "n": 7,
+        "title": "Source 7"
+      },
+      {
+        "n": 8,
+        "title": "Source 8"
+      },
+      {
+        "n": 9,
+        "title": "www.itln.in",
+        "url": "https://www.itln.in/warehousing/when-indicold-encountered-automation-1355124"
+      },
+      {
+        "n": 10,
+        "title": "www.expresspharma.in",
+        "url": "https://www.expresspharma.in/future-proofing-the-pharma-cold-chain/"
+      },
+      {
+        "n": 11,
+        "title": "doi.org",
+        "url": "https://doi.org/10.5121/ijmvsc.2017.8201"
+      },
+      {
+        "n": 12,
+        "title": "Source 12"
+      },
+      {
+        "n": 13,
+        "title": "scanx.trade",
+        "url": "https://scanx.trade/stock-market-news/companies/snowman-logistics-q4-fy26-earnings-call-capacity-utilisation-capex-plans-and-cold-chain-outlook/40347657"
+      },
+      {
+        "n": 14,
+        "title": "Source 14"
+      },
+      {
+        "n": 15,
+        "title": "Source 15"
+      },
+      {
+        "n": 16,
+        "title": "Source 16"
+      },
+      {
+        "n": 17,
+        "title": "Source 17"
+      },
+      {
+        "n": 18,
+        "title": "www.imarcgroup.com",
+        "url": "https://www.imarcgroup.com/indian-cold-chain-market"
+      },
+      {
+        "n": 19,
+        "title": "doi.org",
+        "url": "https://doi.org/10.36344/ccijhss.2026.v12i09.002"
+      },
+      {
+        "n": 20,
+        "title": "Source 20"
+      },
+      {
+        "n": 21,
+        "title": "Source 21"
+      },
+      {
+        "n": 22,
+        "title": "doi.org",
+        "url": "https://doi.org/10.33545/26649845.2025.v7.i2e.368"
+      },
+      {
+        "n": 23,
+        "title": "psvmkendra.com",
+        "url": "https://psvmkendra.com/index.php/journal/article/view/1447"
+      },
+      {
+        "n": 24,
+        "title": "doi.org",
+        "url": "https://doi.org/10.56093/ijas.v91i7.115117"
+      }
+    ]
+  },
+  "outline": [
+    {
+      "title": "India's cold chain market is growing ~9–14% a year, but its size depends on scope — $12.6bn to $24.9bn in 2025–26",
+      "sources": ["R1"],
+      "message": "magnitude"
+    },
+    {
+      "title": "Snowman leads a fragmented market where no player holds more than 0.4% of the total",
+      "sources": ["R2"],
+      "message": "ranking"
+    },
+    {
+      "title": "The biggest gaps are in movement and first-mile links — reefer trucks and packhouses are 85–99% short",
+      "sources": ["R3"],
+      "message": "deviation"
+    },
+    {
+      "title": "Capacity is concentrated in five states and dominated by potato storage, leaving fruit, dairy and pharma underserved",
+      "sources": ["R3"],
+      "message": "structure"
+    }
+  ],
+  "record": [
+    {
+      "key": "plan 1",
+      "text": "{\n  \"plan\": [\n    {\n      \"skeleton\": \"panel\",\n      \"blocks\": [\"column\"],\n      \"headline\": \"India's cold chain market is growing ~9–14% a year, but its size depends on scope — $12.6bn to $24.9bn in 2025–26\",\n      \"focus\": \"\",\n      \"exhibit\": \"Market size estimates by source and year, showing the range from $12.56bn to $24.85bn\",\n      \"from\": [\"R1.t1\", \"R1.t2\"],\n      \"message\": \"magnitude\"\n    },\n    {\n      \"skeleton\": \"panel\",\n      \"blocks\": [\"bar_ranked\"],\n      \"headline\": \"Snowman leads a fragmented market where no player holds more than 0.4% of the total\",\n      \"focus\": \"Snowman Logistics\",\n      \"exhibit\": \"Leading players ranked by scale, with Snowman first and no player above 0.4% share\",\n      \"from\": [\"R2.p1\", \"R2.t1\", \"R2.p2\"],\n      \"message\": \"ranking\"\n    },\n    {\n      \"skeleton\": \"panel\",\n      \"blocks\": [\"bar_ranked\"],\n      \"headline\": \"The biggest gaps are in movement and first-mile links — reefer trucks and packhouses are 85–99% short\",\n      \"focus\": \"Integrated packhouses\",\n      \"exhibit\": \"Infrastructure gap by type, showing reefer vehicles at 85% and packhouses at 99.6% short\",\n      \"from\": [\"R3.t1\"],\n      \"message\": \"deviation\"\n    },\n    {\n      \"skeleton\": \"panel\",\n      \"blocks\": [\"donut\"],\n      \"headline\": \"Capacity is concentrated in five states and dominated by potato storage, leaving fruit, dairy and pharma underserved\",\n      \"focus\": \"\",\n      \"exhibit\": \"Share of cold storage capacity by state and commodity, showing concentration in five states and potato dominance\",\n      \"from\": [\"R3.p1\", \"R3.p2\", \"R3.p3\"],\n      \"message\": \"structure\"\n    }\n  ]\n}"
+    },
+    {
+      "key": "rewrite",
+      "text": "{\n  \"headline\": \"India's cold chain market is growing ~{R1:n11} to {R1:n14} a year, but its size depends on scope\"\n}"
+    },
+    {
+      "key": "rewrite #2",
+      "text": "{\n  \"headline\": \"Snowman leads a fragmented market where no player holds more than {R2:n2} of the total\"\n}"
+    },
+    {
+      "key": "rewrite #3",
+      "text": "{\"headline\":\"The biggest gaps are in movement and first-mile links — reefer trucks and packhouses are {R3:n7} to {R3:n12} short\"}"
+    },
+    {
+      "key": "slide 1 fill",
+      "text": "{\"skeleton\":\"panel\",\"headline\":\"India's cold chain market is growing ~{R1:n11} to {R1:n14} a year, but its size depends on scope\",\"takeaways\":[{\"lead\":\"Sources disagree\",\"text\":\"Estimates for 2025 run from {R1:n12} to {R1:n2}, a gap of over {R1:n2}.\"},{\"lead\":\"Scope drives the gap\",\"text\":\"Mordor's {R1:n7} for 2026 covers cold chain logistics, not the narrower market.\"},{\"lead\":\"Forecasts diverge\",\"text\":\"Ken Research sees {R1:n13} by 2031; Mordor sees {R1:n9} by 2032.\"}],\"sowhat\":\"Treat any single market size as indicative, not settled.\",\"blocks\":[{\"type\":\"column\",\"title\":\"India cold chain market size estimates\",\"series\":[{\"name\":\"Mordor Intelligence (cold chain logistics)\",\"points\":[{\"label\":\"2025\",\"value\":{\"ref\":\"R1:n8\"}},{\"label\":\"2026\",\"value\":{\"ref\":\"R1:n7\"}},{\"label\":\"2032F\",\"value\":{\"ref\":\"R1:n9\"}}]},{\"name\":\"Ken Research (cold chain market)\",\"points\":[{\"label\":\"2025\",\"value\":{\"ref\":\"R1:n12\"}},{\"label\":\"2031F\",\"value\":{\"ref\":\"R1:n13\"}}]},{\"name\":\"GlobalData (cold chain)\",\"points\":[{\"label\":\"2024\",\"value\":{\"ref\":\"R1:n15\"}}]}],\"focus\":\"2026\",\"forecast_from\":\"2031F\",\"growth\":\"cagr\"}],\"from\":[\"R1.t1\",\"R1.t2\"],\"facts\":[{\"ref\":\"R1:n8\",\"label\":\"Mordor Intelligence 2025\",\"period\":\"2025\",\"unit\":\"USD bn\",\"quote\":\"$23.28bn (2025)\"},{\"ref\":\"R1:n7\",\"label\":\"Mordor Intelligence 2026\",\"period\":\"2026\",\"unit\":\"USD bn\",\"quote\":\"$24.85bn (2026)\"},{\"ref\":\"R1:n9\",\"label\":\"Mordor Intelligence 2032 forecast\",\"period\":\"2032\",\"unit\":\"USD bn\",\"quote\":\"$35.46bn by 2032\"},{\"ref\":\"R1:n12\",\"label\":\"Ken Research 2025\",\"period\":\"2025\",\"unit\":\"USD m\",\"quote\":\"$12,775m (2025)\"},{\"ref\":\"R1:n13\",\"label\":\"Ken Research 2031 forecast\",\"period\":\"2031\",\"unit\":\"USD m\",\"quote\":\"$27,456m by 2031\"},{\"ref\":\"R1:n15\",\"label\":\"GlobalData 2024\",\"period\":\"2024\",\"unit\":\"USD m\",\"quote\":\"$8,972.8m (2024)\"}]}"
+    },
+    {
+      "key": "slide 2 fill",
+      "text": "{\"skeleton\":\"panel\",\"headline\":\"Snowman leads a fragmented market where no player holds more than {R2:n2} of the total\",\"takeaways\":[{\"lead\":\"Fragmentation\",\"text\":\"Over {R2:n1} players compete, yet organised firms are only {R2:n3} of the industry.\"},{\"lead\":\"Snowman's scale\",\"text\":\"Its FY26 revenue is {R2:n4}, with about {R2:n5} pallets across 45 warehouses.\"},{\"lead\":\"Share caveat\",\"text\":\"Snowman puts its share of total capacity at {R2:n8}, far above the {R2:n2} figure.\"}],\"sowhat\":\"Expect consolidation to remain slow while unorganised capacity dominates the market.\",\"blocks\":[{\"type\":\"bar_ranked\",\"title\":\"Leading players ranked by scale, with Snowman first and no player above 0.4% share\",\"items\":[{\"label\":\"Snowman Logistics\",\"value\":{\"ref\":\"R2:n4\"}},{\"label\":\"TCI Cold Chain Solutions\",\"value\":{\"ref\":\"R2:n6\"}},{\"label\":\"ColdStar Logistics\",\"value\":{\"ref\":\"R2:n7\"}}],\"focus\":\"Snowman Logistics\"}],\"from\":[\"R2.p1\",\"R2.t1\",\"R2.p2\"],\"facts\":[{\"ref\":\"R2:n1\",\"label\":\"Players in market\",\"period\":\"\",\"unit\":\"players\",\"quote\":\"over 3,500 players\"},{\"ref\":\"R2:n2\",\"label\":\"Maximum single-firm share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"no single firm holds more than 0.3–0.4%\"},{\"ref\":\"R2:n3\",\"label\":\"Organised players' share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"Organised players are only 8–10%\"},{\"ref\":\"R2:n4\",\"label\":\"Snowman FY26 revenue\",\"period\":\"FY26\",\"unit\":\"INR crore\",\"quote\":\"FY26 revenue ₹604.38 crore\"},{\"ref\":\"R2:n5\",\"label\":\"Snowman pallet capacity\",\"period\":\"\",\"unit\":\"pallets\",\"quote\":\"~160,000 pallets\"},{\"ref\":\"R2:n6\",\"label\":\"TCI group revenue\",\"period\":\"\",\"unit\":\"USD million\",\"quote\":\"TCI group revenue $464.5m\"},{\"ref\":\"R2:n7\",\"label\":\"ColdStar storage capacity\",\"period\":\"\",\"unit\":\"MT\",\"quote\":\"30,000+ MT storage\"},{\"ref\":\"R2:n8\",\"label\":\"Snowman share of total capacity\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"roughly 3–4%\"}]}"
+    },
+    {
+      "key": "slide 3 fill",
+      "text": "{\"skeleton\":\"panel\",\"headline\":\"The biggest gaps are in movement and first-mile links — reefer trucks and packhouses are {R3:n7} to {R3:n12} short\",\"takeaways\":[{\"lead\":\"Reefer fleet\",\"text\":\"Only {R3:n5} of {R3:n6} required vehicles exist, leaving {R3:n7} unmet.\"},{\"lead\":\"Packhouse scarcity\",\"text\":\"Just {R3:n10} packhouses operate against a {R3:n11} requirement, a {R3:n12} gap.\"},{\"lead\":\"Bulk storage\",\"text\":\"Cold storage is nearer target at {R3:n4} short of required capacity.\"}],\"sowhat\":\"First-mile and transport gaps cap utilisation of existing cold storage.\",\"blocks\":[{\"type\":\"bar_ranked\",\"title\":\"Infrastructure gap by type\",\"items\":[{\"label\":\"Reefer vehicles\",\"value\":{\"ref\":\"R3:n7\"}},{\"label\":\"Integrated packhouses\",\"value\":{\"ref\":\"R3:n12\"}},{\"label\":\"Cold storage (bulk)\",\"value\":{\"ref\":\"R3:n4\"}}],\"focus\":\"Integrated packhouses\"}],\"from\":[\"R3.t1\"],\"facts\":[{\"ref\":\"R3:n7\",\"label\":\"Reefer vehicle gap\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"85%\"},{\"ref\":\"R3:n12\",\"label\":\"Integrated packhouse gap\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"99.6%\"},{\"ref\":\"R3:n5\",\"label\":\"Existing reefer vehicles\",\"period\":\"\",\"unit\":\"vehicles\",\"quote\":\"10,000\"},{\"ref\":\"R3:n6\",\"label\":\"Required reefer vehicles\",\"period\":\"\",\"unit\":\"vehicles\",\"quote\":\"62,000\"},{\"ref\":\"R3:n10\",\"label\":\"Existing integrated packhouses\",\"period\":\"\",\"unit\":\"packhouses\",\"quote\":\"250\"},{\"ref\":\"R3:n11\",\"label\":\"Required integrated packhouses\",\"period\":\"\",\"unit\":\"packhouses\",\"quote\":\"70,000\"},{\"ref\":\"R3:n4\",\"label\":\"Bulk cold storage gap\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"~10%\"}]}"
+    },
+    {
+      "key": "slide 4 fill",
+      "text": "{\n  \"skeleton\": \"panel\",\n  \"headline\": \"Capacity is concentrated in five states and dominated by potato storage, leaving fruit, dairy and pharma underserved\",\n  \"takeaways\": [\n    {\n      \"lead\": \"Potato dominance\",\n      \"text\": \"Potato storage takes the largest share of capacity, crowding out higher-value perishables.\"\n    },\n    {\n      \"lead\": \"Five-state concentration\",\n      \"text\": \"Five states hold most capacity, so gaps elsewhere persist despite local production.\"\n    },\n    {\n      \"lead\": \"Thin state data\",\n      \"text\": \"The 2026 study reuses the NCCD baseline rather than adding new state-level figures.\"\n    }\n  ],\n  \"sowhat\": \"Expansion should target underserved states and commodities, not just add potato capacity.\",\n  \"blocks\": [\n    {\n      \"type\": \"donut\",\n      \"title\": \"Cold storage capacity by state and commodity\",\n      \"parts\": [\n        {\n          \"label\": \"Potato storage\",\n          \"value\": { \"ref\": \"R3:n13\" }\n        },\n        {\n          \"label\": \"Five states\",\n          \"value\": { \"ref\": \"R3:n14\" }\n        }\n      ],\n      \"focus\": \"Potato storage\"\n    }\n  ],\n  \"from\": [\"R3.p1\", \"R3.p2\", \"R3.p3\"],\n  \"facts\": [\n    {\n      \"ref\": \"R3:n13\",\n      \"label\": \"Current cold storage capacity\",\n      \"period\": \"2025\",\n      \"unit\": \"MT\",\n      \"quote\": \"Current capacity (~37m MT) sits far below the ~104m MT of perishable production\"\n    },\n    {\n      \"ref\": \"R3:n14\",\n      \"label\": \"Perishable production\",\n      \"period\": \"2025\",\n      \"unit\": \"MT\",\n      \"quote\": \"Current capacity (~37m MT) sits far below the ~104m MT of perishable production\"\n    }\n  ]\n}"
+    },
+    {
+      "key": "slide 4 repair 1",
+      "text": "{ \"skeleton\": \"panel\", \"headline\": \"Capacity is concentrated in five states and dominated by potato storage, leaving fruit, dairy and pharma underserved\", \"takeaways\": [ { \"lead\": \"Potato dominance\", \"text\": \"Potato storage takes the largest share of capacity, crowding out higher-value perishables.\" }, { \"lead\": \"Five-state concentration\", \"text\": \"Five states hold most capacity, so gaps elsewhere persist despite local production.\" }, { \"lead\": \"Thin state data\", \"text\": \"The 2026 study reuses the NCCD baseline rather than adding new state-level figures.\" } ], \"sowhat\": \"Expansion should target underserved states and commodities, not just add potato capacity.\", \"blocks\": [ { \"type\": \"bar_ranked\", \"title\": \"Cold storage capacity and perishable production\", \"bars\": [ { \"label\": \"Current cold storage capacity\", \"value\": { \"ref\": \"R3:n13\" } }, { \"label\": \"Perishable production\", \"value\": { \"ref\": \"R3:n14\" } } ], \"focus\": \"Current cold storage capacity\" } ], \"from\": [\"R3.p1\", \"R3.p2\", \"R3.p3\"], \"facts\": [ { \"ref\": \"R3:n13\", \"label\": \"Current cold storage capacity\", \"period\": \"2025\", \"unit\": \"MT\", \"quote\": \"Current capacity (~37m MT) sits far below the ~104m MT of perishable production\" }, { \"ref\": \"R3:n14\", \"label\": \"Perishable production\", \"period\": \"2025\", \"unit\": \"MT\", \"quote\": \"Current capacity (~37m MT) sits far below the ~104m MT of perishable production\" } ] }"
+    },
+    {
+      "key": "slide 1 repair 1",
+      "text": "{\"skeleton\":\"panel\",\"headline\":\"India's cold chain market is growing ~{R1:n11} to {R1:n14} a year, but its size depends on scope\",\"takeaways\":[{\"lead\":\"Sources disagree\",\"text\":\"Estimates for 2025 run from {R1:n12} to {R1:n2}, a gap of over {R1:n2}.\"},{\"lead\":\"Scope drives the gap\",\"text\":\"Mordor's {R1:n7} for 2026 covers cold chain logistics, not the narrower market.\"},{\"lead\":\"Forecasts diverge\",\"text\":\"Ken Research sees {R1:n13} by 2031; Mordor sees {R1:n9} by 2032.\"}],\"sowhat\":\"Treat any single market size as indicative, not settled.\",\"blocks\":[{\"type\":\"column\",\"title\":\"India cold chain market size estimates\",\"series\":[{\"name\":\"Mordor Intelligence (cold chain logistics)\",\"points\":[{\"label\":\"2025\",\"value\":{\"ref\":\"R1:n8\"}},{\"label\":\"2026\",\"value\":{\"ref\":\"R1:n7\"}},{\"label\":\"2032F\",\"value\":{\"ref\":\"R1:n9\"}}]},{\"name\":\"Ken Research (cold chain market)\",\"points\":[{\"label\":\"2025\",\"value\":{\"ref\":\"R1:n12\"}},{\"label\":\"2031F\",\"value\":{\"ref\":\"R1:n13\"}}]},{\"name\":\"GlobalData (cold chain)\",\"points\":[{\"label\":\"2024\",\"value\":{\"ref\":\"R1:n15\"}}]}],\"focus\":\"2026\",\"forecast_from\":\"2031F\",\"growth\":\"cagr\"}],\"from\":[\"R1.t1\",\"R1.t2\"],\"facts\":[{\"ref\":\"R1:n8\",\"label\":\"Mordor Intelligence 2025\",\"period\":\"2025\",\"unit\":\"USD bn\",\"quote\":\"$23.28bn (2025)\"},{\"ref\":\"R1:n7\",\"label\":\"Mordor Intelligence 2026\",\"period\":\"2026\",\"unit\":\"USD bn\",\"quote\":\"$24.85bn (2026)\"},{\"ref\":\"R1:n9\",\"label\":\"Mordor Intelligence 2032 forecast\",\"period\":\"2032\",\"unit\":\"USD bn\",\"quote\":\"$35.46bn by 2032\"},{\"ref\":\"R1:n12\",\"label\":\"Ken Research 2025\",\"period\":\"2025\",\"unit\":\"USD m\",\"quote\":\"$12,775m (2025)\"},{\"ref\":\"R1:n13\",\"label\":\"Ken Research 2031 forecast\",\"period\":\"2031\",\"unit\":\"USD m\",\"quote\":\"$27,456m by 2031\"},{\"ref\":\"R1:n15\",\"label\":\"GlobalData 2024\",\"period\":\"2024\",\"unit\":\"USD m\",\"quote\":\"$8,972.8m (2024)\"}]}"
+    },
+    {
+      "key": "slide 2 repair 1",
+      "text": "{\"skeleton\":\"panel\",\"headline\":\"Snowman leads a fragmented market where no player holds more than {R2:n2} of the total\",\"takeaways\":[{\"lead\":\"Fragmentation\",\"text\":\"Over {R2:n1} players compete, yet organised firms are only {R2:n3} of the industry.\"},{\"lead\":\"Snowman's scale\",\"text\":\"Its FY26 revenue is {R2:n4}, with about {R2:n5} pallets across 45 warehouses.\"},{\"lead\":\"Share caveat\",\"text\":\"Snowman puts its share of total capacity at {R2:n8}, far above the {R2:n2} figure.\"}],\"sowhat\":\"Expect consolidation to remain slow while unorganised capacity dominates the market.\",\"blocks\":[{\"type\":\"bar_ranked\",\"title\":\"Leading players ranked by scale, with Snowman first and no player above 0.4% share\",\"items\":[{\"label\":\"Snowman Logistics\",\"value\":{\"ref\":\"R2:n4\"}},{\"label\":\"TCI Cold Chain Solutions\",\"value\":{\"ref\":\"R2:n6\"}},{\"label\":\"ColdStar Logistics\",\"value\":{\"ref\":\"R2:n7\"}}],\"focus\":\"Snowman Logistics\"}],\"from\":[\"R2.p1\",\"R2.t1\",\"R2.p2\"],\"facts\":[{\"ref\":\"R2:n1\",\"label\":\"Players in market\",\"period\":\"\",\"unit\":\"players\",\"quote\":\"over 3,500 players\"},{\"ref\":\"R2:n2\",\"label\":\"Maximum single-firm share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"no single firm holds more than 0.3–0.4%\"},{\"ref\":\"R2:n3\",\"label\":\"Organised players' share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"Organised players are only 8–10%\"},{\"ref\":\"R2:n4\",\"label\":\"Snowman FY26 revenue\",\"period\":\"FY26\",\"unit\":\"INR crore\",\"quote\":\"FY26 revenue ₹604.38 crore\"},{\"ref\":\"R2:n5\",\"label\":\"Snowman pallet capacity\",\"period\":\"\",\"unit\":\"pallets\",\"quote\":\"~160,000 pallets\"},{\"ref\":\"R2:n6\",\"label\":\"TCI group revenue\",\"period\":\"\",\"unit\":\"USD million\",\"quote\":\"TCI group revenue $464.5m\"},{\"ref\":\"R2:n7\",\"label\":\"ColdStar storage capacity\",\"period\":\"\",\"unit\":\"MT\",\"quote\":\"30,000+ MT storage\"},{\"ref\":\"R2:n8\",\"label\":\"Snowman share of total capacity\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"roughly 3–4%\"}]}"
+    },
+    {
+      "key": "slide 3 repair 1",
+      "text": "{\n  \"skeleton\": \"panel\",\n  \"headline\": \"The biggest gaps are in movement and first-mile links — reefer trucks and packhouses are {R3:n7} to {R3:n12} short\",\n  \"takeaways\": [\n    {\n      \"lead\": \"Reefer fleet\",\n      \"text\": \"Only {R3:n5} of {R3:n6} required vehicles exist, leaving {R3:n7} unmet.\"\n    },\n    {\n      \"lead\": \"Packhouse scarcity\",\n      \"text\": \"Just {R3:n10} packhouses operate against a {R3:n11} requirement, a {R3:n12} gap.\"\n    },\n    {\n      \"lead\": \"Bulk storage\",\n      \"text\": \"Cold storage is nearer target at {R3:n4} short of required capacity.\"\n    }\n  ],\n  \"sowhat\": \"First-mile and transport gaps cap utilisation of existing cold storage.\",\n  \"blocks\": [\n    {\n      \"type\": \"bar_ranked\",\n      \"title\": \"Infrastructure gap by type\",\n      \"items\": [\n        {\n          \"label\": \"Reefer vehicles\",\n          \"value\": {\n            \"ref\": \"R3:n7\"\n          }\n        },\n        {\n          \"label\": \"Integrated packhouses\",\n          \"value\": {\n            \"ref\": \"R3:n12\"\n          }\n        },\n        {\n          \"label\": \"Cold storage (bulk)\",\n          \"value\": {\n            \"ref\": \"R3:n4\"\n          }\n        }\n      ],\n      \"focus\": \"Integrated packhouses\"\n    }\n  ],\n  \"from\": [\n    \"R3.t1\"\n  ],\n  \"facts\": [\n    {\n      \"ref\": \"R3:n7\",\n      \"label\": \"Reefer vehicle gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"85%\"\n    },\n    {\n      \"ref\": \"R3:n12\",\n      \"label\": \"Integrated packhouse gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"99.6%\"\n    },\n    {\n      \"ref\": \"R3:n5\",\n      \"label\": \"Existing reefer vehicles\",\n      \"period\": \"\",\n      \"unit\": \"vehicles\",\n      \"quote\": \"10,000\"\n    },\n    {\n      \"ref\": \"R3:n6\",\n      \"label\": \"Required reefer vehicles\",\n      \"period\": \"\",\n      \"unit\": \"vehicles\",\n      \"quote\": \"62,000\"\n    },\n    {\n      \"ref\": \"R3:n10\",\n      \"label\": \"Existing integrated packhouses\",\n      \"period\": \"\",\n      \"unit\": \"packhouses\",\n      \"quote\": \"250\"\n    },\n    {\n      \"ref\": \"R3:n11\",\n      \"label\": \"Required integrated packhouses\",\n      \"period\": \"\",\n      \"unit\": \"packhouses\",\n      \"quote\": \"70,000\"\n    },\n    {\n      \"ref\": \"R3:n4\",\n      \"label\": \"Bulk cold storage gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"~10%\"\n    }\n  ]\n}"
+    },
+    {
+      "key": "slide 2 repair 2",
+      "text": "{\"skeleton\":\"panel\",\"headline\":\"Snowman leads a fragmented market where no player holds more than {R2:n2} of the total\",\"takeaways\":[{\"lead\":\"Fragmentation\",\"text\":\"Over {R2:n1} players compete, yet organised firms are only {R2:n3} of the industry.\"},{\"lead\":\"Snowman's scale\",\"text\":\"Its FY26 revenue is {R2:n4}, with about {R2:n5} pallets across 45 warehouses.\"},{\"lead\":\"Share caveat\",\"text\":\"Snowman puts its share of total capacity at {R2:n8}, far above the {R2:n2} figure.\"}],\"sowhat\":\"Expect consolidation to remain slow while unorganised capacity dominates the market.\",\"blocks\":[{\"type\":\"bar_ranked\",\"title\":\"Leading players ranked by scale, with Snowman first and no player above 0.4% share\",\"items\":[{\"label\":\"Snowman Logistics\",\"value\":{\"ref\":\"R2:n4\"}},{\"label\":\"TCI Cold Chain Solutions\",\"value\":{\"ref\":\"R2:n6\"}},{\"label\":\"ColdStar Logistics\",\"value\":{\"ref\":\"R2:n7\"}}],\"focus\":\"Snowman Logistics\"}],\"from\":[\"R2.p1\",\"R2.t1\",\"R2.p2\"],\"facts\":[{\"ref\":\"R2:n1\",\"label\":\"Players in market\",\"period\":\"\",\"unit\":\"players\",\"quote\":\"over 3,500 players\"},{\"ref\":\"R2:n2\",\"label\":\"Maximum single-firm share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"no single firm holds more than 0.3–0.4%\"},{\"ref\":\"R2:n3\",\"label\":\"Organised players' share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"Organised players are only 8–10%\"},{\"ref\":\"R2:n4\",\"label\":\"Snowman FY26 revenue\",\"period\":\"FY26\",\"unit\":\"INR crore\",\"quote\":\"FY26 revenue ₹604.38 crore\"},{\"ref\":\"R2:n5\",\"label\":\"Snowman pallet capacity\",\"period\":\"\",\"unit\":\"pallets\",\"quote\":\"~160,000 pallets\"},{\"ref\":\"R2:n6\",\"label\":\"TCI group revenue\",\"period\":\"\",\"unit\":\"USD million\",\"quote\":\"TCI group revenue $464.5m\"},{\"ref\":\"R2:n7\",\"label\":\"ColdStar storage capacity\",\"period\":\"\",\"unit\":\"MT\",\"quote\":\"30,000+ MT storage\"},{\"ref\":\"R2:n8\",\"label\":\"Snowman share of total capacity\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"roughly 3–4%\"}]}"
+    },
+    {
+      "key": "slide 1 repair 2",
+      "text": "{\n  \"skeleton\": \"panel\",\n  \"headline\": \"India's cold chain market is growing ~{R1:n11} to {R1:n14} a year, but its size depends on scope\",\n  \"takeaways\": [\n    {\n      \"lead\": \"Sources disagree\",\n      \"text\": \"Estimates for 2025 run from {R1:n12} to {R1:n2}, a gap of over {R1:n2}.\"\n    },\n    {\n      \"lead\": \"Scope drives the gap\",\n      \"text\": \"Mordor's {R1:n7} for 2026 covers cold chain logistics, not the narrower market.\"\n    },\n    {\n      \"lead\": \"Forecasts diverge\",\n      \"text\": \"Ken Research sees {R1:n13} by 2031; Mordor sees {R1:n9} by 2032.\"\n    }\n  ],\n  \"sowhat\": \"Treat any single market size as indicative, not settled.\",\n  \"blocks\": [\n    {\n      \"type\": \"column\",\n      \"title\": \"India cold chain market size estimates\",\n      \"series\": [\n        {\n          \"name\": \"Mordor Intelligence (cold chain logistics)\",\n          \"points\": [\n            { \"label\": \"2025\", \"value\": { \"ref\": \"R1:n8\" } },\n            { \"label\": \"2026\", \"value\": { \"ref\": \"R1:n7\" } },\n            { \"label\": \"2032F\", \"value\": { \"ref\": \"R1:n9\" } }\n          ]\n        },\n        {\n          \"name\": \"Ken Research (cold chain market)\",\n          \"points\": [\n            { \"label\": \"2025\", \"value\": { \"ref\": \"R1:n12\" } },\n            { \"label\": \"2031F\", \"value\": { \"ref\": \"R1:n13\" } }\n          ]\n        },\n        {\n          \"name\": \"GlobalData (cold chain)\",\n          \"points\": [\n            { \"label\": \"2024\", \"value\": { \"ref\": \"R1:n15\" } }\n          ]\n        }\n      ],\n      \"focus\": \"2026\",\n      \"forecast_from\": \"2031F\",\n      \"growth\": \"cagr\"\n    }\n  ],\n  \"from\": [\"R1.t1\", \"R1.t2\"],\n  \"facts\": [\n    {\n      \"ref\": \"R1:n8\",\n      \"label\": \"Mordor Intelligence 2025\",\n      \"period\": \"2025\",\n      \"unit\": \"USD bn\",\n      \"quote\": \"$23.28bn (2025)\"\n    },\n    {\n      \"ref\": \"R1:n7\",\n      \"label\": \"Mordor Intelligence 2026\",\n      \"period\": \"2026\",\n      \"unit\": \"USD bn\",\n      \"quote\": \"$24.85bn (2026)\"\n    },\n    {\n      \"ref\": \"R1:n9\",\n      \"label\": \"Mordor Intelligence 2032 forecast\",\n      \"period\": \"2032\",\n      \"unit\": \"USD bn\",\n      \"quote\": \"$35.46bn by 2032\"\n    },\n    {\n      \"ref\": \"R1:n12\",\n      \"label\": \"Ken Research 2025\",\n      \"period\": \"2025\",\n      \"unit\": \"USD m\",\n      \"quote\": \"$12,775m (2025)\"\n    },\n    {\n      \"ref\": \"R1:n13\",\n      \"label\": \"Ken Research 2031 forecast\",\n      \"period\": \"2031\",\n      \"unit\": \"USD m\",\n      \"quote\": \"$27,456m by 2031\"\n    },\n    {\n      \"ref\": \"R1:n15\",\n      \"label\": \"GlobalData 2024\",\n      \"period\": \"2024\",\n      \"unit\": \"USD m\",\n      \"quote\": \"$8,972.8m (2024)\"\n    }\n  ]\n}"
+    },
+    {
+      "key": "slide 3 repair 2",
+      "text": "{\n  \"skeleton\": \"panel\",\n  \"headline\": \"The biggest gaps are in movement and first-mile links — reefer trucks and packhouses are {R3:n7} to {R3:n12} short\",\n  \"takeaways\": [\n    {\n      \"lead\": \"Reefer fleet\",\n      \"text\": \"Only {R3:n5} of {R3:n6} required vehicles exist, leaving {R3:n7} unmet.\"\n    },\n    {\n      \"lead\": \"Packhouse scarcity\",\n      \"text\": \"Just {R3:n10} packhouses operate against a {R3:n11} requirement, a {R3:n12} gap.\"\n    },\n    {\n      \"lead\": \"Bulk storage\",\n      \"text\": \"Cold storage is nearer target at {R3:n4} short of required capacity.\"\n    }\n  ],\n  \"sowhat\": \"First-mile and transport gaps cap utilisation of existing cold storage.\",\n  \"blocks\": [\n    {\n      \"type\": \"bar_ranked\",\n      \"title\": \"Infrastructure gap by type\",\n      \"items\": [\n        {\n          \"label\": \"Reefer vehicles\",\n          \"value\": {\n            \"ref\": \"R3:n7\"\n          }\n        },\n        {\n          \"label\": \"Integrated packhouses\",\n          \"value\": {\n            \"ref\": \"R3:n12\"\n          }\n        },\n        {\n          \"label\": \"Cold storage\",\n          \"value\": {\n            \"ref\": \"R3:n4\"\n          }\n        }\n      ],\n      \"focus\": \"Integrated packhouses\"\n    }\n  ],\n  \"from\": [\n    \"R3.t1\"\n  ],\n  \"facts\": [\n    {\n      \"ref\": \"R3:n7\",\n      \"label\": \"Reefer vehicle gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"85%\"\n    },\n    {\n      \"ref\": \"R3:n12\",\n      \"label\": \"Integrated packhouse gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"99.6%\"\n    },\n    {\n      \"ref\": \"R3:n5\",\n      \"label\": \"Existing reefer vehicles\",\n      \"period\": \"\",\n      \"unit\": \"vehicles\",\n      \"quote\": \"10,000\"\n    },\n    {\n      \"ref\": \"R3:n6\",\n      \"label\": \"Required reefer vehicles\",\n      \"period\": \"\",\n      \"unit\": \"vehicles\",\n      \"quote\": \"62,000\"\n    },\n    {\n      \"ref\": \"R3:n10\",\n      \"label\": \"Existing integrated packhouses\",\n      \"period\": \"\",\n      \"unit\": \"packhouses\",\n      \"quote\": \"250\"\n    },\n    {\n      \"ref\": \"R3:n11\",\n      \"label\": \"Required integrated packhouses\",\n      \"period\": \"\",\n      \"unit\": \"packhouses\",\n      \"quote\": \"70,000\"\n    },\n    {\n      \"ref\": \"R3:n4\",\n      \"label\": \"Bulk cold storage gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"~10%\"\n    }\n  ]\n}"
+    },
+    {
+      "key": "slide 2 repair 3",
+      "text": "{\"skeleton\":\"panel\",\"headline\":\"Snowman leads a fragmented market where no player holds more than {R2:n2} of the total\",\"takeaways\":[{\"lead\":\"Fragmentation\",\"text\":\"Over {R2:n1} players compete, yet organised firms are only {R2:n3} of the industry.\"},{\"lead\":\"Snowman's scale\",\"text\":\"Its FY26 revenue is {R2:n4}, with about {R2:n5} pallets across 45 warehouses.\"},{\"lead\":\"Share caveat\",\"text\":\"Snowman puts its share of total capacity at {R2:n8}, far above the {R2:n2} figure.\"}],\"sowhat\":\"Expect consolidation to remain slow while unorganised capacity dominates the market.\",\"blocks\":[{\"type\":\"bar_ranked\",\"title\":\"Leading players ranked by scale, with Snowman first and no player above 0.4% share\",\"items\":[{\"label\":\"Snowman Logistics\",\"value\":{\"ref\":\"R2:n4\"}},{\"label\":\"TCI Cold Chain Solutions\",\"value\":{\"ref\":\"R2:n6\"}},{\"label\":\"ColdStar Logistics\",\"value\":{\"ref\":\"R2:n7\"}}],\"focus\":\"Snowman Logistics\"}],\"from\":[\"R2.p1\",\"R2.t1\",\"R2.p2\"],\"facts\":[{\"ref\":\"R2:n1\",\"label\":\"Players in market\",\"period\":\"\",\"unit\":\"players\",\"quote\":\"over 3,500 players\"},{\"ref\":\"R2:n2\",\"label\":\"Maximum single-firm share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"no single firm holds more than 0.3–0.4%\"},{\"ref\":\"R2:n3\",\"label\":\"Organised players' share\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"Organised players are only 8–10%\"},{\"ref\":\"R2:n4\",\"label\":\"Snowman FY26 revenue\",\"period\":\"FY26\",\"unit\":\"INR crore\",\"quote\":\"FY26 revenue ₹604.38 crore\"},{\"ref\":\"R2:n5\",\"label\":\"Snowman pallet capacity\",\"period\":\"\",\"unit\":\"pallets\",\"quote\":\"~160,000 pallets\"},{\"ref\":\"R2:n6\",\"label\":\"TCI group revenue\",\"period\":\"\",\"unit\":\"USD million\",\"quote\":\"TCI group revenue $464.5m\"},{\"ref\":\"R2:n7\",\"label\":\"ColdStar storage capacity\",\"period\":\"\",\"unit\":\"MT\",\"quote\":\"30,000+ MT storage\"},{\"ref\":\"R2:n8\",\"label\":\"Snowman share of total capacity\",\"period\":\"\",\"unit\":\"%\",\"quote\":\"roughly 3–4%\"}]}"
+    },
+    {
+      "key": "slide 3 repair 3",
+      "text": "{\n  \"skeleton\": \"panel\",\n  \"headline\": \"The biggest gaps are in movement and first-mile links — reefer trucks and packhouses are {R3:n7} to {R3:n12} short\",\n  \"takeaways\": [\n    {\n      \"lead\": \"Reefer fleet\",\n      \"text\": \"Only {R3:n5} of {R3:n6} required vehicles exist, leaving {R3:n7} unmet.\"\n    },\n    {\n      \"lead\": \"Packhouse scarcity\",\n      \"text\": \"Just {R3:n10} packhouses operate against a {R3:n11} requirement, a {R3:n12} gap.\"\n    },\n    {\n      \"lead\": \"Bulk storage\",\n      \"text\": \"Cold storage is nearer target at {R3:n4} short of required capacity.\"\n    }\n  ],\n  \"sowhat\": \"First-mile and transport gaps cap utilisation of existing cold storage.\",\n  \"blocks\": [\n    {\n      \"type\": \"bar_ranked\",\n      \"title\": \"Infrastructure gap by type\",\n      \"items\": [\n        {\n          \"label\": \"Reefer vehicles\",\n          \"value\": {\n            \"ref\": \"R3:n7\"\n          }\n        },\n        {\n          \"label\": \"Integrated packhouses\",\n          \"value\": {\n            \"ref\": \"R3:n12\"\n          }\n        },\n        {\n          \"label\": \"Cold storage\",\n          \"value\": {\n            \"ref\": \"R3:n4\"\n          }\n        }\n      ],\n      \"focus\": \"Integrated packhouses\"\n    }\n  ],\n  \"from\": [\n    \"R3.t1\"\n  ],\n  \"facts\": [\n    {\n      \"ref\": \"R3:n7\",\n      \"label\": \"Reefer vehicle gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"85%\"\n    },\n    {\n      \"ref\": \"R3:n12\",\n      \"label\": \"Integrated packhouse gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"99.6%\"\n    },\n    {\n      \"ref\": \"R3:n5\",\n      \"label\": \"Existing reefer vehicles\",\n      \"period\": \"\",\n      \"unit\": \"vehicles\",\n      \"quote\": \"10,000\"\n    },\n    {\n      \"ref\": \"R3:n6\",\n      \"label\": \"Required reefer vehicles\",\n      \"period\": \"\",\n      \"unit\": \"vehicles\",\n      \"quote\": \"62,000\"\n    },\n    {\n      \"ref\": \"R3:n10\",\n      \"label\": \"Existing integrated packhouses\",\n      \"period\": \"\",\n      \"unit\": \"packhouses\",\n      \"quote\": \"250\"\n    },\n    {\n      \"ref\": \"R3:n11\",\n      \"label\": \"Required integrated packhouses\",\n      \"period\": \"\",\n      \"unit\": \"packhouses\",\n      \"quote\": \"70,000\"\n    },\n    {\n      \"ref\": \"R3:n4\",\n      \"label\": \"Bulk cold storage gap\",\n      \"period\": \"\",\n      \"unit\": \"%\",\n      \"quote\": \"~10%\"\n    }\n  ]\n}"
+    },
+    {
+      "key": "slide 1 repair 3",
+      "text": "{\n  \"skeleton\": \"panel\",\n  \"headline\": \"India's cold chain market is growing ~{R1:n11} to {R1:n14} a year, but its size depends on scope\",\n  \"takeaways\": [\n    {\n      \"lead\": \"Sources disagree\",\n      \"text\": \"Estimates for 2025 run from {R1:n12} to {R1:n2}, a gap of over {R1:n2}.\"\n    },\n    {\n      \"lead\": \"Scope drives the gap\",\n      \"text\": \"Mordor's {R1:n7} for 2026 covers cold chain logistics, not the narrower market.\"\n    },\n    {\n      \"lead\": \"Forecasts diverge\",\n      \"text\": \"Ken Research sees {R1:n13} by 2031; Mordor sees {R1:n9} by 2032.\"\n    }\n  ],\n  \"sowhat\": \"Treat any single market size as indicative, not settled.\",\n  \"blocks\": [\n    {\n      \"type\": \"column\",\n      \"title\": \"India cold chain market size estimates\",\n      \"series\": [\n        {\n          \"name\": \"Mordor Intelligence (cold chain logistics)\",\n          \"points\": [\n            { \"label\": \"2025\", \"value\": { \"ref\": \"R1:n8\" } },\n            { \"label\": \"2026\", \"value\": { \"ref\": \"R1:n7\" } },\n            { \"label\": \"2032F\", \"value\": { \"ref\": \"R1:n9\" } }\n          ]\n        },\n        {\n          \"name\": \"Ken Research (cold chain market)\",\n          \"points\": [\n            { \"label\": \"2025\", \"value\": { \"ref\": \"R1:n12\" } },\n            { \"label\": \"2031F\", \"value\": { \"ref\": \"R1:n13\" } }\n          ]\n        },\n        {\n          \"name\": \"GlobalData (cold chain)\",\n          \"points\": [\n            { \"label\": \"2024\", \"value\": { \"ref\": \"R1:n15\" } }\n          ]\n        }\n      ],\n      \"focus\": \"2026\",\n      \"forecast_from\": \"2031F\",\n      \"growth\": \"cagr\"\n    }\n  ],\n  \"from\": [\"R1.t1\", \"R1.t2\"],\n  \"facts\": [\n    {\n      \"ref\": \"R1:n8\",\n      \"label\": \"Mordor Intelligence 2025\",\n      \"period\": \"2025\",\n      \"unit\": \"USD bn\",\n      \"quote\": \"$23.28bn (2025)\"\n    },\n    {\n      \"ref\": \"R1:n7\",\n      \"label\": \"Mordor Intelligence 2026\",\n      \"period\": \"2026\",\n      \"unit\": \"USD bn\",\n      \"quote\": \"$24.85bn (2026)\"\n    },\n    {\n      \"ref\": \"R1:n9\",\n      \"label\": \"Mordor Intelligence 2032 forecast\",\n      \"period\": \"2032\",\n      \"unit\": \"USD bn\",\n      \"quote\": \"$35.46bn by 2032\"\n    },\n    {\n      \"ref\": \"R1:n12\",\n      \"label\": \"Ken Research 2025\",\n      \"period\": \"2025\",\n      \"unit\": \"USD m\",\n      \"quote\": \"$12,775m (2025)\"\n    },\n    {\n      \"ref\": \"R1:n13\",\n      \"label\": \"Ken Research 2031 forecast\",\n      \"period\": \"2031\",\n      \"unit\": \"USD m\",\n      \"quote\": \"$27,456m by 2031\"\n    },\n    {\n      \"ref\": \"R1:n15\",\n      \"label\": \"GlobalData 2024\",\n      \"period\": \"2024\",\n      \"unit\": \"USD m\",\n      \"quote\": \"$8,972.8m (2024)\"\n    }\n  ]\n}"
+    }
+  ]
+}

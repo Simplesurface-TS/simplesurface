@@ -1,0 +1,36 @@
+#!/usr/bin/env sh
+# Sprint 12.6 (D3.2) — pre-push typecheck.
+# Sprint 16.1 (2026-04-30) — added pre-push format:check.
+#
+# 12.5h shipped a Fastify `as const` regression that took ~30s of
+# typecheck output to surface. This hook runs `pnpm typecheck`
+# before every push so the same class of bug is caught locally
+# instead of in CI.
+#
+# Sprint 16.1: added `pnpm format:check` — twice in one day (PR #19
+# runbook, Sprint 16.5 spec doc) we shipped unformatted markdown
+# that broke the staging-auto-deploy at quality-gates. Format check
+# is READ-ONLY (the prettier --check command does not modify files),
+# so adding it here has zero data-loss risk — unlike the lint-staged
+# auto-format pattern that bit Sprint 12.5 and was deliberately
+# retired (see .husky/pre-commit header for the full rationale).
+#
+# Why pre-push (not pre-commit):
+#   - Auto-fixing on commit risks wiping in-progress hand-edits via
+#     stash-restore on parse failure — the original Sprint 12.5 bite.
+#   - Push is the boundary where CI starts caring; failing fast
+#     locally before triggering Cloud Build saves 13–15 min per
+#     mistake.
+#
+# Why typecheck + format:check (not full test):
+#   - Both are <60s on warm cache.
+#   - Tests can take minutes; running on push erodes to --no-verify.
+#   - CI still runs the full suite; this is local feedback, not a
+#     substitute.
+#
+# Bypass: `git push --no-verify` skips the hook. The 12.6 brief
+# requires a written justification in the commit message when
+# this is used. CTPO will reject merges whose history shows
+# unjustified --no-verify pushes.
+
+pnpm typecheck && pnpm format:check

@@ -1,0 +1,11 @@
+{
+  "text": "Nothing happened: this turn was stopped, so edit_simpledoc did not run. Don't call any more tools; stop here.",
+  "entry": {
+    "tool": "edit_simpledoc",
+    "outcome": "refused",
+    "what": "stopped",
+    "ids": {},
+    "landed": false,
+    "reason": "stopped"
+  }
+}

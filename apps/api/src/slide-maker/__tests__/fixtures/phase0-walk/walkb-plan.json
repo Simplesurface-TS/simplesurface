@@ -1,0 +1,354 @@
+{
+  "plan": {
+    "version": 1,
+    "cover": true,
+    "title": "The Indian cold-chain logistics market",
+    "look": "classic",
+    "reader": null,
+    "question": null,
+    "date": "5 November 2026",
+    "asked": 6,
+    "sections": [],
+    "slides": [
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["column"],
+          "headline": "India's cold-chain market is large and growing fast — size and forecast CAGR",
+          "exhibit": "Market size and forecast CAGR",
+          "from": ["A1.p1"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "India's cold-chain market is large and growing fast — size and forecast CAGR",
+          "blocks": [
+            {
+              "type": "points",
+              "items": [
+                { "heading": "", "text": "The card is up — five content slides plus a cover, one per angle." },
+                {
+                  "heading": "",
+                  "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide."
+                }
+              ]
+            }
+          ],
+          "from": ["A1.p1"]
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["bar_ranked"],
+          "headline": "A handful of players lead Indian cold-chain logistics",
+          "exhibit": "Leading players by market share",
+          "from": ["A1.p1"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "A handful of players lead Indian cold-chain logistics",
+          "blocks": [
+            {
+              "type": "points",
+              "items": [
+                { "heading": "", "text": "The card is up — five content slides plus a cover, one per angle." },
+                {
+                  "heading": "",
+                  "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide."
+                }
+              ]
+            }
+          ],
+          "from": ["A1.p1"]
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["points"],
+          "headline": "Government schemes are the main push behind cold-chain infrastructure",
+          "exhibit": "Key government schemes and their role",
+          "from": ["A1.p1"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "Government schemes are the main push behind cold-chain infrastructure",
+          "sowhat": "",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Key government schemes and their role",
+              "items": [
+                {
+                  "icon": "landmark",
+                  "heading": "Government schemes",
+                  "text": "The section names government schemes as the main push behind cold-chain infrastructure."
+                },
+                {
+                  "icon": "target",
+                  "heading": "Infrastructure push",
+                  "text": "The section identifies government schemes as the main driver of cold-chain infrastructure."
+                }
+              ]
+            }
+          ],
+          "from": ["A1.p1"],
+          "facts": []
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["bar_ranked"],
+          "headline": "Cold-chain capacity falls well short of demand and is unevenly spread across states",
+          "exhibit": "Capacity vs demand and state-wise spread",
+          "from": ["A1.p1"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "Cold-chain capacity falls well short of demand and is unevenly spread across states",
+          "blocks": [
+            {
+              "type": "points",
+              "items": [
+                { "heading": "", "text": "The card is up — five content slides plus a cover, one per angle." },
+                {
+                  "heading": "",
+                  "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide."
+                }
+              ]
+            }
+          ],
+          "from": ["A1.p1"]
+        }
+      },
+      {
+        "section": "",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["points"],
+          "headline": "Pharma, FMCG and e-grocery are the demand engines driving growth",
+          "exhibit": "Demand drivers by segment",
+          "from": ["A1.p1"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "Pharma, FMCG and e-grocery are the demand engines driving growth",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Demand drivers by segment",
+              "items": [
+                { "icon": "package", "heading": "Pharma", "text": "Pharma is a demand engine driving growth." },
+                { "icon": "shopping-cart", "heading": "FMCG", "text": "FMCG is a demand engine driving growth." },
+                { "icon": "store", "heading": "E-grocery", "text": "E-grocery is a demand engine driving growth." }
+              ]
+            }
+          ],
+          "from": ["A1.p1"],
+          "facts": []
+        }
+      }
+    ],
+    "countNote": "The charts on slides 2 and 5 couldn't be drawn from the sources, so I left them out. Slide 2 had nothing with a source behind it, so it shows its part's own sentences. Slide 3 had nothing with a source behind it, so it shows its part's own sentences. Slide 5 had nothing with a source behind it, so it shows its part's own sentences.",
+    "dropped": [
+      {
+        "headline": "India's cold-chain market is large and growing fast — size and forecast CAGR",
+        "why": "Block 1 (column) series 1 \"2025\": a figure is not a number in this section",
+        "cause": "no_fact",
+        "element": "chart",
+        "how": "left_out",
+        "slide": 2
+      },
+      {
+        "headline": "India's cold-chain market is large and growing fast — size and forecast CAGR",
+        "why": "Block 1 (column) series 1 \"2025\": a figure is not a number in this section",
+        "cause": "no_fact",
+        "element": "slide",
+        "how": "sentences",
+        "slide": 2
+      },
+      {
+        "headline": "A handful of players lead Indian cold-chain logistics",
+        "why": "The reply is no slide: the slide has no blocks",
+        "cause": "no_fact",
+        "element": "slide",
+        "how": "sentences",
+        "slide": 3
+      },
+      {
+        "headline": "Cold-chain capacity falls well short of demand and is unevenly spread across states",
+        "why": "Takeaway 1: a figure is not a number in this section",
+        "cause": "no_fact",
+        "element": "figure",
+        "how": "left_out",
+        "slide": 5
+      },
+      {
+        "headline": "Cold-chain capacity falls well short of demand and is unevenly spread across states",
+        "why": "Takeaway 1: a figure is not a number in this section",
+        "cause": "no_fact",
+        "element": "chart",
+        "how": "left_out",
+        "slide": 5
+      },
+      {
+        "headline": "Cold-chain capacity falls well short of demand and is unevenly spread across states",
+        "why": "Takeaway 1: a figure is not a number in this section",
+        "cause": "no_fact",
+        "element": "slide",
+        "how": "sentences",
+        "slide": 5
+      }
+    ],
+    "untraced": [{ "figure": "a worked-out figure", "page": 5 }],
+    "problems": [
+      {
+        "page": 2,
+        "text": "Body text is placeholder chat ('The card is up — five content slides plus a cover...') unrelated to the market-size title; bottom two-thirds of slide is empty.",
+        "fix": "Replace with real market-size/CAGR figures and content filling the lower area.",
+        "severity": "high"
+      },
+      {
+        "page": 3,
+        "text": "Same placeholder text repeated under the competitive-landscape title; roughly two-thirds of the slide is blank white space.",
+        "fix": "Replace with actual player names/market shares and use the empty space.",
+        "severity": "high"
+      },
+      {
+        "page": 5,
+        "text": "Placeholder chat text again under the capacity-gap title; no data on capacity or states, and most of the slide is empty.",
+        "fix": "Replace with real capacity/demand numbers and state-level breakdown.",
+        "severity": "high"
+      },
+      {
+        "page": 6,
+        "text": "Lower half of slide (~60%) is empty below the three segment cards.",
+        "fix": "Enlarge cards or add supporting data/detail to fill the lower area.",
+        "severity": "high"
+      },
+      {
+        "page": 6,
+        "text": "Card body text is placeholder-like and identical: 'X is a demand engine driving growth' repeated three times.",
+        "fix": "Replace with segment-specific facts, figures, or drivers.",
+        "severity": "high"
+      },
+      {
+        "page": 4,
+        "text": "Two cards say nearly the same thing and give no scheme names or data; lower half of slide is empty.",
+        "fix": "List actual schemes (e.g., PMKSY) with figures and fill the empty lower area.",
+        "severity": "medium"
+      },
+      {
+        "page": 6,
+        "text": "No numbers or data anywhere; hierarchy weak since all three cards carry equal, generic weight.",
+        "fix": "Add quantified stats per segment and emphasize the leading driver.",
+        "severity": "medium"
+      }
+    ]
+  },
+  "facts": {
+    "title": "The Indian cold-chain logistics market",
+    "sources": [
+      {
+        "id": "A1",
+        "title": "answer 1",
+        "text": "The card is up — five content slides plus a cover, one per angle. Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide.",
+        "publisher": ""
+      }
+    ],
+    "answer": "1. India's cold-chain market is large and growing fast — size and forecast CAGR\n2. A handful of players lead Indian cold-chain logistics\n3. Government schemes are the main push behind cold-chain infrastructure\n4. Cold-chain capacity falls well short of demand and is unevenly spread across states\n5. Pharma, FMCG and e-grocery are the demand engines driving growth"
+  },
+  "made": [
+    "40e97d63c6bac48cf335ac0418553c009e26175c0f6483fffb9a837c489099d4",
+    "2b94f5a24fc4e3b02b6f2e3f7b9e18279174225135fc4cc46d32d06c22169c7e",
+    "c2da76bfdf561f35faf10860708ddd3b817b6bfc150f0b496d042a9ef0b7ef46",
+    "9d3dcd6978df28e0ec381c90a90ecabcd00d64d7e9317e202a9e94a2820a0aa0",
+    "138a4fef01aace3a7250ba7916258d73ec0952d14fcfee3eeae0baf8ae7eec57",
+    "3f9fc38c6439df8ae07b7b3eeccf88b134fa1778de434d5c33e5d5c83b38cbae"
+  ],
+  "drawn": [
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "India's cold-chain market is large and growing fast — size and forecast CAGR",
+        "The Indian cold-chain logistics market",
+        "simplesurface",
+        "2",
+        "The card is up — five content slides plus a cover, one per angle.",
+        "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide."
+      ],
+      "pictures": 0,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "A handful of players lead Indian cold-chain logistics",
+        "The Indian cold-chain logistics market",
+        "simplesurface",
+        "3",
+        "The card is up — five content slides plus a cover, one per angle.",
+        "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide."
+      ],
+      "pictures": 0,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "Government schemes are the main push behind cold-chain infrastructure",
+        "The Indian cold-chain logistics market",
+        "simplesurface",
+        "4",
+        "Key government schemes and their role",
+        "Government schemes",
+        "The section names government schemes as the main push behind cold-chain infrastructure.",
+        "Infrastructure push",
+        "The section identifies government schemes as the main driver of cold-chain infrastructure."
+      ],
+      "pictures": 2,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "Cold-chain capacity falls well short of demand and is unevenly spread across states",
+        "The Indian cold-chain logistics market",
+        "simplesurface",
+        "5",
+        "The card is up — five content slides plus a cover, one per angle.",
+        "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide."
+      ],
+      "pictures": 0,
+      "frames": 0
+    },
+    {
+      "paragraphs": [
+        "THE INDIAN COLD-CHAIN LOGISTICS MARKET",
+        "Pharma, FMCG and e-grocery are the demand engines driving growth",
+        "The Indian cold-chain logistics market",
+        "simplesurface",
+        "6",
+        "Demand drivers by segment",
+        "Pharma",
+        "Pharma is a demand engine driving growth.",
+        "FMCG",
+        "FMCG is a demand engine driving growth.",
+        "E-grocery",
+        "E-grocery is a demand engine driving growth."
+      ],
+      "pictures": 3,
+      "frames": 0
+    }
+  ]
+}

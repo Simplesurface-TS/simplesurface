@@ -1,0 +1,151 @@
+{
+  "notFound": [
+    "Exports by state",
+    "The sources do not give the FY2026 forecast",
+    "Ather"
+  ],
+  "markdown": "## Market size\n\nSales reached 11.5 lakh units in FY2025 [S1.1]. Exports were 4,200 units in FY2025 [S1.1]. Margins were 9% in 2024.\n\n| Maker | Share |\n| --- | --- |\n| Ola | 30% [S1.1] |",
+  "graded": [
+    {
+      "written": "11.5 lakh",
+      "state": "found",
+      "label": "Confirmed",
+      "codes": [],
+      "doubts": []
+    },
+    {
+      "written": "4,200",
+      "state": "check_this",
+      "label": "To check",
+      "codes": [
+        "not_on_page"
+      ],
+      "doubts": [
+        "The cited page does not contain this number."
+      ]
+    },
+    {
+      "written": "9%",
+      "state": "check_this",
+      "label": "To check",
+      "codes": [
+        "not_on_page"
+      ],
+      "doubts": [
+        "The cited page does not contain this number."
+      ]
+    },
+    {
+      "written": "30%",
+      "state": "found",
+      "label": "Confirmed",
+      "codes": [],
+      "doubts": []
+    }
+  ],
+  "summary": {
+    "numbers": 4,
+    "found": 2,
+    "checkThis": 2,
+    "reasons": [
+      {
+        "code": "not_on_page",
+        "count": 2
+      }
+    ]
+  },
+  "holds": true,
+  "citation": {
+    "backed": 2,
+    "figureClaims": 4,
+    "holds": true
+  },
+  "targets": {
+    "notfound_cut": [
+      {
+        "check": "notfound_cut",
+        "ok": true,
+        "text": "4 figures not found",
+        "counts": {
+          "not_found": 4
+        },
+        "data": {
+          "notFound": [
+            "Imports",
+            "Exports by state",
+            "The sources do not give the FY2026 forecast",
+            "Ather"
+          ]
+        }
+      }
+    ],
+    "citation": [
+      {
+        "check": "citation",
+        "ok": false,
+        "text": "2 of 4 cited figures are in their passages",
+        "counts": {
+          "figure_claims": 4,
+          "backed": 2,
+          "unbacked": 2
+        }
+      }
+    ],
+    "number_grade": [
+      {
+        "check": "number_grade",
+        "ok": false,
+        "text": "4 numbers: 2 confirmed, 2 to check",
+        "counts": {
+          "numbers": 4,
+          "found": 2,
+          "check_this": 2,
+          "sources": 1
+        }
+      }
+    ]
+  },
+  "settings": {
+    "numberGrade": {
+      "tolerances": {
+        "scale": 0.005,
+        "rounded": 0.05,
+        "nearBand": 0.25,
+        "nearOverlap": 0.6
+      },
+      "gateFoundPct": 80,
+      "counted": [
+        "no_citation",
+        "page_unreadable",
+        "not_on_page",
+        "found_elsewhere",
+        "other_scale",
+        "period",
+        "percent",
+        "currency"
+      ],
+      "doubts": {
+        "other_scale": "The page gives the figure in {{page_scale}}, the sentence in {{scale}}.",
+        "period": "The page gives {{page_period}}; the sentence says {{period}}.",
+        "percent_missing": "The page gives {{page_value}} with no per cent sign; the sentence says {{written}}.",
+        "percent_extra": "The page gives {{page_value}}, a per cent; the sentence says {{written}}.",
+        "percent_other": "The page gives {{page_value}}; the sentence says {{written}}.",
+        "currency": "The page gives the figure in {{page_currency}}; the sentence in {{currency}}.",
+        "no_citation": "No source is cited for this number.",
+        "unreadable_one": "The cited page could not be read.",
+        "unreadable_many": "The cited pages could not be read.",
+        "not_on_page_one": "The cited page does not contain this number.",
+        "not_on_page_many": "The cited pages do not contain this number.",
+        "found_elsewhere": "Another source of this section, {{host}}, gives {{page_value}}.",
+        "nearest": "The closest figure on the page is {{page_value_period}}."
+      },
+      "states": {
+        "found": "Confirmed",
+        "check_this": "To check"
+      }
+    },
+    "citation": {
+      "gateBackedPct": 80
+    }
+  }
+}

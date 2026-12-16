@@ -1,0 +1,541 @@
+{
+  "_comment": "uk-qsr (UK quick-service restaurants), drafted blind on 2026-09-26 for probe0's stress test: a corporate strategy team's standard market-overview template, every field must-include. No search, page or number was looked at; words come from general knowledge of how UK market researchers, trade press and the chains' own results write about fast food. Read in English (languages ['en']), calendar years (a chain's fiscal year ending in late December is read as that calendar year). Concept keys as section C: a key, or '<key>_<component>' (segment_share_burger, player_sales_mcdonalds, player_share_greggs). Generic words (sales, share, revenue, turnover) are family words of the component concepts, so they are neutral for every field whose own word they are not; QSR/fast food are ownProduct, neutral everywhere. The template's 'sales or share' for the top players is two targets (T5 sales in GBP m, T6 share in %): the plan format has no either-or field, so both are asked and one filled counts. Region: 'uk' accepts Great Britain (GB) as the UK; UK and Ireland, Ireland and the four nations alone are other regions (a sentence naming England, Scotland and Wales together binds as ambiguous). Units: GBP amounts are two amount families (GBP bn for the market, GBP m for a chain) whose unit is the scale word; outlet counts use the 'mass' kind; the average transaction value is a price per transaction, with the cue phrases themselves ('average transaction value', 'average spend per visit') accepted as its per-unit token because the phrase usually stands before the number with no 'per ...' after it. shareInClause adds 'made up': the English pack reads the 'up' of 'delivery made up 25% of sales' as a growth verb and refuses the share (checked offline 2026-09-26); orders versus sales ('25% of orders') is left to the meaning check (notThis). Source groups: none here; the publishers go to data/sources.json by hand.",
+  "languages": ["en"],
+  "regions": {
+    "uk": ["UK", "U.K.", "United Kingdom", "Britain", "British", "Great Britain", "GB"]
+  },
+  "otherRegions": [
+    "UK and Ireland",
+    "UK & Ireland",
+    "UK&I",
+    "Ireland",
+    "Irish",
+    "Republic of Ireland",
+    "Northern Ireland",
+    "England",
+    "Scotland",
+    "Wales",
+    "London",
+    "Europe",
+    "European",
+    "EMEA",
+    "global",
+    "globally",
+    "worldwide",
+    "US",
+    "United States",
+    "USA",
+    "Germany",
+    "France",
+    "Netherlands",
+    "Switzerland",
+    "Australia"
+  ],
+  "concepts": {
+    "qsr_sales": {
+      "cueWords": [
+        "QSR sales",
+        "quick service restaurant sales",
+        "quick-service restaurant sales",
+        "fast food sales",
+        "fast-food sales",
+        "QSR market",
+        "fast food market",
+        "fast-food market",
+        "quick service restaurant market",
+        "market size",
+        "market value",
+        "valued at",
+        "worth",
+        "sales",
+        "spending",
+        "consumer spending",
+        "revenue",
+        "turnover"
+      ],
+      "confusables": [
+        "visits",
+        "transactions",
+        "traffic",
+        "footfall",
+        "meals",
+        "servings",
+        "like-for-like",
+        "eating out market",
+        "eating-out market",
+        "foodservice",
+        "hospitality",
+        "CAGR"
+      ],
+      "otherProducts": [
+        "full-service restaurant",
+        "full service restaurant",
+        "casual dining",
+        "pubs",
+        "pub",
+        "hotels",
+        "eating out",
+        "eating-out",
+        "foodservice",
+        "hospitality",
+        "grocery",
+        "supermarket"
+      ],
+      "ownProduct": [
+        "quick service restaurant",
+        "quick-service restaurant",
+        "QSR",
+        "fast food",
+        "fast-food",
+        "limited-service restaurant",
+        "limited service restaurant"
+      ]
+    },
+    "segment_share": {
+      "cueWords": ["share", "shares", "share of sales", "of QSR sales", "segment", "category", "sales"],
+      "confusables": ["share of outlets", "outlets", "sites", "visits", "transactions", "percentage points", "growth"],
+      "otherProducts": ["full-service restaurant", "casual dining", "pubs", "eating out", "foodservice", "grocery"],
+      "ownProduct": [
+        "quick service restaurant",
+        "quick-service restaurant",
+        "QSR",
+        "fast food",
+        "fast-food",
+        "limited-service restaurant",
+        "limited service restaurant"
+      ],
+      "components": {
+        "burger": {
+          "cueWords": ["burger", "burgers", "hamburger", "burger chains", "burger restaurants"]
+        },
+        "chicken": {
+          "cueWords": ["chicken", "fried chicken", "chicken shops", "chicken restaurants"]
+        },
+        "pizza": {
+          "cueWords": ["pizza", "pizzas", "pizza delivery", "pizza takeaway"]
+        },
+        "sandwich": {
+          "cueWords": [
+            "sandwich",
+            "sandwiches",
+            "sandwich shops",
+            "bakery",
+            "bakeries",
+            "sandwich and bakery",
+            "bakery and sandwich",
+            "food-to-go"
+          ]
+        },
+        "coffee": {
+          "cueWords": ["coffee", "coffee shop", "coffee shops", "coffee chains", "branded coffee"]
+        },
+        "other": {
+          "cueWords": ["other", "others", "other QSR", "other cuisines", "other fast food"],
+          "residual": {
+            "rowLabels": ["other", "others", "other QSR", "other cuisines", "other fast food", "all other"]
+          }
+        }
+      }
+    },
+    "qsr_outlets": {
+      "cueWords": [
+        "outlets",
+        "outlet",
+        "sites",
+        "restaurants",
+        "number of outlets",
+        "outlet numbers",
+        "outlet count",
+        "locations",
+        "branches",
+        "stores"
+      ],
+      "confusables": [
+        "openings",
+        "closures",
+        "net openings",
+        "opened",
+        "closed",
+        "pipeline",
+        "target",
+        "franchisees",
+        "employees",
+        "staff",
+        "jobs",
+        "pubs",
+        "licensed premises",
+        "food businesses",
+        "businesses"
+      ],
+      "otherProducts": [
+        "full-service restaurant",
+        "casual dining",
+        "pubs",
+        "hotels",
+        "licensed premises",
+        "hospitality venues"
+      ],
+      "ownProduct": [
+        "quick service restaurant",
+        "quick-service restaurant",
+        "QSR",
+        "fast food",
+        "fast-food",
+        "limited-service restaurant",
+        "limited service restaurant"
+      ]
+    },
+    "delivery_share": {
+      "cueWords": [
+        "delivery",
+        "delivered",
+        "delivery share",
+        "share of delivery",
+        "delivery sales",
+        "delivery channel",
+        "home delivery"
+      ],
+      "confusables": [
+        "orders",
+        "transactions",
+        "visits",
+        "click and collect",
+        "click-and-collect",
+        "collection",
+        "takeaway",
+        "take-away",
+        "drive-thru",
+        "drive-through",
+        "off-premise",
+        "off-premises",
+        "digital",
+        "online",
+        "app orders",
+        "kiosks"
+      ],
+      "otherProducts": ["grocery delivery", "groceries", "supermarket", "eating out", "foodservice"],
+      "ownProduct": [
+        "quick service restaurant",
+        "quick-service restaurant",
+        "QSR",
+        "fast food",
+        "fast-food",
+        "limited-service restaurant",
+        "limited service restaurant"
+      ]
+    },
+    "player_sales": {
+      "cueWords": [
+        "system sales",
+        "system-wide sales",
+        "systemwide sales",
+        "UK sales",
+        "total sales",
+        "sales",
+        "revenue",
+        "turnover"
+      ],
+      "confusables": [
+        "like-for-like",
+        "LFL",
+        "franchise fees",
+        "royalties",
+        "rental income",
+        "profit",
+        "EBITDA",
+        "operating profit",
+        "pre-tax profit",
+        "market capitalisation"
+      ],
+      "otherProducts": ["International Operated Markets"],
+      "ownProduct": [
+        "quick service restaurant",
+        "quick-service restaurant",
+        "QSR",
+        "fast food",
+        "fast-food",
+        "limited-service restaurant",
+        "limited service restaurant"
+      ],
+      "components": {
+        "mcdonalds": {
+          "cueWords": ["McDonald's", "McDonald’s", "McDonalds", "McDonald's UK", "McDonald's Restaurants"]
+        },
+        "kfc": {
+          "cueWords": ["KFC", "Kentucky Fried Chicken"]
+        },
+        "greggs": {
+          "cueWords": ["Greggs"]
+        },
+        "dominos": {
+          "cueWords": ["Domino's", "Domino’s", "Dominos", "Domino's Pizza", "Domino's Pizza Group", "DPG"]
+        },
+        "subway": {
+          "cueWords": ["Subway"]
+        },
+        "burger_king": {
+          "cueWords": ["Burger King", "Burger King UK"]
+        }
+      }
+    },
+    "player_share": {
+      "cueWords": ["market share", "share", "shares", "share of the market", "share of QSR sales"],
+      "confusables": [
+        "share price",
+        "shareholding",
+        "stake",
+        "percentage points",
+        "share of visits",
+        "traffic share",
+        "share of outlets"
+      ],
+      "ownProduct": [
+        "quick service restaurant",
+        "quick-service restaurant",
+        "QSR",
+        "fast food",
+        "fast-food",
+        "limited-service restaurant",
+        "limited service restaurant"
+      ],
+      "components": {
+        "mcdonalds": {
+          "cueWords": ["McDonald's", "McDonald’s", "McDonalds", "McDonald's UK", "McDonald's Restaurants"]
+        },
+        "kfc": {
+          "cueWords": ["KFC", "Kentucky Fried Chicken"]
+        },
+        "greggs": {
+          "cueWords": ["Greggs"]
+        },
+        "dominos": {
+          "cueWords": ["Domino's", "Domino’s", "Dominos", "Domino's Pizza", "Domino's Pizza Group", "DPG"]
+        },
+        "subway": {
+          "cueWords": ["Subway"]
+        },
+        "burger_king": {
+          "cueWords": ["Burger King", "Burger King UK"]
+        }
+      }
+    },
+    "qsr_avg_transaction": {
+      "cueWords": [
+        "average transaction value",
+        "ATV",
+        "average transaction",
+        "average spend",
+        "average spend per visit",
+        "spend per visit",
+        "average ticket",
+        "average check",
+        "average bill",
+        "average order value"
+      ],
+      "confusables": [
+        "per head",
+        "per person",
+        "per capita",
+        "per household",
+        "a year",
+        "annual",
+        "menu price",
+        "Big Mac"
+      ],
+      "ownProduct": [
+        "quick service restaurant",
+        "quick-service restaurant",
+        "QSR",
+        "fast food",
+        "fast-food",
+        "limited-service restaurant",
+        "limited service restaurant"
+      ]
+    }
+  },
+  "conceptPhrases": {
+    "qsr_sales": "UK quick-service restaurant sales",
+    "segment_share_burger": "burger restaurants' share of UK QSR sales",
+    "segment_share_chicken": "chicken restaurants' share of UK QSR sales",
+    "segment_share_pizza": "pizza outlets' share of UK QSR sales",
+    "segment_share_sandwich": "sandwich and bakery outlets' share of UK QSR sales",
+    "segment_share_coffee": "coffee shops' share of UK QSR sales",
+    "segment_share_other": "all other outlet types' share of UK QSR sales",
+    "qsr_outlets": "number of UK quick-service restaurant outlets",
+    "delivery_share": "delivery's share of UK QSR sales",
+    "player_sales_mcdonalds": "McDonald's UK's UK sales",
+    "player_sales_kfc": "KFC UK's UK sales",
+    "player_sales_greggs": "Greggs's UK sales",
+    "player_sales_dominos": "Domino's Pizza Group (UK)'s UK sales",
+    "player_sales_subway": "Subway UK's UK sales",
+    "player_sales_burger_king": "Burger King UK's UK sales",
+    "player_share_mcdonalds": "McDonald's UK's share of UK QSR sales",
+    "player_share_kfc": "KFC UK's share of UK QSR sales",
+    "player_share_greggs": "Greggs's share of UK QSR sales",
+    "player_share_dominos": "Domino's Pizza Group (UK)'s share of UK QSR sales",
+    "player_share_subway": "Subway UK's share of UK QSR sales",
+    "player_share_burger_king": "Burger King UK's share of UK QSR sales",
+    "qsr_avg_transaction": "average spend per transaction at UK quick-service restaurants"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/bps)",
+        "percentage point": "'{token}' is not '%' (percentage points/pp/bps)",
+        "pp": "'{token}' is not '%' (percentage points/pp/bps)",
+        "bps": "'{token}' is not '%' (percentage points/pp/bps)",
+        "basis points": "'{token}' is not '%' (percentage points/pp/bps)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "gbp_bn": {
+      "kind": "amount",
+      "for": ["GBP bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, m, million)"
+    },
+    "gbp_m": {
+      "kind": "amount",
+      "for": ["GBP m"],
+      "scale": "m",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, m, million)"
+    },
+    "outlets": {
+      "kind": "mass",
+      "for": ["outlets"],
+      "accept": {
+        "outlets": 1,
+        "outlet": 1,
+        "sites": 1,
+        "restaurants": 1,
+        "stores": 1,
+        "units": 1,
+        "locations": 1,
+        "thousand outlets": 1000,
+        "thousand sites": 1000
+      },
+      "refuse": {
+        "businesses": "'{token}' counts businesses, not outlets (one business may run many outlets)",
+        "companies": "'{token}' counts companies, not outlets (one company may run many outlets)",
+        "employees": "'{token}' counts people, not outlets",
+        "jobs": "'{token}' counts jobs, not outlets"
+      },
+      "scalable": ["outlets", "sites", "restaurants", "units"],
+      "otherwise": "'{token}' is not a count of outlets"
+    },
+    "per_transaction": {
+      "kind": "price",
+      "for": ["GBP/transaction"],
+      "accept": {
+        "per transaction": "transaction",
+        "a transaction": "transaction",
+        "per order": "transaction",
+        "an order": "transaction",
+        "per visit": "transaction",
+        "a visit": "transaction",
+        "per ticket": "transaction",
+        "per bill": "transaction",
+        "per check": "transaction",
+        "average transaction value": "transaction",
+        "average transaction": "transaction",
+        "ATV": "transaction",
+        "average spend per visit": "transaction",
+        "average order value": "transaction"
+      },
+      "refuse": {
+        "per head": "'{token}' is spend per person, not per transaction",
+        "a head": "'{token}' is spend per person, not per transaction",
+        "per person": "'{token}' is spend per person, not per transaction",
+        "per capita": "'{token}' is spend per person, not per transaction",
+        "average spend per head": "'{token}' is spend per person, not per transaction",
+        "spend per head": "'{token}' is spend per person, not per transaction"
+      },
+      "otherwise": "'{token}' is not a spend per transaction"
+    }
+  },
+  "scaleWords": { "m": 1, "thousand": 0.001, "k": 0.001 },
+  "currencies": {
+    "GBP": ["GBP", "£", "pounds", "pound", "sterling", "pounds sterling"],
+    "USD": ["USD", "US$", "$", "dollars", "dollar"],
+    "EUR": ["EUR", "€", "euro", "euros"]
+  },
+  "signWords": {
+    "up": ["surged", "jumped", "soared", "climbed"],
+    "down": ["slipped", "dipped", "plunged", "slumped"]
+  },
+  "measurePatterns": {
+    "shareInClause": [
+      "\\bmarket\\s+shares?\\b",
+      "\\b(?:made|make|makes|making)\\s+up\\b",
+      "\\bshare\\s+of\\s+(?:the\\s+)?(?:UK\\s+)?(?:QSR|quick[- ]service|fast[- ]food)\\b",
+      "%\\s*of\\s+(?:all\\s+|total\\s+|the\\s+)?(?:UK\\s+)?(?:QSR\\s+|quick[- ]service\\s+(?:restaurant\\s+)?|fast[- ]food\\s+)?(?:sales|spend|spending|market)\\b"
+    ]
+  },
+  "usPageRule": {
+    "hostSuffixes": [],
+    "textMarkers": []
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "government, statistics office, parliament and regulators",
+      "hostPatterns": [".gov.uk", "parliament.uk"]
+    },
+    "2": {
+      "label": "industry associations and company results and filings",
+      "hostPatterns": [
+        "ukhospitality.org.uk",
+        "mcdonalds.com",
+        "mcdonalds.co.uk",
+        "kfc.co.uk",
+        "yum.com",
+        "greggs.co.uk",
+        "dominos.co.uk",
+        "subway.com",
+        "burgerking.co.uk",
+        "londonstockexchange.com"
+      ]
+    },
+    "3": {
+      "label": "trade press",
+      "hostPatterns": ["bighospitality.co.uk", "thecaterer.com", "propelinfo.com", "morningadvertiser.co.uk"]
+    },
+    "4": {
+      "label": "other",
+      "hostPatterns": []
+    }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "UK quick service restaurant market size 2025 2024 2023 2022 £bn sales annual growth Circana Lumina Intelligence",
+      "B": "UK fast food market value 2022-2025 GBP billion QSR consumer spending growth Kantar MCA Statista"
+    },
+    "T2": {
+      "A": "UK QSR market by segment 2024 share of sales burger chicken pizza sandwich bakery coffee",
+      "B": "UK fast food sales split by category 2024 burger chicken pizza coffee shops bakery percentage of QSR market Lumina Circana"
+    },
+    "T3": {
+      "A": "number of quick service restaurant outlets UK 2024 2023 fast food sites count CGA Lumina Intelligence",
+      "B": "UK fast food outlets total 2024 2023 number of QSR sites takeaway outlets ONS business counts"
+    },
+    "T4": {
+      "A": "delivery share of UK QSR sales 2024 2023 percentage of quick service restaurant sales delivered Just Eat Deliveroo Uber Eats",
+      "B": "UK fast food delivery as a share of sales 2023 2024 Circana Kantar delivery channel % of QSR spend"
+    },
+    "T5": {
+      "A": "McDonald's UK sales 2024 KFC UK system sales Greggs total sales 2024 Domino's Pizza Group UK system sales Subway UK Burger King UK sales",
+      "B": "UK fast food chains ranked by sales 2024 McDonald's KFC Greggs Domino's Subway Burger King £m annual results Companies House accounts"
+    },
+    "T6": {
+      "A": "UK QSR market share 2024 McDonald's KFC Greggs Domino's Subway Burger King",
+      "B": "share of UK fast food market 2024 by brand McDonald's Greggs KFC Domino's Subway Burger King % Kantar Circana"
+    },
+    "T7": {
+      "A": "average transaction value UK quick service restaurants 2024 average spend per visit fast food £",
+      "B": "UK QSR average spend per transaction 2024 fast food average ticket GBP Circana CREST"
+    }
+  },
+  "knownUrls": []
+}

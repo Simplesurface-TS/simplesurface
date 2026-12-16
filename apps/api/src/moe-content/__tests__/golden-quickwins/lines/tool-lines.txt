@@ -1,0 +1,64 @@
+{
+  "failed": {
+    "search": {
+      "text": "A search failed",
+      "line": "failed.search"
+    },
+    "read": {
+      "text": "A page read failed",
+      "line": "failed.read"
+    },
+    "calculate": {
+      "text": "A calculation failed",
+      "line": "failed.calculate"
+    },
+    "place_on_canvas": {
+      "text": "Placing on the canvas failed",
+      "line": "failed.place_on_canvas"
+    },
+    "change_on_canvas": {
+      "text": "Changing the canvas failed",
+      "line": "failed.change_on_canvas"
+    },
+    "make_file": {
+      "text": "The file offer failed",
+      "line": "failed.make_file"
+    },
+    "put_in_report": {
+      "text": "Putting it into the simpledoc failed",
+      "line": "failed.put_in_report"
+    },
+    "edit_simpledoc": {
+      "text": "Changing the simpledoc failed",
+      "line": "failed.edit_simpledoc"
+    },
+    "edit_file": {
+      "text": "Changing the file failed",
+      "line": "failed.edit_file"
+    },
+    "edit_simplesheet": {
+      "text": "Changing the simplesheet failed",
+      "line": "failed.edit_simplesheet"
+    },
+    "rename_file": {
+      "text": "Renaming the file failed",
+      "line": "failed.rename_file"
+    },
+    "read_help": {
+      "text": "Reading a help page failed",
+      "line": "failed.read_help"
+    },
+    "no_such_tool": {
+      "text": "A step failed",
+      "line": "failed.step"
+    }
+  },
+  "read": "Read Q3 report.pdf",
+  "unread": "Couldn't read Q3 report.pdf",
+  "placed": "Placed on the canvas: a table",
+  "placedMany": "Placed on the canvas: a table, a chart and a picture",
+  "changed": "Changed on the canvas: a note",
+  "both": "Placed on the canvas: a table. Changed: a note and a text block",
+  "nothing": "",
+  "offered": "Offered a file"
+}

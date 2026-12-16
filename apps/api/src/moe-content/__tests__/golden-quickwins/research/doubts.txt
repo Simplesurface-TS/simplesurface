@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "ratio_word",
+    "claim": "Sales doubled over the period as the market widened and more buyers came in, the market widened and more buyers came in, the market widened and more buyers came in, the market widened and more buyers…",
+    "why": "\"doubled\" has no two figures beside it to check it"
+  }
+]

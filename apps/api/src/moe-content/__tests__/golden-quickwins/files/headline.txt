@@ -1,0 +1,7 @@
+[
+  "Growth was 40% in 2024",
+  "Growth was {S1:n1} in 2024",
+  "Discounters across the whole of Germany now sell private label coffee pods in nearly every one of their stores at prices well under the brands",
+  "Discounters across the whole of Germany now sell private label coffee pods in nearly every one of their stores at prices well under the brands",
+  "Discounters across the whole of Germany now sell private label coffee pods in nearly every one of their"
+]

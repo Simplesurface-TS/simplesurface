@@ -1,0 +1,11 @@
+{
+  "noReport": "No offer: There is no report yet. When the analyst asked for a DOCX, that asks for the simpledoc too: put the material into it, then call make_file again. Otherwise tell the analyst that in one line, put nothing into the simpledoc unasked, and do not call make_file again this turn.",
+  "noBox": "No offer: XLSX files can't be made here yet. Tell the analyst that in one line. Do not call make_file again this turn.",
+  "noBoxOther": "No offer: Those files can't be made here yet. Tell the analyst that in one line. Do not call make_file again this turn.",
+  "other": "No offer: Something else.",
+  "plain": "No offer: No error named.",
+  "offered": "Offer shown: Slides of the simpledoc (\"Coffee 'pods'\"), about 12 slides. The analyst starts it with the \"Make slides\" button. State these counts as given.",
+  "same": "This card is already open: offer://o1, under an earlier answer in this chat. Under this answer the analyst sees a link, \"The card is above\", that brings it into view; they start it with the \"Make slides\" button on that card. No second card was made.",
+  "replacesEdited": "Offer shown: Slides of the simpledoc (\"Coffee 'pods'\"), about 12 slides. The analyst starts it with the \"Make slides\" button. State these counts as given.\nThis card replaces offer://o0, which the analyst had changed on the card. Their changes are kept there: read it, and say in one line what the new card keeps or drops of them.",
+  "noOutline": "No offer: slides need their outline. Call make_file again with `outline`: one row per slide after the cover, in the order agreed, each with its title (the slide's point as a sentence) and `from` (the answer numbers and simpledoc part titles it is made from)."
+}

@@ -1,0 +1,37 @@
+{
+  "question": "Who are the main suppliers of inference capacity, and has the 2027 market size estimate changed? Add what you find to the report.",
+  "markdownFile": "moe-answer.md",
+  "sources": [
+    {
+      "localN": 1,
+      "title": "Neocloud Market Overview",
+      "url": "https://cloudwatch.example.com/neocloud-overview/?utm_source=moe",
+      "note": "Already in the working doc as source 9, written with a trailing slash and a tracking parameter. Must keep number 9."
+    },
+    {
+      "localN": 2,
+      "title": "Quarterly Inference Spend Update, Q3 2026",
+      "url": "https://marketdata.example.org/inference-spend-update-q3-2026",
+      "note": "New. Must take the next free number, 13."
+    },
+    {
+      "localN": 3,
+      "title": "GPU Rental Price Index (Exa library)",
+      "url": "https://exa.ai/library/gpu-rental-price-index",
+      "note": "A library stub on exa.ai: a title and an index page, no article behind it. Takes number 14."
+    }
+  ],
+  "expect": {
+    "newSections": ["Part 2 — Supplier landscape and sourcing options"],
+    "revisedSections": ["1.1 Market size and growth"],
+    "conflict": {
+      "section": "1.1",
+      "measure": "Global inference compute spend in 2027",
+      "existing": "$48.2B",
+      "incoming": "$44.9B"
+    },
+    "chatTalkThatMustNotLand": ["Here is what the sources say", "I can go further into contract structures"],
+    "sourceNumbers": { "1": 9, "2": 13, "3": 14 },
+    "sourcesAfter": 14
+  }
+}

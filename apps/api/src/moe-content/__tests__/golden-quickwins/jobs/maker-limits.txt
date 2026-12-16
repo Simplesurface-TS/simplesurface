@@ -1,0 +1,26 @@
+{
+  "casual": {
+    "limits": {
+      "capUsd": 0.5,
+      "timeMs": 600000,
+      "maxTokens": 24000
+    },
+    "firstCall": {
+      "maxTokens": 24000,
+      "timeoutMs": 600000
+    },
+    "failed": "The spreadsheet couldn't be made. The same problems came back, so it stopped there."
+  },
+  "serious": {
+    "limits": {
+      "capUsd": 1.5,
+      "timeMs": 1200000,
+      "maxTokens": 32000
+    },
+    "firstCall": {
+      "maxTokens": 32000,
+      "timeoutMs": 900000
+    },
+    "failed": "The spreadsheet couldn't be made. The same problems came back, so it stopped there."
+  }
+}

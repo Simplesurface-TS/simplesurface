@@ -1,0 +1,352 @@
+{
+  "_comment": "Saudi Arabia data centre market, drafted blind on 2026-09-26 for probe0's stress test: no search, page or number was looked at; words come from general knowledge of how the Saudi government, operators, hyperscalers, brokers and market studies write about the market. Report type: a market report (strict), Ken Research's 'Market overview'. English (languages ['en']). Concept keys as sections A-C: a key, or '<key>_<component>' (dc_type_share_colocation, operator_capacity_center3, dc_investment_aws). Words shared by several concepts (capacity, share, investment) are family words of a component concept, so they are neutral for every field whose own word they are not. Capacity is IT load in MW, a 'mass' kind (GW = 1000 MW); MWh/GWh/TWh (energy), MVA, floor area and racks are refused. Money is USD bn only; SAR is listed as a currency so a riyal amount binds and is refused rather than read as dollars. Cities (Riyadh, Jeddah, Dammam) are NOT region words: announcements name the city in the same clause as the country, which would make the region ambiguous; a city-only figure is a notThis instead. Hyperscaler investments are dated by their announcement year (currentPeriod, like section C's scheme outlays). Source groups: the publishers this topic will likely hit go to data/sources.json (the task asked for the global list), so sourceGroups is empty here.",
+  "languages": ["en"],
+  "regions": {
+    "saudi_arabia": ["Saudi Arabia", "Saudi", "KSA", "Kingdom of Saudi Arabia"]
+  },
+  "otherRegions": [
+    "global",
+    "globally",
+    "worldwide",
+    "GCC",
+    "Gulf Cooperation Council",
+    "Middle East",
+    "MENA",
+    "MEA",
+    "Middle East and Africa",
+    "UAE",
+    "United Arab Emirates",
+    "Dubai",
+    "Abu Dhabi",
+    "Qatar",
+    "Bahrain",
+    "Kuwait",
+    "Oman",
+    "Egypt",
+    "Turkey",
+    "Israel",
+    "India",
+    "United States",
+    "Europe"
+  ],
+  "concepts": {
+    "dc_market_value": {
+      "cueWords": [
+        "market size",
+        "market value",
+        "valued at",
+        "market was valued",
+        "market revenue",
+        "worth",
+        "size of the market",
+        "revenue",
+        "revenues"
+      ],
+      "confusables": [
+        "investment",
+        "investments",
+        "capex",
+        "capital expenditure",
+        "construction",
+        "spending",
+        "CAGR",
+        "capacity"
+      ],
+      "otherProducts": [
+        "colocation market",
+        "hyperscale data center market",
+        "hyperscale data centre market",
+        "edge data center",
+        "edge data centre",
+        "modular data center",
+        "modular data centre",
+        "data center construction",
+        "data centre construction",
+        "data center infrastructure",
+        "data centre infrastructure",
+        "data center cooling",
+        "data centre cooling",
+        "data center power",
+        "data centre power",
+        "cloud services",
+        "cloud computing",
+        "public cloud",
+        "IT services",
+        "server market"
+      ],
+      "ownProduct": ["data centre", "data center", "data centres", "data centers", "datacenter", "datacentre"]
+    },
+    "dc_it_capacity": {
+      "cueWords": [
+        "installed capacity",
+        "IT capacity",
+        "IT load",
+        "IT load capacity",
+        "installed IT capacity",
+        "operational capacity",
+        "live capacity",
+        "data centre capacity",
+        "data center capacity",
+        "capacity"
+      ],
+      "confusables": [
+        "under construction",
+        "pipeline",
+        "planned",
+        "announced",
+        "power demand",
+        "consumption",
+        "target"
+      ],
+      "otherProducts": [
+        "power generation capacity",
+        "generation capacity",
+        "renewable energy capacity",
+        "solar capacity",
+        "power plant",
+        "subsea cable",
+        "bandwidth"
+      ],
+      "ownProduct": ["data centre", "data center", "data centres", "data centers", "datacenter", "datacentre"]
+    },
+    "dc_pipeline_capacity": {
+      "cueWords": ["under construction", "pipeline", "under development", "being built", "in the pipeline"],
+      "confusables": ["operational", "installed", "live", "announced", "planned", "target"],
+      "ownProduct": ["data centre", "data center", "data centres", "data centers", "datacenter", "datacentre"]
+    },
+    "dc_type_share": {
+      "cueWords": ["share", "market share", "revenue share", "accounted for", "segment", "by type"],
+      "confusables": ["capacity", "MW", "growth", "CAGR", "percentage points"],
+      "ownProduct": ["data centre", "data center", "data centres", "data centers", "datacenter", "datacentre"],
+      "components": {
+        "colocation": {
+          "cueWords": ["colocation", "co-location", "colo", "wholesale colocation", "retail colocation", "multi-tenant"]
+        },
+        "hyperscale": {
+          "cueWords": ["hyperscale", "hyperscaler", "hyperscalers", "self-build", "cloud service providers"]
+        },
+        "enterprise": { "cueWords": ["enterprise", "on-premise", "on-premises", "in-house", "captive"] }
+      }
+    },
+    "operator_capacity": {
+      "cueWords": [
+        "capacity",
+        "IT capacity",
+        "IT load",
+        "installed capacity",
+        "operational capacity",
+        "live capacity",
+        "data centre capacity",
+        "data center capacity",
+        "operates",
+        "portfolio"
+      ],
+      "confusables": ["under construction", "pipeline", "planned", "announced", "revenue", "market share"],
+      "components": {
+        "center3": { "cueWords": ["center3", "stc"] },
+        "mobily": { "cueWords": ["Mobily", "Etihad Etisalat"] },
+        "gdh": { "cueWords": ["Gulf Data Hub", "GDH"] },
+        "ezditek": { "cueWords": ["Ezditek"] }
+      }
+    },
+    "dc_investment": {
+      "cueWords": [
+        "invest",
+        "investment",
+        "investments",
+        "investing",
+        "committed",
+        "commitment",
+        "pledged",
+        "plans to invest",
+        "will invest",
+        "to spend"
+      ],
+      "confusables": ["revenue", "sales", "valuation", "market size", "market value", "GDP", "jobs"],
+      "components": {
+        "aws": { "cueWords": ["AWS", "Amazon Web Services", "Amazon"] },
+        "oracle": { "cueWords": ["Oracle", "Oracle Cloud", "OCI"] },
+        "microsoft": { "cueWords": ["Microsoft", "Azure", "Microsoft Azure"] },
+        "google": { "cueWords": ["Google Cloud", "Google", "Alphabet"] },
+        "humain_aws": { "cueWords": ["HUMAIN", "AI Zone"] },
+        "datavolt": { "cueWords": ["DataVolt"] }
+      }
+    }
+  },
+  "conceptPhrases": {
+    "dc_market_value": "Saudi data centre market value",
+    "dc_it_capacity": "operational data centre IT capacity in Saudi Arabia",
+    "dc_pipeline_capacity": "data centre IT capacity under construction in Saudi Arabia",
+    "dc_type_share_colocation": "colocation's share of the Saudi data centre market",
+    "dc_type_share_hyperscale": "hyperscale's share of the Saudi data centre market",
+    "dc_type_share_enterprise": "enterprise data centres' share of the Saudi data centre market",
+    "operator_capacity_center3": "center3's operational IT capacity in Saudi Arabia",
+    "operator_capacity_mobily": "Mobily's operational IT capacity in Saudi Arabia",
+    "operator_capacity_gdh": "Gulf Data Hub's operational IT capacity in Saudi Arabia",
+    "operator_capacity_ezditek": "Ezditek's operational IT capacity in Saudi Arabia",
+    "dc_investment_aws": "AWS's announced Saudi cloud region investment",
+    "dc_investment_oracle": "Oracle's announced Saudi cloud investment",
+    "dc_investment_microsoft": "Microsoft's announced Saudi datacenter investment",
+    "dc_investment_google": "Google Cloud and PIF's announced AI hub investment",
+    "dc_investment_humain_aws": "AWS and HUMAIN's announced AI Zone investment",
+    "dc_investment_datavolt": "DataVolt's announced NEOM AI campus investment"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/bps)",
+        "percentage point": "'{token}' is not '%' (percentage points/pp/bps)",
+        "pp": "'{token}' is not '%' (percentage points/pp/bps)",
+        "bps": "'{token}' is not '%' (percentage points/pp/bps)",
+        "basis points": "'{token}' is not '%' (percentage points/pp/bps)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "it_power": {
+      "kind": "mass",
+      "for": ["MW"],
+      "accept": {
+        "MW": 1,
+        "megawatts": 1,
+        "megawatt": 1,
+        "IT MW": 1,
+        "MW IT": 1,
+        "GW": 1000,
+        "gigawatts": 1000,
+        "gigawatt": 1000,
+        "kW": 0.001,
+        "kilowatts": 0.001
+      },
+      "refuse": {
+        "MWh": "'{token}' is energy (MWh), not capacity (MW)",
+        "GWh": "'{token}' is energy (MWh), not capacity (MW)",
+        "TWh": "'{token}' is energy (MWh), not capacity (MW)",
+        "kWh": "'{token}' is energy (MWh), not capacity (MW)",
+        "MVA": "'{token}' is a grid connection rating, not IT capacity",
+        "sq m": "'{token}' is white space (floor area), not IT capacity",
+        "square metres": "'{token}' is white space (floor area), not IT capacity",
+        "square meters": "'{token}' is white space (floor area), not IT capacity",
+        "sq ft": "'{token}' is white space (floor area), not IT capacity",
+        "square feet": "'{token}' is white space (floor area), not IT capacity",
+        "racks": "'{token}' is a rack count, not IT capacity",
+        "Tbps": "'{token}' is network bandwidth, not IT capacity"
+      },
+      "otherwise": "'{token}' is not a data centre capacity in MW"
+    },
+    "usd_amount": {
+      "kind": "amount",
+      "for": ["USD bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, million, m)"
+    }
+  },
+  "scaleWords": {
+    "m": 1,
+    "M": 1,
+    "B": 1000,
+    "trillion": 1000000
+  },
+  "currencies": {
+    "USD": ["USD", "US$", "$", "dollars", "dollar", "US dollars"],
+    "SAR": ["SAR", "riyals", "riyal", "Saudi riyals"]
+  },
+  "signWords": {
+    "up": ["surged", "jumped", "soared", "climbed"],
+    "down": ["slipped", "dipped", "plunged", "slumped"]
+  },
+  "measurePatterns": {
+    "shareInClause": [
+      "\\bmarket\\s+shares?\\b",
+      "\\brevenue\\s+shares?\\b",
+      "%\\s*of\\s+(?:the\\s+)?(?:total\\s+|overall\\s+)?(?:Saudi\\s+|KSA\\s+)?(?:data\\s+cent(?:er|re)\\s+)?(?:market|revenue|capacity)\\b"
+    ]
+  },
+  "usPageRule": {
+    "hostSuffixes": [],
+    "textMarkers": []
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "government ministries, regulators and state bodies",
+      "hostPatterns": [
+        ".gov.sa",
+        "mcit.gov.sa",
+        "cst.gov.sa",
+        "sdaia.gov.sa",
+        "misa.gov.sa",
+        "spa.gov.sa",
+        "pif.gov.sa"
+      ]
+    },
+    "2": {
+      "label": "company filings and announcements",
+      "hostPatterns": [
+        "saudiexchange.sa",
+        "stc.com.sa",
+        "center3.com",
+        "mobily.com.sa",
+        "gulfdatahub.com",
+        "humain.com",
+        "datavolt.com",
+        "aboutamazon.com",
+        "aws.amazon.com",
+        "oracle.com",
+        "news.microsoft.com",
+        "blogs.microsoft.com",
+        "cloud.google.com",
+        "blog.google"
+      ]
+    },
+    "3": {
+      "label": "trade press",
+      "hostPatterns": [
+        "datacenterdynamics.com",
+        "datacentremagazine.com",
+        "capacitymedia.com",
+        "w.media",
+        "zawya.com",
+        "arabnews.com",
+        "argaam.com"
+      ]
+    },
+    "4": { "label": "other", "hostPatterns": [] }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "Saudi Arabia data center market size 2022 2023 2024 2025 USD billion revenue forecast 2030",
+      "B": "KSA data centre market value revenue USD bn 2025 2024 year-on-year growth market overview colocation hyperscale"
+    },
+    "T2": {
+      "A": "Saudi Arabia data center installed IT capacity MW 2025 2024 2023 2022 operational live capacity forecast 2030",
+      "B": "KSA data centre capacity megawatts end of 2025 operational IT load MCIT CST JLL Knight Frank"
+    },
+    "T3": {
+      "A": "Saudi Arabia data center capacity under construction MW pipeline end of 2025",
+      "B": "KSA data centre pipeline under construction megawatts 2025 JLL Knight Frank CBRE report"
+    },
+    "T4": {
+      "A": "Saudi Arabia data center market share by type colocation hyperscale enterprise 2024 %",
+      "B": "KSA data centre market segmentation colocation hyperscale enterprise revenue share 2024"
+    },
+    "T5": {
+      "A": "Saudi Arabia data center market share by type colocation hyperscale enterprise 2025 %",
+      "B": "KSA data centre market segmentation colocation hyperscale enterprise revenue share 2025"
+    },
+    "T6": {
+      "A": "center3 stc data center capacity MW Saudi Arabia 2025 2024 Mobily Gulf Data Hub Ezditek",
+      "B": "Saudi Arabia data center operators IT capacity MW center3 Mobily Gulf Data Hub Ezditek annual report 2025"
+    },
+    "T7": {
+      "A": "AWS investment Saudi Arabia cloud infrastructure region 2024 announcement billion Oracle Saudi Arabia cloud investment 2024 Microsoft Saudi Arabia datacenter region investment",
+      "B": "hyperscaler data center investment Saudi Arabia 2024 AWS Oracle Microsoft billion LEAP 2024 MCIT announcement"
+    },
+    "T8": {
+      "A": "Google Cloud PIF AI hub Saudi Arabia investment billion 2025 HUMAIN AWS AI Zone investment DataVolt NEOM AI data center investment",
+      "B": "Saudi Arabia AI data center investment announcements 2025 HUMAIN AWS Google Cloud PIF DataVolt NEOM Oxagon billion"
+    }
+  },
+  "knownUrls": []
+}

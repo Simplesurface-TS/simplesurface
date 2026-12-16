@@ -1,0 +1,66 @@
+{
+  "inTheirWords": [
+    [
+      "8% growth for 2025",
+      true
+    ],
+    [
+      "1200 stores",
+      true
+    ],
+    [
+      "the reader is the board",
+      true
+    ],
+    [
+      "prices fall 3% a year",
+      false
+    ],
+    [
+      "the market is mostly urban",
+      false
+    ],
+    [
+      "growth stays at twelve percent",
+      false
+    ],
+    [
+      "board members read it",
+      false
+    ],
+    [
+      "board growth pricing margins",
+      true
+    ]
+  ],
+  "split": {
+    "theirs": "8% growth for 2025; 1200 stores; the reader is the board; board growth pricing margins",
+    "moes": [
+      "prices fall 3% a year",
+      "the market is mostly urban",
+      "growth stays at twelve percent",
+      "board members read it"
+    ]
+  },
+  "offer": {
+    "args": {
+      "assumptions": "8% growth for 2025; 1200 stores; the reader is the board; board growth pricing margins; Moe's assumption: prices fall 3% a year; Moe's assumption: the market is mostly urban; Moe's assumption: growth stays at twelve percent; Moe's assumption: board members read it",
+      "slides": 6,
+      "moesAssumptions": [
+        "prices fall 3% a year",
+        "the market is mostly urban",
+        "growth stays at twelve percent",
+        "board members read it"
+      ]
+    },
+    "moes": [
+      "prices fall 3% a year",
+      "the market is mostly urban",
+      "growth stays at twelve percent",
+      "board members read it"
+    ],
+    "sourced": []
+  },
+  "note": "Moe's assumptions: 2% churn; 5% price rise; 10% margin; 3 new stores; and 2 more.",
+  "noteNone": null
+}

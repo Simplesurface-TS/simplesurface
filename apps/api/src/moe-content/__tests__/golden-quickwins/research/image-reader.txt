@@ -1,0 +1,13 @@
+{
+  "readings": [
+    {
+      "n": 1,
+      "ok": true,
+      "text": "Bar chart of revenue by region.\n\n| Region | Revenue |\n|---|---|\n| EU | 12 |"
+    }
+  ],
+  "url": "https://api.together.xyz/v1/chat/completions",
+  "max_tokens": 6000,
+  "temperature": 0.2,
+  "prompt": "Write out everything this image shows, as plain markdown, for someone who cannot see it.\n- Start with one line saying what kind of image it is (for example: bar chart, table, slide, screenshot of a web page, photo of a document).\n- Copy every piece of visible text and every number exactly as shown, with its units, currency, period, labels and footnotes.\n- Write any table as a markdown table with the same rows and columns. For a chart, give its title, axes, legend and the\n  value of every labelled data point; for a chart without value labels, say so and give the values the axis shows.\n- Describe what you see only. Do not interpret, summarise, explain trends, add context or guess at text you cannot read\n  (write [illegible] instead).\n- No preamble and no closing remarks."
+}

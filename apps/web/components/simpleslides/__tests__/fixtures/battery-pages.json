@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "id": "s_00000010",
+      "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">02</span>Capacity outlook</span><span class=\"ss-marker\">Global grid-scale battery storage</span></div><h1 class=\"ss-title\"><span class=\"ss-nb\">Grid-scale</span> battery storage capacity is set to grow <span class=\"ss-nb\">several-fold</span> by 2030.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-kicker\">Global installed battery storage capacity</div><div data-part=\"b2\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-panel\"><table class=\"ss-table\"><thead><tr><th>Period</th><th>Scenario</th><th class=\"ss-num\">Capacity</th></tr></thead><tbody><tr><td>End of 2024</td><td>Installed base</td><td class=\"ss-num\">~<span class=\"fig\" data-fig=\"S2:n1\" data-src=\"S2\">150</span> GW</td></tr><tr class=\"ss-focus\"><td>2030</td><td>IEA Stated Policies</td><td class=\"ss-num\"><span class=\"fig\" data-fig=\"S2:n2\" data-src=\"S2\">790</span> GW</td></tr><tr><td>2030</td><td>IEA Net Zero Emissions</td><td class=\"ss-num\"><span class=\"fig\" data-fig=\"S2:n3\" data-src=\"S2\">1,200–1,500</span> GW</td></tr></tbody></table></div><p class=\"ss-note\">The outlook spans distinct policy scenarios, not a single forecast range.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-kicker\">Stated-policy case</div><p class=\"ss-lede\"><span class=\"fig\" data-fig=\"S2:n2\" data-src=\"S2\">790</span> GW by 2030 puts substantial expansion inside the existing policy outlook.</p><div class=\"ss-kicker\">Policy-driven upside</div><p>Net zero requires <span class=\"fig\" data-fig=\"S2:n3\" data-src=\"S2\">1,200–1,500</span> GW by 2030—a materially larger deployment opportunity.</p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: Battery Energy Storage Systems: Energy Market Review, Challenges, and Opportunities in Frequency Control…</div><div class=\"ss-page\">02 / 06</div></footer></section>",
+      "runs": [
+        ["Grid-scale battery storage capacity is set to grow several-fold by 2030."],
+        ["Global installed battery storage capacity"],
+        ["Period"],
+        ["Scenario"],
+        ["Capacity"],
+        ["End of 2024"],
+        ["Installed base"],
+        ["~", " GW"],
+        ["2030"],
+        ["IEA Stated Policies"],
+        ["", " GW"],
+        ["2030"],
+        ["IEA Net Zero Emissions"],
+        ["", " GW"],
+        ["The outlook spans distinct policy scenarios, not a single forecast range."],
+        ["Stated-policy case"],
+        ["", " GW by 2030 puts substantial expansion inside the existing policy outlook."],
+        ["Policy-driven upside"],
+        ["Net zero requires ", " GW by 2030—a materially larger deployment opportunity."]
+      ]
+    },
+    {
+      "id": "s_00000012",
+      "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">04</span>Storage economics</span><span class=\"ss-marker\">Global grid-scale battery storage</span></div><h1 class=\"ss-title\">Battery pack and system costs are falling sharply, improving <span class=\"ss-nb\">grid-scale</span> storage economics.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-kicker\">Pack cost reset</div><div style=\"height:340px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 555 255\" width=\"100%\" height=\"100%\" preserveAspectRatio=\"xMidYMid meet\" font-family=\"&quot;Geist&quot;, Arial, &quot;Liberation Sans&quot;, Arimo, Helvetica, sans-serif\" role=\"img\"><defs><marker id=\"ss-arrow-c1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#5B6576\"/></marker></defs><text x=\"0\" y=\"11.23\" font-size=\"12\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"700\">Lithium-ion battery pack cost (USD/kWh)</tspan></text><text x=\"0\" y=\"28.8\" font-size=\"10\" fill=\"#5B6576\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">USD per kWh, 2023–2025</tspan></text><rect x=\"110.75\" y=\"65.35\" width=\"56\" height=\"171.65\" fill=\"#B7BFCA\" stroke=\"none\"/><text x=\"138.75\" y=\"61.71\" font-size=\"10\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">139</tspan></text><rect x=\"388.25\" y=\"150.56\" width=\"56\" height=\"86.44\" fill=\"#1F9A90\" stroke=\"none\"/><text x=\"416.25\" y=\"146.92\" font-size=\"10\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">70</tspan></text><line x1=\"0\" y1=\"237\" x2=\"555\" y2=\"237\" stroke=\"#D5DAE2\" stroke-width=\"0.75\"/><text x=\"138.75\" y=\"252.36\" font-size=\"10\" fill=\"#5B6576\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">2023</tspan></text><text x=\"416.25\" y=\"252.36\" font-size=\"10\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">2025</tspan></text></svg></div><p class=\"ss-note\">The 2025 estimate is for stationary applications.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-panel ss-tint\"><div class=\"ss-kicker\">System cost outlook</div><p class=\"ss-lede\">BESS costs are projected to fall from <span class=\"fig\" data-fig=\"S4:n1\" data-src=\"S4\">USD 150</span>/kWh in 2020 to <span class=\"fig\" data-fig=\"S4:n2\" data-src=\"S4\">USD 52</span>/kWh by 2030.</p></div><p class=\"ss-lede\">Stationary packs reach roughly <span class=\"fig\" data-fig=\"S5:n2\" data-src=\"S5\">USD 70</span>/kWh by 2025, versus <span class=\"fig\" data-fig=\"S5:n1\" data-src=\"S5\">USD 139</span>/kWh in 2023.</p><p class=\"ss-note\">Pack prices and BESS costs use different units; they are not directly comparable.</p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Sources: Energy Transition and Expansion of Renewable Energies; Energy storage systems for deep decarbonization: A critical review.</div><div class=\"ss-page\">04 / 06</div></footer></section>",
+      "runs": [
+        ["Battery pack and system costs are falling sharply, improving grid-scale storage economics."],
+        ["Pack cost reset"],
+        ["The 2025 estimate is for stationary applications."],
+        ["System cost outlook"],
+        ["BESS costs are projected to fall from ", "/kWh in 2020 to ", "/kWh by 2030."],
+        ["Stationary packs reach roughly ", "/kWh by 2025, versus ", "/kWh in 2023."],
+        ["Pack prices and BESS costs use different units; they are not directly comparable."]
+      ]
+    }
+  ]
+}

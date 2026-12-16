@@ -1,0 +1,84 @@
+{
+  "leadOf": [
+    "Which suppliers can commit capacity for three years?",
+    "How do European prices compare with US prices for H100 rental by quarter since 2023?",
+    "Can you add this to the report?",
+    "Who leads in India?",
+    "Should the 92% figure in Supply-side tiers be corrected to 86%?",
+    "What did BYD earn in 2025?"
+  ],
+  "cleanNext": [
+    {
+      "q": "How do European prices compare with US prices for H100 rental by quarter since 2023?",
+      "startsPart": null
+    },
+    {
+      "q": "Who leads in India?",
+      "startsPart": null
+    }
+  ],
+  "cleanNextAll": [
+    {
+      "q": "How do European prices compare with US prices for H100 rental by quarter since 2023?",
+      "startsPart": "p"
+    },
+    {
+      "q": "Who leads in India?",
+      "startsPart": "p"
+    }
+  ],
+  "asksToMake": [
+    [
+      "Can you add this to the report?",
+      true
+    ],
+    [
+      "Draft the silicon-share slide next?",
+      true
+    ],
+    [
+      "and now make the deck",
+      true
+    ],
+    [
+      "Shall we update part 3?",
+      true
+    ],
+    [
+      "Do you want me to export a table of prices?",
+      true
+    ],
+    [
+      "Should the 92% figure in Supply-side tiers be corrected to 86%?",
+      true
+    ],
+    [
+      "Does it need to be updated for 2025?",
+      true
+    ],
+    [
+      "How do suppliers price presentation templates?",
+      false
+    ],
+    [
+      "Who are the largest providers in Europe?",
+      false
+    ],
+    [
+      "What should be added to the market estimate?",
+      false
+    ]
+  ],
+  "nudge": {
+    "gap4": "unseen",
+    "gap3": null,
+    "words8": "unseen",
+    "words7": null
+  },
+  "candidate": {
+    "at300": "unseen",
+    "at305": null
+  },
+  "digest": "Q: First question qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq\nA: First answer a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\nQ: Second question?\nA (the latest answer): Latest opening b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b [...]  c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c closing d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d",
+  "digestNewest": "Q: Second question?\nA (the latest answer): Latest opening b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b [...]  c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c closing d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d d"
+}

@@ -1,0 +1,5 @@
+[
+  "Source: Pod market note. Growth rates, shares, ratios and totals calculated from these figures.",
+  "Source: Pod market note.",
+  "Growth rates, shares, ratios and totals calculated from these figures."
+]

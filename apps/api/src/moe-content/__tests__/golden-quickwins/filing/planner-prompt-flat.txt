@@ -1,0 +1,10 @@
+{
+  "length": 7582,
+  "sha": "2031b9017d5f227c",
+  "head": "SIMPLEDOC MAP\nTitle: EV Market Report · 120 sections · 0 sources\nsid | number | heading | words | …\nsec00001 | 1 | ## Section 1 on the market for electric vehicles and their batt | 101w\nsec00002 | 2 | ## Section 2 on the market for electric vehicles and their batt | 102w\nsec00003 | 3 | ## Section 3 ",
+  "cuts": [
+    "sid | number | heading | words | …",
+    "(52 more sections not listed)",
+    "[… the rest of this answer is left out here]"
+  ]
+}

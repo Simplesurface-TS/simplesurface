@@ -1,0 +1,14 @@
+[
+  {
+    "role": "user",
+    "content": "x"
+  },
+  {
+    "role": "assistant",
+    "content": "{}"
+  },
+  {
+    "role": "user",
+    "content": "Code checked this slide and rejected it:\n- headline too long\n- bad ref\nFix only what failed: keep the skeleton and from; shorten or reword; choose other refs, or another block that fits the same facts. A worked-out figure code refused cannot be forced: use a figure the facts state, or drop that point. Return the whole corrected slide as JSON only."
+  }
+]

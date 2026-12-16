@@ -1,0 +1,19 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (0)
+None.
+
+REPORT
+None yet.
+
+PLAN
+No simpledoc, so no plan.
+
+ATTENTION
+The document panel is open with nothing in it.
+
+CANVAS
+Closed · 1 block: "One".
+
+THREAD
+2 answers so far: 1 "Market size" · 2 "Who leads".

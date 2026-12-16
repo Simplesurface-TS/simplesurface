@@ -1,0 +1,9 @@
+{
+  "none": "",
+  "oneRow": "I kept 1 table row from the answer as written; the sources cited don't show its figure. Check the table “Year · Installations”.",
+  "twoRows": "I kept 2 table rows from the answer as written; the sources cited don't show their figures. Check the table “Year · Installations”.",
+  "unnamed": "I kept 1 table row from the answer as written; the sources cited don't show its figure.",
+  "restoredNone": "",
+  "restoredOne": "I put back 1 table row of the answer's tables that the rewrite had left out.",
+  "restoredTwo": "I put back 2 table rows of the answer's tables that the rewrite had left out."
+}

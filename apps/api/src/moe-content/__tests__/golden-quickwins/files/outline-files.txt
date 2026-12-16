@@ -1,0 +1,11 @@
+[
+  {
+    "fromLabel": "From: file “Pod sales by brand.xlsx”",
+    "flag": null
+  },
+  {
+    "fromLabel": "From: file “Board pack.docx”",
+    "flag": "Moe hasn't read file “Board pack.docx” yet: remove it, or ask Moe to read it."
+  },
+  "Moe hasn't read file “Board pack.docx” yet: Moe reads it first."
+]

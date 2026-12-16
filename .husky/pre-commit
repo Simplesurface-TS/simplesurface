@@ -1,0 +1,33 @@
+#!/usr/bin/env sh
+# Sprint 13 (B1) — pre-commit hook intentionally minimal.
+#
+# Pre-13 this ran `pnpm exec lint-staged`, which auto-formatted +
+# auto-fixed staged files via prettier + eslint --fix. The path
+# stashes the working tree before applying the formatters and
+# restores from stash on parse failure. CTPO got bitten by this
+# during the 12.6 deploy chain: an intentional prettier parse
+# failure (a JSON file with mid-edit syntax) caused the stash-
+# restore step to wipe hand-edits the developer had made between
+# `git add` and `git commit`. lint-staged + a prettier failure =
+# silent data loss of in-progress work.
+#
+# Replacement strategy (per CTPO direction):
+#   - pre-commit: do nothing. Editors auto-format on save for the
+#     vast majority of files; the rest get caught by pre-push or
+#     by CI's `pnpm format:check`.
+#   - pre-push (.husky/pre-push): runs `pnpm typecheck` (existing
+#     12.6 D3.2 wiring). If we want format enforcement on push
+#     too, add `pnpm format:check` there — it's read-only, so no
+#     risk of stash-induced data loss.
+#
+# This file deliberately has no command. The hook still fires
+# (so devs can see in `git config core.hooksPath` that husky is
+# wired) but doesn't mutate anything.
+#
+# To opt back into auto-format locally, an individual dev can
+# run `pnpm format` explicitly before committing. The CI gate
+# (`pnpm format:check`) is the system-level enforcement; this
+# hook is no longer the safety net.
+
+# Intentionally empty. See comment above.
+exit 0

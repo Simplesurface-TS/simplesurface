@@ -1,0 +1,967 @@
+{
+  "asOf": "2026-09-24",
+  "title": "AI adoption in Indian banking (commentary, lenient sources)",
+  "section": "market",
+  "definitions": {
+    "adoption_share_ai": {
+      "definition": "The share of banks in India that use artificial intelligence (AI or machine learning, generative AI included) in at least one live or pilot use case, as a survey of banks (or of regulated entities, reported for banks) finds it in the survey year, in % of the banks surveyed.",
+      "notThis": [
+        "a survey of all financial-services firms (NBFCs, insurers, fintechs) with no banks-only figure",
+        "a global or Asia-Pacific survey",
+        "the share of banks that only plan, intend or are exploring AI",
+        "the share of generative AI users only",
+        "the share of executives or employees (not of banks) who use AI",
+        "the share of banks' budget or IT spend going to AI"
+      ]
+    },
+    "adoption_share_genai": {
+      "definition": "The share of banks in India that use or pilot generative AI (GenAI, large language models) in at least one use case, as a survey of banks (or of regulated entities, reported for banks) finds it in the survey year, in % of the banks surveyed.",
+      "notThis": [
+        "the share using any AI or machine learning (not generative AI specifically)",
+        "the share of banks that only plan, intend or are exploring GenAI",
+        "a survey of all financial-services firms with no banks-only figure",
+        "a global or Asia-Pacific survey",
+        "the share of employees or customers using GenAI tools"
+      ]
+    },
+    "ai_policy_share": {
+      "definition": "The share of banks in India that have a board-approved policy governing their use of AI, as a survey of banks (or of regulated entities, reported for banks) finds it in the survey year, in % of the banks surveyed.",
+      "notThis": [
+        "the share with a general IT, data or cyber-security policy",
+        "the share that use AI (adoption, not governance)",
+        "the share planning to adopt an AI policy",
+        "a survey of all financial-services firms with no banks-only figure",
+        "a global survey"
+      ]
+    },
+    "it_spend_sector": {
+      "definition": "Total IT spending by banks in India in the calendar year (hardware, software, IT services and in-house technology), as an IT research firm or industry body sizes it -- a 'banking and securities' vertical counts -- in USD bn.",
+      "notThis": [
+        "India's IT spending across all industries",
+        "BFSI spending with insurance included",
+        "global or Asia-Pacific banking IT spending",
+        "one bank's technology spend",
+        "spending on AI alone",
+        "an Indian fiscal-year figure or a forecast for a later year"
+      ]
+    },
+    "ai_banking_market": {
+      "definition": "The size (revenue) of the market for AI solutions in India's banking sector in the calendar year -- a banking and financial services (BFSI) figure counts when the publisher sizes the two as one market -- in USD bn.",
+      "notThis": [
+        "the global AI in banking or AI in BFSI market",
+        "India's whole AI market (all industries)",
+        "AI in insurance or fintech alone",
+        "banks' total IT spending",
+        "a forecast value for a later year (e.g. 2030) or a CAGR",
+        "venture funding raised by AI or fintech start-ups"
+      ]
+    },
+    "tech_spend_sbi": {
+      "definition": "State Bank of India (SBI)'s spending on information technology (technology or IT expenditure, operating and capital together as the bank reports it) in the Indian fiscal year (April to March), in INR crore.",
+      "notThis": [
+        "technology spend as a % of operating expenses or of revenue",
+        "the bank's total operating expenses or total capital expenditure",
+        "spending on AI alone, or on one programme (e.g. a core-banking migration)",
+        "a planned or budgeted amount for a later year",
+        "a calendar-year figure",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of State Bank of India (SBI)'s subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "tech_spend_hdfc": {
+      "definition": "HDFC Bank's spending on information technology (technology or IT expenditure, operating and capital together as the bank reports it) in the Indian fiscal year (April to March), in INR crore.",
+      "notThis": [
+        "technology spend as a % of operating expenses or of revenue",
+        "the bank's total operating expenses or total capital expenditure",
+        "spending on AI alone, or on one programme (e.g. a core-banking migration)",
+        "a planned or budgeted amount for a later year",
+        "a calendar-year figure",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of HDFC Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "tech_spend_icici": {
+      "definition": "ICICI Bank's spending on information technology (technology or IT expenditure, operating and capital together as the bank reports it) in the Indian fiscal year (April to March), in INR crore.",
+      "notThis": [
+        "technology spend as a % of operating expenses or of revenue",
+        "the bank's total operating expenses or total capital expenditure",
+        "spending on AI alone, or on one programme (e.g. a core-banking migration)",
+        "a planned or budgeted amount for a later year",
+        "a calendar-year figure",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of ICICI Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "use_cases_sbi": {
+      "definition": "The number of AI or machine-learning use cases (generative AI included) that State Bank of India (SBI) states it has live, in production, as of its fiscal year (April to March) -- counted as the bank's own annual report, results call or public statement for that year gives it.",
+      "notThis": [
+        "use cases in pilot, proof of concept or planned (the pipeline)",
+        "the number of AI models, bots, patents or employees trained",
+        "the number of customers or transactions an AI tool served",
+        "a count of digital or automation (RPA) projects that are not AI",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of State Bank of India (SBI)'s subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "use_cases_hdfc": {
+      "definition": "The number of AI or machine-learning use cases (generative AI included) that HDFC Bank states it has live, in production, as of its fiscal year (April to March) -- counted as the bank's own annual report, results call or public statement for that year gives it.",
+      "notThis": [
+        "use cases in pilot, proof of concept or planned (the pipeline)",
+        "the number of AI models, bots, patents or employees trained",
+        "the number of customers or transactions an AI tool served",
+        "a count of digital or automation (RPA) projects that are not AI",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of HDFC Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "use_cases_icici": {
+      "definition": "The number of AI or machine-learning use cases (generative AI included) that ICICI Bank states it has live, in production, as of its fiscal year (April to March) -- counted as the bank's own annual report, results call or public statement for that year gives it.",
+      "notThis": [
+        "use cases in pilot, proof of concept or planned (the pipeline)",
+        "the number of AI models, bots, patents or employees trained",
+        "the number of customers or transactions an AI tool served",
+        "a count of digital or automation (RPA) projects that are not AI",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of ICICI Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "use_cases_axis": {
+      "definition": "The number of AI or machine-learning use cases (generative AI included) that Axis Bank states it has live, in production, as of its fiscal year (April to March) -- counted as the bank's own annual report, results call or public statement for that year gives it.",
+      "notThis": [
+        "use cases in pilot, proof of concept or planned (the pipeline)",
+        "the number of AI models, bots, patents or employees trained",
+        "the number of customers or transactions an AI tool served",
+        "a count of digital or automation (RPA) projects that are not AI",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of Axis Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "use_cases_kotak": {
+      "definition": "The number of AI or machine-learning use cases (generative AI included) that Kotak Mahindra Bank states it has live, in production, as of its fiscal year (April to March) -- counted as the bank's own annual report, results call or public statement for that year gives it.",
+      "notThis": [
+        "use cases in pilot, proof of concept or planned (the pipeline)",
+        "the number of AI models, bots, patents or employees trained",
+        "the number of customers or transactions an AI tool served",
+        "a count of digital or automation (RPA) projects that are not AI",
+        "a figure for the whole banking sector or for several banks together",
+        "a figure for one of Kotak Mahindra Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "chatbot_share_hdfc": {
+      "definition": "The share of HDFC Bank's customer service queries (interactions) in the Indian fiscal year (April to March) that its AI virtual assistant or chatbot (EVA) handled end to end, without a human agent, in % of all such queries.",
+      "notThis": [
+        "the chatbot's accuracy, containment of one channel only, or a customer-satisfaction score",
+        "the number of queries the chatbot handled (a count, not a share)",
+        "the share of customers who used the chatbot",
+        "a cumulative total since launch",
+        "a figure for all banks or an industry benchmark",
+        "a figure for one of HDFC Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "chatbot_share_icici": {
+      "definition": "The share of ICICI Bank's customer service queries (interactions) in the Indian fiscal year (April to March) that its AI virtual assistant or chatbot (iPal) handled end to end, without a human agent, in % of all such queries.",
+      "notThis": [
+        "the chatbot's accuracy, containment of one channel only, or a customer-satisfaction score",
+        "the number of queries the chatbot handled (a count, not a share)",
+        "the share of customers who used the chatbot",
+        "a cumulative total since launch",
+        "a figure for all banks or an industry benchmark",
+        "a figure for one of ICICI Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "chatbot_share_axis": {
+      "definition": "The share of Axis Bank's customer service queries (interactions) in the Indian fiscal year (April to March) that its AI virtual assistant or chatbot (AXAA / Aha!) handled end to end, without a human agent, in % of all such queries.",
+      "notThis": [
+        "the chatbot's accuracy, containment of one channel only, or a customer-satisfaction score",
+        "the number of queries the chatbot handled (a count, not a share)",
+        "the share of customers who used the chatbot",
+        "a cumulative total since launch",
+        "a figure for all banks or an industry benchmark",
+        "a figure for one of Axis Bank's subsidiaries or group companies (card, insurance, securities, asset management)",
+        "a figure for another bank"
+      ]
+    },
+    "bank_frauds_cases": {
+      "definition": "The number of fraud cases reported by banks in India in the Indian fiscal year (April to March), all fraud categories together (advances, card and internet, deposits, off-balance-sheet, others), as the RBI's Annual Report or Report on Trend and Progress counts them by date of reporting, in cases.",
+      "notThis": [
+        "one category only (e.g. card and internet frauds, or advances frauds)",
+        "the amount involved (INR crore), not the number of cases",
+        "cyber-fraud complaints to the police or the NCRP portal",
+        "frauds counted by date of occurrence rather than date of reporting",
+        "a figure for NBFCs or all financial institutions together",
+        "a half-year or cumulative multi-year figure"
+      ]
+    },
+    "bank_frauds_amount": {
+      "definition": "The amount involved in fraud cases reported by banks in India in the Indian fiscal year (April to March), all fraud categories together, as the RBI's Annual Report or Report on Trend and Progress gives it by date of reporting, in INR crore.",
+      "notThis": [
+        "the number of fraud cases",
+        "one category only (e.g. advances frauds, card and internet frauds)",
+        "the amount recovered or written off",
+        "frauds counted by date of occurrence rather than date of reporting",
+        "cyber-fraud losses reported to the police or the NCRP portal",
+        "a half-year or cumulative multi-year figure"
+      ]
+    },
+    "mulehunter_banks": {
+      "definition": "The number of banks using MuleHunter.AI, the RBI Innovation Hub's AI model for finding mule accounts, as most recently stated in the year, in banks.",
+      "notThis": [
+        "the number of mule accounts identified, flagged or frozen",
+        "the number of banks in a pilot announced but not yet live, when a live count is given",
+        "banks using some other anti-fraud or mule-detection tool",
+        "the number of institutions of all kinds (NBFCs, payment banks) when banks are counted separately"
+      ]
+    },
+    "free_ai_sutras": {
+      "definition": "The number of guiding principles ('Sutras') in the RBI's FREE-AI framework (Framework for Responsible and Ethical Enablement of Artificial Intelligence), as set out in the committee's 2025 report.",
+      "notThis": [
+        "the number of strategic pillars",
+        "the number of recommendations or action points",
+        "the number of committee members",
+        "principles in another regulator's or country's AI framework"
+      ]
+    },
+    "free_ai_recommendations": {
+      "definition": "The number of recommendations in the report of the RBI's FREE-AI committee (Framework for Responsible and Ethical Enablement of Artificial Intelligence), 2025.",
+      "notThis": [
+        "the number of guiding principles (Sutras) or strategic pillars",
+        "the number of recommendations in one pillar only",
+        "recommendations of another RBI committee or another regulator"
+      ]
+    },
+    "upi_volume": {
+      "definition": "The number of transactions processed on UPI (Unified Payments Interface) in India in the Indian fiscal year (April to March), all UPI transactions (person-to-person and person-to-merchant), as NPCI or the RBI reports it, in billion transactions.",
+      "notThis": [
+        "a single month's or day's UPI transactions",
+        "the value of UPI transactions (rupees)",
+        "all digital payments together (UPI, IMPS, NEFT, cards)",
+        "UPI Lite or another UPI sub-product only",
+        "a calendar-year figure",
+        "a growth rate or share of digital payments"
+      ]
+    },
+    "upi_value": {
+      "definition": "The value of transactions processed on UPI (Unified Payments Interface) in India in the Indian fiscal year (April to March), all UPI transactions, as NPCI or the RBI reports it, in INR lakh crore.",
+      "notThis": [
+        "a single month's or day's UPI value",
+        "the number (volume) of UPI transactions",
+        "all digital payments together (UPI, IMPS, NEFT, RTGS, cards)",
+        "UPI Lite or another UPI sub-product only",
+        "a calendar-year figure",
+        "a value in USD"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.adoption:ai:2025",
+      "exhibitId": "market.adoption",
+      "targetId": "T1",
+      "label": "AI adoption in Indian banks · Share of banks using or piloting AI (survey) · 2025",
+      "concept": "adoption_share_ai",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.adoption:genai:2025",
+      "exhibitId": "market.adoption",
+      "targetId": "T1",
+      "label": "AI adoption in Indian banks · Share of banks using or piloting GenAI (survey) · 2025",
+      "concept": "adoption_share_genai",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.adoption:ai_policy:2025",
+      "exhibitId": "market.adoption",
+      "targetId": "T1",
+      "label": "AI adoption in Indian banks · Share of banks with a board-approved AI policy (survey) · 2025",
+      "concept": "ai_policy_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.adoption:genai:2024",
+      "exhibitId": "market.adoption",
+      "targetId": "T2",
+      "label": "AI adoption in Indian banks · Share of banks using or piloting GenAI (survey) · 2024",
+      "concept": "adoption_share_genai",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:it_spend:2024",
+      "exhibitId": "market.spend",
+      "targetId": "T3",
+      "label": "Technology spend · IT spending by banks in India (USD bn) · 2024",
+      "concept": "it_spend_sector",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:it_spend:2025",
+      "exhibitId": "market.spend",
+      "targetId": "T3",
+      "label": "Technology spend · IT spending by banks in India (USD bn) · 2025",
+      "concept": "it_spend_sector",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:ai_market:2024",
+      "exhibitId": "market.spend",
+      "targetId": "T4",
+      "label": "Technology spend · AI in Indian banking market size (USD bn) · 2024",
+      "concept": "ai_banking_market",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:ai_market:2025",
+      "exhibitId": "market.spend",
+      "targetId": "T4",
+      "label": "Technology spend · AI in Indian banking market size (USD bn) · 2025",
+      "concept": "ai_banking_market",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:tech_spend_sbi:FY2025",
+      "exhibitId": "market.spend",
+      "targetId": "T5",
+      "label": "Technology spend · SBI technology (IT) expenditure (INR crore) · FY2025",
+      "concept": "tech_spend_sbi",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:tech_spend_hdfc:FY2025",
+      "exhibitId": "market.spend",
+      "targetId": "T5",
+      "label": "Technology spend · HDFC Bank technology (IT) expenditure (INR crore) · FY2025",
+      "concept": "tech_spend_hdfc",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:tech_spend_icici:FY2025",
+      "exhibitId": "market.spend",
+      "targetId": "T5",
+      "label": "Technology spend · ICICI Bank technology (IT) expenditure (INR crore) · FY2025",
+      "concept": "tech_spend_icici",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:tech_spend_sbi:FY2026",
+      "exhibitId": "market.spend",
+      "targetId": "T6",
+      "label": "Technology spend · SBI technology (IT) expenditure (INR crore) · FY2026",
+      "concept": "tech_spend_sbi",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:tech_spend_hdfc:FY2026",
+      "exhibitId": "market.spend",
+      "targetId": "T6",
+      "label": "Technology spend · HDFC Bank technology (IT) expenditure (INR crore) · FY2026",
+      "concept": "tech_spend_hdfc",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.spend:tech_spend_icici:FY2026",
+      "exhibitId": "market.spend",
+      "targetId": "T6",
+      "label": "Technology spend · ICICI Bank technology (IT) expenditure (INR crore) · FY2026",
+      "concept": "tech_spend_icici",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.deployments:use_cases_sbi:FY2026",
+      "exhibitId": "market.deployments",
+      "targetId": "T7",
+      "label": "AI deployments · SBI AI use cases live (count) · FY2026",
+      "concept": "use_cases_sbi",
+      "measure": "level",
+      "units": ["use cases", "AI use cases", "use-cases"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.deployments:use_cases_hdfc:FY2026",
+      "exhibitId": "market.deployments",
+      "targetId": "T7",
+      "label": "AI deployments · HDFC Bank AI use cases live (count) · FY2026",
+      "concept": "use_cases_hdfc",
+      "measure": "level",
+      "units": ["use cases", "AI use cases", "use-cases"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.deployments:use_cases_icici:FY2026",
+      "exhibitId": "market.deployments",
+      "targetId": "T7",
+      "label": "AI deployments · ICICI Bank AI use cases live (count) · FY2026",
+      "concept": "use_cases_icici",
+      "measure": "level",
+      "units": ["use cases", "AI use cases", "use-cases"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.deployments:use_cases_axis:FY2026",
+      "exhibitId": "market.deployments",
+      "targetId": "T7",
+      "label": "AI deployments · Axis Bank AI use cases live (count) · FY2026",
+      "concept": "use_cases_axis",
+      "measure": "level",
+      "units": ["use cases", "AI use cases", "use-cases"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.deployments:use_cases_kotak:FY2026",
+      "exhibitId": "market.deployments",
+      "targetId": "T7",
+      "label": "AI deployments · Kotak Mahindra Bank AI use cases live (count) · FY2026",
+      "concept": "use_cases_kotak",
+      "measure": "level",
+      "units": ["use cases", "AI use cases", "use-cases"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:chatbot_share_hdfc:FY2026",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T8",
+      "label": "Customer service and fraud · HDFC Bank share of queries handled by its AI assistant · FY2026",
+      "concept": "chatbot_share_hdfc",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:chatbot_share_icici:FY2026",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T8",
+      "label": "Customer service and fraud · ICICI Bank share of queries handled by its AI assistant · FY2026",
+      "concept": "chatbot_share_icici",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:chatbot_share_axis:FY2026",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T8",
+      "label": "Customer service and fraud · Axis Bank share of queries handled by its AI assistant · FY2026",
+      "concept": "chatbot_share_axis",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:fraud_cases:FY2025",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T9",
+      "label": "Customer service and fraud · Bank fraud cases reported (count) · FY2025",
+      "concept": "bank_frauds_cases",
+      "measure": "level",
+      "units": ["cases", "fraud cases", "frauds"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:fraud_amount:FY2025",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T9",
+      "label": "Customer service and fraud · Amount involved in bank frauds reported (INR crore) · FY2025",
+      "concept": "bank_frauds_amount",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:fraud_cases:FY2026",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T9",
+      "label": "Customer service and fraud · Bank fraud cases reported (count) · FY2026",
+      "concept": "bank_frauds_cases",
+      "measure": "level",
+      "units": ["cases", "fraud cases", "frauds"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:fraud_amount:FY2026",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T9",
+      "label": "Customer service and fraud · Amount involved in bank frauds reported (INR crore) · FY2026",
+      "concept": "bank_frauds_amount",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.service_fraud:mulehunter_banks:2025",
+      "exhibitId": "market.service_fraud",
+      "targetId": "T10",
+      "label": "Customer service and fraud · Banks using RBI's MuleHunter.AI (count) · 2025",
+      "concept": "mulehunter_banks",
+      "measure": "level",
+      "units": ["banks", "lenders"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.context:free_ai_sutras",
+      "exhibitId": "market.context",
+      "targetId": "T11",
+      "label": "Regulation and payments context · RBI FREE-AI framework: guiding principles (Sutras) · 2025",
+      "concept": "free_ai_sutras",
+      "measure": "level",
+      "units": ["sutras", "principles"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.context:free_ai_recommendations",
+      "exhibitId": "market.context",
+      "targetId": "T11",
+      "label": "Regulation and payments context · RBI FREE-AI committee: recommendations · 2025",
+      "concept": "free_ai_recommendations",
+      "measure": "level",
+      "units": ["recommendations"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.context:upi_volume:FY2025",
+      "exhibitId": "market.context",
+      "targetId": "T12",
+      "label": "Regulation and payments context · UPI transactions (billion) · FY2025",
+      "concept": "upi_volume",
+      "measure": "level",
+      "units": ["bn transactions", "billion transactions", "crore transactions", "million transactions"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.context:upi_value:FY2025",
+      "exhibitId": "market.context",
+      "targetId": "T12",
+      "label": "Regulation and payments context · UPI transaction value (INR lakh crore) · FY2025",
+      "concept": "upi_value",
+      "measure": "level",
+      "units": ["INR lakh crore", "Rs lakh crore", "₹ lakh crore", "lakh crore rupees", "INR crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.context:upi_volume:FY2026",
+      "exhibitId": "market.context",
+      "targetId": "T12",
+      "label": "Regulation and payments context · UPI transactions (billion) · FY2026",
+      "concept": "upi_volume",
+      "measure": "level",
+      "units": ["bn transactions", "billion transactions", "crore transactions", "million transactions"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.context:upi_value:FY2026",
+      "exhibitId": "market.context",
+      "targetId": "T12",
+      "label": "Regulation and payments context · UPI transaction value (INR lakh crore) · FY2026",
+      "concept": "upi_value",
+      "measure": "level",
+      "units": ["INR lakh crore", "Rs lakh crore", "₹ lakh crore", "lakh crore rupees", "INR crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": ["market.adoption:ai:2025", "market.adoption:genai:2025", "market.adoption:ai_policy:2025"],
+      "queries": [
+        "RBI FREE-AI committee survey regulated entities banks using AI GenAI share % board-approved AI policy 2025",
+        "Indian banks AI adoption survey 2025 percentage of banks using artificial intelligence generative AI pilots AI governance policy"
+      ],
+      "highlightQuery": "% of banks in India using AI generative AI board-approved AI policy survey 2025"
+    },
+    {
+      "id": "T2",
+      "fieldIds": ["market.adoption:genai:2024"],
+      "queries": [
+        "Indian banks generative AI adoption survey 2024 share of banks piloting GenAI",
+        "GenAI in Indian banking 2024 survey percent of banks using or piloting generative AI IBA FICCI report"
+      ],
+      "highlightQuery": "% of Indian banks using or piloting generative AI 2024 survey"
+    },
+    {
+      "id": "T3",
+      "fieldIds": ["market.spend:it_spend:2024", "market.spend:it_spend:2025"],
+      "queries": [
+        "India banking and securities IT spending 2025 2024 USD billion Gartner forecast",
+        "IT spending by banks in India 2025 2024 USD billion technology spend banking sector"
+      ],
+      "highlightQuery": "India banking IT spending USD billion 2024 2025"
+    },
+    {
+      "id": "T4",
+      "fieldIds": ["market.spend:ai_market:2024", "market.spend:ai_market:2025"],
+      "queries": [
+        "India AI in banking market size 2024 2025 USD billion",
+        "India AI in BFSI market size valued at USD billion 2024 2025 banking artificial intelligence market"
+      ],
+      "highlightQuery": "India AI in banking market valued at USD billion 2024 2025"
+    },
+    {
+      "id": "T5",
+      "fieldIds": [
+        "market.spend:tech_spend_sbi:FY2025",
+        "market.spend:tech_spend_hdfc:FY2025",
+        "market.spend:tech_spend_icici:FY2025"
+      ],
+      "queries": [
+        "SBI HDFC Bank ICICI Bank technology spend FY25 Rs crore IT expenditure annual report 2024-25",
+        "State Bank of India HDFC Bank ICICI Bank IT spending FY2024-25 crore technology investment"
+      ],
+      "highlightQuery": "technology spend Rs crore FY25 SBI HDFC Bank ICICI Bank IT expenditure"
+    },
+    {
+      "id": "T6",
+      "fieldIds": [
+        "market.spend:tech_spend_sbi:FY2026",
+        "market.spend:tech_spend_hdfc:FY2026",
+        "market.spend:tech_spend_icici:FY2026"
+      ],
+      "queries": [
+        "SBI HDFC Bank ICICI Bank technology spend FY26 Rs crore IT expenditure annual report 2025-26",
+        "State Bank of India HDFC Bank ICICI Bank IT spending FY2025-26 crore technology investment"
+      ],
+      "highlightQuery": "technology spend Rs crore FY26 SBI HDFC Bank ICICI Bank IT expenditure"
+    },
+    {
+      "id": "T7",
+      "fieldIds": [
+        "market.deployments:use_cases_sbi:FY2026",
+        "market.deployments:use_cases_hdfc:FY2026",
+        "market.deployments:use_cases_icici:FY2026",
+        "market.deployments:use_cases_axis:FY2026",
+        "market.deployments:use_cases_kotak:FY2026"
+      ],
+      "queries": [
+        "SBI HDFC Bank ICICI Bank Axis Bank Kotak AI use cases live FY26 annual report artificial intelligence deployments",
+        "number of AI use cases deployed by Indian banks 2025-26 SBI ICICI HDFC Axis Kotak GenAI in production"
+      ],
+      "highlightQuery": "AI use cases live in production SBI HDFC Bank ICICI Bank Axis Bank Kotak FY26"
+    },
+    {
+      "id": "T8",
+      "fieldIds": [
+        "market.service_fraud:chatbot_share_hdfc:FY2026",
+        "market.service_fraud:chatbot_share_icici:FY2026",
+        "market.service_fraud:chatbot_share_axis:FY2026"
+      ],
+      "queries": [
+        "HDFC Bank EVA ICICI Bank iPal Axis Bank AXAA chatbot share of customer queries handled FY26",
+        "Indian banks AI virtual assistant handles % of customer queries without human agent HDFC ICICI Axis 2025-26"
+      ],
+      "highlightQuery": "% of customer queries handled by AI virtual assistant chatbot HDFC Bank ICICI Bank Axis Bank"
+    },
+    {
+      "id": "T9",
+      "fieldIds": [
+        "market.service_fraud:fraud_cases:FY2025",
+        "market.service_fraud:fraud_amount:FY2025",
+        "market.service_fraud:fraud_cases:FY2026",
+        "market.service_fraud:fraud_amount:FY2026"
+      ],
+      "queries": [
+        "RBI annual report frauds reported by banks FY2025-26 FY2024-25 number of cases amount involved Rs crore",
+        "bank frauds India 2025-26 2024-25 cases amount involved crore RBI date of reporting"
+      ],
+      "highlightQuery": "frauds reported by banks number of cases amount involved Rs crore 2024-25 2025-26"
+    },
+    {
+      "id": "T10",
+      "fieldIds": ["market.service_fraud:mulehunter_banks:2025"],
+      "queries": [
+        "RBI MuleHunter.AI number of banks using mule accounts 2025",
+        "MuleHunter.AI RBI Innovation Hub banks onboarded 2025 mule account detection"
+      ],
+      "highlightQuery": "MuleHunter.AI banks using number 2025"
+    },
+    {
+      "id": "T11",
+      "fieldIds": ["market.context:free_ai_sutras", "market.context:free_ai_recommendations"],
+      "queries": [
+        "RBI FREE-AI framework 7 Sutras 26 recommendations committee report August 2025",
+        "Framework for Responsible and Ethical Enablement of Artificial Intelligence RBI Sutras pillars recommendations"
+      ],
+      "highlightQuery": "FREE-AI framework Sutras recommendations RBI committee report"
+    },
+    {
+      "id": "T12",
+      "fieldIds": [
+        "market.context:upi_volume:FY2025",
+        "market.context:upi_value:FY2025",
+        "market.context:upi_volume:FY2026",
+        "market.context:upi_value:FY2026"
+      ],
+      "queries": [
+        "UPI transactions FY2025-26 FY2024-25 volume billion value Rs lakh crore NPCI annual",
+        "UPI annual volume value FY26 FY25 billion transactions lakh crore RBI annual report"
+      ],
+      "highlightQuery": "UPI transactions FY26 FY25 billion volume value Rs lakh crore"
+    }
+  ],
+  "exhibits": ["market.adoption", "market.spend", "market.deployments", "market.service_fraud", "market.context"]
+}

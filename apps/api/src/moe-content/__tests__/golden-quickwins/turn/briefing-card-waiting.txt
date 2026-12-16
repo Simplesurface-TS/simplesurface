@@ -1,0 +1,19 @@
+--- level 1
+OPEN FILE OFFER
+- Slides "The Indian corporate law firm market" · offer://00000000-0000-4000-8000-000000000008: offered, not started.
+  For: "Procurement teams". 7 slides with the cover, 1 waiting: 2 "Row 1: India's corporate legal market grew 6…" ✓ · 3 "Row 2: India's corporate legal market grew 6…" ✗ Nothing to draw on yet for answer 9: re… · 4 "Row 3: India's corporate legal market grew 6…" ✓ · 5 "Row 4: India's corporate legal market grew 6…" ✓ · 6 "Row 5: India's corporate legal market grew 6…" ✓ · 7 "Row 6: India's corporate legal market grew 6…" ✓ When the analyst asks you to write what a waiting slide needs, offer this card again in that same turn, before you write the answer: the slide's row names this answer's part by its heading, and you then write that part under that heading. Writing the answer ends the turn, so a card promised in it never comes. Never say the card is back unless you offered it this turn.
+A file starts only from the "Make slides" button on its card. Asked for it again or to start it, offer it again this turn, after anything its line asks first: your answer shows the card or a link to it. Never point to a card you did not offer this turn.
+--- level 2
+OPEN FILE OFFER
+- Slides "The Indian corporate law firm market" · offer://00000000-0000-4000-8000-000000000008: offered, not started.
+  For: "Procurement teams". 7 slides with the cover, 1 waiting: 3 "Row 2: India's corporate legal market grew 6…" ✗ Nothing to draw on yet for answer 9: re… When the analyst asks you to write what a waiting slide needs, offer this card again in that same turn, before you write the answer: the slide's row names this answer's part by its heading, and you then write that part under that heading. Writing the answer ends the turn, so a card promised in it never comes. Never say the card is back unless you offered it this turn.
+A file starts only from the "Make slides" button on its card. Asked for it again or to start it, offer it again this turn, after anything its line asks first: your answer shows the card or a link to it. Never point to a card you did not offer this turn.
+--- level 3
+OPEN FILE OFFER
+- Slides "The Indian corporate law firm market" · offer://00000000-0000-4000-8000-000000000008: offered, not started.
+  For: "Procurement teams". 7 slides with the cover; waiting: slides 3. When the analyst asks you to write what a waiting slide needs, offer this card again in that same turn, before you write the answer: the slide's row names this answer's part by its heading, and you then write that part under that heading. Writing the answer ends the turn, so a card promised in it never comes. Never say the card is back unless you offered it this turn.
+A file starts only from the "Make slides" button on its card. Asked for it again or to start it, offer it again this turn, after anything its line asks first: your answer shows the card or a link to it. Never point to a card you did not offer this turn.
+--- rounds left
+If you have not offered the card offer://00000000-0000-4000-8000-000000000008 again yet, offer it in your next round, its waiting slide naming the part of this answer you will write for it, before you write the answer.
+--- forced write
+No card was offered again this turn: the card offer://00000000-0000-4000-8000-000000000008 still has the slide with nothing to draw on, and Make slides still waits for it. Never say the card is back or updated; write the material under its heading, and say in one line that the card comes back with it when the analyst asks for it.

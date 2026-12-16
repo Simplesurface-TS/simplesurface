@@ -1,0 +1,19 @@
+{
+  "report": [],
+  "reportAsked": [],
+  "chat": [],
+  "chatAsked": [
+    {
+      "id": "reader",
+      "label": "Who reads it",
+      "options": [
+        "The board"
+      ],
+      "picked": "The board"
+    }
+  ],
+  "minWords": {
+    "pptx": 1,
+    "docx": 1
+  }
+}

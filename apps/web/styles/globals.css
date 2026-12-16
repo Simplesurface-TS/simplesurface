@@ -1,0 +1,811 @@
+@import "tailwindcss";
+@import "@simplesurface/ui/broadsheet.css";
+@import "./reactflow-overrides.css";
+@import "./print.css";
+
+@source "../node_modules/@simplesurface/ui/src";
+
+@theme {
+  /* Paper tones */
+  --color-paper-white: #fff8f0;
+  --color-paper-cream: #f5edde;
+  --color-paper-sand: #ede3d1;
+  --color-paper-parchment: #ded4c2;
+
+  /* Ink tones */
+  --color-ink-black: #1a1a1a;
+  --color-ink-dark: #3d3d3d;
+  --color-ink-medium: #6b6b6b;
+  --color-ink-light: #9b9b9b;
+
+  /* Accent */
+  --color-accent-amber: #d4a843;
+  --color-accent-amber-light: #e8c96a;
+  --color-accent-amber-dark: #b08a2e;
+  /* Muted amber — for dense solid-fill surfaces where the full amber
+     reads loud on cream. Used on primary buttons, ActiveMode pills. */
+  --color-accent-amber-muted: #c99a3d;
+
+  /* Foreground for text/icons sitting on a SOLID amber fill.
+     Deliberately NOT redefined in the `.dark` block: amber stays a
+     light surface in both themes, so its foreground must stay dark.
+     `--color-ink-black` flips to cream in dark mode, which is why
+     `text-ink-black` on `bg-accent-amber*` read cream-on-amber.
+     Use `text-on-accent` on solid amber fills only — amber-tinted
+     surfaces (bg-accent-amber/20 and friends) keep ink tokens. */
+  --color-on-accent: #1a1a1a;
+
+  /* Bauhaus-reimagined palette extension (marketing landing only).
+     The triad the Bauhaus survey paired with circle/square/triangle,
+     translated into the brand's drained, paper-friendly register.
+     Used sparingly: one or two purposeful surfaces per color, never
+     as page chrome.
+       cobalt    — dispatch blue. Section-index numerals, kicker №.
+       teal-dark — already lives inside the product (chart bars).
+                   Bauhaus square fill, link underlines.
+       salmon    — FT pink, drained back. Footer edition stamp only. */
+  --color-accent-cobalt: #1f3a8c;
+  --color-accent-teal-dark: #1f6e6b;
+  --color-accent-salmon: #e8ac8b;
+
+  /* Semantic */
+  --color-semantic-success: #5b8c5a;
+  --color-semantic-warning: #c4943e;
+  --color-semantic-error: #b85c5c;
+  --color-semantic-info: #5c7a9b;
+
+  /* Canvas */
+  --color-canvas-bg: #f5edde;
+  --color-canvas-grid: #e5dbc8;
+  --color-block-bg: #fffbf5;
+  --color-block-bg-alt: #fff8f0;
+  --color-block-border: #ded4c2;
+  --color-block-selected: #d4a843;
+  --color-block-header-bg: #ede3d1;
+  --color-block-divider: #ede3d1;
+  --color-moe-result-bg: #f0ebe0;
+
+  /* Menus & overlays */
+  --color-menu-bg: #fff8f0;
+  --color-menu-hover: #ede3d1;
+  --color-overlay-bg: rgba(0, 0, 0, 0.3);
+  --color-delete-hover: rgba(184, 92, 92, 0.08);
+
+  /* Canvas dots */
+  /* Wave 2.5 — bumped contrast so analysts visually recognize the
+     canvas surface; pre-2.5 the dots were too subtle (~16 delta per
+     channel against the #f5edde bg). New value gives ~28 delta/ch,
+     still subordinate to artifact content. Match this in dark theme. */
+  --color-canvas-dots: #d4c8b0;
+
+  /* Tag identity colors */
+  --color-tag-draft: #9b9b9b;
+  --color-tag-verified: #5b8c5a;
+  --color-tag-needs-review: #c4943e;
+  --color-tag-client-ready: #5c7a9b;
+  --color-tag-stale: #b85c5c;
+
+  /* Home prompt-chip kind colours (Home v3). Each kind keeps one hue in
+     both themes; the dark values are lifted for contrast on #1f1d18. */
+  --color-kind-explore: #1f6e6b;
+  --color-kind-compare: #3f6592;
+  --color-kind-sources: #5c7a9b;
+  --color-kind-slides: #c84a21;
+  --color-kind-sheet: #0f7a3e;
+  --color-kind-doc: #b0842e;
+
+  /* Component-specific alpha values */
+  --color-moe-btn-bg: rgba(212, 168, 67, 0.15);
+  --color-star-fill: rgba(212, 168, 67, 0.3);
+  --color-btn-subtle-bg: rgba(255, 248, 240, 0.8);
+  --color-group-body-bg: rgba(245, 237, 222, 0.3);
+
+  /* Typography — Sprint 28.F. `--ff-*` variables are injected by
+   * `next/font/local` in `app/layout.tsx` on <html>; the chain
+   * keeps existing Tailwind class consumers (`font-body`, `font-display`,
+   * `font-mono`) working without any rename across the app.
+   *
+   * Display = Geist Sans (was Instrument Serif pre-28.F). The
+   * founder review (2026-05-05) flagged the rendered Didone serif as
+   * "vintage bookish, not modern minimalist" once 28.A landed and
+   * fonts actually loaded. Geist Sans gives architectural-grotesque
+   * SaaS voice without being austere; pairs naturally with Inter at
+   * body size. Fallback chain stays sans (no serif) so the brief
+   * swap window doesn't flash the old literary character. */
+  --font-display: var(--ff-display), "Geist", "Inter", "Helvetica Neue", sans-serif;
+  --font-body: var(--ff-body), "Inter", "Helvetica Neue", sans-serif;
+  --font-mono: var(--ff-mono), "JetBrains Mono", "Fira Code", monospace;
+  /* Italic-serif — Sprint 28.D (PR #103 design). Newsreader Italic via
+   * next/font/local. Exposes `font-italic` as a Tailwind utility for
+   * the seven editorial-voice surfaces (hint strips, AI rationale,
+   * citation secondaries, empty-state asides, landing-page pull quote).
+   * Apply with `font-italic italic` (the `italic` keeps the rendered
+   * glyph family, since Newsreader is loaded italic-only). */
+  --font-italic: var(--ff-italic), "Newsreader", "Georgia", "Times New Roman", serif;
+
+  /* Shadows — canonical elevation scale.
+     0: flush
+     1: popovers, tooltips, chips
+     2: floating palette, modals, dropdowns
+     3: drag ghost / active floating — used when a floating element
+        is being manipulated to lift it above the 2-layer. */
+  --shadow-elevation-0: none;
+  --shadow-elevation-1: 0 1px 2px rgba(26, 26, 26, 0.06);
+  --shadow-elevation-2: 0 2px 8px rgba(26, 26, 26, 0.08);
+  --shadow-elevation-3: 0 6px 20px rgba(26, 26, 26, 0.14);
+
+  /* Radius */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+}
+
+/* Pass 28: Plate editor CSS removed. SuperDoc owns all document
+ * typography now via its bundled stylesheet (@superdoc-dev/react/style.css),
+ * imported inside components/document/superdoc-editor.tsx. */
+
+/*
+ * Sprint 38A — block design foundation.
+ *
+ * Eight role-locked typography utilities and one selection utility.
+ * Tailwind v4 picks plain CSS rules up via the JIT scanner; consumers
+ * use these as ordinary utility classes (`text-block-title`, etc.).
+ * The role table lives in `sprint-38-block-redesign-brief.md` lines
+ * 106-117 — keep this block in sync with that table.
+ *
+ * Design intent:
+ *   - One source of truth for the eight cross-block text roles, so
+ *     blocks stop inlining `fontSize: 13` per instance.
+ *   - Role names encode purpose, not size, so 38B and beyond can
+ *     swap a role's underlying scale without combing through blocks.
+ *   - `block-selected` is the cross-block selection treatment — a
+ *     2px amber outline at offset -1px so the resting 1px parchment
+ *     border is overdrawn rather than replaced. No layout shift,
+ *     identical across all five blocks. Replaces today's three
+ *     different border-swap treatments.
+ *
+ * Sprint 38A introduced these as additive utilities; 38B opted the
+ * five canvas blocks (text/note/image/table/chart) into them behind
+ * `flags.blocksV2`; Sprint 39C retired V1 and the flag, making these
+ * the canonical block primitives.
+ */
+
+.text-block-title {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.text-shell-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.text-block-body {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/*
+ * Lists in a canvas text box: the live editor and the static view of the same HTML. Tailwind's reset strips list
+ * markers and the nesting indent, so bullets, numbers and nested lists need their own rules (the simpledoc has its
+ * own, under .simpledoc-prose).
+ */
+.blitz-text-block-editor ul,
+.blitz-text-block-editor ol,
+.blitz-text-block-static ul,
+.blitz-text-block-static ol {
+  padding-left: 1.5em;
+  margin: 0.25em 0;
+}
+.blitz-text-block-editor ul,
+.blitz-text-block-static ul {
+  list-style: disc;
+}
+.blitz-text-block-editor ul ul,
+.blitz-text-block-static ul ul {
+  list-style: circle;
+}
+.blitz-text-block-editor ol,
+.blitz-text-block-static ol {
+  list-style: decimal;
+}
+.blitz-text-block-editor li > p,
+.blitz-text-block-static li > p {
+  margin: 0;
+}
+
+.text-block-dense {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.text-block-num {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.text-block-eyebrow {
+  font-family: var(--font-body);
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.text-block-meta {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.text-block-aside {
+  font-family: var(--font-italic);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/*
+ * Cross-block selection treatment. Outline-based so it overlays the
+ * resting 1px border instead of replacing it — no 1px size jump that
+ * the text/table/note blocks ship today.
+ */
+.block-selected {
+  outline: 2px solid var(--color-accent-amber);
+  outline-offset: -1px;
+}
+
+/*
+ * Reply to passages: the words of an answer the analyst replied to stay marked while their card waits in the message
+ * box (CSS Custom Highlight API, components/moe/quotes/quotes.tsx; no mark where a browser lacks it).
+ */
+::highlight(moe-reply-passage) {
+  background-color: color-mix(in srgb, var(--color-accent-amber) 32%, transparent);
+}
+
+/* Dark mode overrides */
+.dark {
+  /* Paper tones */
+  --color-paper-white: #1c1a17;
+  --color-paper-cream: #232019;
+  --color-paper-sand: #2c2820;
+  --color-paper-parchment: #3d3730;
+
+  /* Ink tones (inverted) */
+  --color-ink-black: #e8e0d4;
+  --color-ink-dark: #c8c0b4;
+  /* Home v3 walk P4 — lifted from #8a8278 (4.29:1 on paper-cream) to pass AA 4.5:1 on cream and white. */
+  --color-ink-medium: #9a9286;
+  --color-ink-light: #6b6358;
+
+  /* Accent (lifted for dark bg contrast) */
+  --color-accent-amber: #e0b84d;
+  --color-accent-amber-light: #f0d878;
+  --color-accent-amber-dark: #c49a38;
+  --color-accent-amber-muted: #cca843;
+
+  /* Semantic (lifted ~15% for dark bg contrast) */
+  --color-semantic-success: #6fa06e;
+  --color-semantic-warning: #d4a44e;
+  --color-semantic-error: #d06868;
+  --color-semantic-info: #7094b8;
+
+  /* Canvas */
+  --color-canvas-bg: #1f1d18;
+  --color-canvas-grid: #2a2722;
+  --color-block-bg: #252220;
+  --color-block-bg-alt: #1c1a17;
+  --color-block-border: #3d3730;
+  --color-block-selected: #e0b84d;
+  --color-block-header-bg: #2c2820;
+  --color-block-divider: #3d3730;
+  --color-moe-result-bg: #2a2620;
+
+  /* Menus & overlays */
+  --color-menu-bg: #252220;
+  --color-menu-hover: #2c2820;
+  --color-overlay-bg: rgba(0, 0, 0, 0.5);
+  --color-delete-hover: rgba(208, 104, 104, 0.15);
+
+  /* Canvas dots */
+  /* Wave 2.5 — bumped contrast so analysts visually recognize the
+     canvas surface; pre-2.5 the dots had only 6-10 delta per channel
+     against the #1f1d18 bg. New value gives ~18-23 delta/ch, more
+     visible without being harsh. Matches the light-theme bump above. */
+  --color-canvas-dots: #3a3530;
+
+  /* Tag identity colors (lifted for dark bg) */
+  --color-tag-draft: #8a8278;
+  --color-tag-verified: #6fa06e;
+  --color-tag-needs-review: #d4a44e;
+  --color-tag-client-ready: #7094b8;
+  --color-tag-stale: #d06868;
+
+  /* Home prompt-chip kind colours (lifted for dark bg) */
+  --color-kind-explore: #7cc4bc;
+  --color-kind-compare: #8fb3dc;
+  --color-kind-sources: #7094b8;
+  --color-kind-slides: #e07a52;
+  --color-kind-sheet: #4fa877;
+  --color-kind-doc: #d8a84a;
+
+  /* Component-specific alpha values */
+  --color-moe-btn-bg: rgba(224, 184, 77, 0.2);
+  --color-star-fill: rgba(224, 184, 77, 0.4);
+  --color-btn-subtle-bg: rgba(28, 26, 23, 0.8);
+  --color-group-body-bg: rgba(31, 29, 24, 0.3);
+
+  /* Shadows */
+  --shadow-elevation-1: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-elevation-2: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Pass 28: Custom find-bar and custom pagination decoration removed.
+ * SuperDoc ships its own find/replace and native pagination. */
+
+/*
+ * Sprint 17.8 #5 — kill premature scrollbars.
+ *
+ * Scroll containers (overflow:auto, overflow-y-auto, overflow-x-auto)
+ * across canvas blocks, side panels, and overlays were rendering
+ * native chrome scrollbars at full width all the time, eating
+ * 14–17 px of horizontal real estate inside every block and side
+ * panel. The result: dense visual noise on quiet content and a
+ * persistent "this needs to scroll" cue even on fully-visible
+ * blocks where overflow had been pre-allocated.
+ *
+ * Fix: normalize ALL scrollable surfaces to a thin (6 px) bar that
+ * fades in only while the user is interacting (hover / scroll).
+ * Firefox uses scrollbar-width:thin natively; Chromium / Safari
+ * use the ::-webkit-scrollbar pseudo with transparent thumb at
+ * rest, color-block-border on hover.
+ *
+ * Applied at the document level — anything that scrolls inherits.
+ * Components that need the chunky native bar (rare; PDF page rail,
+ * for instance) can opt out with a `data-native-scrollbars` attribute
+ * or by setting `scrollbar-width:auto` inline.
+ */
+:where(html) {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+:where(*) {
+  scrollbar-width: thin;
+}
+
+:where(*)::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+:where(*)::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+:where(*)::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 3px;
+  transition: background 120ms ease;
+}
+
+:where(*:hover)::-webkit-scrollbar-thumb,
+:where(*:focus-within)::-webkit-scrollbar-thumb {
+  background: var(--color-block-border);
+}
+
+:where(*)::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-light);
+}
+
+/* Firefox: lift scrollbar color when the scrollable element is
+ * hovered. Firefox doesn't support transition on scrollbar-color
+ * so this snaps rather than fades — acceptable trade-off. */
+:where(*:hover) {
+  scrollbar-color: var(--color-block-border) transparent;
+}
+
+/* Opt-out for surfaces that genuinely need the chunky native bar. */
+[data-native-scrollbars] {
+  scrollbar-width: auto;
+  scrollbar-color: auto;
+}
+[data-native-scrollbars]::-webkit-scrollbar {
+  width: auto;
+  height: auto;
+}
+[data-native-scrollbars]::-webkit-scrollbar-thumb {
+  background: revert;
+}
+
+/* Opt-out for surfaces that scroll without any bar (the doc tab strip:
+ * its chevrons and edge fades are the affordance). Unlayered on purpose —
+ * the rules above are unlayered, so a Tailwind utility cannot beat them. */
+[data-no-scrollbar] {
+  scrollbar-width: none;
+}
+[data-no-scrollbar]::-webkit-scrollbar {
+  display: none;
+}
+
+/* ──────────────────────────────────────────────────────────────────
+ * Marketing landing surface.
+ *
+ * Scoped to `.landing-paper` (on <main> in components/marketing/
+ * landing-page.tsx) so any landing-only chrome stays out of app
+ * routes (/dashboard, /admin).
+ *
+ * 2026-05-18 — The blueprint-grid wallpaper was removed (read as
+ * visual noise on production cream). The fixed column rules are
+ * KEPT — they are the deliberate broadsheet detail (single boundary
+ * lines that the hero deliberately bleeds past). #284 over-removed
+ * by killing them too; #285 restores just the rules.
+ *
+ * 2026-05-25 — landing-mini graduation. The standalone prototype
+ * carried a faint newsprint dot-tone (a 24px radial-gradient dot
+ * grid, far lighter than the old blueprint grid so it reads as
+ * paper texture, not a chart). Ported here scoped to `.landing-paper`
+ * so app routes (/dashboard, /admin) never inherit it. The dot-tone
+ * + the column rules together are the marketing-only surface.
+ *
+ *   Column rules — REMOVED 2026-05-26 (founder: read as visual clutter
+ *   on the live cream). The dot-tone is now the only marketing-surface
+ *   texture; app routes still never inherit it.
+ * ─────────────────────────────────────────────────────────────── */
+.landing-paper {
+  background-color: var(--color-paper-white);
+  position: relative;
+  /* Faint newsprint dot-tone — warm, retro, matches the brand
+     reference image. Far lighter than the old blueprint grid so it
+     reads as paper texture, not a chart. Scoped to the marketing
+     surface; app routes never see it. */
+  background-image: radial-gradient(rgba(26, 26, 26, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}
+
+/* 2026-05-26 — Column rules (the two fixed vertical hairlines pinned to
+ * the content-container edges) removed at the founder's request: they
+ * read as visual clutter on the live cream surface. The dot-tone above
+ * stays as the marketing paper texture. If the dot-tone should go too,
+ * remove the `background-image`/`background-size`/`background-position`
+ * declarations on `.landing-paper`. */
+
+/* Tailwind v4 Preflight dropped v3's `button, [role="button"] { cursor: pointer }`
+ * rule, matching the CSS spec default of `cursor: default` for buttons. That
+ * silently removed the pointer from every button in the app at upgrade time,
+ * and it has since been patched by hand wherever someone noticed — 132
+ * `cursor-pointer` classes against 387 `<button>` elements, so roughly two
+ * thirds of buttons still showed an arrow. The simple.data pane was one of
+ * them: all 16 of its buttons (tabs, country picker, suggestion chips,
+ * variant chips) computed `cursor: default` in the live browser.
+ *
+ * Restoring it once here is the fix Tailwind documents for the v4 upgrade, and
+ * it stops the ad-hoc per-component patching. `:not(:disabled)` keeps the
+ * arrow on disabled controls, where a pointer would imply an action that
+ * cannot happen.
+ *
+ * Approved by Joshua 2026-08-23 as an app-wide chrome change. */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Walk bug 2 — the account menu's "Secured by Clerk" footer in dark mode. Its text and logo are nested inside
+ * Clerk's footer element, which the `elements` override in app-header.tsx (CLERK_MENU_DARK) can't reach. */
+.dark .cl-userButtonPopoverFooter,
+.dark .cl-userButtonPopoverFooter * {
+  color: var(--color-ink-medium) !important;
+}
+
+/* ── simple.docs editor (PR2) ─────────────────────────────────────────
+ *
+ * Prose styling for the native collaborative document editor
+ * (components/workspace/simpledoc/). Scoped entirely under
+ * `.simpledoc-prose` (the ProseMirror root) and the few sibling chrome
+ * classes the editor renders — nothing here touches the rest of the
+ * app. ONE font (`--font-body`); design tokens only. */
+.simpledoc-prose {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-ink-black);
+  outline: none;
+}
+.simpledoc-prose > * + * {
+  margin-top: 0.75em;
+}
+.simpledoc-prose h1,
+.simpledoc-prose h2,
+.simpledoc-prose h3,
+.simpledoc-prose h4 {
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-ink-black);
+  margin-top: 1.4em;
+}
+.simpledoc-prose h1 {
+  font-size: 1.65em;
+}
+.simpledoc-prose h2 {
+  font-size: 1.35em;
+}
+.simpledoc-prose h3 {
+  font-size: 1.15em;
+}
+.simpledoc-prose h4 {
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-medium);
+}
+.simpledoc-prose a {
+  color: var(--color-accent-amber-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  /* A click opens the link (source-links.ts), so it must look clickable; contenteditable shows the text caret. */
+  cursor: pointer;
+}
+.simpledoc-prose mark {
+  background: var(--color-accent-amber-light);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+.simpledoc-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--color-paper-sand);
+  border-radius: 3px;
+  padding: 0.1em 0.35em;
+}
+.simpledoc-prose pre {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  background: var(--color-paper-sand);
+  border: 1px solid var(--color-paper-parchment);
+  border-radius: 6px;
+  padding: 0.85em 1em;
+  overflow-x: auto;
+}
+.simpledoc-prose pre code {
+  background: none;
+  padding: 0;
+}
+.simpledoc-prose blockquote {
+  border-left: 3px solid var(--color-accent-amber);
+  padding-left: 0.9em;
+  color: var(--color-ink-dark);
+}
+.simpledoc-prose ul,
+.simpledoc-prose ol {
+  padding-left: 1.5em;
+}
+.simpledoc-prose ul {
+  list-style: disc;
+}
+.simpledoc-prose ol {
+  list-style: decimal;
+}
+.simpledoc-prose ul[data-type="taskList"] {
+  list-style: none;
+  padding-left: 0.2em;
+}
+.simpledoc-prose ul[data-type="taskList"] li {
+  display: flex;
+  gap: 0.5em;
+  align-items: flex-start;
+}
+.simpledoc-prose ul[data-type="taskList"] li > label {
+  margin-top: 0.28em;
+}
+.simpledoc-prose hr {
+  border: none;
+  border-top: 1px solid var(--color-paper-parchment);
+  margin: 1.5em 0;
+}
+.simpledoc-prose img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+/* Images (authed-image.ts): selected → outline; where the person can edit, a corner handle sets the width; a picture
+ * that did not load says so with a Retry. The width is the node's own (style.width), never wider than the column. */
+.simpledoc-prose .simpledoc-image {
+  position: relative;
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 6px;
+}
+.simpledoc-prose .simpledoc-image > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.simpledoc-prose .simpledoc-image[data-state="loading"] {
+  min-width: 160px;
+  min-height: 96px;
+  background: var(--color-paper-sand);
+}
+.simpledoc-prose .simpledoc-image.ProseMirror-selectednode {
+  outline: 2px solid var(--color-accent-amber);
+  outline-offset: 2px;
+}
+.simpledoc-prose .simpledoc-image-resize {
+  display: none;
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  border: 1.5px solid var(--color-accent-amber);
+  background: var(--color-paper-white);
+  cursor: nwse-resize;
+  touch-action: none;
+}
+.ProseMirror[contenteditable="true"]
+  .simpledoc-image.ProseMirror-selectednode
+  .simpledoc-image-resize,
+.simpledoc-prose .simpledoc-image.is-resizing .simpledoc-image-resize {
+  display: block;
+}
+.simpledoc-prose .simpledoc-image-failed {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  min-width: 240px;
+  padding: 0.9em 1em;
+  border: 1px dashed var(--color-paper-parchment);
+  border-radius: 6px;
+  background: var(--color-paper-white);
+  color: var(--color-ink-medium);
+  font-size: 13px;
+}
+.simpledoc-prose .simpledoc-image-failed[hidden] {
+  display: none;
+}
+.simpledoc-prose .simpledoc-image-retry {
+  border: 1px solid var(--color-paper-parchment);
+  border-radius: 6px;
+  background: var(--color-paper-white);
+  padding: 0.15em 0.7em;
+  font-weight: 500;
+  color: var(--color-ink-dark);
+  cursor: pointer;
+}
+.simpledoc-prose .simpledoc-image-retry:hover {
+  border-color: var(--color-ink-light);
+}
+/* The "Uploading…" box (packages/simpledoc upload-placeholder.ts): this browser only, until the image takes its place. */
+.simpledoc-prose .simpledoc-image-uploading {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  max-width: 320px;
+  padding: 1.6em 1em;
+  border: 1px dashed var(--color-paper-parchment);
+  border-radius: 6px;
+  background: var(--color-paper-sand);
+  color: var(--color-ink-medium);
+  font-size: 13px;
+}
+.simpledoc-prose .simpledoc-image-uploading-spinner {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--color-ink-light);
+  border-top-color: transparent;
+  animation: simpledoc-spin 0.8s linear infinite;
+}
+/* The next steps under Moe's answer arrive a moment after it: they fade in rather than pop (not for reduced motion). */
+@media (prefers-reduced-motion: no-preference) {
+  .moe-chips-in {
+    animation: moe-chips-in 0.18s ease-out;
+  }
+}
+@keyframes moe-chips-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes simpledoc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.simpledoc-prose table {
+  border-collapse: collapse;
+  width: 100%;
+  overflow: hidden;
+}
+.simpledoc-prose th,
+.simpledoc-prose td {
+  border: 1px solid var(--color-paper-parchment);
+  padding: 0.4em 0.6em;
+  text-align: left;
+  vertical-align: top;
+}
+.simpledoc-prose th {
+  background: var(--color-paper-sand);
+  font-weight: 600;
+}
+.simpledoc-prose .is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: var(--color-ink-light);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+/* Collaboration carets */
+.simpledoc-prose .collaboration-caret__caret {
+  border-left: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  margin-left: -1px;
+  margin-right: -1px;
+  position: relative;
+  word-break: normal;
+  pointer-events: none;
+}
+.simpledoc-prose .collaboration-caret__label {
+  position: absolute;
+  top: -1.4em;
+  left: -1px;
+  font-size: 11px;
+  font-style: normal;
+  line-height: 1;
+  color: var(--color-paper-white);
+  padding: 0.1em 0.3em;
+  border-radius: 3px 3px 3px 0;
+  white-space: nowrap;
+  user-select: none;
+}
+/* Drag handle — the @tiptap/extension-drag-handle-react plugin owns
+ * positioning + show/hide (it adds `.hide` when there is no block under
+ * the pointer). We only style the affordance. */
+.simpledoc-drag-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.1rem;
+  height: 1.5rem;
+  border-radius: 4px;
+  cursor: grab;
+  transition: opacity 0.12s ease;
+}
+.simpledoc-drag-handle:hover {
+  background: var(--color-paper-sand);
+}
+.simpledoc-drag-handle.hide,
+.simpledoc-drag-handle[style*="display: none"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* The signed-out landing's storyboard (components/marketing/landing/landing-v9.module.css): a staged element
+   rising in. Global because a CSS module in pure mode cannot declare a global keyframe. */
+@keyframes lp9-sb-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

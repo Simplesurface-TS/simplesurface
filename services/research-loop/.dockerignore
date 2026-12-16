@@ -1,0 +1,7 @@
+# The image needs only requirements.txt, app.py and loop.py (Dockerfile COPY lines).
+.venv
+__pycache__
+*.pyc
+fixtures
+test_loop.py
+README.md

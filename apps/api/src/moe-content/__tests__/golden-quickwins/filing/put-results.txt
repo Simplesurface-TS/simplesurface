@@ -1,0 +1,24 @@
+{
+  "results": {
+    "no_answer": "There is no such answer in this chat, so nothing was added.",
+    "only_asks": "Nothing was added: that message is a question you asked the analyst, not an answer. Name the answer it was about by how far back it is (\"2 back\", \"3 back\").",
+    "nothing": "Nothing was added: that answer has nothing new for the simpledoc.",
+    "nothing_in_content": "Nothing was added: there was nothing new for the simpledoc in it.",
+    "could_not": "Moe couldn't put it into the simpledoc, so nothing was added.",
+    "no_thread": "This chat isn't saved yet, so nothing was added.",
+    "document_not_found": "The simpledoc is no longer there, so nothing was added.",
+    "other_workspace": "That simpledoc is in another workspace, so nothing was added.",
+    "no_report_to_chart": "There is no simpledoc yet, so there is no table to chart.",
+    "this_after_answer": "Nothing more was added: this turn already put that answer into the simpledoc, and your reply about it is not material for it. If the analyst asked for something new too, write it in `content`.",
+    "which": "Nothing was added yet: this chat has no simpledoc of its own, and \"{{title}}\" is open beside it. Call it again as it was, the same `answer` or `content`, with `which_simpledoc`: \"open\" to add it to \"{{title}}\" (work on its subject; \"the simpledoc\" and \"add that\" mean this one), or \"new\" when the analyst asked for a new simpledoc. For a new piece of work on another subject that they did not ask a new simpledoc for, ask them once whether it goes into \"{{title}}\" or a new one; if a new one, call with `which_simpledoc`: \"new\" and `instead_of`: \"{{address}}\".",
+    "similar": "Nothing was added yet: this workspace already has a simpledoc called \"{{title}}\" ({{address}}). Ask the analyst once whether this goes into it or into a new simpledoc. Then call again as it was, with `simpledoc: \"{{address}}\"` to add it there, or with `which_simpledoc: \"new\"` and `instead_of: \"{{address}}\"` to start a new one.",
+    "new_not_asked": "Nothing was added yet: \"{{title}}\" ({{address}}) is open beside the chat, and the analyst did not ask for a new simpledoc. When they say \"the simpledoc\" or \"add that\", they mean that one: call again as it was with `which_simpledoc`: \"open\". Only for work on another subject, ask them once whether it goes into \"{{title}}\" or a new simpledoc; if they choose a new one, call with `which_simpledoc`: \"new\" and `instead_of`: \"{{address}}\".",
+    "new_not_asked_own": "Nothing was added yet: this chat's simpledoc is \"{{title}}\" ({{address}}), and the analyst did not ask for a new simpledoc. When they say \"the simpledoc\" or \"add that\", they mean that one: call again as it was, without `which_simpledoc`. Only for work on another subject, ask them once whether it goes into \"{{title}}\" or a new simpledoc; if they choose a new one, call with `which_simpledoc`: \"new\" and `instead_of`: \"{{address}}\".",
+    "not_a_simpledoc": "Nothing was added: {{address}} is not a simpledoc of this workspace. Name one by its document:// address from the briefing's files, or leave `simpledoc` out."
+  },
+  "notAsked": "This chat isn't saved yet, so nothing was added.",
+  "gate": {
+    "trial_expired": "Top up your balance to keep going; nothing was added.",
+    "out_of_budget": "Your balance is empty, so nothing was added."
+  }
+}

@@ -1,0 +1,109 @@
+Simplesurface (Blitz)
+Copyright (C) 2026 Simplesurface Technology Solutions Private Limited
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Affero General Public License, version 3, as
+published by the Free Software Foundation. The full text is in LICENSE.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY
+or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public
+License for more details.
+
+
+WHAT THE LICENCE DOES NOT COVER
+===============================
+
+Names and logos. "Simplesurface" and "Moe", and their logos, are
+trademarks. The licence gives no right to use them. See TRADEMARKS.md.
+
+Marketing images. The screenshots under apps/web/public/ and apps/web/app/app-replica/ show the product
+with example content and third-party software (the ONLYOFFICE editors).
+They are included so the landing page renders; they are not licensed for
+other use.
+
+Legal pages. The Terms and Privacy text under apps/web/lib/legal/ and
+apps/api/src/db/seed-marketing-content.ts is Simplesurface's own, for its
+hosted service, and names its company and officers. If you run your own
+copy, replace it with your own.
+
+
+THIRD-PARTY MATERIAL IN THIS REPOSITORY
+=======================================
+
+Fonts (SIL Open Font License 1.1, not AGPL)
+-------------------------------------------
+
+apps/api/assets/fonts/ holds font files, each with its licence beside it:
+
+  Carlito          Copyright 2013 The Carlito Project Authors, with
+                   Reserved Font Name "Carlito"   (LICENSE-Carlito.txt)
+  Gelasio          Copyright 2022 The Gelasio Project Authors
+                                                  (LICENSE-Gelasio.txt)
+  Liberation Sans  Digitized data copyright (c) 2010 Google Corporation,
+                   Copyright (c) 2012 Red Hat, Inc.
+                                                  (LICENSE-Liberation.txt)
+
+apps/api/src/simpleslides/house-fonts.ts embeds Latin subsets of the faces
+below, unmodified from the @fontsource packages. The licence text is in
+apps/api/src/simpleslides/OFL-1.1.txt.
+
+  Geist              Copyright 2024 The Geist Project Authors
+  IBM Plex Mono      Copyright 2017 IBM Corp.
+  IBM Plex Sans      Copyright 2017 IBM Corp.
+  Inter              Copyright 2016 The Inter Project Authors
+  Arimo              Copyright 2020 The Arimo Project Authors
+  Newsreader         Copyright 2020 The Newsreader Project Authors
+  JetBrains Mono     Copyright 2020 The JetBrains Mono Project Authors
+  Source Serif 4     Copyright 2014-2021 Adobe Systems Incorporated, with
+                     Reserved Font Name 'Source'
+  Fraunces           Copyright 2020 The Fraunces Project Authors
+  Playfair Display   Copyright 2017 The Playfair Display Project Authors,
+                     with Reserved Font Name 'Playfair Display'
+  Libre Caslon Text  Copyright 2012 The Libre Caslon Text Project Authors
+  EB Garamond        Copyright 2017 The EB Garamond Project Authors
+  Lora               Copyright 2011 The Lora Project Authors, with Reserved
+                     Font Name 'Lora'
+  Merriweather       Copyright 2024 The Merriweather Project Authors, with
+                     Reserved Font Name 'Merriweather'
+  Manrope            Copyright 2019 The Manrope Project Authors
+  DM Sans            Copyright 2014 The DM Sans Project Authors
+  Work Sans          Copyright 2019 The Work Sans Project Authors
+  Space Grotesk      Copyright 2020 The Space Grotesk Project Authors
+  Public Sans        Copyright 2015 The Public Sans Project Authors
+  Archivo            Copyright 2020 The Archivo Project Authors
+
+World Bank Open Data (CC BY 4.0, not AGPL)
+------------------------------------------
+
+packages/simple-data/test/fixtures/wb-*.json and wb-*.json.gz are recorded
+responses from the World Bank Indicators API, used as test data.
+Source: The World Bank, World Bank Open Data, https://data.worldbank.org,
+licensed under Creative Commons Attribution 4.0 International.
+
+Icons (ISC)
+-----------
+
+The two .pptx test fixtures under apps/api/src/slide-maker/__tests__/fixtures/
+contain icons from Lucide (lucide-static), Copyright (c) Lucide Contributors,
+ISC licence.
+
+Quotations in tests
+-------------------
+
+Some tests quote short passages and figures from public sources (company
+annual reports, statistical agencies, industry publications) to check that
+the product reads and cites them correctly. Each quotation names or links
+its source. They remain the property of their publishers and are not
+licensed under the AGPL.
+
+
+SOFTWARE THIS PROJECT USES BUT DOES NOT INCLUDE
+===============================================
+
+Dependencies are installed by pnpm and pip and keep their own licences.
+`pnpm check:licenses` lists the production set.
+
+Office editing needs an ONLYOFFICE Document Server, which you run
+separately. It is licensed under the AGPL v3 by Ascensio System SIA and is
+not part of this repository.

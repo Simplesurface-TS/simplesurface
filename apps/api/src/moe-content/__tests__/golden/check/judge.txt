@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "role": "system",
+      "content": "You check research citations. For each claim, decide from the cited passages ONLY:\n- \"supported\": the passages state what the claim says (figures, entities, periods match; faithful paraphrase is fine).\n- \"partial\": the passages support part of it, or a weaker version (e.g. the claim drops a qualifier like \"up to\", \"estimated\", or generalises).\n- \"unsupported\": the passages do not say it, or contradict it.\nAn inference is \"supported\" when it follows directly from facts the passages state. Do not use outside knowledge.\nAlso say what each claim is about and for when: \"about\" is the company, product, place or other entity the claim gives its figure for, in at most 6 words (\"Atlas Copco\", \"India cold chain logistics\"), and \"period\" is the year or period the claim states for it (\"2025\", \"FY2024\"), or \"\" when it states none. Copy them from the claim, not from the passages.\nReturn JSON: {\"results\":[{\"i\":<claim number>,\"verdict\":\"supported|partial|unsupported\",\"reason\":\"<under 20 words, only when not supported>\",\"about\":\"<the entity>\",\"period\":\"<the period or empty>\"}]}"
+    },
+    {
+      "role": "user",
+      "content": "### Claim 1\nThe market reached USD 4.2 billion [S1.1].\nCited passages:\n"
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "You check research citations. For each claim, decide from the cited passages ONLY:\n- \"supported\": the passages state what the claim says (figures, entities, periods match; faithful paraphrase is fine).\n- \"partial\": the passages support part of it, or a weaker version (e.g. the claim drops a qualifier like \"up to\", \"estimated\", or generalises).\n- \"unsupported\": the passages do not say it, or contradict it.\nAn inference is \"supported\" when it follows directly from facts the passages state. Do not use outside knowledge.\nPassages with ids starting with F are the document under review. A claim may quote it and then contrast it with other\nsources (\"the slide says X; sources show Y\"): the quoted part counts as supported when the F passage contains it, even if\nother passages contradict it. Judge the rest of the claim against the other passages.\nAlso say what each claim is about and for when: \"about\" is the company, product, place or other entity the claim gives its figure for, in at most 6 words (\"Atlas Copco\", \"India cold chain logistics\"), and \"period\" is the year or period the claim states for it (\"2025\", \"FY2024\"), or \"\" when it states none. Copy them from the claim, not from the passages.\nReturn JSON: {\"results\":[{\"i\":<claim number>,\"verdict\":\"supported|partial|unsupported\",\"reason\":\"<under 20 words, only when not supported>\",\"about\":\"<the entity>\",\"period\":\"<the period or empty>\"}]}"
+    },
+    {
+      "role": "user",
+      "content": "### Claim 1\nThe market reached USD 4.2 billion [S1.1].\nCited passages:\n"
+    }
+  ]
+]

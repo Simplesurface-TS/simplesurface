@@ -1,0 +1,74 @@
+{
+  "name": "@simplesurface/simpledoc",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./src/index.ts",
+        "default": "./dist/index.js"
+      },
+      "default": "./src/index.ts"
+    },
+    "./client": {
+      "import": {
+        "types": "./src/client.ts",
+        "default": "./dist/client.js"
+      },
+      "default": "./src/client.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@simplesurface/shared": "workspace:*",
+    "@tiptap/core": "3.30.5",
+    "@tiptap/extension-blockquote": "3.30.5",
+    "@tiptap/extension-bold": "3.30.5",
+    "@tiptap/extension-code": "3.30.5",
+    "@tiptap/extension-code-block-lowlight": "3.30.5",
+    "@tiptap/extension-document": "3.30.5",
+    "@tiptap/extension-hard-break": "3.30.5",
+    "@tiptap/extension-heading": "3.30.5",
+    "@tiptap/extension-highlight": "3.30.5",
+    "@tiptap/extension-horizontal-rule": "3.30.5",
+    "@tiptap/extension-image": "3.30.5",
+    "@tiptap/extension-italic": "3.30.5",
+    "@tiptap/extension-link": "3.30.5",
+    "@tiptap/extension-list": "3.30.5",
+    "@tiptap/extension-paragraph": "3.30.5",
+    "@tiptap/extension-strike": "3.30.5",
+    "@tiptap/extension-subscript": "3.30.5",
+    "@tiptap/extension-superscript": "3.30.5",
+    "@tiptap/extension-table": "3.30.5",
+    "@tiptap/extension-text": "3.30.5",
+    "@tiptap/extension-text-align": "3.30.5",
+    "@tiptap/extension-underline": "3.30.5",
+    "@tiptap/extensions": "3.30.5",
+    "@tiptap/pm": "3.30.5",
+    "@tiptap/y-tiptap": "3.0.9",
+    "lowlight": "3.3.0",
+    "markdown-it": "14.3.3",
+    "prosemirror-markdown": "1.13.7",
+    "prosemirror-model": "1.25.11",
+    "yjs": "13.6.32"
+  },
+  "devDependencies": {
+    "@simplesurface/tsconfig": "workspace:*",
+    "@types/markdown-it": "14.1.2",
+    "@types/node": "^22",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4"
+  }
+}

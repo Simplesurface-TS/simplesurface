@@ -1,0 +1,25 @@
+{
+  "recordedAt": "2026-09-27T07:27:44.930Z",
+  "input": {
+    "brief": "Containerboard for a European packaging buyer: how supply and capacity are moving, what it costs to make, where prices are going, who the main suppliers are and how we should source it over the next two years.",
+    "family": "category-watch",
+    "mustHaves": [
+      "Kraftliner price in Europe, EUR per tonne, 2025",
+      "Share of European containerboard capacity held by the top five suppliers, %"
+    ],
+    "regions": ["Europe"],
+    "currency": "EUR"
+  },
+  "model": "deepseek-v4-flash",
+  "usd": 0.00008988000000000001,
+  "ms": 1108,
+  "reply": {
+    "subject": "containerboard",
+    "title": "European Containerboard Sourcing Strategy 2025-2027",
+    "region": "Europe",
+    "period": "2025-2027",
+    "currency": "EUR",
+    "optional": ["demand-drivers", "input-prices", "price-outlook", "supply-risks"],
+    "place": ["price-trends", "supplier-landscape"]
+  }
+}

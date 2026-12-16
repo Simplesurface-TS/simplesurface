@@ -1,0 +1,1237 @@
+{
+  "asOf": "2026-09-24",
+  "title": "France medicines market",
+  "section": "market",
+  "definitions": {
+    "market_sales": {
+      "definition": "Gross sales of all medicines in France (retail and hospital, reimbursable or not, overseas departments included) at ex-factory prices excluding tax, before rebates: a calendar-year total, in EUR bn.",
+      "notThis": [
+        "sales net of rebates (remises) or 'net régulé'",
+        "sales of reimbursable medicines only ('pris en charge par l'assurance maladie')",
+        "the regulated or administered market only ('marché régulé', 'marché administré')",
+        "retail (ville) or hospital sales alone",
+        "total pharmaceutical industry turnover, exports included"
+      ]
+    },
+    "segment_sales_retail:level": {
+      "definition": "Sales of all medicines to retail pharmacies (ville) in France at ex-factory prices excluding tax, before rebates: a calendar-year total, in EUR bn.",
+      "notThis": [
+        "total pharmacy turnover (devices, advice products and dermocosmetics included)",
+        "reimbursable medicines only",
+        "sales net of rebates",
+        "hospital sales, or the whole market (retail plus hospital)"
+      ]
+    },
+    "segment_sales_retail:growth": {
+      "definition": "The % change on the previous calendar year in sales of all medicines to retail pharmacies (ville) in France at ex-factory prices excluding tax, before rebates.",
+      "notThis": [
+        "growth of total pharmacy turnover (devices, advice products and dermocosmetics included)",
+        "growth of reimbursable medicines only",
+        "growth of hospital sales or of the whole market",
+        "a volume (boxes) or moving-annual change"
+      ]
+    },
+    "segment_sales_hospital:level": {
+      "definition": "Gross sales of medicines to French hospitals (the hospital reimbursable market: liste en sus, rétrocession, early access) at ex-factory prices excluding tax, before rebates: a calendar-year total, in EUR bn.",
+      "notThis": [
+        "hospital care spending (soins hospitaliers in the CSBM)",
+        "liste en sus spending alone (a subset)",
+        "retail (ville) sales",
+        "a volume index or a multi-year forecast"
+      ]
+    },
+    "segment_sales_hospital:growth": {
+      "definition": "The % change on the previous calendar year in gross sales of medicines to French hospitals (the hospital reimbursable market) at ex-factory prices excluding tax.",
+      "notThis": [
+        "growth of hospital care spending (soins hospitaliers in the CSBM)",
+        "growth of liste en sus spending alone (a subset)",
+        "a moving-annual volume change",
+        "a multi-year average forecast growth rate"
+      ]
+    },
+    "retail_consumption": {
+      "definition": "Consumption of medicines in ambulatory care (ville) in France in the national health accounts (DREES), rétrocession and pharmacist fees included: a calendar-year total, in EUR bn.",
+      "notThis": [
+        "total consumption of care and medical goods (CSBM)",
+        "sales at ex-factory prices",
+        "total pharmacy turnover",
+        "hospital medicines"
+      ]
+    },
+    "financing_share_social_security": {
+      "definition": "The share of France's ambulatory medicines consumption financed by social security (Sécurité sociale), in % of that medicines total, for the calendar year.",
+      "notThis": [
+        "social security's share of total health consumption (CSBM)",
+        "the State's share",
+        "a share of hospital care or of all ambulatory care"
+      ]
+    },
+    "financing_share_complementary": {
+      "definition": "The share of France's ambulatory medicines consumption financed by complementary insurers (organismes complémentaires), in % of that medicines total, for the calendar year.",
+      "notThis": [
+        "complementary insurers' share of total health consumption (CSBM)",
+        "a share of hospital care or of all ambulatory care"
+      ]
+    },
+    "financing_share_households": {
+      "definition": "The share of France's ambulatory medicines consumption paid by households out of pocket (reste à charge des ménages), in % of that medicines total, for the calendar year.",
+      "notThis": [
+        "households' out-of-pocket share of total health consumption (CSBM)",
+        "a share of hospital care or of all ambulatory care"
+      ]
+    },
+    "price_share_manufacturer": {
+      "definition": "The manufacturer's share of the public (retail pharmacy) price of a reimbursable medicine in France, in % of that price, for the year.",
+      "notThis": [
+        "a margin rate on the ex-factory price",
+        "a pharmacy's revenue breakdown",
+        "a figure for another year"
+      ]
+    },
+    "price_share_wholesaler": {
+      "definition": "The wholesaler's (grossiste-répartiteur) share of the public (retail pharmacy) price of a reimbursable medicine in France, in % of that price, for the year.",
+      "notThis": ["the wholesale margin rate on the ex-factory price", "a figure for another year"]
+    },
+    "price_share_pharmacist": {
+      "definition": "The pharmacist's share of the public (retail pharmacy) price of a reimbursable medicine in France, in % of that price, for the year.",
+      "notThis": [
+        "the pharmacy margin rate on the ex-factory price",
+        "a pharmacy's revenue breakdown",
+        "a figure for another year"
+      ]
+    },
+    "price_share_state": {
+      "definition": "The State's (VAT) share of the public (retail pharmacy) price of a reimbursable medicine in France, in % of that price, for the year.",
+      "notThis": ["a margin rate", "a figure for another year"]
+    },
+    "generics_share_volume": {
+      "definition": "Generics' share of all reimbursable medicine boxes sold in French retail pharmacies, by volume (boxes), in %, for the calendar year.",
+      "notThis": [
+        "the répertoire's share (generics plus their reference brands)",
+        "generic penetration within the répertoire (substitution rate)",
+        "a share of sales by value",
+        "a 12-month moving or part-year figure"
+      ]
+    },
+    "generics_share_value": {
+      "definition": "Generics' share of the value (ex-factory, excluding tax) of reimbursable medicines sold in French retail pharmacies, in %, for the calendar year.",
+      "notThis": [
+        "the répertoire's share of sales",
+        "generic penetration within the répertoire (substitution rate)",
+        "a share by volume (boxes)"
+      ]
+    },
+    "pharma_trade_exports:level": {
+      "definition": "France's exports of pharmaceutical products (customs, FAB): a calendar-year total, in EUR bn.",
+      "notThis": [
+        "France's total goods exports",
+        "exports stated in US dollars",
+        "pharmaceutical industry turnover",
+        "a quarterly or monthly figure"
+      ]
+    },
+    "pharma_trade_exports:growth": {
+      "definition": "The % change on the previous calendar year in France's exports of pharmaceutical products (customs).",
+      "notThis": [
+        "the change in France's total goods exports",
+        "the change of another product line on the same page (e.g. ships)"
+      ]
+    },
+    "pharma_trade_imports:level": {
+      "definition": "France's imports of pharmaceutical products (customs, CAF): a calendar-year total, in EUR bn.",
+      "notThis": ["France's total goods imports", "imports stated in US dollars", "a quarterly or monthly figure"]
+    },
+    "pharma_trade_imports:growth": {
+      "definition": "The % change on the previous calendar year in France's imports of pharmaceutical products (customs).",
+      "notThis": ["the change in France's total goods imports", "the change of another product line on the same page"]
+    },
+    "pharma_trade_balance": {
+      "definition": "France's trade balance in pharmaceutical products (pharmaceutical exports minus imports, customs): a calendar-year total, in EUR bn, positive for a surplus.",
+      "notThis": [
+        "France's total goods trade balance (all products)",
+        "a quarterly balance",
+        "the balance of another product line"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.sales:sales:2019",
+      "exhibitId": "market.sales",
+      "targetId": "T1",
+      "label": "French medicines market 2019–2025 · Sales at ex-factory prices · 2019",
+      "concept": "market_sales",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2019",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.sales:sales:2020",
+      "exhibitId": "market.sales",
+      "targetId": "T1",
+      "label": "French medicines market 2019–2025 · Sales at ex-factory prices · 2020",
+      "concept": "market_sales",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2020",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.sales:sales:2021",
+      "exhibitId": "market.sales",
+      "targetId": "T1",
+      "label": "French medicines market 2019–2025 · Sales at ex-factory prices · 2021",
+      "concept": "market_sales",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2021",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.sales:sales:2022",
+      "exhibitId": "market.sales",
+      "targetId": "T1",
+      "label": "French medicines market 2019–2025 · Sales at ex-factory prices · 2022",
+      "concept": "market_sales",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.sales:sales:2023",
+      "exhibitId": "market.sales",
+      "targetId": "T1",
+      "label": "French medicines market 2019–2025 · Sales at ex-factory prices · 2023",
+      "concept": "market_sales",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.sales:sales:2024",
+      "exhibitId": "market.sales",
+      "targetId": "T1",
+      "label": "French medicines market 2019–2025 · Sales at ex-factory prices · 2024",
+      "concept": "market_sales",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.sales:sales:2025",
+      "exhibitId": "market.sales",
+      "targetId": "T1",
+      "label": "French medicines market 2019–2025 · Sales at ex-factory prices · 2025",
+      "concept": "market_sales",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:retail:sales_2025",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "Retail and hospital markets · Retail (ville) · Sales 2025 (EUR bn)",
+      "concept": "segment_sales_retail",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:retail:change_2021",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "Retail and hospital markets · Retail (ville) · Sales change 2021 on 2020",
+      "concept": "segment_sales_retail",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2021",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:retail:change_2022",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "Retail and hospital markets · Retail (ville) · Sales change 2022 on 2021",
+      "concept": "segment_sales_retail",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:retail:change_2023",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "Retail and hospital markets · Retail (ville) · Sales change 2023 on 2022",
+      "concept": "segment_sales_retail",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:retail:change_2024",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "Retail and hospital markets · Retail (ville) · Sales change 2024 on 2023",
+      "concept": "segment_sales_retail",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:retail:change_2025",
+      "exhibitId": "market.segments",
+      "targetId": "T2",
+      "label": "Retail and hospital markets · Retail (ville) · Sales change 2025 on 2024",
+      "concept": "segment_sales_retail",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:hospital:sales_2025",
+      "exhibitId": "market.segments",
+      "targetId": "T3",
+      "label": "Retail and hospital markets · Hospital (hôpital) · Sales 2025 (EUR bn)",
+      "concept": "segment_sales_hospital",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:hospital:change_2021",
+      "exhibitId": "market.segments",
+      "targetId": "T3",
+      "label": "Retail and hospital markets · Hospital (hôpital) · Sales change 2021 on 2020",
+      "concept": "segment_sales_hospital",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2021",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:hospital:change_2022",
+      "exhibitId": "market.segments",
+      "targetId": "T3",
+      "label": "Retail and hospital markets · Hospital (hôpital) · Sales change 2022 on 2021",
+      "concept": "segment_sales_hospital",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:hospital:change_2023",
+      "exhibitId": "market.segments",
+      "targetId": "T3",
+      "label": "Retail and hospital markets · Hospital (hôpital) · Sales change 2023 on 2022",
+      "concept": "segment_sales_hospital",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:hospital:change_2024",
+      "exhibitId": "market.segments",
+      "targetId": "T3",
+      "label": "Retail and hospital markets · Hospital (hôpital) · Sales change 2024 on 2023",
+      "concept": "segment_sales_hospital",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.segments:hospital:change_2025",
+      "exhibitId": "market.segments",
+      "targetId": "T3",
+      "label": "Retail and hospital markets · Hospital (hôpital) · Sales change 2025 on 2024",
+      "concept": "segment_sales_hospital",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.financing:consumption:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T4",
+      "label": "Financing and price structure · Retail medicines consumption · 2024 (EUR bn)",
+      "concept": "retail_consumption",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:social_security:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T4",
+      "label": "Financing and price structure · Share financed by social security · 2024",
+      "concept": "financing_share_social_security",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:complementary:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T4",
+      "label": "Financing and price structure · Share financed by complementary insurers · 2024",
+      "concept": "financing_share_complementary",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:households:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T4",
+      "label": "Financing and price structure · Share paid by households (out of pocket) · 2024",
+      "concept": "financing_share_households",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:social_security:2023",
+      "exhibitId": "market.financing",
+      "targetId": "T5",
+      "label": "Financing and price structure · Share financed by social security · 2023",
+      "concept": "financing_share_social_security",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:complementary:2023",
+      "exhibitId": "market.financing",
+      "targetId": "T5",
+      "label": "Financing and price structure · Share financed by complementary insurers · 2023",
+      "concept": "financing_share_complementary",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:households:2023",
+      "exhibitId": "market.financing",
+      "targetId": "T5",
+      "label": "Financing and price structure · Share paid by households (out of pocket) · 2023",
+      "concept": "financing_share_households",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:price_manufacturer:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T6",
+      "label": "Financing and price structure · Manufacturers' share of the public price · 2024",
+      "concept": "price_share_manufacturer",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:price_wholesaler:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T6",
+      "label": "Financing and price structure · Wholesalers' share of the public price · 2024",
+      "concept": "price_share_wholesaler",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:price_pharmacist:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T6",
+      "label": "Financing and price structure · Pharmacists' share of the public price · 2024",
+      "concept": "price_share_pharmacist",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.financing:price_state:2024",
+      "exhibitId": "market.financing",
+      "targetId": "T6",
+      "label": "Financing and price structure · State (VAT) share of the public price · 2024",
+      "concept": "price_share_state",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.generics:volume:2021",
+      "exhibitId": "market.generics",
+      "targetId": "T7",
+      "label": "Generics penetration · Share of reimbursable retail market by volume · 2021",
+      "concept": "generics_share_volume",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2021",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.generics:volume:2022",
+      "exhibitId": "market.generics",
+      "targetId": "T7",
+      "label": "Generics penetration · Share of reimbursable retail market by volume · 2022",
+      "concept": "generics_share_volume",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.generics:volume:2023",
+      "exhibitId": "market.generics",
+      "targetId": "T7",
+      "label": "Generics penetration · Share of reimbursable retail market by volume · 2023",
+      "concept": "generics_share_volume",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.generics:volume:2024",
+      "exhibitId": "market.generics",
+      "targetId": "T7",
+      "label": "Generics penetration · Share of reimbursable retail market by volume · 2024",
+      "concept": "generics_share_volume",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.generics:volume:2025",
+      "exhibitId": "market.generics",
+      "targetId": "T7",
+      "label": "Generics penetration · Share of reimbursable retail market by volume · 2025",
+      "concept": "generics_share_volume",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.generics:value:2024",
+      "exhibitId": "market.generics",
+      "targetId": "T7",
+      "label": "Generics penetration · Share of reimbursable retail market by value · 2024",
+      "concept": "generics_share_value",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.generics:value:2025",
+      "exhibitId": "market.generics",
+      "targetId": "T7",
+      "label": "Generics penetration · Share of reimbursable retail market by value · 2025",
+      "concept": "generics_share_value",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.trade:exports:2024",
+      "exhibitId": "market.trade",
+      "targetId": "T8",
+      "label": "Pharmaceutical trade · Exports · 2024 (EUR bn)",
+      "concept": "pharma_trade_exports",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.trade:exports:2025",
+      "exhibitId": "market.trade",
+      "targetId": "T8",
+      "label": "Pharmaceutical trade · Exports · 2025 (EUR bn)",
+      "concept": "pharma_trade_exports",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.trade:exports:change_2025",
+      "exhibitId": "market.trade",
+      "targetId": "T8",
+      "label": "Pharmaceutical trade · Exports · Change 2025 on 2024",
+      "concept": "pharma_trade_exports",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.trade:imports:2024",
+      "exhibitId": "market.trade",
+      "targetId": "T9",
+      "label": "Pharmaceutical trade · Imports · 2024 (EUR bn)",
+      "concept": "pharma_trade_imports",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.trade:imports:2025",
+      "exhibitId": "market.trade",
+      "targetId": "T9",
+      "label": "Pharmaceutical trade · Imports · 2025 (EUR bn)",
+      "concept": "pharma_trade_imports",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.trade:imports:change_2025",
+      "exhibitId": "market.trade",
+      "targetId": "T9",
+      "label": "Pharmaceutical trade · Imports · Change 2025 on 2024",
+      "concept": "pharma_trade_imports",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.trade:balance:2024",
+      "exhibitId": "market.trade",
+      "targetId": "T10",
+      "label": "Pharmaceutical trade · Trade balance · 2024 (EUR bn)",
+      "concept": "pharma_trade_balance",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.trade:balance:2025",
+      "exhibitId": "market.trade",
+      "targetId": "T10",
+      "label": "Pharmaceutical trade · Trade balance · 2025 (EUR bn)",
+      "concept": "pharma_trade_balance",
+      "measure": "level",
+      "units": [
+        "EUR bn",
+        "EUR m",
+        "€bn",
+        "€m",
+        "Md€",
+        "M€",
+        "milliards d'euros",
+        "millions d'euros",
+        "billion euros",
+        "million euros"
+      ],
+      "currencies": ["EUR"],
+      "region": "france",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.sales:sales:2019",
+        "market.sales:sales:2020",
+        "market.sales:sales:2021",
+        "market.sales:sales:2022",
+        "market.sales:sales:2023",
+        "market.sales:sales:2024",
+        "market.sales:sales:2025"
+      ],
+      "queries": [
+        "marché français du médicament chiffre d'affaires France milliards d'euros prix fabricant hors taxes 2019 2025",
+        "French pharmaceutical market sales ex-factory prices EUR billion 2019 2025"
+      ],
+      "highlightQuery": "chiffre d'affaires marché français du médicament France milliards d'euros 2019 2020 2021 2022 2023 2024 2025"
+    },
+    {
+      "id": "T2",
+      "fieldIds": [
+        "market.segments:retail:sales_2025",
+        "market.segments:retail:change_2021",
+        "market.segments:retail:change_2022",
+        "market.segments:retail:change_2023",
+        "market.segments:retail:change_2024",
+        "market.segments:retail:change_2025"
+      ],
+      "queries": [
+        "marché de ville médicaments chiffre d'affaires 2025 évolution 2021 2022 2023 2024 France",
+        "France retail pharmacy medicines market sales 2025 growth 2021 2024 EUR billion"
+      ],
+      "highlightQuery": "marché de ville officine chiffre d'affaires France évolution % milliards d'euros 2021 2022 2023 2024 2025"
+    },
+    {
+      "id": "T3",
+      "fieldIds": [
+        "market.segments:hospital:sales_2025",
+        "market.segments:hospital:change_2021",
+        "market.segments:hospital:change_2022",
+        "market.segments:hospital:change_2023",
+        "market.segments:hospital:change_2024",
+        "market.segments:hospital:change_2025"
+      ],
+      "queries": [
+        "marché hospitalier médicaments chiffre d'affaires 2025 évolution 2021 2022 2023 2024 France",
+        "France hospital medicines market sales 2025 growth 2021 2024 EUR billion"
+      ],
+      "highlightQuery": "marché hospitalier hôpital chiffre d'affaires France évolution % milliards d'euros 2021 2022 2023 2024 2025"
+    },
+    {
+      "id": "T4",
+      "fieldIds": [
+        "market.financing:consumption:2024",
+        "market.financing:social_security:2024",
+        "market.financing:complementary:2024",
+        "market.financing:households:2024"
+      ],
+      "queries": [
+        "consommation de médicaments en ville 2024 financement Sécurité sociale organismes complémentaires ménages reste à charge",
+        "France retail medicines consumption 2024 financing social security complementary insurance households out-of-pocket share"
+      ],
+      "highlightQuery": "consommation de médicaments en ville France 2024 milliards d'euros part financée Sécurité sociale organismes complémentaires ménages %"
+    },
+    {
+      "id": "T5",
+      "fieldIds": [
+        "market.financing:social_security:2023",
+        "market.financing:complementary:2023",
+        "market.financing:households:2023"
+      ],
+      "queries": [
+        "consommation de médicaments en ville 2023 financement Sécurité sociale organismes complémentaires ménages reste à charge",
+        "France retail medicines consumption 2023 financing social security complementary insurance households out-of-pocket share"
+      ],
+      "highlightQuery": "consommation de médicaments France 2023 part financée Sécurité sociale organismes complémentaires ménages %"
+    },
+    {
+      "id": "T6",
+      "fieldIds": [
+        "market.financing:price_manufacturer:2024",
+        "market.financing:price_wholesaler:2024",
+        "market.financing:price_pharmacist:2024",
+        "market.financing:price_state:2024"
+      ],
+      "queries": [
+        "répartition du prix public médicament remboursable 2024 entreprises du médicament grossistes-répartiteurs pharmaciens TVA",
+        "France reimbursable medicine public price breakdown 2024 manufacturer wholesaler pharmacist VAT share"
+      ],
+      "highlightQuery": "répartition du prix public médicament remboursable France entreprises grossistes pharmaciens TVA % 2024"
+    },
+    {
+      "id": "T7",
+      "fieldIds": [
+        "market.generics:volume:2021",
+        "market.generics:volume:2022",
+        "market.generics:volume:2023",
+        "market.generics:volume:2024",
+        "market.generics:volume:2025",
+        "market.generics:value:2024",
+        "market.generics:value:2025"
+      ],
+      "queries": [
+        "part des génériques marché remboursable en volume en valeur 2021 2022 2023 2024 2025",
+        "France generic medicines share of reimbursable market by volume by value 2025"
+      ],
+      "highlightQuery": "génériques part du marché remboursable France en volume en valeur % 2021 2022 2023 2024 2025"
+    },
+    {
+      "id": "T8",
+      "fieldIds": ["market.trade:exports:2024", "market.trade:exports:2025", "market.trade:exports:change_2025"],
+      "queries": [
+        "exportations produits pharmaceutiques France 2025 2024 milliards d'euros",
+        "France pharmaceutical exports 2025 2024 EUR billion change"
+      ],
+      "highlightQuery": "exportations produits pharmaceutiques France milliards d'euros évolution % 2024 2025"
+    },
+    {
+      "id": "T9",
+      "fieldIds": ["market.trade:imports:2024", "market.trade:imports:2025", "market.trade:imports:change_2025"],
+      "queries": [
+        "importations produits pharmaceutiques France 2025 2024 milliards d'euros",
+        "France pharmaceutical imports 2025 2024 EUR billion change"
+      ],
+      "highlightQuery": "importations produits pharmaceutiques France milliards d'euros évolution % 2024 2025"
+    },
+    {
+      "id": "T10",
+      "fieldIds": ["market.trade:balance:2024", "market.trade:balance:2025"],
+      "queries": [
+        "solde commercial excédent produits pharmaceutiques France 2025 2024 milliards d'euros",
+        "France pharmaceutical trade balance surplus 2025 2024 EUR billion change"
+      ],
+      "highlightQuery": "solde commercial excédent produits pharmaceutiques France milliards d'euros 2024 2025"
+    }
+  ],
+  "exhibits": ["market.sales", "market.segments", "market.financing", "market.generics", "market.trade"]
+}

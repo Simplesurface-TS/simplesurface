@@ -1,0 +1,946 @@
+{
+  "asOf": "2026-09-25",
+  "title": "India electric two-wheelers",
+  "section": "market",
+  "definitions": {
+    "e2w_sales:level": {
+      "definition": "Domestic sales of electric two-wheelers in India (electric scooters and motorcycles that must be registered, i.e. high-speed models), counted as retail registrations (Vahan) or as the industry reports domestic sales, over the field's period -- an Indian fiscal year (April to March) or a calendar year, as the field says -- in units (vehicles).",
+      "notThis": [
+        "production or manufacturing output",
+        "exports",
+        "wholesale dispatches from factories to dealers",
+        "sales of all electric vehicles (three-wheelers, cars and buses included)",
+        "electric three-wheeler or e-rickshaw sales",
+        "total two-wheeler sales (petrol models included)",
+        "a count that adds low-speed models needing no registration",
+        "one company's sales",
+        "a single month's or quarter's sales",
+        "bookings, orders or a forecast"
+      ]
+    },
+    "e2w_sales:growth": {
+      "definition": "The % change on the previous fiscal year (April to March) in domestic sales (registrations) of electric two-wheelers in India, in units.",
+      "notThis": [
+        "growth in sales value (rupees)",
+        "growth of all EV sales or of total two-wheeler sales",
+        "a month-on-month, quarter-on-quarter or year-to-date change",
+        "a multi-year CAGR",
+        "a calendar-year change",
+        "a forecast growth rate"
+      ]
+    },
+    "e2w_market_value": {
+      "definition": "The size of the Indian electric two-wheeler market by value (the sales value of electric two-wheelers sold in India) for the calendar year, in USD bn.",
+      "notThis": [
+        "the market volume in units",
+        "a forecast value for a later year",
+        "the global electric two-wheeler market",
+        "the whole Indian EV market (all vehicle types)",
+        "the battery, charging or components market",
+        "a value stated in rupees only",
+        "a CAGR"
+      ]
+    },
+    "e2w_penetration": {
+      "definition": "Electric two-wheelers' share of all two-wheeler sales (registrations) in India over the field's period -- an Indian fiscal year (April to March) or a calendar year, as the field says -- in %.",
+      "notThis": [
+        "EVs' share of all vehicle sales (every segment together)",
+        "electric three-wheelers' or cars' penetration",
+        "a single month's or quarter's penetration",
+        "a change in percentage points",
+        "a target or forecast (e.g. for 2030)",
+        "one company's share of the electric two-wheeler market"
+      ]
+    },
+    "oem_share_ola": {
+      "definition": "Ola Electric's share of all electric two-wheeler sales (registrations) in India in the Indian fiscal year (April to March), in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of electric scooters only, or of high-speed models in one price band",
+        "a share of all two-wheeler sales (petrol models included)",
+        "a share of revenue rather than units",
+        "a calendar-year share"
+      ]
+    },
+    "oem_share_tvs": {
+      "definition": "TVS Motor (iQube)'s share of all electric two-wheeler sales (registrations) in India in the Indian fiscal year (April to March), in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of electric scooters only, or of high-speed models in one price band",
+        "a share of all two-wheeler sales (petrol models included)",
+        "a share of revenue rather than units",
+        "a calendar-year share"
+      ]
+    },
+    "oem_share_bajaj": {
+      "definition": "Bajaj Auto (Chetak)'s share of all electric two-wheeler sales (registrations) in India in the Indian fiscal year (April to March), in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of electric scooters only, or of high-speed models in one price band",
+        "a share of all two-wheeler sales (petrol models included)",
+        "a share of revenue rather than units",
+        "a calendar-year share"
+      ]
+    },
+    "oem_share_ather": {
+      "definition": "Ather Energy's share of all electric two-wheeler sales (registrations) in India in the Indian fiscal year (April to March), in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of electric scooters only, or of high-speed models in one price band",
+        "a share of all two-wheeler sales (petrol models included)",
+        "a share of revenue rather than units",
+        "a calendar-year share"
+      ]
+    },
+    "oem_share_hero": {
+      "definition": "Hero MotoCorp (Vida)'s share of all electric two-wheeler sales (registrations) in India in the Indian fiscal year (April to March), in % of that total.",
+      "notThis": [
+        "a share of a single month or quarter",
+        "a change in share (percentage points)",
+        "a share of electric scooters only, or of high-speed models in one price band",
+        "a share of all two-wheeler sales (petrol models included)",
+        "a share of revenue rather than units",
+        "a calendar-year share",
+        "Hero Electric's share (a different company)"
+      ]
+    },
+    "oem_share_others": {
+      "definition": "The combined share of all electric two-wheeler makers other than Ola Electric, TVS Motor, Bajaj Auto, Ather Energy and Hero MotoCorp (Vida) in India's electric two-wheeler sales (registrations) in the Indian fiscal year (April to March), in %.",
+      "notThis": [
+        "one other maker's share (e.g. Ampere, Revolt)",
+        "an 'others' figure from a list that names further makers separately",
+        "the top five's combined share",
+        "a share of a single month or quarter",
+        "a calendar-year share"
+      ]
+    },
+    "scheme_outlay_fame2": {
+      "definition": "The total budget outlay of the Government of India's FAME India Phase II (FAME II) scheme (all vehicle segments and every component together), as approved at its launch in 2019, in INR crore.",
+      "notThis": [
+        "a later revised, enlarged or extended outlay",
+        "the amount actually spent, released or disbursed, or claims paid",
+        "the part of the outlay for one vehicle segment (e.g. two-wheelers) or for charging only",
+        "a single fiscal year's budget allocation",
+        "another scheme's outlay (FAME I, FAME II, EMPS, PM E-DRIVE, the auto PLI)"
+      ]
+    },
+    "scheme_outlay_emps": {
+      "definition": "The total budget outlay of the Government of India's Electric Mobility Promotion Scheme 2024 (EMPS 2024) scheme (all vehicle segments and every component together), as approved at its launch in 2024, in INR crore.",
+      "notThis": [
+        "a later revised, enlarged or extended outlay",
+        "the amount actually spent, released or disbursed, or claims paid",
+        "the part of the outlay for one vehicle segment (e.g. two-wheelers) or for charging only",
+        "a single fiscal year's budget allocation",
+        "another scheme's outlay (FAME I, FAME II, EMPS, PM E-DRIVE, the auto PLI)"
+      ]
+    },
+    "scheme_outlay_pm_edrive": {
+      "definition": "The total budget outlay of the Government of India's PM E-DRIVE scheme (all vehicle segments and every component together), as approved at its launch in 2024, in INR crore.",
+      "notThis": [
+        "a later revised, enlarged or extended outlay",
+        "the amount actually spent, released or disbursed, or claims paid",
+        "the part of the outlay for one vehicle segment (e.g. two-wheelers) or for charging only",
+        "a single fiscal year's budget allocation",
+        "another scheme's outlay (FAME I, FAME II, EMPS, PM E-DRIVE, the auto PLI)"
+      ]
+    },
+    "e2w_subsidy_per_kwh": {
+      "definition": "The central government's demand incentive for an electric two-wheeler per kWh of battery capacity under the scheme in force in the fiscal year (EMPS 2024, then PM E-DRIVE), in INR per kWh.",
+      "notThis": [
+        "the maximum incentive per vehicle (a rupee cap)",
+        "the cap as a % of the ex-factory price",
+        "the rate for electric three-wheelers, buses or other vehicles",
+        "a state government's subsidy",
+        "the earlier FAME II rate"
+      ]
+    },
+    "public_charging_stations": {
+      "definition": "The number of public electric-vehicle charging stations operational in India at the end of the Indian fiscal year (31 March), in stations.",
+      "notThis": [
+        "charging points, chargers or connectors (a station has several)",
+        "private, captive or home chargers",
+        "battery swapping stations",
+        "stations sanctioned or planned but not yet operational",
+        "a target or forecast",
+        "a count for one state, city or highway"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.size:sales:FY2022",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "India electric two-wheeler market · Sales volume (units) · FY2022",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2022",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:FY2023",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "India electric two-wheeler market · Sales volume (units) · FY2023",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2023",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:FY2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "India electric two-wheeler market · Sales volume (units) · FY2024",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2024",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:FY2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "India electric two-wheeler market · Sales volume (units) · FY2025",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales:FY2026",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "India electric two-wheeler market · Sales volume (units) · FY2026",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:sales_growth:FY2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "India electric two-wheeler market · Sales volume change on the previous fiscal year · FY2025",
+      "concept": "e2w_sales",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:sales_growth:FY2026",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "India electric two-wheeler market · Sales volume change on the previous fiscal year · FY2026",
+      "concept": "e2w_sales",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:registrations:2023",
+      "exhibitId": "market.size",
+      "targetId": "T2",
+      "label": "India electric two-wheeler market · Registrations, calendar year (units) · 2023",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:registrations:2024",
+      "exhibitId": "market.size",
+      "targetId": "T2",
+      "label": "India electric two-wheeler market · Registrations, calendar year (units) · 2024",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:registrations:2025",
+      "exhibitId": "market.size",
+      "targetId": "T2",
+      "label": "India electric two-wheeler market · Registrations, calendar year (units) · 2025",
+      "concept": "e2w_sales",
+      "measure": "level",
+      "units": ["units", "lakh units", "million units", "vehicles"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2024",
+      "exhibitId": "market.size",
+      "targetId": "T3",
+      "label": "India electric two-wheeler market · Market value (USD bn) · 2024",
+      "concept": "e2w_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2025",
+      "exhibitId": "market.size",
+      "targetId": "T3",
+      "label": "India electric two-wheeler market · Market value (USD bn) · 2025",
+      "concept": "e2w_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:fiscal:FY2022",
+      "exhibitId": "market.penetration",
+      "targetId": "T4",
+      "label": "E2W penetration · Share of all two-wheeler sales · FY2022",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2022",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:fiscal:FY2023",
+      "exhibitId": "market.penetration",
+      "targetId": "T4",
+      "label": "E2W penetration · Share of all two-wheeler sales · FY2023",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2023",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:fiscal:FY2024",
+      "exhibitId": "market.penetration",
+      "targetId": "T4",
+      "label": "E2W penetration · Share of all two-wheeler sales · FY2024",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2024",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:fiscal:FY2025",
+      "exhibitId": "market.penetration",
+      "targetId": "T4",
+      "label": "E2W penetration · Share of all two-wheeler sales · FY2025",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:fiscal:FY2026",
+      "exhibitId": "market.penetration",
+      "targetId": "T4",
+      "label": "E2W penetration · Share of all two-wheeler sales · FY2026",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:calendar:2024",
+      "exhibitId": "market.penetration",
+      "targetId": "T5",
+      "label": "E2W penetration · Share of all two-wheeler registrations, calendar year · 2024",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.penetration:calendar:2025",
+      "exhibitId": "market.penetration",
+      "targetId": "T5",
+      "label": "E2W penetration · Share of all two-wheeler registrations, calendar year · 2025",
+      "concept": "e2w_penetration",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:ola:FY2026",
+      "exhibitId": "market.oems",
+      "targetId": "T6",
+      "label": "OEM shares of E2W sales · Ola Electric · FY2026",
+      "concept": "oem_share_ola",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:tvs:FY2026",
+      "exhibitId": "market.oems",
+      "targetId": "T6",
+      "label": "OEM shares of E2W sales · TVS Motor · FY2026",
+      "concept": "oem_share_tvs",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:bajaj:FY2026",
+      "exhibitId": "market.oems",
+      "targetId": "T6",
+      "label": "OEM shares of E2W sales · Bajaj Auto · FY2026",
+      "concept": "oem_share_bajaj",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:ather:FY2026",
+      "exhibitId": "market.oems",
+      "targetId": "T6",
+      "label": "OEM shares of E2W sales · Ather Energy · FY2026",
+      "concept": "oem_share_ather",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:hero:FY2026",
+      "exhibitId": "market.oems",
+      "targetId": "T6",
+      "label": "OEM shares of E2W sales · Hero MotoCorp (Vida) · FY2026",
+      "concept": "oem_share_hero",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:others:FY2026",
+      "exhibitId": "market.oems",
+      "targetId": "T6",
+      "label": "OEM shares of E2W sales · Others · FY2026",
+      "concept": "oem_share_others",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:ola:FY2025",
+      "exhibitId": "market.oems",
+      "targetId": "T7",
+      "label": "OEM shares of E2W sales · Ola Electric · FY2025",
+      "concept": "oem_share_ola",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:tvs:FY2025",
+      "exhibitId": "market.oems",
+      "targetId": "T7",
+      "label": "OEM shares of E2W sales · TVS Motor · FY2025",
+      "concept": "oem_share_tvs",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:bajaj:FY2025",
+      "exhibitId": "market.oems",
+      "targetId": "T7",
+      "label": "OEM shares of E2W sales · Bajaj Auto · FY2025",
+      "concept": "oem_share_bajaj",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:ather:FY2025",
+      "exhibitId": "market.oems",
+      "targetId": "T7",
+      "label": "OEM shares of E2W sales · Ather Energy · FY2025",
+      "concept": "oem_share_ather",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:hero:FY2025",
+      "exhibitId": "market.oems",
+      "targetId": "T7",
+      "label": "OEM shares of E2W sales · Hero MotoCorp (Vida) · FY2025",
+      "concept": "oem_share_hero",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.oems:others:FY2025",
+      "exhibitId": "market.oems",
+      "targetId": "T7",
+      "label": "OEM shares of E2W sales · Others · FY2025",
+      "concept": "oem_share_others",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:outlay_fame2",
+      "exhibitId": "market.policy",
+      "targetId": "T8",
+      "label": "Government support · FAME II total outlay as approved at launch (INR crore) · 2019",
+      "concept": "scheme_outlay_fame2",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "2019",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:outlay_emps",
+      "exhibitId": "market.policy",
+      "targetId": "T8",
+      "label": "Government support · EMPS 2024 total outlay as approved at launch (INR crore) · 2024",
+      "concept": "scheme_outlay_emps",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:outlay_pm_edrive",
+      "exhibitId": "market.policy",
+      "targetId": "T8",
+      "label": "Government support · PM E-DRIVE total outlay as approved at launch (INR crore) · 2024",
+      "concept": "scheme_outlay_pm_edrive",
+      "measure": "level",
+      "units": ["INR crore", "Rs crore", "₹ crore", "crore rupees", "INR lakh crore"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:subsidy_per_kwh:FY2025",
+      "exhibitId": "market.policy",
+      "targetId": "T9",
+      "label": "Government support · Central demand incentive for e-2Ws (INR per kWh) · FY2025",
+      "concept": "e2w_subsidy_per_kwh",
+      "measure": "price",
+      "units": ["INR/kWh", "Rs/kWh", "₹/kWh", "per kWh"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.policy:subsidy_per_kwh:FY2026",
+      "exhibitId": "market.policy",
+      "targetId": "T9",
+      "label": "Government support · Central demand incentive for e-2Ws (INR per kWh) · FY2026",
+      "concept": "e2w_subsidy_per_kwh",
+      "measure": "price",
+      "units": ["INR/kWh", "Rs/kWh", "₹/kWh", "per kWh"],
+      "currencies": ["INR"],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.infrastructure:charging_stations:FY2025",
+      "exhibitId": "market.infrastructure",
+      "targetId": "T10",
+      "label": "Charging infrastructure · Public EV charging stations at fiscal year end · FY2025",
+      "concept": "public_charging_stations",
+      "measure": "level",
+      "units": ["stations", "charging stations"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.infrastructure:charging_stations:FY2026",
+      "exhibitId": "market.infrastructure",
+      "targetId": "T10",
+      "label": "Charging infrastructure · Public EV charging stations at fiscal year end · FY2026",
+      "concept": "public_charging_stations",
+      "measure": "level",
+      "units": ["stations", "charging stations"],
+      "currencies": [],
+      "region": "india",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.size:sales:FY2022",
+        "market.size:sales:FY2023",
+        "market.size:sales:FY2024",
+        "market.size:sales:FY2025",
+        "market.size:sales:FY2026",
+        "market.size:sales_growth:FY2025",
+        "market.size:sales_growth:FY2026"
+      ],
+      "queries": [
+        "India electric two-wheeler sales FY2025-26 FY2024-25 FY2023-24 FY2022-23 FY2021-22 lakh units Vahan SMEV annual growth",
+        "India E2W sales FY26 FY25 FY24 FY23 FY22 registrations year-on-year growth Vahan dashboard"
+      ],
+      "highlightQuery": "electric two-wheeler sales India lakh units FY26 FY25 FY24 FY23 FY22 growth %"
+    },
+    {
+      "id": "T2",
+      "fieldIds": [
+        "market.size:registrations:2023",
+        "market.size:registrations:2024",
+        "market.size:registrations:2025"
+      ],
+      "queries": [
+        "India electric two-wheeler registrations calendar year 2025 2024 2023 Vahan units FADA",
+        "E2W registrations India CY2025 CY2024 CY2023 annual Vahan data"
+      ],
+      "highlightQuery": "electric two-wheeler registrations India 2025 2024 2023 units"
+    },
+    {
+      "id": "T3",
+      "fieldIds": ["market.size:value:2024", "market.size:value:2025"],
+      "queries": [
+        "India electric two-wheeler market size 2025 2024 USD billion",
+        "India electric two-wheeler market value 2024 2025 revenue USD billion market overview"
+      ],
+      "highlightQuery": "India electric two-wheeler market size valued at USD billion 2024 2025"
+    },
+    {
+      "id": "T4",
+      "fieldIds": [
+        "market.penetration:fiscal:FY2022",
+        "market.penetration:fiscal:FY2023",
+        "market.penetration:fiscal:FY2024",
+        "market.penetration:fiscal:FY2025",
+        "market.penetration:fiscal:FY2026"
+      ],
+      "queries": [
+        "electric two-wheeler penetration India share of total two-wheeler sales FY26 FY25 FY24 FY23 FY22",
+        "India E2W penetration rate FY2025-26 FY2024-25 SIAM Vahan two-wheeler sales EV share"
+      ],
+      "highlightQuery": "electric two-wheeler penetration share of total two-wheeler sales India % FY26 FY25 FY24 FY23 FY22"
+    },
+    {
+      "id": "T5",
+      "fieldIds": ["market.penetration:calendar:2024", "market.penetration:calendar:2025"],
+      "queries": [
+        "India electric two-wheeler penetration 2025 2024 calendar year share of two-wheeler registrations Vahan",
+        "E2W share of two-wheeler registrations India CY2025 CY2024"
+      ],
+      "highlightQuery": "electric two-wheeler penetration share of two-wheeler registrations India % 2024 2025"
+    },
+    {
+      "id": "T6",
+      "fieldIds": [
+        "market.oems:ola:FY2026",
+        "market.oems:tvs:FY2026",
+        "market.oems:bajaj:FY2026",
+        "market.oems:ather:FY2026",
+        "market.oems:hero:FY2026",
+        "market.oems:others:FY2026"
+      ],
+      "queries": [
+        "India electric two-wheeler market share FY26 Ola Electric TVS Motor Bajaj Auto Ather Energy Hero Vida Vahan",
+        "E2W OEM market share FY2025-26 India Vahan registrations TVS Bajaj Ola Ather Vida others"
+      ],
+      "highlightQuery": "market share FY26 electric two-wheeler India Ola Electric TVS Bajaj Ather Hero Vida others %"
+    },
+    {
+      "id": "T7",
+      "fieldIds": [
+        "market.oems:ola:FY2025",
+        "market.oems:tvs:FY2025",
+        "market.oems:bajaj:FY2025",
+        "market.oems:ather:FY2025",
+        "market.oems:hero:FY2025",
+        "market.oems:others:FY2025"
+      ],
+      "queries": [
+        "India electric two-wheeler market share FY25 Ola Electric TVS Motor Bajaj Auto Ather Energy Hero Vida Vahan",
+        "E2W OEM market share FY2024-25 India Vahan registrations Ola TVS Bajaj Ather Vida others"
+      ],
+      "highlightQuery": "market share FY25 electric two-wheeler India Ola Electric TVS Bajaj Ather Hero Vida others %"
+    },
+    {
+      "id": "T8",
+      "fieldIds": ["market.policy:outlay_fame2", "market.policy:outlay_emps", "market.policy:outlay_pm_edrive"],
+      "queries": [
+        "FAME II scheme outlay Rs crore EMPS 2024 outlay PM E-DRIVE scheme outlay Ministry of Heavy Industries PIB",
+        "PM E-DRIVE scheme total outlay crore FAME II outlay EMPS 2024 outlay electric vehicles India"
+      ],
+      "highlightQuery": "outlay Rs crore FAME II EMPS 2024 PM E-DRIVE scheme"
+    },
+    {
+      "id": "T9",
+      "fieldIds": ["market.policy:subsidy_per_kwh:FY2025", "market.policy:subsidy_per_kwh:FY2026"],
+      "queries": [
+        "PM E-DRIVE electric two-wheeler demand incentive per kWh FY2024-25 FY2025-26 Ministry of Heavy Industries notification",
+        "EMPS 2024 PM E-DRIVE subsidy per kWh electric two-wheeler FY25 FY26"
+      ],
+      "highlightQuery": "demand incentive per kWh electric two-wheeler PM E-DRIVE FY25 FY26 Rs"
+    },
+    {
+      "id": "T10",
+      "fieldIds": ["market.infrastructure:charging_stations:FY2025", "market.infrastructure:charging_stations:FY2026"],
+      "queries": [
+        "number of public EV charging stations India March 2026 March 2025 Bureau of Energy Efficiency Ministry of Power",
+        "public charging stations operational India FY2025-26 FY2024-25 Lok Sabha reply"
+      ],
+      "highlightQuery": "public EV charging stations India operational FY26 FY25 number"
+    }
+  ],
+  "exhibits": ["market.size", "market.penetration", "market.oems", "market.policy", "market.infrastructure"]
+}

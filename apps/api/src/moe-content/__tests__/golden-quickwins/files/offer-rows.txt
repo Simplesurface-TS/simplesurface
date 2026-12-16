@@ -1,0 +1,4 @@
+{
+  "card": "Card shown (offer://00000000-0000-4000-8000-0000000000f1): Slides \"Coffee pods, Germany\", 7 slides with the cover, for The category director.\n2 \"The German pod market reached €1.9B in 2025\" · From: the answer “The market”\n3 \"Private label holds a fifth of pod sales\" · From: simpledoc part “Market size”\n4 \"Discounters sell far below the leading brand\" · From: the answer “Prices”\n5 \"Who supplies the discounters\" · From: simpledoc part “2 · Suppliers” · Nothing to draw on yet for simpledoc part “2 · Suppliers”: remove it, or ask Moe to write it.\n6 \"Launch with one discounter first\" · From: the answer “Who to launch with”\n7 \"What the board asked\" · Nothing named yet\n1 of the 7 slides have nothing behind them yet (5): Make slides waits until the analyst removes them or asks you to write them. Say so in one line. The analyst starts it with the \"Make slides\" button.",
+  "changesCut": "Only the first 40 changes are on this card."
+}

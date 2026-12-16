@@ -1,0 +1,344 @@
+[
+  {
+    "phrase": "yes",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "Yes, make them",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "looks right, go",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "sounds good",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "ok",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "okay go ahead",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "let's go with your recommendations",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "go with the second option please",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "I approve",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "make the deck",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "start",
+    "report": false,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "yes but first tell me more about the market size in India and its growth since 2019",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "yes go ahead and make the deck for me",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "no",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "Put this in the report",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "Put this"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "add it to section 3",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "add it"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "file the answer",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "file the answer"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "what's in the table of contents?",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "table of contents"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "update the simple doc",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "simple doc"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "save these numbers",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "save these"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "Make me a 5-slide deck",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "Make slides from this",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "Can I get an Excel model?",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "export as csv",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "put it in a word document",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "put it"
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "a powerpoint please",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "download the file",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "How big is the market?",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "Using Atlas Copco's 2024 annual report, what was revenue?",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "put a short summary of this in a new simpledoc",
+    "report": true,
+    "reportWithQuestion": true,
+    "matches": {
+      "report": "simpledoc"
+    },
+    "newSimpledoc": true
+  },
+  {
+    "phrase": "storyline: 4 slides",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "Here is the storyline. 1. Market 2. Players",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "4 slides",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "4-slide",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "four slides",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "5-slide",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "The deck has 6 slides: cover, market, players, prices, outlook, sources",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  },
+  {
+    "phrase": "",
+    "report": false,
+    "reportWithQuestion": false,
+    "matches": {
+      "report": null
+    },
+    "newSimpledoc": false
+  }
+]

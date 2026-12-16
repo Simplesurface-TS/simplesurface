@@ -1,0 +1,68 @@
+{
+  "fellBack": {
+    "status": "done",
+    "chargedUsd": 0.48,
+    "endedNote": null,
+    "flags": [
+      "Made on the everyday models: the $$ service didn't answer."
+    ],
+    "resultLine": "Made. Made on the everyday models: the $$ service didn't answer.",
+    "seen": {}
+  },
+  "hardStop": {
+    "status": "failed",
+    "chargedUsd": 1.8,
+    "endedNote": "Stopped while reading the report: it was costing more than its price.",
+    "flags": [],
+    "resultLine": null,
+    "seen": {
+      "aborted": true
+    }
+  },
+  "soft": {
+    "status": "failed",
+    "chargedUsd": 1.8,
+    "endedNote": "Stopped while planning: it was costing more than its price.",
+    "flags": [],
+    "resultLine": null,
+    "seen": {
+      "overAt1_6": true,
+      "abortedAt1_6": false,
+      "abortedAt3_05": true
+    }
+  },
+  "signed": {
+    "status": "done",
+    "chargedUsd": 1.2,
+    "endedNote": null,
+    "flags": [],
+    "resultLine": "Made.",
+    "seen": {
+      "overAt2_05": true
+    }
+  },
+  "interrupted": "It was interrupted by a restart. Start it again.",
+  "ended": {
+    "stop": "Stopped while drawing charts.",
+    "cap": "Stopped while checking every figure against its source: it was costing more than its price.",
+    "failed": "Stopped while checking every figure against its source.",
+    "noSteps": "Stopped while starting.",
+    "saving": "Stopped while saving the file."
+  },
+  "signOff": {
+    "39": null,
+    "40": {
+      "capUsd": 1.5,
+      "estimateUsd": 0.68,
+      "slides": 40,
+      "required": true
+    },
+    "45": {
+      "capUsd": 1.5,
+      "estimateUsd": 0.82,
+      "slides": 40,
+      "required": true
+    }
+  },
+  "jobCap": 1.5
+}

@@ -1,0 +1,24 @@
+{
+  "_comment": "Sprint 32 (rebrand) — Simplesurface PWA manifest. Wired via metadata.manifest in app/layout.tsx. Icons reference Next App Router's auto-served /icon (SVG) + /apple-icon (PNG, 180x180) routes — no separate /public asset duplication.",
+  "name": "Simplesurface",
+  "short_name": "ss",
+  "description": "The AI-native way to work with DOCX, PPTX, and XLSX.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f0",
+  "theme_color": "#f5edde",
+  "icons": [
+    {
+      "src": "/icon",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-icon",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

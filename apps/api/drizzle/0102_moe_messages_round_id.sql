@@ -1,0 +1,27 @@
+-- Issue #3 — explicit round identity for cold-resume reattach.
+--
+-- `startColdResume` (apps/web/lib/resume-reattach.ts) decided whether to CONTINUE the
+-- hydrated tail message in place or APPEND a fresh bubble using ONLY "is the tail an
+-- assistant message" — a positional heuristic, not an identity check. In the narrow
+-- window where a new round has started server-side (moe_runs.status flips to
+-- "running") but hasn't written its first progressive persist yet, the hydrated tail
+-- is still the PREVIOUS, already-closed round; the resumed stream's incoming text then
+-- appended onto that stale, unrelated bubble — two distinct rounds merging visually on
+-- the client, even though the persisted moe_messages rows stayed two clean, separate
+-- records (which is why this was never caught by inspecting the DB).
+--
+-- `round_id` is minted once per round at the API (orchestrator.ts) and tagged onto
+-- every SSE frame that round emits via the single `send` choke point — the same
+-- pattern already used for `moe_runs.last_persisted_frame_id` (migration 0069): a
+-- cold-resume seam value snapshotted in the SAME transaction as the round's message
+-- insert, so the persisted boundary and the resume identity can never drift. The
+-- client compares the resumed stream's first frame's `roundId` against the hydrated
+-- tail's `round_id` and only continues in place on a match — explicit identity, not an
+-- inferred "current" anything.
+--
+-- Additive, nullable, no backfill, no default: existing rows read NULL, which is
+-- exactly the "identity signal unavailable" case the client already has to handle for
+-- the mixed-version deploy window (frames buffered before this deploy carry no
+-- roundId either) — old data requires no special handling beyond that same fallback.
+
+ALTER TABLE moe_messages ADD COLUMN IF NOT EXISTS round_id uuid;

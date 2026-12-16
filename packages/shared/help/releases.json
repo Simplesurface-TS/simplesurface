@@ -1,0 +1,78 @@
+{
+  "what-simplesurface-is": {
+    "release": "live-2026-11-24",
+    "hash": "69db43cd"
+  },
+  "your-first-simpledoc": {
+    "release": "live-2026-11-24",
+    "hash": "4a2e6c26"
+  },
+  "asking-moe": {
+    "release": "live-2026-12-05",
+    "hash": "6e595b53"
+  },
+  "sources-and-citations": {
+    "release": "live-2026-11-13",
+    "hash": "0b1e78be"
+  },
+  "giving-moe-your-files": {
+    "release": "live-2026-11-13",
+    "hash": "c92cd1fe"
+  },
+  "past-conversations": {
+    "release": "live-2026-11-20",
+    "hash": "6e466c97"
+  },
+  "the-simpledoc": {
+    "release": "live-2026-12-08",
+    "hash": "07466e2b"
+  },
+  "how-moe-adds-to-the-simpledoc": {
+    "release": "live-2026-12-08",
+    "hash": "05323319"
+  },
+  "files-made-from-the-simpledoc": {
+    "release": "live-2026-12-08",
+    "hash": "132e46ab"
+  },
+  "downloading-and-sharing": {
+    "release": "live-2026-12-05",
+    "hash": "d625d7bc"
+  },
+  "workspaces": {
+    "release": "live-2026-12-05",
+    "hash": "8f068827"
+  },
+  "files-and-sources": {
+    "release": "live-2026-11-13",
+    "hash": "e93d928e"
+  },
+  "the-canvas": {
+    "release": "live-2026-11-24",
+    "hash": "ef6f796a"
+  },
+  "office-files-and-pdfs": {
+    "release": "live-2026-12-05",
+    "hash": "b83e3fa8"
+  },
+  "people-and-roles": {
+    "release": "live-2026-11-24",
+    "hash": "950c933e"
+  },
+  "your-settings": {
+    "release": "live-2026-11-13",
+    "hash": "8c1e6e75"
+  },
+  "paying-and-what-things-cost": {
+    "release": "live-2026-11-13",
+    "hash": "03d8af73"
+  },
+  "styles": {
+    "release": "live-2026-12-08",
+    "hash": "5f40ad7f"
+  },
+  "your-own-template": {
+    "release": "live-2026-12-05",
+    "hash": "9fd5369a"
+  }
+}

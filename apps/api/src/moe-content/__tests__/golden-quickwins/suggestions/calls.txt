@@ -1,0 +1,37 @@
+{
+  "workspace": {
+    "seen": [
+      {
+        "maxTokens": 600,
+        "temperature": 0.7,
+        "timeoutMs": 10000,
+        "json": true
+      }
+    ],
+    "chips": [
+      "compare: Cold chain costs in Kerala and Tamil Nadu",
+      "slides: Slides on the cold chain findings",
+      "sources: Sources behind the USD 4.2 billion figure"
+    ]
+  },
+  "home": {
+    "seen": [
+      {
+        "maxTokens": 600,
+        "temperature": 0.7,
+        "timeoutMs": 10000,
+        "json": true
+      }
+    ],
+    "chips": [
+      "compare: Cold chain costs in Kerala and Tamil Nadu",
+      "slides: Slides on the cold chain findings",
+      "sources: Sources behind the USD 4.2 billion figure"
+    ]
+  },
+  "context": {
+    "workspaceChars": 5962,
+    "workspaceTail": "dia-cold-stores-reefer-trucks-pack-houses-southern-india-cold-stores-reefer-trucks-pack-houses-2026.xlsx\"\n- … and 8 more",
+    "homeChars": 179
+  }
+}

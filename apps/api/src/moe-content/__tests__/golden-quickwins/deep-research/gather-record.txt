@@ -1,0 +1,72 @@
+{
+  "searches": 20,
+  "pages": [
+    "S2 cut 20000",
+    "S3 cut 20000",
+    "S4 cut 20000",
+    "S5 cut 20000",
+    "S6 cut 20000",
+    "S7 cut 20000",
+    "S8 cut 20000",
+    "S9 cut 20000",
+    "S10 cut 20000",
+    "S11 cut 20000",
+    "S12 cut 20000",
+    "S13 cut 20000",
+    "S14 cut 20000",
+    "S15 cut 20000",
+    "S16 cut 20000",
+    "S17 cut 20000"
+  ],
+  "lines": [
+    {
+      "text": "Searched the web · 16 pages read",
+      "line": "gather.read",
+      "count": 16,
+      "detail": "e2w sales; written search 1; written search 2; written search 3"
+    },
+    {
+      "text": "Searched the web · nothing new",
+      "line": "gather.read",
+      "count": 0,
+      "detail": "e2w sales"
+    },
+    {
+      "text": "Searched the web · no results",
+      "line": "gather.read",
+      "count": 0,
+      "detail": "nothing"
+    }
+  ],
+  "spec": {
+    "type": "function",
+    "function": {
+      "name": "gather",
+      "description": "Search the web and read every page found. One call runs several searches on the query (the first as you write it, the rest written to cover what it missed), reads each new page, and gives back the passages most relevant to `focus`, each with a citable id like [S3.1]. Use one call per part of what you need; send several at once.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "What to look for, phrased the way a good source would state it."
+          },
+          "focus": {
+            "type": "string",
+            "description": "What you need from the pages, e.g. \"annual unit sales FY2021-FY2025 and market shares\". Passages are picked for it."
+          },
+          "country": {
+            "type": "string",
+            "description": "Two-letter country code, e.g. IN."
+          },
+          "since": {
+            "type": "string",
+            "description": "Only material published on or after this date (YYYY-MM-DD)."
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    }
+  }
+}

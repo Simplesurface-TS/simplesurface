@@ -1,0 +1,34 @@
+[
+  {
+    "role": "user",
+    "text": "Put the peers on the canvas."
+  },
+  {
+    "role": "assistant",
+    "text": "[The analyst stopped this turn before the answer. By then Moe had: Placed on the canvas: a table]"
+  },
+  {
+    "role": "user",
+    "text": "Draw a lighthouse."
+  },
+  {
+    "role": "assistant",
+    "text": "[This turn failed before the answer. By then Moe had: Drawing an image failed, but it may have gone through anyway]"
+  },
+  {
+    "role": "user",
+    "text": "Put the peers table on the canvas."
+  },
+  {
+    "role": "assistant",
+    "text": "[The analyst stopped this turn before the answer. Nothing had been done yet.]"
+  },
+  {
+    "role": "user",
+    "text": "Place it again."
+  },
+  {
+    "role": "assistant",
+    "text": "[This turn failed before the answer. Nothing had been done yet.]"
+  }
+]

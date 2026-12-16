@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+coverage/
+
+# Lockfiles — pnpm manages format
+pnpm-lock.yaml
+
+# Generated schema files
+apps/api/drizzle/
+apps/api/src/db/migrations/
+
+# Docker volumes
+pgdata/
+
+# Public static assets that shouldn't be reformatted
+apps/web/public/
+
+# Scratch
+.scratch/
+apps/web/.clerk/
+
+# Nested git worktrees (Claude Code agent isolation). These are full checkouts
+# of the repo, so prettier would walk a second copy of every source file — the
+# root-anchored ignores above (e.g. apps/api/drizzle/) don't match their nested
+# paths, which fails/stalls the pre-push format:check on files that aren't ours.
+.claude/worktrees/
+
+# Deploy artifacts
+sa-key.json
+cloud-sql-proxy.exe
+uploads/
+
+# Golden fixtures are the exact bytes a test composes (UPDATE_GOLDEN=1 writes them): never reformatted.
+apps/api/src/moe-content/__tests__/golden/
+apps/api/src/moe-content/__tests__/golden-quickwins/
+
+# Bench seed: byte-equal to the text published on the Bench (Phase 1 S8). The published text has no blank line before
+# a list and no final newline; prettier would change it, and the seed must equal what is live.
+packages/shared/skills/canvas/SKILL.md
+
+# simpleslides example slides (step B): each fenced block is the exact markup a page call reads and the integrity test
+# renders; prettier would re-wrap the HTML and JSON blocks.
+packages/shared/skills/slides/

@@ -1,0 +1,145 @@
+{
+  "id": "containerboard-full",
+  "title": "Containerboard market",
+  "brief": "This report gives an analyst a full picture of the global containerboard market: how much is demanded and produced, what it costs to make in each region, how it is traded between regions, and what is likely to happen to supply, demand and prices out to 2027. It is written for an analyst or investor assessing packaging and paper sector exposure who needs the market's shape and its numbers, not marketing claims.",
+  "region": "Global",
+  "period": "2021–2027",
+  "currency": "EUR",
+  "sections": [
+    {
+      "id": "market-demand",
+      "title": "Market demand and growth",
+      "covers": "global containerboard demand; year-on-year growth; historical and forecast volumes, 2021-2027",
+      "tables_wanted": ["Global containerboard demand by year, 2021-2027"],
+      "must_include": [
+        "Global containerboard demand, million tonnes, 2024",
+        "Global containerboard demand, million tonnes, 2025",
+        "Global containerboard demand forecast, million tonnes, 2027",
+        "Year-on-year demand growth, %, 2025"
+      ]
+    },
+    {
+      "id": "product-grade-segmentation",
+      "title": "Segmentation by grade",
+      "covers": "linerboard and kraftliner; testliner; fluting and corrugating medium; share of demand by grade",
+      "must_include": [
+        "Kraftliner share of containerboard demand, %",
+        "Testliner share of containerboard demand, %",
+        "Fluting or corrugating medium share of containerboard demand, %",
+        "Recycled-fibre grade share of total containerboard demand, %"
+      ]
+    },
+    {
+      "id": "end-use-segmentation",
+      "title": "Segmentation by end use",
+      "covers": "e-commerce packaging; food and beverage packaging; industrial and durable goods packaging",
+      "must_include": [
+        "E-commerce share of corrugated packaging demand, %",
+        "Food and beverage share of corrugated packaging demand, %",
+        "Industrial goods share of corrugated packaging demand, %"
+      ]
+    },
+    {
+      "id": "regional-demand",
+      "title": "Regional demand",
+      "covers": "demand by region: Europe, North America, Asia, Latin America; growth rates by region",
+      "tables_wanted": ["Containerboard demand by region, latest year"],
+      "must_include": [
+        "Asia share of global containerboard demand, %",
+        "Europe containerboard demand, million tonnes",
+        "North America containerboard demand, million tonnes",
+        "Fastest-growing region by demand growth rate, %"
+      ]
+    },
+    {
+      "id": "capacity-supply",
+      "title": "Production capacity and supply",
+      "covers": "global production capacity; capacity additions and closures; capacity utilisation rate",
+      "must_include": [
+        "Global containerboard production capacity, million tonnes per year",
+        "Capacity utilisation rate, %, latest year",
+        "New capacity additions announced, million tonnes, 2025-2027",
+        "Mill closures announced, million tonnes"
+      ]
+    },
+    {
+      "id": "cost-structure",
+      "title": "Cost structure by region",
+      "covers": "fibre, energy, labour, chemicals and freight as shares of production cost; comparison across Europe, North America and Asia",
+      "tables_wanted": ["Cost structure by region: fibre, energy, labour, chemicals, freight, other, 2025"],
+      "must_include": [
+        "Fibre share of production cost, %, Europe, 2025",
+        "Energy share of production cost, %, Europe, 2025",
+        "Fibre share of production cost, %, North America, 2025",
+        "Energy share of production cost, %, Asia, 2025",
+        "Labour share of production cost, %, North America, 2025"
+      ]
+    },
+    {
+      "id": "energy-fibre-prices",
+      "title": "Energy and fibre input prices",
+      "covers": "European natural gas (TTF) price; recovered fibre (OCC) price; quarterly trend, 2025-2026",
+      "tables_wanted": ["TTF gas price and OCC price by quarter, Q2 2025-Q3 2026"],
+      "must_include": [
+        "European TTF gas price, EUR/MWh, Q3 2025",
+        "European TTF gas price, EUR/MWh, Q3 2026",
+        "European OCC price, EUR per tonne, Q3 2025",
+        "European OCC price, EUR per tonne, Q3 2026"
+      ]
+    },
+    {
+      "id": "price-benchmarks",
+      "title": "Containerboard price benchmarks",
+      "covers": "selling prices by grade; regional price differentials; price trend over the past year",
+      "must_include": [
+        "European kraftliner price, EUR per tonne, latest quarter",
+        "US linerboard price, USD per ton, latest quarter",
+        "Asian testliner price, USD per tonne, latest quarter",
+        "Year-on-year change in containerboard prices, %"
+      ]
+    },
+    {
+      "id": "trade-flows",
+      "title": "Trade flows",
+      "covers": "cross-region export volumes; Europe to Asia; Asia to North America; North America to Latin America; Europe to Africa",
+      "tables_wanted": ["Containerboard trade volume and year-on-year change by lane, 2025"],
+      "must_include": [
+        "Containerboard exports, Europe to Asia, thousand tonnes, 2025",
+        "Containerboard exports, Asia to North America, thousand tonnes, 2025",
+        "Containerboard exports, North America to Latin America, thousand tonnes, 2025",
+        "Containerboard exports, Europe to Africa, thousand tonnes, 2025"
+      ]
+    },
+    {
+      "id": "competitive-landscape",
+      "title": "Competitive landscape",
+      "covers": "leading producers by capacity or market share; recent mergers and acquisitions; concentration of the market",
+      "must_include": [
+        "International Paper containerboard capacity, million tonnes per year",
+        "Smurfit WestRock market share, %",
+        "Mondi containerboard capacity, million tonnes per year",
+        "Top five producers' combined share of global capacity, %"
+      ]
+    },
+    {
+      "id": "recycling-sustainability",
+      "title": "Recycling and sustainability",
+      "covers": "OCC recovery rate; recycled fibre content in containerboard; EU packaging and packaging-waste regulation",
+      "must_include": [
+        "Global OCC (recovered paper) recovery rate, %",
+        "Average recycled fibre content of containerboard, %",
+        "EU Packaging and Packaging Waste Regulation recycled-content target, %, by year"
+      ]
+    },
+    {
+      "id": "outlook-capacity-additions",
+      "title": "Outlook to 2027",
+      "covers": "demand and capacity outlook to 2027; risk factors; expected balance between supply and demand",
+      "must_include": [
+        "Forecast global containerboard demand, million tonnes, 2027",
+        "Forecast capacity utilisation rate, %, 2027",
+        "Net capacity change expected, million tonnes, 2025-2027"
+      ]
+    }
+  ]
+}

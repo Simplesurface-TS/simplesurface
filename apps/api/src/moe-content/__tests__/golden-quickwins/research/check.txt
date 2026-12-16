@@ -1,0 +1,21 @@
+{
+  "judge": [
+    {
+      "model": "glm-5.3-flash",
+      "maxTokens": 4000,
+      "claims": 8
+    },
+    {
+      "model": "glm-5.3-flash",
+      "maxTokens": 4000,
+      "claims": 1
+    }
+  ],
+  "repair": [
+    {
+      "model": "deepseek-v4-pro",
+      "maxTokens": 6000,
+      "system": "You fix sentences in a research answer whose citations do not hold up. For each sentence:\n- keep it only as far as its cited passages support it — soften, narrow or correct it to match them exactly (same figures, units, periods, qualifiers);\n- or, if nothing supports it, rewrite it to say the point could not be confirmed, or mark it clearly as a judgement (\"This suggests…\") without a citation;\n- keep the citation markers like [S3.1] for passages that do support the new wording; never invent ids.\nReturn JSON: {\"replacements\":[{\"i\":<number>,\"text\":\"<the replacement sentence, markdown, with markers>\"}]}"
+    }
+  ]
+}

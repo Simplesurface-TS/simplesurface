@@ -1,0 +1,10 @@
+{
+  "steps": {
+    "this": "This answer goes into the simpledoc when it is done",
+    "chart": "Charted a table in the simpledoc",
+    "content": "Put it into the simpledoc",
+    "answer": "Put an answer into the simpledoc",
+    "putting": "Putting this answer into the simpledoc"
+  },
+  "thisResult": "This answer goes into the simpledoc as soon as you finish it, and the line under it will say where. Write the answer; don't restate that it is going into the simpledoc."
+}

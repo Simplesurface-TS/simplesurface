@@ -1,0 +1,695 @@
+{
+  "_comment": "Source trust groups (CEO ruling 2026-09-25, 'Source trust and suggested methods'). Drafted by the builder for the CTPO's review; the CEO sees it once. One entry per domain: its group and a short note on why. A page's group is its host's most specific listed domain (www.kenresearch.com -> kenresearch.com; comtrade.un.org -> un.org; census.gov -> gov); a host that matches nothing is 'unknown'. A topic's registry may add domains of its own (sourceGroups), never re-list one of these. Order within a group: government and statistics, then other bodies, alphabetical inside each kind.",
+  "groups": {
+    "official": "Statistics offices, governments, regulators, central banks, trade associations, price reporting agencies, exchanges (their own prices) and companies' own filings and annual reports.",
+    "trusted": "Analysts treated with less suspicion: MGI, EIU, Statista, IEA, OECD, IMF, World Bank, FocusEconomics, bank research and the major consultancies.",
+    "unknown": "Everything not listed: news, trade press, blogs, document hosts. Ranked between trusted and seller.",
+    "seller": "Report resellers. Their numbers are modelled estimates: still delivered, labelled with the publisher, and flagged for a suggested method (needsMethod)."
+  },
+  "sources": [
+    {
+      "domain": "gov",
+      "group": "official",
+      "note": "US federal government (.gov): Census, BLS, EIA, USDA, the Fed, and SEC company filings"
+    },
+    {
+      "domain": "gov.uk",
+      "group": "official",
+      "note": "UK government: ONS statistics, HMRC trade data, regulators such as Ofgem"
+    },
+    {
+      "domain": "gouv.fr",
+      "group": "official",
+      "note": "French government ministries and agencies (.gouv.fr), e.g. DREES, customs"
+    },
+    {
+      "domain": "europa.eu",
+      "group": "official",
+      "note": "EU institutions: Eurostat, the European Commission, the ECB, EMA, ACER"
+    },
+    { "domain": "gc.ca", "group": "official", "note": "Government of Canada, incl. Statistics Canada" },
+    {
+      "domain": "gov.au",
+      "group": "official",
+      "note": "Australian government, incl. the Australian Bureau of Statistics"
+    },
+    { "domain": "gov.in", "group": "official", "note": "Government of India ministries and statistics (MOSPI)" },
+    { "domain": "nic.in", "group": "official", "note": "Indian government sites on the NIC domain" },
+    {
+      "domain": "sansad.in",
+      "group": "official",
+      "note": "Parliament of India (Lok Sabha and Rajya Sabha): questions, answers and committee reports"
+    },
+    { "domain": "go.jp", "group": "official", "note": "Japanese government, incl. METI and the Statistics Bureau" },
+    { "domain": "gov.cn", "group": "official", "note": "Chinese government, incl. the National Bureau of Statistics" },
+    { "domain": "gov.br", "group": "official", "note": "Brazilian government, incl. IBGE statistics" },
+    {
+      "domain": "admin.ch",
+      "group": "official",
+      "note": "Swiss federal administration, incl. the Federal Statistical Office"
+    },
+    { "domain": "cbs.nl", "group": "official", "note": "CBS, Statistics Netherlands" },
+    { "domain": "destatis.de", "group": "official", "note": "Destatis, Germany's federal statistics office" },
+    { "domain": "ine.es", "group": "official", "note": "INE, Spain's national statistics office" },
+    { "domain": "insee.fr", "group": "official", "note": "INSEE, France's national statistics office" },
+    { "domain": "istat.it", "group": "official", "note": "Istat, Italy's national statistics office" },
+    { "domain": "scb.se", "group": "official", "note": "SCB, Statistics Sweden" },
+    {
+      "domain": "fao.org",
+      "group": "official",
+      "note": "FAO (UN): official forestry, pulp and paper statistics (FAOSTAT)"
+    },
+    {
+      "domain": "un.org",
+      "group": "official",
+      "note": "United Nations statistics, incl. UN Comtrade trade data (comtrade.un.org)"
+    },
+    { "domain": "unctad.org", "group": "official", "note": "UNCTAD (UN): trade and development statistics" },
+    { "domain": "who.int", "group": "official", "note": "WHO: health statistics reported by member states" },
+    { "domain": "wto.org", "group": "official", "note": "WTO: official trade statistics and tariff data" },
+    { "domain": "bankofengland.co.uk", "group": "official", "note": "Bank of England (central bank)" },
+    { "domain": "banque-france.fr", "group": "official", "note": "Banque de France (central bank)" },
+    { "domain": "bis.org", "group": "official", "note": "Bank for International Settlements: central-bank statistics" },
+    { "domain": "boj.or.jp", "group": "official", "note": "Bank of Japan (central bank)" },
+    { "domain": "bundesbank.de", "group": "official", "note": "Deutsche Bundesbank (central bank)" },
+    { "domain": "rbi.org.in", "group": "official", "note": "Reserve Bank of India (central bank)" },
+    { "domain": "cre.fr", "group": "official", "note": "CRE, the French energy regulator" },
+    {
+      "domain": "acma.in",
+      "group": "official",
+      "note": "ACMA, the Automotive Component Manufacturers Association of India (trade association)"
+    },
+    {
+      "domain": "afandpa.org",
+      "group": "official",
+      "note": "AF&PA, the American Forest & Paper Association (trade association)"
+    },
+    {
+      "domain": "bir.org",
+      "group": "official",
+      "note": "BIR, the Bureau of International Recycling (trade association)"
+    },
+    {
+      "domain": "cepi.org",
+      "group": "official",
+      "note": "Cepi, the Confederation of European Paper Industries (trade association)"
+    },
+    {
+      "domain": "entsog.eu",
+      "group": "official",
+      "note": "ENTSOG, the EU body of gas transmission operators: network data"
+    },
+    { "domain": "eurogas.org", "group": "official", "note": "Eurogas, the European gas industry association" },
+    {
+      "domain": "fada.in",
+      "group": "official",
+      "note": "FADA, the Federation of Automobile Dealers Associations of India: retail vehicle registration data (trade association)"
+    },
+    {
+      "domain": "fefco.org",
+      "group": "official",
+      "note": "FEFCO, the European corrugated board manufacturers' association"
+    },
+    {
+      "domain": "gie.eu",
+      "group": "official",
+      "note": "Gas Infrastructure Europe (trade association; publishes gas storage data)"
+    },
+    {
+      "domain": "giecdn.blob.core.windows.net",
+      "group": "official",
+      "note": "Gas Infrastructure Europe's file host (a shared cloud host, so listed in full)"
+    },
+    {
+      "domain": "siam.in",
+      "group": "official",
+      "note": "SIAM, the Society of Indian Automobile Manufacturers (trade association)"
+    },
+    {
+      "domain": "smev.in",
+      "group": "official",
+      "note": "SMEV, the Society of Manufacturers of Electric Vehicles, India (trade association)"
+    },
+    { "domain": "argusmedia.com", "group": "official", "note": "Argus: price reporting agency (energy, chemicals)" },
+    { "domain": "euwid-paper.com", "group": "official", "note": "EUWID Pulp and Paper: price reporting agency" },
+    {
+      "domain": "euwid-paper.de",
+      "group": "official",
+      "note": "EUWID Pulp and Paper, German edition: price reporting agency"
+    },
+    {
+      "domain": "euwid-recycling.com",
+      "group": "official",
+      "note": "EUWID Recycling: recovered paper prices (price reporting agency)"
+    },
+    {
+      "domain": "fastmarkets.com",
+      "group": "official",
+      "note": "Fastmarkets, incl. RISI and FOEX: price reporting agency for pulp, paper and packaging"
+    },
+    { "domain": "foex.fi", "group": "official", "note": "FOEX (Fastmarkets): pulp and recovered paper price indices" },
+    { "domain": "icis.com", "group": "official", "note": "ICIS: price reporting agency (chemicals, energy)" },
+    { "domain": "opisnet.com", "group": "official", "note": "OPIS: price reporting agency (fuels, petrochemicals)" },
+    {
+      "domain": "bseindia.com",
+      "group": "official",
+      "note": "BSE, the Bombay Stock Exchange: listed companies' own filings and annual reports"
+    },
+    { "domain": "cmegroup.com", "group": "official", "note": "CME Group: the exchange's own settlement prices" },
+    {
+      "domain": "eex.com",
+      "group": "official",
+      "note": "EEX, the European Energy Exchange: its own settlement prices"
+    },
+    { "domain": "ice.com", "group": "official", "note": "ICE: the exchange's own settlement prices (TTF, Brent)" },
+    {
+      "domain": "nseindia.com",
+      "group": "official",
+      "note": "NSE, the National Stock Exchange of India: listed companies' own filings and annual reports"
+    },
+    { "domain": "theice.com", "group": "official", "note": "ICE (older domain): the exchange's own settlement prices" },
+    {
+      "domain": "atherenergy.com",
+      "group": "official",
+      "note": "Ather Energy's own site: annual reports and company figures"
+    },
+    {
+      "domain": "bajajauto.com",
+      "group": "official",
+      "note": "Bajaj Auto's own site: annual reports and company figures"
+    },
+    { "domain": "dssmith.com", "group": "official", "note": "DS Smith's own site: annual reports and company figures" },
+    {
+      "domain": "heromotocorp.com",
+      "group": "official",
+      "note": "Hero MotoCorp's own site: annual reports and company figures"
+    },
+    {
+      "domain": "internationalpaper.com",
+      "group": "official",
+      "note": "International Paper's own site: annual reports and company figures"
+    },
+    { "domain": "mondigroup.com", "group": "official", "note": "Mondi's own site: annual reports and company figures" },
+    {
+      "domain": "norskeskog.com",
+      "group": "official",
+      "note": "Norske Skog's own site: annual reports and company figures"
+    },
+    {
+      "domain": "olaelectric.com",
+      "group": "official",
+      "note": "Ola Electric's own site: annual reports and company figures"
+    },
+    {
+      "domain": "smurfitwestrock.com",
+      "group": "official",
+      "note": "Smurfit Westrock's own site: annual reports and company figures"
+    },
+    {
+      "domain": "storaenso.com",
+      "group": "official",
+      "note": "Stora Enso's own site: annual reports and company figures"
+    },
+    {
+      "domain": "tvsmotor.com",
+      "group": "official",
+      "note": "TVS Motor's own site: annual reports and company figures"
+    },
+    {
+      "domain": "gov.sa",
+      "group": "official",
+      "note": "Saudi government (.gov.sa): MCIT, CST, SDAIA, MISA, SPA and PIF"
+    },
+    {
+      "domain": "go.id",
+      "group": "official",
+      "note": "Indonesian government (.go.id): ministries, the statistics office, the tax office"
+    },
+    { "domain": "saudiexchange.sa", "group": "official", "note": "Saudi Exchange: listed companies' own filings" },
+    { "domain": "idx.co.id", "group": "official", "note": "Indonesia Stock Exchange: listed companies' own filings" },
+    {
+      "domain": "londonstockexchange.com",
+      "group": "official",
+      "note": "London Stock Exchange: listed companies' own announcements"
+    },
+    { "domain": "npci.org.in", "group": "official", "note": "NPCI, the UPI operator" },
+    { "domain": "iba.org.in", "group": "official", "note": "Indian Banks' Association" },
+    { "domain": "pln.co.id", "group": "official", "note": "PLN, Indonesia's state utility (charging station counts)" },
+    { "domain": "portodesantos.com.br", "group": "official", "note": "Port of Santos authority" },
+    { "domain": "embrapa.br", "group": "official", "note": "Embrapa, Brazil's public agricultural research company" },
+    {
+      "domain": "cepea.esalq.usp.br",
+      "group": "official",
+      "note": "CEPEA, a price reporting agency (University of Sao Paulo)"
+    },
+    { "domain": "abiove.org.br", "group": "official", "note": "ABIOVE, Brazil's vegetable oil industry association" },
+    { "domain": "anec.com.br", "group": "official", "note": "ANEC, Brazil's grain exporters' association" },
+    { "domain": "aprosojabrasil.com.br", "group": "official", "note": "Aprosoja Brasil, soybean growers' association" },
+    { "domain": "cnabrasil.org.br", "group": "official", "note": "CNA, Brazil's agriculture confederation" },
+    { "domain": "aisi.or.id", "group": "official", "note": "AISI, Indonesia's motorcycle industry association" },
+    {
+      "domain": "gaikindo.or.id",
+      "group": "official",
+      "note": "GAIKINDO, Indonesia's automotive industry association"
+    },
+    {
+      "domain": "ukhospitality.org.uk",
+      "group": "official",
+      "note": "UKHospitality, the UK hospitality trade association"
+    },
+    { "domain": "parliament.uk", "group": "official", "note": "UK Parliament" },
+    {
+      "domain": "europeanpetfood.org",
+      "group": "official",
+      "note": "FEDIAF, the European pet food industry association"
+    },
+    { "domain": "americanpetproducts.org", "group": "official", "note": "APPA, the American Pet Products Association" },
+    { "domain": "petfoodinstitute.org", "group": "official", "note": "Pet Food Institute (US trade association)" },
+    { "domain": "ukpetfood.org", "group": "official", "note": "UK Pet Food (trade association)" },
+    { "domain": "abinpet.org.br", "group": "official", "note": "ABINPET, Brazil's pet products industry association" },
+    {
+      "domain": "sbi.co.in",
+      "group": "official",
+      "note": "State Bank of India's own site: annual reports and company figures"
+    },
+    {
+      "domain": "bank.sbi",
+      "group": "official",
+      "note": "State Bank of India's own site: annual reports and company figures"
+    },
+    {
+      "domain": "hdfcbank.com",
+      "group": "official",
+      "note": "HDFC Bank's own site: annual reports and company figures"
+    },
+    {
+      "domain": "icicibank.com",
+      "group": "official",
+      "note": "ICICI Bank's own site: annual reports and company figures"
+    },
+    {
+      "domain": "axisbank.com",
+      "group": "official",
+      "note": "Axis Bank's own site: annual reports and company figures"
+    },
+    {
+      "domain": "kotak.com",
+      "group": "official",
+      "note": "Kotak Mahindra Bank's own site: annual reports and company figures"
+    },
+    { "domain": "stc.com.sa", "group": "official", "note": "stc's own site: annual reports and company figures" },
+    { "domain": "center3.com", "group": "official", "note": "center3's own site: company figures" },
+    { "domain": "mobily.com.sa", "group": "official", "note": "Mobily's own site: annual reports and company figures" },
+    { "domain": "nestle.com", "group": "official", "note": "Nestle's own site: annual reports and company figures" },
+    {
+      "domain": "colgatepalmolive.com",
+      "group": "official",
+      "note": "Colgate-Palmolive's own site (Hill's): annual reports and company figures"
+    },
+    { "domain": "hillspet.com", "group": "official", "note": "Hill's Pet Nutrition's own site: company figures" },
+    { "domain": "mars.com", "group": "official", "note": "Mars's own site: company figures" },
+    {
+      "domain": "astra.co.id",
+      "group": "official",
+      "note": "Astra International's own site: annual reports and company figures"
+    },
+    {
+      "domain": "mcdonalds.com",
+      "group": "official",
+      "note": "McDonald's own site: annual reports and company figures"
+    },
+    { "domain": "mcdonalds.co.uk", "group": "official", "note": "McDonald's UK's own site: company figures" },
+    {
+      "domain": "yum.com",
+      "group": "official",
+      "note": "Yum! Brands' own site (KFC): annual reports and company figures"
+    },
+    { "domain": "greggs.co.uk", "group": "official", "note": "Greggs's own site: annual reports and company figures" },
+    {
+      "domain": "dominos.co.uk",
+      "group": "official",
+      "note": "Domino's Pizza Group's own site: annual reports and company figures"
+    },
+    {
+      "domain": "rbi.com",
+      "group": "official",
+      "note": "Restaurant Brands International's own site (Burger King): annual reports"
+    },
+
+    { "domain": "imf.org", "group": "trusted", "note": "IMF (named by the CEO)" },
+    { "domain": "oecd.org", "group": "trusted", "note": "OECD (named by the CEO)" },
+    {
+      "domain": "worldbank.org",
+      "group": "trusted",
+      "note": "World Bank, incl. its commodity price data (named by the CEO)"
+    },
+    { "domain": "iea.org", "group": "trusted", "note": "IEA, the International Energy Agency (named by the CEO)" },
+    {
+      "domain": "iea.blob.core.windows.net",
+      "group": "trusted",
+      "note": "IEA's report file host (a shared cloud host, so listed in full)"
+    },
+    { "domain": "eiu.com", "group": "trusted", "note": "The Economist Intelligence Unit (named by the CEO)" },
+    {
+      "domain": "focus-economics.com",
+      "group": "trusted",
+      "note": "FocusEconomics: consensus forecasts and price data (named by the CEO)"
+    },
+    { "domain": "statista.com", "group": "trusted", "note": "Statista: statistics aggregator (named by the CEO)" },
+    { "domain": "oxfordeconomics.com", "group": "trusted", "note": "Oxford Economics: economic analysts" },
+    {
+      "domain": "spglobal.com",
+      "group": "trusted",
+      "note": "S&P Global: Platts price assessments sit beside analyst forecasts on one domain, so trusted, not official"
+    },
+    {
+      "domain": "tradingeconomics.com",
+      "group": "trusted",
+      "note": "Trading Economics: aggregator of official statistics and market prices, like Statista (builder's call, please confirm)"
+    },
+    {
+      "domain": "ibef.org",
+      "group": "trusted",
+      "note": "IBEF, India Brand Equity Foundation (a Ministry of Commerce trust): an aggregator of others' figures, like Statista (builder's call, please confirm)"
+    },
+    {
+      "domain": "prsindia.org",
+      "group": "trusted",
+      "note": "PRS Legislative Research: analysis of Indian legislation and budgets (non-profit)"
+    },
+    {
+      "domain": "ceew.in",
+      "group": "trusted",
+      "note": "CEEW, the Council on Energy, Environment and Water: Indian policy research institution"
+    },
+    {
+      "domain": "jmkresearch.com",
+      "group": "trusted",
+      "note": "JMK Research & Analytics: Indian clean-energy and EV market research"
+    },
+    { "domain": "rmi.org", "group": "trusted", "note": "RMI: energy and transport research, incl. India's EV work" },
+    {
+      "domain": "theicct.org",
+      "group": "trusted",
+      "note": "ICCT, the International Council on Clean Transportation: vehicle and EV research"
+    },
+    {
+      "domain": "careedge.in",
+      "group": "trusted",
+      "note": "CareEdge (CARE Ratings): Indian credit rating agency research"
+    },
+    {
+      "domain": "careratings.com",
+      "group": "trusted",
+      "note": "CARE Ratings (older domain): Indian credit rating agency research"
+    },
+    {
+      "domain": "crisil.com",
+      "group": "trusted",
+      "note": "CRISIL (an S&P Global company): Indian ratings and industry research"
+    },
+    {
+      "domain": "icra.in",
+      "group": "trusted",
+      "note": "ICRA (Moody's affiliate): Indian ratings and industry research"
+    },
+    {
+      "domain": "indiaratings.co.in",
+      "group": "trusted",
+      "note": "India Ratings and Research (Fitch group): Indian ratings and industry research"
+    },
+    { "domain": "woodmac.com", "group": "trusted", "note": "Wood Mackenzie: energy and natural resources analysts" },
+    { "domain": "accenture.com", "group": "trusted", "note": "Accenture (major consultancy)" },
+    { "domain": "afry.com", "group": "trusted", "note": "AFRY, formerly Poyry: forest-industry consultancy" },
+    { "domain": "bain.com", "group": "trusted", "note": "Bain & Company (major consultancy)" },
+    { "domain": "bcg.com", "group": "trusted", "note": "Boston Consulting Group (major consultancy)" },
+    { "domain": "deloitte.com", "group": "trusted", "note": "Deloitte (major consultancy)" },
+    { "domain": "ey.com", "group": "trusted", "note": "EY (major consultancy)" },
+    { "domain": "kearney.com", "group": "trusted", "note": "Kearney (major consultancy)" },
+    { "domain": "kpmg.com", "group": "trusted", "note": "KPMG (major consultancy)" },
+    {
+      "domain": "mckinsey.com",
+      "group": "trusted",
+      "note": "McKinsey, incl. the McKinsey Global Institute (MGI, named by the CEO)"
+    },
+    { "domain": "oliverwyman.com", "group": "trusted", "note": "Oliver Wyman (major consultancy)" },
+    { "domain": "pwc.com", "group": "trusted", "note": "PwC, incl. Strategy& (major consultancy)" },
+    {
+      "domain": "redseer.com",
+      "group": "trusted",
+      "note": "Redseer Strategy Consultants: India-focused consultancy (builder's call, please confirm)"
+    },
+    { "domain": "rolandberger.com", "group": "trusted", "note": "Roland Berger (major consultancy)" },
+    { "domain": "bnpparibas.com", "group": "trusted", "note": "BNP Paribas research (bank research)" },
+    { "domain": "citigroup.com", "group": "trusted", "note": "Citi research (bank research)" },
+    { "domain": "goldmansachs.com", "group": "trusted", "note": "Goldman Sachs research (bank research)" },
+    { "domain": "gs.com", "group": "trusted", "note": "Goldman Sachs research portal (bank research)" },
+    { "domain": "hsbc.com", "group": "trusted", "note": "HSBC research (bank research)" },
+    { "domain": "ing.com", "group": "trusted", "note": "ING research, incl. THINK ING (bank research)" },
+    { "domain": "jpmorgan.com", "group": "trusted", "note": "J.P. Morgan research (bank research)" },
+    {
+      "domain": "kotaksecurities.com",
+      "group": "trusted",
+      "note": "Kotak Securities research (Indian broker research)"
+    },
+    { "domain": "morganstanley.com", "group": "trusted", "note": "Morgan Stanley research (bank research)" },
+    { "domain": "motilaloswal.com", "group": "trusted", "note": "Motilal Oswal research (Indian broker research)" },
+    { "domain": "rabobank.com", "group": "trusted", "note": "Rabobank research, incl. RaboResearch (bank research)" },
+    { "domain": "ubs.com", "group": "trusted", "note": "UBS research (bank research)" },
+    { "domain": "jll.com", "group": "trusted", "note": "JLL research (real estate and data centres)" },
+    { "domain": "knightfrank.com", "group": "trusted", "note": "Knight Frank research" },
+    { "domain": "cbre.com", "group": "trusted", "note": "CBRE research" },
+    { "domain": "cushmanwakefield.com", "group": "trusted", "note": "Cushman & Wakefield research" },
+    { "domain": "colliers.com", "group": "trusted", "note": "Colliers research" },
+    { "domain": "structureresearch.net", "group": "trusted", "note": "Structure Research (data centre analysts)" },
+    {
+      "domain": "srgresearch.com",
+      "group": "trusted",
+      "note": "Synergy Research Group (cloud and data centre analysts)"
+    },
+    { "domain": "idc.com", "group": "trusted", "note": "IDC (IT market analysts)" },
+    { "domain": "gartner.com", "group": "trusted", "note": "Gartner (IT market analysts)" },
+    { "domain": "euromonitor.com", "group": "trusted", "note": "Euromonitor International" },
+    { "domain": "nielseniq.com", "group": "trusted", "note": "NielsenIQ" },
+    { "domain": "circana.com", "group": "trusted", "note": "Circana" },
+    { "domain": "kantar.com", "group": "trusted", "note": "Kantar" },
+    { "domain": "mintel.com", "group": "trusted", "note": "Mintel" },
+    { "domain": "ibisworld.com", "group": "trusted", "note": "IBISWorld industry research (treated like Statista)" },
+    {
+      "domain": "lumina-intelligence.com",
+      "group": "trusted",
+      "note": "Lumina Intelligence (UK foodservice analysts)"
+    },
+    { "domain": "cgastrategy.com", "group": "trusted", "note": "CGA by NielsenIQ (UK hospitality data)" },
+    {
+      "domain": "nasscom.in",
+      "group": "trusted",
+      "note": "NASSCOM, India's IT industry body (its AI numbers are estimates)"
+    },
+    { "domain": "iesr.or.id", "group": "trusted", "note": "IESR, Indonesian energy think tank" },
+
+    {
+      "domain": "360iresearch.com",
+      "group": "seller",
+      "note": "360iResearch: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "alliedmarketresearch.com",
+      "group": "seller",
+      "note": "Allied Market Research: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "businessresearchinsights.com",
+      "group": "seller",
+      "note": "Business Research Insights: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "cognitivemarketresearch.com",
+      "group": "seller",
+      "note": "Cognitive Market Research: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "coherentmarketinsights.com",
+      "group": "seller",
+      "note": "Coherent Market Insights: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "expertmarketresearch.com",
+      "group": "seller",
+      "note": "Expert Market Research: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "fortunebusinessinsights.com",
+      "group": "seller",
+      "note": "Fortune Business Insights: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "grandviewresearch.com",
+      "group": "seller",
+      "note": "Grand View Research: sells market reports (named by the CEO)"
+    },
+    { "domain": "imarcgroup.com", "group": "seller", "note": "IMARC: sells market reports (named by the CEO)" },
+    {
+      "domain": "industryresearch.biz",
+      "group": "seller",
+      "note": "industryresearch.biz: sells market reports (named by the CEO)"
+    },
+    { "domain": "kenresearch.com", "group": "seller", "note": "Ken Research: sells market reports (named by the CEO)" },
+    {
+      "domain": "marketresearchfuture.com",
+      "group": "seller",
+      "note": "Market Research Future: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "marketsandmarkets.com",
+      "group": "seller",
+      "note": "MarketsandMarkets: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "mordorintelligence.com",
+      "group": "seller",
+      "note": "Mordor Intelligence: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "precedenceresearch.com",
+      "group": "seller",
+      "note": "Precedence Research: sells market reports (named by the CEO)"
+    },
+    {
+      "domain": "researchandmarkets.com",
+      "group": "seller",
+      "note": "Research and Markets: resells market reports (named by the CEO)"
+    },
+    {
+      "domain": "straitsresearch.com",
+      "group": "seller",
+      "note": "Straits Research: sells market reports (named by the CEO)"
+    },
+    { "domain": "technavio.com", "group": "seller", "note": "Technavio: sells market reports (named by the CEO)" },
+    {
+      "domain": "verifiedmarketresearch.com",
+      "group": "seller",
+      "note": "Verified Market Research: sells market reports (named by the CEO)"
+    },
+    { "domain": "6wresearch.com", "group": "seller", "note": "6Wresearch: sells market reports" },
+    {
+      "domain": "databridgemarketresearch.com",
+      "group": "seller",
+      "note": "Data Bridge Market Research: sells market reports"
+    },
+    { "domain": "emergenresearch.com", "group": "seller", "note": "Emergen Research: sells market reports" },
+    { "domain": "factmr.com", "group": "seller", "note": "Fact.MR: sells market reports" },
+    { "domain": "futuremarketinsights.com", "group": "seller", "note": "Future Market Insights: sells market reports" },
+    { "domain": "giiresearch.com", "group": "seller", "note": "Global Information Inc (GII): resells market reports" },
+    { "domain": "gminsights.com", "group": "seller", "note": "Global Market Insights: sells market reports" },
+    {
+      "domain": "indexbox.io",
+      "group": "seller",
+      "note": "IndexBox: sells market reports built on trade data (seen in our runs)"
+    },
+    { "domain": "market.us", "group": "seller", "note": "Market.us: sells market reports" },
+    {
+      "domain": "marketresearch.com",
+      "group": "seller",
+      "note": "MarketResearch.com: resells market reports (seen in our runs)"
+    },
+    { "domain": "marketscagr.com", "group": "seller", "note": "MarketsCAGR: sells market reports (seen in our runs)" },
+    {
+      "domain": "maximizemarketresearch.com",
+      "group": "seller",
+      "note": "Maximize Market Research: sells market reports"
+    },
+    {
+      "domain": "persistencemarketresearch.com",
+      "group": "seller",
+      "note": "Persistence Market Research: sells market reports"
+    },
+    {
+      "domain": "polarismarketresearch.com",
+      "group": "seller",
+      "note": "Polaris Market Research: sells market reports"
+    },
+    {
+      "domain": "procurementresource.com",
+      "group": "seller",
+      "note": "Procurement Resource: sells price and cost reports (seen in our runs)"
+    },
+    {
+      "domain": "reliablebusinessinsights.com",
+      "group": "seller",
+      "note": "Reliable Business Insights: sells market reports (seen in our runs)"
+    },
+    {
+      "domain": "reliableresearchiq.com",
+      "group": "seller",
+      "note": "Reliable Research IQ: sells market reports (seen in our runs)"
+    },
+    {
+      "domain": "reportlinker.com",
+      "group": "seller",
+      "note": "ReportLinker: resells market reports (seen in our runs)"
+    },
+    {
+      "domain": "reportsandmarkets.com",
+      "group": "seller",
+      "note": "Reports and Markets: sells market reports (seen in our runs)"
+    },
+    { "domain": "researchnester.com", "group": "seller", "note": "Research Nester: sells market reports" },
+    { "domain": "skyquestt.com", "group": "seller", "note": "SkyQuest: sells market reports (seen in our runs)" },
+    {
+      "domain": "strategicmarketresearch.com",
+      "group": "seller",
+      "note": "Strategic Market Research: sells market reports (seen in our runs)"
+    },
+    {
+      "domain": "thebusinessresearchcompany.com",
+      "group": "seller",
+      "note": "The Business Research Company: sells market reports"
+    },
+    {
+      "domain": "transparencymarketresearch.com",
+      "group": "seller",
+      "note": "Transparency Market Research: sells market reports"
+    },
+    { "domain": "wiseguyreports.com", "group": "seller", "note": "WiseGuy Reports: sells market reports" },
+    { "domain": "zionmarketresearch.com", "group": "seller", "note": "Zion Market Research: sells market reports" },
+    {
+      "domain": "acumenresearchandconsulting.com",
+      "group": "seller",
+      "note": "Acumen Research and Consulting: sells market reports"
+    },
+    { "domain": "astuteanalytica.com", "group": "seller", "note": "Astute Analytica: sells market reports" },
+    { "domain": "blueweaveconsulting.com", "group": "seller", "note": "BlueWeave Consulting: sells market reports" },
+    { "domain": "bonafideresearch.com", "group": "seller", "note": "Bonafide Research: sells market reports" },
+    { "domain": "credenceresearch.com", "group": "seller", "note": "Credence Research: sells market reports" },
+    { "domain": "custommarketinsights.com", "group": "seller", "note": "Custom Market Insights: sells market reports" },
+    { "domain": "inkwoodresearch.com", "group": "seller", "note": "Inkwood Research: sells market reports" },
+    { "domain": "kbvresearch.com", "group": "seller", "note": "KBV Research: sells market reports" },
+    { "domain": "marknteladvisors.com", "group": "seller", "note": "MarkNtel Advisors: sells market reports" },
+    { "domain": "meticulousresearch.com", "group": "seller", "note": "Meticulous Research: sells market reports" },
+    { "domain": "mobilityforesights.com", "group": "seller", "note": "Mobility Foresights: sells market reports" },
+    { "domain": "nextmsc.com", "group": "seller", "note": "Next Move Strategy Consulting: sells market reports" },
+    { "domain": "psmarketresearch.com", "group": "seller", "note": "P&S Intelligence: sells market reports" },
+    { "domain": "renub.com", "group": "seller", "note": "Renub Research: sells market reports" },
+    { "domain": "reportocean.com", "group": "seller", "note": "Report Ocean: sells market reports" },
+    { "domain": "sphericalinsights.com", "group": "seller", "note": "Spherical Insights: sells market reports" },
+    { "domain": "techsciresearch.com", "group": "seller", "note": "TechSci Research: sells market reports" },
+    { "domain": "univdatos.com", "group": "seller", "note": "UnivDatos Market Insights: sells market reports" },
+    { "domain": "vynzresearch.com", "group": "seller", "note": "VynZ Research: sells market reports" },
+    { "domain": "arizton.com", "group": "seller", "note": "Arizton: report reseller" },
+    { "domain": "marketdataforecast.com", "group": "seller", "note": "Market Data Forecast: report reseller" },
+    {
+      "domain": "knowledge-sourcing.com",
+      "group": "seller",
+      "note": "Knowledge Sourcing Intelligence: report reseller"
+    },
+    { "domain": "datamintelligence.com", "group": "seller", "note": "DataM Intelligence: report reseller" },
+    { "domain": "valuates.com", "group": "seller", "note": "Valuates Reports: report reseller" },
+    { "domain": "virtuemarketresearch.com", "group": "seller", "note": "Virtue Market Research: report reseller" },
+    { "domain": "packagedfacts.com", "group": "seller", "note": "Packaged Facts: report reseller" },
+    { "domain": "theinsightpartners.com", "group": "seller", "note": "The Insight Partners: report reseller" },
+    { "domain": "vantagemarketresearch.com", "group": "seller", "note": "Vantage Market Research: report reseller" },
+    { "domain": "towardsfnb.com", "group": "seller", "note": "Towards FnB: report reseller" },
+    { "domain": "stellarmr.com", "group": "seller", "note": "Stellar Market Research: report reseller" }
+  ]
+}

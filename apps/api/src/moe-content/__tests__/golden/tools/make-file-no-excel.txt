@@ -1,0 +1,279 @@
+{
+  "type": "function",
+  "function": {
+    "name": "make_file",
+    "description": "Offer the analyst a file. It runs nothing and costs nothing now: it shows one card under your answer with what the file is, and the analyst starts the file from that card with one click. XLSX files can't be made here yet: when the analyst asks for one, say so in one line and offer nothing. A new deck (pptx) needs its `outline`: one row per slide after the cover, in the order agreed, each with its `title` (the slide's point as a sentence) and `from` (the answer numbers and simpledoc part titles it is made from). The count is the rows plus the cover. A row with nothing behind it is marked on the card, and the analyst removes it or asks you to write it. A change to a deck made in this workspace (change, add or remove slides, or a new title) goes in `edit`, on that same file; an `edit` call takes no outline. A change or a new slide names its material in `from` as a row does: a change that uses figures from a newer answer names that answer, and an add or a change can point at a part of any answer in the chat (`answerParts`: its number and the heading over the part), so the cited sentences already written there reach the slide. DOCX files are made from the chat's simpledoc: when the analyst asks for one and the chat has no simpledoc yet, their ask is for the simpledoc too, so put the material into it first and offer the DOCX after, in the same turn (for a large simpledoc, once they agreed its storyline). Pass on what the analyst said, in their own words, and never invent any of it: `what` they asked for, which `sources` to build from (answer numbers and upload names they named; leave out to use this answer), and the `assumptions` they gave for a model. The figures you read in sources and cited go in `figures`, as the sources state them: they reach the file with their source, never as assumptions. When a model needs an assumption they have not given, ask them for it; one you add yourself is shown on the offer as yours. Give every file a short `title` that names its subject. After the card, write one short line saying what the file will hold and what it is made from. When the analyst attached their own template (.pptx or .potx) or asks for their template, the deck's card is offered in the style read from it, under Your templates, and this tool's result says what of the template the card applies. Say in one line only what that result says was applied: never a colour, font or logo it does not name.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "type": "string",
+          "enum": [
+            "pptx",
+            "docx"
+          ],
+          "description": "xlsx = spreadsheet, pptx = slides, docx = document. Leave out to let the engine choose."
+        },
+        "what": {
+          "type": "string",
+          "description": "What the analyst asked for, in their words (e.g. \"a DCF of GSK India with my 8% growth\")."
+        },
+        "sources": {
+          "type": "object",
+          "description": "What to build from, as the analyst named it. Leave out to build from the answer this offer sits under.",
+          "properties": {
+            "answers": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              },
+              "description": "Answer numbers as the history marks them ([Answer 2] is 2)."
+            },
+            "uploads": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Names of workspace files the analyst uploaded, as listed in the briefing."
+            }
+          }
+        },
+        "assumptions": {
+          "type": "string",
+          "description": "The assumptions for a model: the analyst's own, in their words (growth rates, prices, discount rate). One you add yourself is shown on the offer as Moe's, so the analyst can check it. A figure you read in a source is not an assumption: it goes in `figures`."
+        },
+        "figures": {
+          "type": "string",
+          "description": "The figures the file takes from sources you read in this chat, one per clause, each as the source states it with what it is (\"Compressor Technique 2024 revenue 78,259 MSEK; Group revenue 2024 176,771 MSEK\"). Each is checked against what you read and goes on the file with its source and page, never as an assumption. Code finds that source and page itself, so write the figure and what it is, nothing more: the report's name, a page or a passage id here is not a figure, and the analyst would read it on the offer. One no source you read holds is shown on the offer as yours."
+        },
+        "outline": {
+          "type": "array",
+          "description": "Slides only: the deck's outline, one row per slide after the cover, in the order agreed (the cover is added). The count is the rows plus the cover.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string",
+                "description": "The slide's point as one full sentence, its headline: the claim the slide proves. Once the row's material is written, the claim and key figure that material holds, and nothing it doesn't. A title the analyst wrote on the card is theirs: send it word for word on every later card, research included, unless they ask you in the chat to change it; when the material states another figure, keep their title and say so in one plain line in your reply."
+              },
+              "message": {
+                "type": "string",
+                "enum": [
+                  "change",
+                  "ranking",
+                  "magnitude",
+                  "part_to_whole",
+                  "deviation",
+                  "correlation",
+                  "flow",
+                  "sequence",
+                  "structure"
+                ],
+                "description": "The kind of point the slide makes: change (over time), ranking, magnitude, part_to_whole, deviation, correlation, flow, sequence or structure. The card shows it in a word, and the slide maker picks an exhibit that fits it. Leave out when the title could be shown more than one way."
+              },
+              "section": {
+                "type": "string",
+                "description": "The section of the deck the slide sits in: a short name for the part of the argument it serves (\"The market\", \"Where we win\"), the same on every row of the section, the rows of a section together. Give every row one on a deck of 13 slides or more, in three to seven sections, or when the analyst asked for sections (`sections`): the card shows such a deck section by section. Leave out on a shorter deck. On a deck of 20 slides or more (the rows plus the cover), or one the analyst asked to be in sections, the slide maker also adds an opener before each section and a summary at the end, when they fit in the most a deck holds: they are slides too, and the card, its count and its cost include them. When the analyst asked for a number of slides, the deck has that many: where the maker adds openers and a summary, send that number less the cover, the openers and the summary as rows; on a deck they did not ask to be in sections, leave the sections out instead when that would leave fewer than 19 rows."
+              },
+              "from": {
+                "type": "object",
+                "description": "What the slide is made from: answers of this chat, the one you are writing included, parts of those answers, parts of the simpledoc, and the workspace's files you have read.",
+                "properties": {
+                  "answers": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer"
+                    },
+                    "description": "Answer numbers as the history marks them ([Answer 2] is 2); the answer you write this turn is the next number after the newest."
+                  },
+                  "parts": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Titles of parts of the simpledoc, as the briefing lists them."
+                  },
+                  "files": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Names of the workspace's files, as the briefing lists them: the file's own text is the slide's material, its figures sourced to the file. Read a file before naming it."
+                  },
+                  "answerParts": {
+                    "type": "array",
+                    "description": "Parts of answers: the answer's number and the heading you wrote over the part, as written. Only that part is the slide's material, not the rest of the answer.",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "answer": {
+                          "type": "integer"
+                        },
+                        "part": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "part"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "required": [
+              "title",
+              "from"
+            ]
+          }
+        },
+        "reader": {
+          "type": "string",
+          "description": "Slides only: who reads them, in the analyst's own words, exactly as they wrote them (\"a client evaluating the UK market\", \"our lenders\"). Never shorten or reword them, never make a label of them (\"Client\"), and never put the deck type here. Leave out when the analyst named no reader: the cover then names none. A card that replaces an open one keeps that card's reader when you leave this out. A reader the analyst set on a card is theirs: it stays on every later card, research included, whatever you name here, so send theirs or leave this out."
+        },
+        "title": {
+          "type": "string",
+          "description": "The file's title: one short name for the work that names its subject, as the analyst named it or as their words name it (\"Atlas Copco revenue model 2024–2029\", \"The inference market in 2027\"). One name only: no second part joined on with a dash or a colon (not \"European residential heat pumps 2025–2030 — board pre-read\"), and no deck type or kind of document in it (\"board paper\", \"pre-read\", \"briefing\", \"deck\": the card shows the deck type on its own line). Never the request itself (not \"Make 15 slides on…\", not \"An .xlsx revenue model…\"). It names the file; a deck's also goes on the cover and every slide's footer. The analyst can change a deck's on the offer."
+        },
+        "simpledoc": {
+          "type": "string",
+          "description": "DOCX only: the simpledoc of this workspace it is made from, by its document:// address from the briefing's files, when it is not this chat's own (an earlier piece of work on the subject). Leave out for this chat's simpledoc. A DOCX titled like one simpledoc of the workspace, in a chat with none, is made from that one."
+        },
+        "thesis": {
+          "type": "string",
+          "description": "Slides only: the deck's one answer, as one sentence the slides prove. The card shows it above the rows, the analyst can change it, and it becomes the cover's subtitle. It is not a row. On a first outline, the answer you expect, with no figure you have not found; once the rows' material is written, the answer it shows, with its key figure. Send it on every card you offer for the deck, an outline edit included. One the analyst changed on the card is theirs: send it word for word unless they ask you in the chat to change it; a different one you write is only shown beside it as a suggestion they can take. Leave out only when the slides make no single point."
+        },
+        "sections": {
+          "type": "boolean",
+          "description": "Slides only, a new deck: true when the analyst asked for the deck in sections (section openers, dividers or chapters). The slide maker then adds an opener before each section and a summary at the end at any length, and the card counts them: give every row its `section`. Send it on every card you offer for this deck. Leave out otherwise: from 20 slides they come anyway."
+        },
+        "deckType": {
+          "type": "string",
+          "description": "Slides only, a new deck: the deck type that fits it, by its id from the list below, chosen by each type's line on when to use it (who reads the deck and what they must decide). The card shows it and the analyst can change it. Once a card for the deck is open its deck type is the analyst's: it stays as the card shows it through research and every later card, and a different type you name here is only shown on the card as a suggestion they can accept. Leave out when none fits, and on a later card unless you have a reason to suggest another type."
+        },
+        "look": {
+          "type": "string",
+          "description": "Slides only, a new deck: the style it is drawn in (its colours, type and feel), by its id from the list below, chosen by each style's line on when to use it. Leave out unless the analyst asked for a style or for how the deck should feel: the card then shows the workspace's default style, else the deck type's, and the analyst can change it. A style the analyst picked on a card, or the workspace's default, is theirs: one you name here never replaces it, and is only shown on the card as a suggestion they can accept. Never say the deck's style changed. To the analyst it is a style, never a look."
+        },
+        "lookWhy": {
+          "type": "string",
+          "description": "Slides only, with `look`: why that style suits this deck, in a few words the card shows after the style's name, from who reads it or what it is for in this chat (\"for a LinkedIn audience\", \"for a board pack\"). Never the style's own line on when to use it, and never a reason the analyst did not give or the chat does not show."
+        },
+        "firstOutline": {
+          "type": "boolean",
+          "description": "Slides only: true on the first outline of a new deck, offered before any research, whose rows' material is written once the analyst signs it off. The card then marks no row and offers “Looks right, research it” instead of Make slides. Leave out once the rows are researched."
+        },
+        "another": {
+          "type": "boolean",
+          "description": "Slides only, a new deck: true when the analyst asks for another deck while a deck card is open in the chat and still wants that one (a second deck on another subject, or they say it is another deck). Only this marks a deck as another one. Its card is a new one under this answer, and the open card stays as it is, under its own answer, for its own deck. Leave out for the same deck again (its card after research, or a change the analyst asked to that card, even onto another subject: “no, make it about X instead”): that card then replaces the open one."
+        },
+        "edit": {
+          "type": "object",
+          "description": "Slides only: change a deck made earlier in this workspace (a deck viewed here or a PPTX), in that same file: change slides, add new slides, remove slides, move slides to another place, or give it a new title. The slides not named stay exactly as they are, the analyst's own edits included. One offer for everything the analyst asked for at once. Once the analyst has asked for a change, or said yes to one you proposed, never ask them to confirm it or its scope again: offer it. A new slide needs what it shows written: name what already holds it in its `from`, or write it in this turn under a heading of your answer and name that part (`answerParts`). Asked to tighten a deck to a number of slides (“tighten it to five”), count the cover in that number unless they say otherwise: remove the slides whose point the deck can lose or another slide already makes, and change a kept slide to carry a removed slide's key figure only when the argument needs it; say in one line which slides go and why. A deck already at or under that number is not changed: say so. A slide's source line, the cover's counts and the Sources slide are drawn by code from the sources the slides cite; a change can't alter them. When the analyst asks only for that, offer no change: say so in one line, and that citing another source on a slide is what changes them.",
+          "properties": {
+            "fileId": {
+              "type": "string",
+              "description": "The deck's document:// address, as the briefing lists it."
+            },
+            "changes": {
+              "type": "array",
+              "description": "Each change to the deck.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "change",
+                      "add",
+                      "remove",
+                      "move"
+                    ],
+                    "description": "change: change slide `slide`. add: a new slide after slide `slide` (the last slide's number to add at the end). remove: take slide `slide` out. move: put slide `slide` at place `to`, its words and figures as they are. Default change."
+                  },
+                  "to": {
+                    "type": "integer",
+                    "description": "For move only: the slide's number once moved, as the deck will number it (2 is the first slide after the cover; the cover stays first)."
+                  },
+                  "slide": {
+                    "type": "integer",
+                    "description": "The slide number as the file shows it (1 is the cover)."
+                  },
+                  "change": {
+                    "type": "string",
+                    "description": "For change: the change, in the analyst's words. When they give a slide's new title word for word, write it as set the title to “…” with their exact words in the quotes: it goes on the slide as given (on slide 1, it is the deck's new title). For add: what the new slide shows, in their words. Empty for remove. For move: their words for the move, or empty."
+                  },
+                  "headline": {
+                    "type": "string",
+                    "description": "For add only: the new slide's point as one sentence, from what you found in this chat (it becomes its headline)."
+                  },
+                  "from": {
+                    "type": "object",
+                    "description": "For add and change: what the new slide, or the slide's new words, are made from, as an outline row's: answers of this chat, parts of those answers, parts of the simpledoc, and the workspace's files you have read. A change that uses figures or words from an answer the deck wasn't made from must name it here. A new slide, or a change naming a source, with nothing behind it is marked on the card, and the card waits. Leave out on a change that needs nothing new.",
+                    "properties": {
+                      "answers": {
+                        "type": "array",
+                        "items": {
+                          "type": "integer"
+                        },
+                        "description": "Answer numbers as the history marks them ([Answer 2] is 2); the answer you write this turn is the next number after the newest."
+                      },
+                      "parts": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Titles of parts of the simpledoc, as the briefing lists them."
+                      },
+                      "files": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Names of the workspace's files, as the briefing lists them: the file's own text is the slide's material, its figures sourced to the file. Read a file before naming it."
+                      },
+                      "answerParts": {
+                        "type": "array",
+                        "description": "Parts of answers, any answer in this chat: the answer's number and the heading written over the part, as written. Only that part's cited sentences are the slide's material, not the rest of the answer. When what the slide shows is already cited under a heading in an earlier answer, name that part here.",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "answer": {
+                              "type": "integer"
+                            },
+                            "part": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "answer",
+                            "part"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "slide",
+                  "change"
+                ]
+              }
+            },
+            "title": {
+              "type": "string",
+              "description": "Only when the analyst asked for a new title (to rename the deck): the new title, for the cover, every slide's footer and the deck's name."
+            }
+          },
+          "required": [
+            "fileId"
+          ]
+        }
+      },
+      "required": [
+        "what"
+      ]
+    }
+  }
+}

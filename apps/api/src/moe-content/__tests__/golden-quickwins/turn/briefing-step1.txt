@@ -1,0 +1,37 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (26)
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 1 Sep · read by Moe · document://00000000-0000-4000-8000-000000000200
+- "Supplier request for information responses from the northern region warehouses,…" · PDF · added 2 Sep · not read yet · document://00000000-0000-4000-8000-000000000201
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 3 Sep · read by Moe · document://00000000-0000-4000-8000-000000000202
+- "Supplier request for information responses from the northern region warehouses,…" · PDF · added 4 Sep · not read yet · document://00000000-0000-4000-8000-000000000203
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 5 Sep · read by Moe · document://00000000-0000-4000-8000-000000000204
+- "Supplier request for information responses from the northern region warehouses,…" · PDF · added 6 Sep · not read yet · document://00000000-0000-4000-8000-000000000205
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 7 Sep · read by Moe · document://00000000-0000-4000-8000-000000000206
+- "Supplier request for information responses from the northern region warehouses,…" · PDF · added 8 Sep · not read yet · document://00000000-0000-4000-8000-000000000207
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 9 Sep · read by Moe · document://00000000-0000-4000-8000-000000000208
+- "Supplier request for information responses from the northern region warehouses,…" · PDF · added 10 Sep · not read yet · document://00000000-0000-4000-8000-000000000209
+- and 16 more files
+
+REPORT "Cold chain" · document://00000000-0000-4000-8000-000000000001
+This is the simpledoc as it stands now; an earlier message in this chat may describe it differently.
+- "1 · Part 1" · 50 words · 2 cites · 1 table
+- "2 · Part 2" · 51 words · 2 cites · 1 table
+- "3 · Part 3" · 52 words · 2 cites · 1 table
+- "4 · Part 4" · 53 words · 2 cites · 1 table
+- "5 · Part 5" · 54 words · 2 cites · 1 table
+- "6 · Part 6" · 55 words · 2 cites · 1 table
+
+PLAN
+6 of 6 parts have material, 900 words. No part is empty.
+
+ATTENTION
+Open now: "Supplier request for information responses from the northern region warehouses,…".
+Open tabs: "Supplier request for information responses from the northern region warehouses,…", "Supplier request for information responses from the northern region warehouses,…", "Supplier request for information responses from the northern region warehouses,…" and 4 more.
+
+CANVAS
+Open · 10 blocks: "B0", "B1", "B2".
+
+THREAD
+9 answers so far.
+Suggestions Moe made: file at answer 6 (declined); report at answer 7 (declined); file at answer 8 (declined).

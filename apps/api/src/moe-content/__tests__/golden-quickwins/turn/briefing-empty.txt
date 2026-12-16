@@ -1,0 +1,19 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (0)
+None.
+
+REPORT
+None yet: everything filed into it was taken back out by the analyst, so the chat has no simpledoc now. Earlier messages that say it was started or filed are out of date; say there is no simpledoc.
+
+PLAN
+No simpledoc, so no plan.
+
+ATTENTION
+The app did not say what is open.
+
+CANVAS
+Closed · 0 blocks. You can place blocks on it.
+
+THREAD
+0 answers so far.

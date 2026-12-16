@@ -1,0 +1,1049 @@
+{
+  "asOf": "2026-09-24",
+  "title": "Brazil soybean exports (official data, Portuguese sources)",
+  "section": "market",
+  "definitions": {
+    "soy_production": {
+      "definition": "Brazil's soybean production in the crop year (safra) the field names -- FY2025 is the 2024/25 crop, planted from September 2024 and harvested January to May 2025 -- in million tonnes (Mt), as CONAB estimates it (the USDA's estimate for the same crop is an alternative). For a forecast field, the latest official projection for that crop.",
+      "notThis": [
+        "total grain production (produção de grãos: soy, corn, rice, beans, wheat and others together)",
+        "soybean meal or soybean oil output, or the soybean complex",
+        "one state's production (e.g. Mato Grosso, Paraná, Rio Grande do Sul)",
+        "a calendar-year figure",
+        "the previous or the next crop year (e.g. 2023/24 or 2025/26 for a 2024/25 field)",
+        "exports, crush or ending stocks",
+        "yield (kg/ha or bags per hectare) or planted area"
+      ]
+    },
+    "soy_area": {
+      "definition": "The area planted with soybeans in Brazil in the crop year (safra) the field names -- FY2025 is the 2024/25 crop, planted from September 2024 and harvested January to May 2025 -- in million hectares (Mha), as CONAB's 'área plantada' gives it (the USDA's harvested area for the same crop is an alternative).",
+      "notThis": [
+        "the area of all grains, or of another crop (e.g. second-crop corn)",
+        "one state's or region's area (e.g. Mato Grosso, MATOPIBA)",
+        "the change in area (hectares added or % growth)",
+        "yield (kg/ha or bags per hectare)",
+        "an area in acres",
+        "the previous or the next crop year"
+      ]
+    },
+    "soy_exports_volume": {
+      "definition": "Brazil's exports of soybeans (whole beans, 'soja em grão', HS 1201) in the calendar year, as Comex Stat (MDIC/SECEX) records shipments, in million tonnes (Mt).",
+      "notThis": [
+        "the soybean complex (beans, meal and oil together)",
+        "soybean meal (farelo) or soybean oil exports",
+        "a crop-year or marketing-year figure (e.g. the USDA's October-September or February-January year)",
+        "an ANEC line-up or shipping-programme projection",
+        "a single month's, quarter's or year-to-date exports",
+        "exports to one destination only",
+        "the export value (USD) rather than the volume"
+      ]
+    },
+    "soy_exports_volume:growth": {
+      "definition": "The % change in Brazil's soybean (whole bean) export volume in the calendar year on the previous calendar year, as Comex Stat (MDIC/SECEX) records shipments.",
+      "notThis": [
+        "the change in export value (USD)",
+        "a month-on-month, quarter-on-quarter or year-to-date change",
+        "a crop-year or marketing-year change",
+        "the change for the soybean complex, soybean meal or oil",
+        "a change in percentage points of a share",
+        "a multi-year CAGR"
+      ]
+    },
+    "soy_exports_value": {
+      "definition": "The FOB value of Brazil's exports of soybeans (whole beans, HS 1201) in the calendar year, as Comex Stat (MDIC/SECEX) records it, in USD bn.",
+      "notThis": [
+        "the soybean complex's value (beans, meal and oil together)",
+        "soybean meal or soybean oil export value",
+        "all agribusiness (agronegócio) exports",
+        "a value in reais (R$)",
+        "a single month's or year-to-date value",
+        "a crop-year or marketing-year value",
+        "the export volume (tonnes) rather than the value"
+      ]
+    },
+    "export_dest_share_china": {
+      "definition": "China's (mainland China; Hong Kong excluded) share of Brazil's soybean exports (whole beans, HS 1201) by volume in the calendar year, in % of Brazil's total soybean export volume, as Comex Stat (MDIC/SECEX) records destinations.",
+      "notThis": [
+        "a share by value (USD) rather than by volume",
+        "Brazil's share of the destination's own soybean imports (e.g. of China's imports)",
+        "a share of the soybean complex (beans, meal and oil together) or of all agribusiness exports",
+        "a single month's or year-to-date share",
+        "a crop-year or marketing-year share",
+        "a change in share (percentage points)",
+        "the share of Asia as a whole"
+      ]
+    },
+    "export_dest_share_eu": {
+      "definition": "The European Union's (the 27 member states together) share of Brazil's soybean exports (whole beans, HS 1201) by volume in the calendar year, in % of Brazil's total soybean export volume, as Comex Stat (MDIC/SECEX) records destinations.",
+      "notThis": [
+        "a share by value (USD) rather than by volume",
+        "Brazil's share of the destination's own soybean imports (e.g. of China's imports)",
+        "a share of the soybean complex (beans, meal and oil together) or of all agribusiness exports",
+        "a single month's or year-to-date share",
+        "a crop-year or marketing-year share",
+        "a change in share (percentage points)",
+        "one EU country's share (e.g. Spain or the Netherlands)",
+        "Europe including non-EU countries (UK, Türkiye, Norway)"
+      ]
+    },
+    "export_dest_share_others": {
+      "definition": "The combined share of all destinations other than China and the European Union in Brazil's soybean exports (whole beans, HS 1201) by volume in the calendar year, in % of Brazil's total soybean export volume, as Comex Stat (MDIC/SECEX) records destinations.",
+      "notThis": [
+        "a share by value (USD) rather than by volume",
+        "Brazil's share of the destination's own soybean imports (e.g. of China's imports)",
+        "a share of the soybean complex (beans, meal and oil together) or of all agribusiness exports",
+        "a single month's or year-to-date share",
+        "a crop-year or marketing-year share",
+        "a change in share (percentage points)",
+        "one other country's share (e.g. Thailand, Iran, Türkiye)",
+        "an 'others' figure from a list that names further destinations separately"
+      ]
+    },
+    "port_share_santos": {
+      "definition": "The Port of Santos' (São Paulo) share of Brazil's soybean exports (whole beans) by volume in the calendar year, in % of Brazil's total soybean export volume, by port of shipment.",
+      "notThis": [
+        "the port's share of all cargo, of all grains (soy and corn) or of the soybean complex",
+        "the port's soybean export volume in tonnes (a level, not a share)",
+        "a share by value (USD)",
+        "a single terminal's share",
+        "a single month's or year-to-date share",
+        "a crop-year share"
+      ]
+    },
+    "port_share_paranagua": {
+      "definition": "The Port of Paranaguá's (Paraná) share of Brazil's soybean exports (whole beans) by volume in the calendar year, in % of Brazil's total soybean export volume, by port of shipment.",
+      "notThis": [
+        "the port's share of all cargo, of all grains (soy and corn) or of the soybean complex",
+        "the port's soybean export volume in tonnes (a level, not a share)",
+        "a share by value (USD)",
+        "a single terminal's share",
+        "a single month's or year-to-date share",
+        "a crop-year share"
+      ]
+    },
+    "port_share_rio_grande": {
+      "definition": "The Port of Rio Grande's (Rio Grande do Sul) share of Brazil's soybean exports (whole beans) by volume in the calendar year, in % of Brazil's total soybean export volume, by port of shipment.",
+      "notThis": [
+        "the port's share of all cargo, of all grains (soy and corn) or of the soybean complex",
+        "the port's soybean export volume in tonnes (a level, not a share)",
+        "a share by value (USD)",
+        "a single terminal's share",
+        "a single month's or year-to-date share",
+        "a crop-year share"
+      ]
+    },
+    "port_share_arco_norte": {
+      "definition": "The northern-arc ('Arco Norte') ports' -- the ports north of the 16th parallel south: Itaqui (São Luís), Barcarena/Vila do Conde, Santarém, Santana, Itacoatiara, Manaus and others -- combined share of Brazil's soybean exports (whole beans) by volume in the calendar year, in % of Brazil's total soybean export volume, by port of shipment.",
+      "notThis": [
+        "the port's share of all cargo, of all grains (soy and corn) or of the soybean complex",
+        "the port's soybean export volume in tonnes (a level, not a share)",
+        "a share by value (USD)",
+        "a single terminal's share",
+        "a single month's or year-to-date share",
+        "a crop-year share",
+        "one northern port alone (e.g. Itaqui)"
+      ]
+    },
+    "port_share_others": {
+      "definition": "The combined share of all ports other than Santos, Paranaguá, Rio Grande and the Arco Norte ports in Brazil's soybean exports (whole beans) by volume in the calendar year, in % of Brazil's total soybean export volume, by port of shipment.",
+      "notThis": [
+        "the port's share of all cargo, of all grains (soy and corn) or of the soybean complex",
+        "the port's soybean export volume in tonnes (a level, not a share)",
+        "a share by value (USD)",
+        "a single terminal's share",
+        "a single month's or year-to-date share",
+        "a crop-year share",
+        "one other port's share (e.g. São Francisco do Sul, Vitória, Salvador)",
+        "an 'others' figure from a list that names further ports separately"
+      ]
+    },
+    "soy_export_price": {
+      "definition": "The average FOB export price (unit value) of Brazil's soybean (whole bean) exports in the calendar year -- export value divided by export volume, as Comex Stat gives it or a publisher derives it -- in USD per tonne.",
+      "notThis": [
+        "the Chicago (CBOT) futures price, in cents per bushel or USD per tonne",
+        "the Paranaguá FOB spot quote or the port premium (prêmio)",
+        "a domestic price in reais per 60-kg bag (saca)",
+        "a single month's or week's price",
+        "the soybean meal or soybean oil export price",
+        "a crop-year or marketing-year average"
+      ]
+    },
+    "soy_crush": {
+      "definition": "The volume of soybeans crushed (processed) in Brazil in the calendar year, as ABIOVE reports it, in million tonnes (Mt).",
+      "notThis": [
+        "installed or active crushing capacity",
+        "soybean meal or soybean oil output",
+        "a crop-year or marketing-year figure",
+        "a forecast for a later year",
+        "one state's crush",
+        "biodiesel production"
+      ]
+    },
+    "meal_exports": {
+      "definition": "Brazil's exports of soybean meal (farelo de soja) in the calendar year, as Comex Stat (MDIC/SECEX) or ABIOVE report them, in million tonnes (Mt).",
+      "notThis": [
+        "soybean (whole bean) or soybean oil exports",
+        "the soybean complex (beans, meal and oil together)",
+        "the export value (USD) rather than the volume",
+        "soybean meal production or domestic consumption",
+        "a crop-year or marketing-year figure",
+        "a single month's or year-to-date exports"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.supply:production:FY2022",
+      "exhibitId": "market.supply",
+      "targetId": "T1",
+      "label": "Brazil soybean supply · Production (Mt), crop year 2021/22 · FY2022",
+      "concept": "soy_production",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2022",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:production:FY2023",
+      "exhibitId": "market.supply",
+      "targetId": "T1",
+      "label": "Brazil soybean supply · Production (Mt), crop year 2022/23 · FY2023",
+      "concept": "soy_production",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2023",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:production:FY2024",
+      "exhibitId": "market.supply",
+      "targetId": "T1",
+      "label": "Brazil soybean supply · Production (Mt), crop year 2023/24 · FY2024",
+      "concept": "soy_production",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2024",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:production:FY2025",
+      "exhibitId": "market.supply",
+      "targetId": "T1",
+      "label": "Brazil soybean supply · Production (Mt), crop year 2024/25 · FY2025",
+      "concept": "soy_production",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:production:FY2026",
+      "exhibitId": "market.supply",
+      "targetId": "T1",
+      "label": "Brazil soybean supply · Production (Mt), crop year 2025/26 · FY2026",
+      "concept": "soy_production",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:area:FY2024",
+      "exhibitId": "market.supply",
+      "targetId": "T2",
+      "label": "Brazil soybean supply · Planted area (Mha), crop year 2023/24 · FY2024",
+      "concept": "soy_area",
+      "measure": "level",
+      "units": ["Mha", "million hectares", "milhões de hectares", "mil hectares", "thousand hectares"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2024",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:area:FY2025",
+      "exhibitId": "market.supply",
+      "targetId": "T2",
+      "label": "Brazil soybean supply · Planted area (Mha), crop year 2024/25 · FY2025",
+      "concept": "soy_area",
+      "measure": "level",
+      "units": ["Mha", "million hectares", "milhões de hectares", "mil hectares", "thousand hectares"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2025",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:area:FY2026",
+      "exhibitId": "market.supply",
+      "targetId": "T2",
+      "label": "Brazil soybean supply · Planted area (Mha), crop year 2025/26 · FY2026",
+      "concept": "soy_area",
+      "measure": "level",
+      "units": ["Mha", "million hectares", "milhões de hectares", "mil hectares", "thousand hectares"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2026",
+      "granularity": "fiscal_year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.supply:production_forecast:FY2027",
+      "exhibitId": "market.supply",
+      "targetId": "T3",
+      "label": "Brazil soybean supply · Production projection (Mt), crop year 2026/27 · FY2027",
+      "concept": "soy_production",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "FY2027",
+      "granularity": "fiscal_year",
+      "forecast": true,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:volume:2022",
+      "exhibitId": "market.exports",
+      "targetId": "T4",
+      "label": "Brazil soybean exports · Volume (Mt) · 2022",
+      "concept": "soy_exports_volume",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:volume:2023",
+      "exhibitId": "market.exports",
+      "targetId": "T4",
+      "label": "Brazil soybean exports · Volume (Mt) · 2023",
+      "concept": "soy_exports_volume",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:volume:2024",
+      "exhibitId": "market.exports",
+      "targetId": "T4",
+      "label": "Brazil soybean exports · Volume (Mt) · 2024",
+      "concept": "soy_exports_volume",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:volume:2025",
+      "exhibitId": "market.exports",
+      "targetId": "T4",
+      "label": "Brazil soybean exports · Volume (Mt) · 2025",
+      "concept": "soy_exports_volume",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:volume_growth:2025",
+      "exhibitId": "market.exports",
+      "targetId": "T4",
+      "label": "Brazil soybean exports · Volume change on the previous year · 2025",
+      "concept": "soy_exports_volume",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.exports:value:2022",
+      "exhibitId": "market.exports",
+      "targetId": "T5",
+      "label": "Brazil soybean exports · FOB value (USD bn) · 2022",
+      "concept": "soy_exports_value",
+      "measure": "level",
+      "units": ["USD bn", "US$ bn", "USD m", "billion dollars", "bilhões de dólares"],
+      "currencies": ["USD"],
+      "region": "brazil",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:value:2023",
+      "exhibitId": "market.exports",
+      "targetId": "T5",
+      "label": "Brazil soybean exports · FOB value (USD bn) · 2023",
+      "concept": "soy_exports_value",
+      "measure": "level",
+      "units": ["USD bn", "US$ bn", "USD m", "billion dollars", "bilhões de dólares"],
+      "currencies": ["USD"],
+      "region": "brazil",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:value:2024",
+      "exhibitId": "market.exports",
+      "targetId": "T5",
+      "label": "Brazil soybean exports · FOB value (USD bn) · 2024",
+      "concept": "soy_exports_value",
+      "measure": "level",
+      "units": ["USD bn", "US$ bn", "USD m", "billion dollars", "bilhões de dólares"],
+      "currencies": ["USD"],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.exports:value:2025",
+      "exhibitId": "market.exports",
+      "targetId": "T5",
+      "label": "Brazil soybean exports · FOB value (USD bn) · 2025",
+      "concept": "soy_exports_value",
+      "measure": "level",
+      "units": ["USD bn", "US$ bn", "USD m", "billion dollars", "bilhões de dólares"],
+      "currencies": ["USD"],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.destinations:china:2025",
+      "exhibitId": "market.destinations",
+      "targetId": "T6",
+      "label": "Soybean exports by destination · China (% of volume) · 2025",
+      "concept": "export_dest_share_china",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.destinations:eu:2025",
+      "exhibitId": "market.destinations",
+      "targetId": "T6",
+      "label": "Soybean exports by destination · European Union (% of volume) · 2025",
+      "concept": "export_dest_share_eu",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.destinations:others:2025",
+      "exhibitId": "market.destinations",
+      "targetId": "T6",
+      "label": "Soybean exports by destination · Others (% of volume) · 2025",
+      "concept": "export_dest_share_others",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.destinations:china:2024",
+      "exhibitId": "market.destinations",
+      "targetId": "T7",
+      "label": "Soybean exports by destination · China (% of volume) · 2024",
+      "concept": "export_dest_share_china",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.destinations:eu:2024",
+      "exhibitId": "market.destinations",
+      "targetId": "T7",
+      "label": "Soybean exports by destination · European Union (% of volume) · 2024",
+      "concept": "export_dest_share_eu",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.destinations:others:2024",
+      "exhibitId": "market.destinations",
+      "targetId": "T7",
+      "label": "Soybean exports by destination · Others (% of volume) · 2024",
+      "concept": "export_dest_share_others",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.ports:santos:2025",
+      "exhibitId": "market.ports",
+      "targetId": "T8",
+      "label": "Soybean exports by port · Santos (% of volume) · 2025",
+      "concept": "port_share_santos",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.ports:paranagua:2025",
+      "exhibitId": "market.ports",
+      "targetId": "T8",
+      "label": "Soybean exports by port · Paranaguá (% of volume) · 2025",
+      "concept": "port_share_paranagua",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.ports:rio_grande:2025",
+      "exhibitId": "market.ports",
+      "targetId": "T8",
+      "label": "Soybean exports by port · Rio Grande (% of volume) · 2025",
+      "concept": "port_share_rio_grande",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.ports:arco_norte:2025",
+      "exhibitId": "market.ports",
+      "targetId": "T8",
+      "label": "Soybean exports by port · Arco Norte (northern ports) (% of volume) · 2025",
+      "concept": "port_share_arco_norte",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.ports:others:2025",
+      "exhibitId": "market.ports",
+      "targetId": "T8",
+      "label": "Soybean exports by port · Other ports (% of volume) · 2025",
+      "concept": "port_share_others",
+      "measure": "share",
+      "units": ["%", "per cent", "percent", "por cento"],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.price_processing:export_price:2023",
+      "exhibitId": "market.price_processing",
+      "targetId": "T9",
+      "label": "Price and processing · Average soybean export price (USD/t) · 2023",
+      "concept": "soy_export_price",
+      "measure": "price",
+      "units": ["USD/t", "US$/t", "per tonne", "por tonelada"],
+      "currencies": ["USD"],
+      "region": "brazil",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.price_processing:export_price:2024",
+      "exhibitId": "market.price_processing",
+      "targetId": "T9",
+      "label": "Price and processing · Average soybean export price (USD/t) · 2024",
+      "concept": "soy_export_price",
+      "measure": "price",
+      "units": ["USD/t", "US$/t", "per tonne", "por tonelada"],
+      "currencies": ["USD"],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.price_processing:export_price:2025",
+      "exhibitId": "market.price_processing",
+      "targetId": "T9",
+      "label": "Price and processing · Average soybean export price (USD/t) · 2025",
+      "concept": "soy_export_price",
+      "measure": "price",
+      "units": ["USD/t", "US$/t", "per tonne", "por tonelada"],
+      "currencies": ["USD"],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.price_processing:crush:2024",
+      "exhibitId": "market.price_processing",
+      "targetId": "T10",
+      "label": "Price and processing · Soybean crush (Mt) · 2024",
+      "concept": "soy_crush",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.price_processing:crush:2025",
+      "exhibitId": "market.price_processing",
+      "targetId": "T10",
+      "label": "Price and processing · Soybean crush (Mt) · 2025",
+      "concept": "soy_crush",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.price_processing:meal_exports:2024",
+      "exhibitId": "market.price_processing",
+      "targetId": "T11",
+      "label": "Price and processing · Soybean meal exports (Mt) · 2024",
+      "concept": "meal_exports",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.price_processing:meal_exports:2025",
+      "exhibitId": "market.price_processing",
+      "targetId": "T11",
+      "label": "Price and processing · Soybean meal exports (Mt) · 2025",
+      "concept": "meal_exports",
+      "measure": "level",
+      "units": [
+        "Mt",
+        "million tonnes",
+        "million metric tons",
+        "MMT",
+        "milhões de toneladas",
+        "mil toneladas",
+        "thousand tonnes"
+      ],
+      "currencies": [],
+      "region": "brazil",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.supply:production:FY2022",
+        "market.supply:production:FY2023",
+        "market.supply:production:FY2024",
+        "market.supply:production:FY2025",
+        "market.supply:production:FY2026"
+      ],
+      "queries": [
+        "produção de soja Brasil safra 2025/26 2024/25 2023/24 2022/23 2021/22 milhões de toneladas Conab levantamento de safra",
+        "Brazil soybean production 2025/26 2024/25 2023/24 2022/23 2021/22 million metric tons CONAB USDA"
+      ],
+      "highlightQuery": "produção de soja safra 2025/26 2024/25 2023/24 2022/23 2021/22 milhões de toneladas"
+    },
+    {
+      "id": "T2",
+      "fieldIds": ["market.supply:area:FY2024", "market.supply:area:FY2025", "market.supply:area:FY2026"],
+      "queries": [
+        "área plantada de soja Brasil safra 2025/26 2024/25 2023/24 milhões de hectares Conab",
+        "Brazil soybean planted area 2025/26 2024/25 2023/24 million hectares CONAB"
+      ],
+      "highlightQuery": "área plantada soja milhões de hectares safra 2025/26 2024/25 2023/24"
+    },
+    {
+      "id": "T3",
+      "fieldIds": ["market.supply:production_forecast:FY2027"],
+      "queries": [
+        "projeção safra de soja 2026/27 Brasil produção milhões de toneladas USDA Conab estimativa",
+        "USDA WASDE Brazil soybean production 2026/27 projection million metric tons"
+      ],
+      "highlightQuery": "Brazil soybean production 2026/27 projected million tons"
+    },
+    {
+      "id": "T4",
+      "fieldIds": [
+        "market.exports:volume:2022",
+        "market.exports:volume:2023",
+        "market.exports:volume:2024",
+        "market.exports:volume:2025",
+        "market.exports:volume_growth:2025"
+      ],
+      "queries": [
+        "exportações de soja em grão Brasil 2025 2024 2023 2022 milhões de toneladas Comex Stat Secex anual",
+        "Brazil soybean exports 2025 2024 2023 2022 million tonnes calendar year Secex annual volume"
+      ],
+      "highlightQuery": "exportações de soja milhões de toneladas 2025 2024 2023 2022"
+    },
+    {
+      "id": "T5",
+      "fieldIds": [
+        "market.exports:value:2022",
+        "market.exports:value:2023",
+        "market.exports:value:2024",
+        "market.exports:value:2025"
+      ],
+      "queries": [
+        "exportações de soja receita US$ bilhões 2025 2024 2023 2022 Brasil Comex Stat MDIC valor FOB",
+        "Brazil soybean export revenue 2025 2024 2023 2022 USD billion FOB value"
+      ],
+      "highlightQuery": "exportações de soja US$ bilhões 2025 2024 2023 2022"
+    },
+    {
+      "id": "T6",
+      "fieldIds": ["market.destinations:china:2025", "market.destinations:eu:2025", "market.destinations:others:2025"],
+      "queries": [
+        "destino das exportações de soja brasileira 2025 China participação União Europeia % volume",
+        "Brazil soybean exports by destination 2025 China share European Union percent"
+      ],
+      "highlightQuery": "exportações de soja 2025 China % União Europeia participação"
+    },
+    {
+      "id": "T7",
+      "fieldIds": ["market.destinations:china:2024", "market.destinations:eu:2024", "market.destinations:others:2024"],
+      "queries": [
+        "destino das exportações de soja brasileira 2024 China participação União Europeia % volume",
+        "Brazil soybean exports by destination 2024 China share European Union percent"
+      ],
+      "highlightQuery": "exportações de soja 2024 China % União Europeia participação"
+    },
+    {
+      "id": "T8",
+      "fieldIds": [
+        "market.ports:santos:2025",
+        "market.ports:paranagua:2025",
+        "market.ports:rio_grande:2025",
+        "market.ports:arco_norte:2025",
+        "market.ports:others:2025"
+      ],
+      "queries": [
+        "exportações de soja por porto 2025 Santos Paranaguá Rio Grande Arco Norte participação %",
+        "Brazil soybean exports by port 2025 Santos Paranagua Rio Grande northern arc share percent"
+      ],
+      "highlightQuery": "exportações de soja porto 2025 Santos Paranaguá Rio Grande Arco Norte %"
+    },
+    {
+      "id": "T9",
+      "fieldIds": [
+        "market.price_processing:export_price:2023",
+        "market.price_processing:export_price:2024",
+        "market.price_processing:export_price:2025"
+      ],
+      "queries": [
+        "preço médio de exportação da soja US$ por tonelada 2025 2024 2023 Comex Stat",
+        "Brazil average soybean export price USD per tonne 2025 2024 2023 FOB unit value"
+      ],
+      "highlightQuery": "preço médio exportação soja US$ tonelada 2025 2024 2023"
+    },
+    {
+      "id": "T10",
+      "fieldIds": ["market.price_processing:crush:2024", "market.price_processing:crush:2025"],
+      "queries": [
+        "processamento de soja Brasil 2025 2024 Abiove esmagamento milhões de toneladas",
+        "Brazil soybean crush 2025 2024 ABIOVE million tonnes processing"
+      ],
+      "highlightQuery": "processamento de soja milhões de toneladas 2025 2024 Abiove"
+    },
+    {
+      "id": "T11",
+      "fieldIds": ["market.price_processing:meal_exports:2024", "market.price_processing:meal_exports:2025"],
+      "queries": [
+        "exportações de farelo de soja Brasil 2025 2024 milhões de toneladas Abiove Secex",
+        "Brazil soybean meal exports 2025 2024 million tonnes ABIOVE"
+      ],
+      "highlightQuery": "exportações de farelo de soja milhões de toneladas 2025 2024"
+    }
+  ],
+  "exhibits": ["market.supply", "market.exports", "market.destinations", "market.ports", "market.price_processing"]
+}

@@ -1,0 +1,117 @@
+{
+  "verdicts": {
+    "empty": {
+      "ok": false,
+      "why": "empty"
+    },
+    "garbled": {
+      "ok": false,
+      "why": "garbled"
+    },
+    "wall_one_1250": {
+      "ok": true
+    },
+    "wall_two_3050": {
+      "ok": true
+    },
+    "prose_305": {
+      "ok": true
+    },
+    "menus_3050": {
+      "ok": true
+    },
+    "ok": {
+      "ok": true
+    }
+  },
+  "wallPhrases": [
+    [
+      "please enable javascript to view this page",
+      1
+    ],
+    [
+      "javascript is disabled in your browser",
+      1
+    ],
+    [
+      "you need to enable cookies",
+      1
+    ],
+    [
+      "please enable cookies",
+      1
+    ],
+    [
+      "subscribe now to keep reading",
+      1
+    ],
+    [
+      "for subscribers only",
+      1
+    ],
+    [
+      "sign in to continue",
+      1
+    ],
+    [
+      "log in or subscribe",
+      1
+    ],
+    [
+      "create a free account to read",
+      1
+    ],
+    [
+      "register for free to continue",
+      1
+    ],
+    [
+      "you have reached your free article limit",
+      1
+    ],
+    [
+      "access denied",
+      1
+    ],
+    [
+      "403 forbidden",
+      1
+    ],
+    [
+      "are you a robot?",
+      1
+    ],
+    [
+      "checking your browser before accessing",
+      1
+    ],
+    [
+      "complete the captcha",
+      1
+    ],
+    [
+      "we have detected unusual traffic",
+      1
+    ],
+    [
+      "your request was blocked",
+      1
+    ],
+    [
+      "this content is not available in your region",
+      1
+    ],
+    [
+      "we use cookies to improve your experience",
+      1
+    ],
+    [
+      "revenue grew 12% in 2024",
+      0
+    ],
+    [
+      "the company signed in 2023 a deal worth $3 billion",
+      0
+    ]
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "start": {
+    "seen": [
+      {
+        "maxTokens": 80,
+        "temperature": 0.3,
+        "timeoutMs": 3000,
+        "user": "MOMENT: start\n\nWORKSPACE\nFiles: \"Supplier RFI.docx\". file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file fi\n\nQUESTION\nHow big is the cold chain market in India? india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india ind"
+      }
+    ],
+    "result": {
+      "text": "Looking at the cold chain market in India."
+    },
+    "dropped": {
+      "moment": "start",
+      "reason": "names an internal action",
+      "raw": "Checking make_file first."
+    }
+  },
+  "round": {
+    "seen": [
+      {
+        "maxTokens": 40,
+        "temperature": 0.3,
+        "timeoutMs": 1500,
+        "user": "MOMENT: round\n\nQUESTION\nHow big is the cold chain market in India? india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india\n\nACTIONS\n- search: {\"query\":\"cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain cold chain col…\n- read: {\"url\":\"https://example.com/report\"}\n\nPAGES\n- Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Title Tit…\n- Short title\n\nRECENT LINES\n- two\n- three\n- four"
+      }
+    ],
+    "result": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+    "dropped": null
+  },
+  "sofar": {
+    "seen": [
+      {
+        "maxTokens": 120,
+        "temperature": 0.3,
+        "timeoutMs": 2500,
+        "json": true,
+        "user": "MOMENT: sofar\n\nQUESTION\nHow big is the cold chain market in India? india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india india\n\nTHE FACTS (one per line, by id; newest last)\nf1 worked out: 11 * 2 = 22\nf2 read: Page 12\nf3 worked out: 13 * 2 = 26\nf4 search: query \"q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 q14 …\nf5 read: Page 15\nf6 worked out: 16 * 2 = 32\nf7 worked out: 17 * 2 = 34\nf8 read: Page 18\nf9 worked out: 19 * 2 = 38\nf10 worked out: 20 * 2 = 40\nf11 search: query \"q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 q21 …\nf12 worked out: 22 * 2 = 44\nf13 worked out: 23 * 2 = 46\nf14 read: Page 24\nf15 worked out: 25 * 2 = 50\nf16 worked out: 26 * 2 = 52\nf17 read: Page 27\nf18 search: query \"q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 q28 …\nf19 worked out: 29 * 2 = 58\nf20 read: Page 30\nf21 worked out: 31 * 2 = 62\nf22 worked out: 32 * 2 = 64\nf23 read: Page 33\nf24 worked out: 34 * 2 = 68\nf25 search: query \"q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 q35 …\nf26 read: Page 36\nf27 worked out: 37 * 2 = 74\nf28 worked out: 38 * 2 = 76\nf29 read: Page 39\nf30 worked out: 40 * 2 = 80\nf31 worked out: 41 * 2 = 82\nf32 search: query \"q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 q42 …\nf33 worked out: 43 * 2 = 86\nf34 worked out: 44 * 2 = 88\nf35 read: Page 45\nf36 worked out: 46 * 2 = 92\nf37 worked out: 47 * 2 = 94\nf38 read: Page 48\nf39 search: query \"q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 q49 …\nf40 sources found: 7"
+      }
+    ],
+    "result": {
+      "line": "Searched and read pages so far.",
+      "voiced": true,
+      "call": {
+        "message": {
+          "role": "assistant",
+          "content": "{\"line\":\"Searched and read pages so far.\",\"used\":[\"f1\",\"f2\"]}"
+        },
+        "finish": "stop",
+        "host": "together",
+        "model": "deepseek-v4-flash",
+        "ms": 1,
+        "inTok": 1,
+        "cachedTok": 0,
+        "outTok": 1,
+        "thinkTok": 0,
+        "usd": 0
+      }
+    }
+  },
+  "answer": {
+    "seen": [
+      {
+        "maxTokens": 1008,
+        "temperature": 0,
+        "timeoutMs": 6000,
+        "user": 1840
+      },
+      {
+        "maxTokens": 8000,
+        "temperature": 0,
+        "timeoutMs": 6000,
+        "user": 30015
+      }
+    ],
+    "result": {
+      "text": "Sales rose. China grew. sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales .",
+      "call": {
+        "message": {
+          "role": "assistant",
+          "content": "Sales rose. China grew. sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales sales ."
+        },
+        "finish": "stop",
+        "host": "together",
+        "model": "deepseek-v4-flash",
+        "ms": 1,
+        "inTok": 1,
+        "cachedTok": 0,
+        "outTok": 1,
+        "thinkTok": 0,
+        "usd": 0
+      }
+    },
+    "wall": {
+      "text": null,
+      "reason": "not the same citations, figures and length"
+    }
+  }
+}

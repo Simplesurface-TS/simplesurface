@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "stopped",
+    "text": "Stopped. Done before the stop: Placed on the canvas: a table. Removed from the canvas: a text block"
+  },
+  {
+    "kind": "canvas",
+    "text": "Placed on the canvas: a table. Removed from the canvas: a text block",
+    "ids": [
+      "b1"
+    ]
+  }
+]

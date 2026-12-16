@@ -1,0 +1,4 @@
+{
+  "one": "The offer shows this assumption as yours, Moe: the reader is the board. Tell the analyst plainly that it is yours to be checked, not theirs.",
+  "many": "The offer shows these assumptions as yours, Moe: the reader is the board; 12 slides. Tell the analyst plainly that they are yours to be checked, not theirs."
+}

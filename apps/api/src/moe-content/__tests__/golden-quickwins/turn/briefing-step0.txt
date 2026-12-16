@@ -1,0 +1,44 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (24)
+- "F0.pdf" · XLSX · added 1 Sep · read by Moe · document://00000000-0000-4000-8000-000000000200
+- "F1.pdf" · PDF · added 2 Sep · not read yet · document://00000000-0000-4000-8000-000000000201
+- "F2.pdf" · XLSX · added 3 Sep · read by Moe · document://00000000-0000-4000-8000-000000000202
+- "F3.pdf" · PDF · added 4 Sep · not read yet · document://00000000-0000-4000-8000-000000000203
+- "F4.pdf" · XLSX · added 5 Sep · read by Moe · document://00000000-0000-4000-8000-000000000204
+- "F5.pdf" · PDF · added 6 Sep · not read yet · document://00000000-0000-4000-8000-000000000205
+- "F6.pdf" · XLSX · added 7 Sep · read by Moe · document://00000000-0000-4000-8000-000000000206
+- "F7.pdf" · PDF · added 8 Sep · not read yet · document://00000000-0000-4000-8000-000000000207
+- "F8.pdf" · XLSX · added 9 Sep · read by Moe · document://00000000-0000-4000-8000-000000000208
+- "F9.pdf" · PDF · added 10 Sep · not read yet · document://00000000-0000-4000-8000-000000000209
+- "F10.pdf" · XLSX · added 11 Sep · read by Moe · document://00000000-0000-4000-8000-000000000210
+- "F11.pdf" · PDF · added 12 Sep · not read yet · document://00000000-0000-4000-8000-000000000211
+- "F12.pdf" · XLSX · added 13 Sep · read by Moe · document://00000000-0000-4000-8000-000000000212
+- "F13.pdf" · PDF · added 14 Sep · not read yet · document://00000000-0000-4000-8000-000000000213
+- "F14.pdf" · XLSX · added 15 Sep · read by Moe · document://00000000-0000-4000-8000-000000000214
+- "F15.pdf" · PDF · added 16 Sep · not read yet · document://00000000-0000-4000-8000-000000000215
+- "F16.pdf" · XLSX · added 17 Sep · read by Moe · document://00000000-0000-4000-8000-000000000216
+- "F17.pdf" · PDF · added 18 Sep · not read yet · document://00000000-0000-4000-8000-000000000217
+- "F18.pdf" · XLSX · added 19 Sep · read by Moe · document://00000000-0000-4000-8000-000000000218
+- "F19.pdf" · PDF · added 20 Sep · not read yet · document://00000000-0000-4000-8000-000000000219
+- and 4 more files
+
+REPORT "Cold chain" · document://00000000-0000-4000-8000-000000000001
+This is the simpledoc as it stands now; an earlier message in this chat may describe it differently.
+- "1 · Part 1" · 50 words · 2 cites · 1 table
+- "2 · Part 2" · 51 words · 2 cites · 1 table
+- "3 · Part 3" · 52 words · 2 cites · 1 table
+
+PLAN
+3 of 3 parts have material, 900 words. No part is empty.
+
+ATTENTION
+Open now: "F0.pdf".
+Open tabs: "F0.pdf", "F1.pdf", "F2.pdf", "F3.pdf", "F4.pdf", "F5.pdf", "F6.pdf", "F7.pdf", "F8.pdf", "F9.pdf", "F10.pdf", "F11.pdf", "F12.pdf", "F13.pdf", "F14.pdf", "F15.pdf", "F16.pdf", "F17.pdf", "F18.pdf", "F19.pdf", "F20.pdf", "F21.pdf", "F22.pdf", "F23.pdf", a document and 1 more.
+
+CANVAS
+Open · 10 blocks: "B0", "B1", "B2", "B3", "B4", "B5", "B6", "B7".
+
+THREAD
+9 answers so far.
+Suggestions Moe made: report at answer 3 (declined); file at answer 4 (declined); report at answer 5 (declined); file at answer 6 (declined); report at answer 7 (declined); file at answer 8 (declined).

@@ -1,0 +1,22 @@
+# Exceptions to source-wording.test.ts. One per line, each with the reason:
+#   path :: rule :: matched text :: why
+# - path ending in "/" covers the whole folder; rule "*" covers every rule; text "*" covers any match.
+# - rules: office-brand, simpledoc-name, simpledoc-is-not-the-report, team-wording, switched-off-feature
+# - A line that no longer matches anything is harmless; delete it when you see it.
+# Keep this short. Fix the wording first; add a line only when the text is not what a user or Moe reads.
+
+# --- Screens no user sees ---
+apps/web/app/(admin)/ :: * :: * :: Admin screens (Moe bench, Content Studio, Studio unlock, key lists): staff only, never a user.
+apps/web/app/(app)/mockup/ :: * :: * :: Mock-up pages: platform admins only (PlatformAdminOnly in the layout), made-up data.
+apps/web/app/(next)/ :: * :: * :: Mock-up pages: platform admins only (PlatformAdminOnly in the layout), made-up data.
+apps/web/components/mockup-report/ :: * :: * :: Mock-up of the report engine, platform admins only. Shared render pieces (design/render, slides/field-card) have no hits; a new hit there should be fixed, not allowed.
+apps/web/components/next-shell/ :: * :: * :: Mock-up shell, platform admins only.
+
+# --- Studio is paused (launch B-1, 22 Oct 2026): what is left of it that nothing mounts ---
+apps/web/components/workspace/moe-agent-switcher.tsx :: switched-off-feature :: * :: Agent switcher; imported nowhere.
+
+# --- Company accounts only ---
+apps/web/lib/org-billing-copy.ts :: team-wording :: Your team :: Shown only to the admin of a company account (billing page, /organization); a solo user is redirected away and never sees it.
+
+# --- Pictures of the app on the signed-out landing ---
+apps/web/components/marketing/landing/Storyboard.tsx :: team-wording :: the team :: The storyboard draws the real Team panel of a three-person workspace (aria-hidden); "Write to the team" is that panel's own placeholder (packages/shared/src/moe/quickwins/collab.ts).

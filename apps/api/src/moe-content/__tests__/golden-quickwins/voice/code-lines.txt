@@ -1,0 +1,80 @@
+{
+  "plainSofar": [
+    [
+      {
+        "searches": 0,
+        "reads": 0
+      },
+      ""
+    ],
+    [
+      {
+        "searches": 1,
+        "reads": 0
+      },
+      "Searched once so far."
+    ],
+    [
+      {
+        "searches": 2,
+        "reads": 1
+      },
+      "Searched twice, read 1 page so far."
+    ],
+    [
+      {
+        "searches": 0,
+        "reads": 3
+      },
+      "Read 3 pages so far."
+    ],
+    [
+      {
+        "searches": 7,
+        "reads": 12
+      },
+      "Searched 7 times, read 12 pages so far."
+    ],
+    [
+      {
+        "searches": 3,
+        "reads": 2
+      },
+      "Searched 3 times, read 2 pages so far."
+    ]
+  ],
+  "reflow": [
+    {
+      "name": "short and fine",
+      "needsReflow": false
+    },
+    {
+      "name": "run-on",
+      "needsReflow": true
+    },
+    {
+      "name": "paragraph 900",
+      "needsReflow": false
+    },
+    {
+      "name": "paragraph 901",
+      "needsReflow": true
+    },
+    {
+      "name": "paragraph 1000",
+      "needsReflow": true
+    },
+    {
+      "name": "list item 901",
+      "needsReflow": true
+    },
+    {
+      "name": "list item 902",
+      "needsReflow": true
+    },
+    {
+      "name": "two lines 950",
+      "needsReflow": true
+    }
+  ]
+}

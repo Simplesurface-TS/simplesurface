@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "text": "Compare the peers and draw a lighthouse."
+  },
+  {
+    "role": "assistant",
+    "text": "[Moe did: Placed on the canvas: a table and a chart; Drew an image (A lighthouse at dusk); Offered a file; Put it into the simpledoc; Changed the simpledoc; Ran supplier_scan; the editor's report: the editor changed 2 paragraphs of Q3 plan.docx; Placing on the canvas failed, but it may have gone through anyway]\n\n[Answer 1]\nHere is the comparison."
+  },
+  {
+    "role": "user",
+    "text": "Thanks."
+  },
+  {
+    "role": "assistant",
+    "text": "[Answer 2]\nYou're welcome."
+  }
+]

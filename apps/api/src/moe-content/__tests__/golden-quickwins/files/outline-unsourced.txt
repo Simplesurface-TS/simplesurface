@@ -1,0 +1,4 @@
+[
+  "No sources behind simpledoc part “Our view” yet, so none of it can reach a slide: remove it, or ask Moe to source it.",
+  "No sources behind simpledoc part “Our view” yet, so none of it can reach a slide: Moe sources it first."
+]

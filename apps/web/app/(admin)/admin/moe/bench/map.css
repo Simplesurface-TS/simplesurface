@@ -1,0 +1,574 @@
+/*
+ * The Moe bench's tokens and the map's own styles (the bench spec's Tokens board, copied as they are).
+ *
+ * Page tokens are CSS variables on .moe-bench (the page root in bench-shell.tsx), used from Tailwind as
+ * bg-[var(--bench-ground)]. The admin shell around the page is fixed light, so the bench chrome is light only; the
+ * map canvas keeps its own light and dark values (under the app's `.dark` class, components/shell/dark-mode-sync.tsx).
+ *
+ * The app's global React Flow overrides (styles/reactflow-overrides.css) hide the attribution and the controls and
+ * force every edge to one colour with !important, for the workspace canvas. This page keeps the attribution (the
+ * library's terms, we are not on Pro) and draws the Controls, and colours the two kinds of edge, so the rules below
+ * re-state those properties with !important at a higher specificity (scoped by .moe-map).
+ */
+
+.moe-bench {
+  --bench-ground: #f5f6f8;
+  --bench-panel: #ffffff;
+  --bench-line: #dce1e8;
+  --bench-ink: #141a23;
+  --bench-ink-2: #3f4957;
+  --bench-ink-3: #566070;
+  --bench-accent: #0e6b6b;
+  --bench-accent-ink: #0a5050;
+  --bench-accent-tint: #e2f0ef;
+  --bench-code-bg: #f4f6f9;
+  --bench-seg: #e7eaef;
+  --bench-tile: #f1f3f6;
+  --bench-tile-line: #c3cad4;
+  --bench-amber: #b45309;
+  --bench-amber-ink: #92400e;
+  --bench-amber-bg: #fef3c7;
+  --bench-amber-line: #f3d27a;
+  --bench-red: #b42318;
+  --bench-red-ink: #9b1c13;
+  --bench-red-bg: #fdecea;
+  --bench-red-line: #f3b8b2;
+  --bench-green: #15803d;
+  --bench-green-ink: #166534;
+  --bench-green-bg: #dcfce7;
+  --bench-active: #d97706;
+  --bench-done: #16a34a;
+  /* The chat's product look (the dock only). */
+  --chat-cream: #fff8f0;
+  --chat-line: #eadfcc;
+  --chat-ink: #2b2116;
+  --chat-ink-2: #5a4b39;
+  --chat-gold: #8a6414;
+  --chat-idle: #c9b9a0;
+
+  font-family:
+    var(--font-plex-sans, "IBM Plex Sans"),
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  background: var(--bench-ground);
+  color: var(--bench-ink);
+}
+
+.moe-bench .font-mono,
+.moe-bench code,
+.moe-bench pre {
+  font-family:
+    var(--font-plex-mono, "IBM Plex Mono"), ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+/* ── The map canvas ── */
+
+.moe-map {
+  --map-bg: #f5f6f8;
+  --map-title: #566070;
+  --map-ink: #141a23;
+  --map-ink-dim: #566070;
+  --map-ink-2: #3f4957;
+  --map-tile-bg: #f1f3f6;
+  --map-tile-border: #c3cad4;
+  --map-line: #dce1e8;
+  --map-active: #d97706;
+  --map-active-ink: #92400e;
+  --map-done: #16a34a;
+  --map-flow: #6b7480;
+  --map-loop: #334155;
+  --map-select: #0e6b6b;
+  --map-grid: #dce1e8;
+  --map-chip-line: rgba(86, 96, 112, 0.35);
+  --map-chip-bg: rgba(255, 255, 255, 0.65);
+
+  /* The six node types: stripe (dark to light, so they differ in lightness, not hue alone), fill, border, icon ink. */
+  --type-model-stripe: #23307a;
+  --type-model-fill: #eceefb;
+  --type-model-border: #9aa3d6;
+  --type-model-ink: #23307a;
+  --type-code-stripe: #9aa2ad;
+  --type-code-fill: #f7f8fa;
+  --type-code-border: #c3cad4;
+  --type-code-ink: #4f5966;
+  --type-tool-stripe: #2f7fb0;
+  --type-tool-fill: #eaf4fa;
+  --type-tool-border: #9cc6e0;
+  --type-tool-ink: #1f6a97;
+  --type-skill-stripe: #c9b3ea;
+  --type-skill-fill: #ffffff;
+  --type-skill-border: #d8cbeb;
+  --type-skill-ink: #6e4fa0;
+  --type-output-stripe: #d27a93;
+  --type-output-fill: #fcf0f4;
+  --type-output-border: #e3a7b9;
+  --type-output-ink: #a1415e;
+  --type-other-stripe: #3f4957;
+  --type-other-fill: #e4e7ec;
+  --type-other-border: #8a93a0;
+  --type-other-ink: #3f4957;
+
+  background: var(--map-bg);
+  color: var(--map-ink);
+}
+
+.dark .moe-map {
+  --map-bg: #0f1216;
+  --map-title: #cbd5e1;
+  --map-ink: #f3f4f6;
+  --map-ink-dim: #8b95a5;
+  --map-ink-2: #cbd5e1;
+  --map-tile-bg: #181c22;
+  --map-tile-border: #2f3640;
+  --map-line: #2f3640;
+  --map-active: #fbbf24;
+  --map-active-ink: #fbbf24;
+  --map-done: #34d399;
+  --map-flow: #8b95a5;
+  --map-loop: #94a3b8;
+  --map-select: #5eead4;
+  --map-grid: #232830;
+  --map-chip-line: rgba(203, 213, 225, 0.3);
+  --map-chip-bg: rgba(15, 18, 22, 0.5);
+  /* Dark type fills: 12% of the stripe on #181C22. */
+  --type-model-fill: #1b2036;
+  --type-model-border: #3d4a8f;
+  --type-model-ink: #a5b0ec;
+  --type-code-fill: #282d34;
+  --type-code-border: #4b525c;
+  --type-code-ink: #c3cad4;
+  --type-tool-fill: #19293a;
+  --type-tool-border: #2f6f98;
+  --type-tool-ink: #8cc4e8;
+  --type-skill-fill: #2c2a3a;
+  --type-skill-border: #6e5a96;
+  --type-skill-ink: #d6c6f2;
+  --type-output-fill: #312530;
+  --type-output-border: #8f4c62;
+  --type-output-ink: #eba8bb;
+  --type-other-fill: #1d2229;
+  --type-other-border: #5d6672;
+  --type-other-ink: #cbd5e1;
+}
+
+/* ── Guides: faint stage labels along the top, drawn over the canvas, never part of it ── */
+
+.moe-map .moe-guide {
+  position: absolute;
+  pointer-events: none;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--map-title);
+}
+
+/* ── Node box (map-node.tsx) ── */
+
+.moe-map .moe-tile {
+  position: relative;
+  --t-stripe: var(--type-code-stripe);
+  --t-fill: var(--type-code-fill);
+  --t-border: var(--type-code-border);
+  --t-ink: var(--type-code-ink);
+  width: 100%;
+  height: 100%;
+}
+
+.moe-map .moe-tile[data-type="model"] {
+  --t-stripe: var(--type-model-stripe);
+  --t-fill: var(--type-model-fill);
+  --t-border: var(--type-model-border);
+  --t-ink: var(--type-model-ink);
+}
+.moe-map .moe-tile[data-type="tool"] {
+  --t-stripe: var(--type-tool-stripe);
+  --t-fill: var(--type-tool-fill);
+  --t-border: var(--type-tool-border);
+  --t-ink: var(--type-tool-ink);
+}
+.moe-map .moe-tile[data-type="skill"] {
+  --t-stripe: var(--type-skill-stripe);
+  --t-fill: var(--type-skill-fill);
+  --t-border: var(--type-skill-border);
+  --t-ink: var(--type-skill-ink);
+}
+.moe-map .moe-tile[data-type="output"] {
+  --t-stripe: var(--type-output-stripe);
+  --t-fill: var(--type-output-fill);
+  --t-border: var(--type-output-border);
+  --t-ink: var(--type-output-ink);
+}
+.moe-map .moe-tile[data-type="other"] {
+  --t-stripe: var(--type-other-stripe);
+  --t-fill: var(--type-other-fill);
+  --t-border: var(--type-other-border);
+  --t-ink: var(--type-other-ink);
+}
+
+.moe-map .moe-tile-body {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 5px 8px;
+  border: 1.5px solid var(--t-border);
+  border-top: 4px solid var(--t-stripe);
+  border-radius: 6px;
+  background: var(--t-fill);
+  color: var(--map-ink);
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.moe-map .moe-tile[data-records="no"] .moe-tile-body {
+  border-left-style: dashed;
+  border-right-style: dashed;
+  border-bottom-style: dashed;
+}
+
+/* A run is loaded and this node did not run: grey body; the type icon and stripe stay. */
+.moe-map .moe-tile[data-run="yes"][data-state="dark"] .moe-tile-body {
+  background: var(--map-tile-bg);
+  border-left-color: var(--map-tile-border);
+  border-right-color: var(--map-tile-border);
+  border-bottom-color: var(--map-tile-border);
+}
+
+.moe-map .moe-tile[data-state="active"] .moe-tile-body {
+  box-shadow:
+    0 0 0 2px var(--map-active),
+    0 0 0 5px rgba(217, 119, 6, 0.25);
+  animation: moe-pulse 1.4s ease-in-out infinite;
+}
+
+.moe-map .moe-tile[data-state="done"] .moe-tile-body {
+  box-shadow: 0 0 0 2px var(--map-done);
+}
+
+.moe-map .moe-tile[data-selected="true"] .moe-tile-body,
+.moe-map .moe-tile-body:focus-visible {
+  outline: 2px solid var(--map-select);
+  outline-offset: 3px;
+}
+.moe-map .moe-tile[data-selected="true"][data-state="dark"] .moe-tile-body {
+  box-shadow: 0 0 0 6px rgba(14, 107, 107, 0.14);
+}
+
+/* Faded by the type filter or the workflow: the type and the lighting step back. */
+.moe-map .moe-tile[data-faded="true"] .moe-tile-body {
+  background: var(--map-bg);
+  border-color: var(--map-line);
+  border-top-color: var(--map-line);
+  box-shadow: none;
+  animation: none;
+  color: var(--map-ink-dim);
+  opacity: 0.55;
+}
+.moe-map .moe-tile[data-faded="true"] .moe-tile-icon {
+  color: #8a93a0;
+}
+
+/* The lens recolours the body by its answer (and the run's lighting steps back while it is on); the border style and a glyph say it too, so it reads without colour. */
+.moe-map .moe-tile[data-lens][data-state] .moe-tile-body {
+  box-shadow: none;
+  animation: none;
+}
+.moe-map .moe-tile[data-lens][data-lens="yes"] .moe-tile-body {
+  background: #dcfce7;
+  border-left-color: #15803d;
+  border-right-color: #15803d;
+  border-bottom-color: #15803d;
+}
+.moe-map .moe-tile[data-lens][data-lens="partly"] .moe-tile-body {
+  background: #fef3c7;
+  border-left-color: #b45309;
+  border-right-color: #b45309;
+  border-bottom-color: #b45309;
+}
+.moe-map .moe-tile[data-lens][data-lens="no"] .moe-tile-body {
+  background: #fdecea;
+  border-width: 2px;
+  border-top-width: 4px;
+  border-left: 2px dashed #b42318;
+  border-right: 2px dashed #b42318;
+  border-bottom: 2px dashed #b42318;
+}
+.moe-map .moe-tile[data-lens][data-lens="na"] .moe-tile-body {
+  background: #f1f3f6;
+  border-left-color: #c3cad4;
+  border-right-color: #c3cad4;
+  border-bottom-color: #c3cad4;
+  color: #566070;
+}
+
+.moe-map .moe-tile-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 600;
+}
+.moe-map .moe-tile[data-type="tool"] .moe-tile-head {
+  font-family: var(--font-plex-mono, "IBM Plex Mono"), ui-monospace, monospace;
+  font-weight: 500;
+}
+.moe-map .moe-tile-icon {
+  flex: none;
+  margin-top: 1px;
+  color: var(--t-ink);
+}
+.moe-map .moe-tile-label {
+  display: -webkit-box;
+  min-width: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.moe-map .moe-tile-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  margin-top: 3px;
+}
+.moe-map .moe-chip {
+  padding: 0 5px;
+  border: 1px solid var(--map-chip-line);
+  border-radius: 4px;
+  background: var(--map-chip-bg);
+  font-family: var(--font-plex-sans, "IBM Plex Sans"), system-ui, sans-serif;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+  color: var(--map-ink-dim);
+  white-space: nowrap;
+}
+
+.moe-map .moe-tile-pair {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 400;
+  color: var(--map-ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.moe-map .moe-tile-status {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 400;
+  color: var(--map-ink-dim);
+}
+.moe-map .moe-tile-status > span:first-child {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.moe-map .moe-tile[data-mono="yes"] .moe-tile-status > span:first-child {
+  font-family: var(--font-plex-mono, "IBM Plex Mono"), ui-monospace, monospace;
+}
+.moe-map .moe-tile[data-state="active"] .moe-tile-status {
+  color: var(--map-active-ink);
+  font-weight: 600;
+}
+
+.moe-map .moe-tile-btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--t-border);
+  border-radius: 5px;
+  background: #ffffff;
+  color: var(--t-ink);
+  cursor: pointer;
+}
+.moe-map .moe-tile-btn:focus-visible {
+  outline: 2px solid var(--map-select);
+  outline-offset: 1px;
+}
+
+.moe-map .moe-tile-glyph {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+}
+
+.moe-map .moe-pin {
+  position: absolute;
+  top: -11px;
+  right: -8px;
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background: #141a23;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px #ffffff;
+  font-size: 12px;
+  line-height: 22px;
+  font-weight: 700;
+  text-align: center;
+  pointer-events: none;
+}
+
+.moe-map .moe-moved {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -20px;
+  padding: 0 6px;
+  border: 1px solid var(--map-line);
+  border-radius: 4px;
+  background: #ffffff;
+  font-size: 12px;
+  line-height: 16px;
+  color: #566070;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Handles carry the edges; they are never touched. */
+.moe-map .moe-handle {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@keyframes moe-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 2px var(--map-active),
+      0 0 0 5px rgba(217, 119, 6, 0.25);
+  }
+  50% {
+    box-shadow:
+      0 0 0 2px var(--map-active),
+      0 0 0 2px rgba(217, 119, 6, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moe-map .moe-tile[data-state="active"] .moe-tile-body {
+    animation: none;
+  }
+}
+
+/* ── Edges: flow solid, loop dashed in the one dark accent ── */
+
+.moe-map .react-flow__edge.moe-edge-flow .react-flow__edge-path {
+  stroke: var(--map-flow) !important;
+  stroke-width: 1.25px !important;
+}
+
+.moe-map .react-flow__edge.moe-edge-loop .react-flow__edge-path {
+  stroke: var(--map-loop) !important;
+  stroke-width: 1.5px !important;
+  stroke-dasharray: 6 4;
+}
+
+.moe-map .react-flow__edge.moe-edge-hot .react-flow__edge-path {
+  stroke-width: 2.5px !important;
+}
+
+/* With a node picked, the edges that do not touch it step back. */
+.moe-map[data-has-selection="true"] .react-flow__edge:not(.moe-edge-hot) {
+  opacity: 0.25;
+}
+
+/* Arrowheads: the page gives each kind its own marker colour; these re-colour them with the tokens. */
+.moe-map .react-flow__arrowhead polyline[stroke="#6b7480"] {
+  stroke: var(--map-flow) !important;
+  fill: var(--map-flow) !important;
+}
+
+.moe-map .react-flow__arrowhead polyline[stroke="#334155"] {
+  stroke: var(--map-loop) !important;
+  fill: var(--map-loop) !important;
+}
+
+.moe-map .react-flow__background circle {
+  fill: var(--map-grid) !important;
+}
+
+/* ── The library's own furniture, shown here (its light and dark looks come from colorMode) ── */
+
+.moe-map .react-flow__attribution {
+  display: block !important;
+}
+
+.moe-map .react-flow__controls {
+  display: flex !important;
+}
+
+.moe-map .react-flow__minimap {
+  border: 1px solid var(--map-tile-border);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(20, 26, 35, 0.12);
+  overflow: hidden;
+}
+
+/* ── The legend (light chrome under the canvas) ── */
+
+.moe-legend-swatch {
+  display: inline-block;
+  width: 20px;
+  height: 14px;
+  flex: none;
+  box-sizing: border-box;
+  border-radius: 3px;
+  border: 1.5px solid #c3cad4;
+  background: #f7f8fa;
+}
+
+.moe-legend-swatch[data-kind="dark"] {
+  background: #f1f3f6;
+  border-top: 3px solid #23307a;
+}
+
+.moe-legend-swatch[data-kind="active"] {
+  box-shadow: 0 0 0 2px #d97706;
+}
+
+.moe-legend-swatch[data-kind="done"] {
+  box-shadow: 0 0 0 2px #16a34a;
+}
+
+.moe-legend-swatch[data-kind="norows"] {
+  border-style: dashed;
+}
+
+.moe-legend-line {
+  display: inline-block;
+  width: 22px;
+  flex: none;
+  border-top: 2px solid #6b7480;
+}
+
+.moe-legend-line[data-kind="loop"] {
+  border-top: 2px dashed #334155;
+}

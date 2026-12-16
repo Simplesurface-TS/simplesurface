@@ -1,0 +1,5 @@
+{
+  "text": "Describe the picture in prompt: the subject, the style and the colours.",
+  "activity": [],
+  "checks": []
+}

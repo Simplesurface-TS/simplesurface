@@ -1,0 +1,78 @@
+{
+  "offerGone": {
+    "status": 404,
+    "error": "offer_not_found",
+    "message": "That offer can't be found."
+  },
+  "declined": {
+    "status": 409,
+    "error": "offer_closed",
+    "message": "This file option is no longer available. Ask Moe again to make it."
+  },
+  "tooMany": {
+    "status": 409,
+    "error": "too_many_files",
+    "message": "One of your files is still being made. Start this one when it has finished."
+  },
+  "noAgent": {
+    "status": 422,
+    "error": "format_unavailable",
+    "message": "That kind of file can't be made here yet."
+  },
+  "reportGone": {
+    "status": 422,
+    "error": "no_report",
+    "message": "The simpledoc for this chat can't be found. Open one, then try again."
+  },
+  "signOff": {
+    "status": 422,
+    "error": "sign_off_required",
+    "message": "A deck this size needs your OK on its spend limit first.",
+    "signOff": {
+      "capUsd": 1.5,
+      "estimateUsd": 0.82,
+      "slides": 40,
+      "required": true
+    }
+  },
+  "cardChangedSave": {
+    "status": 409,
+    "error": "card_changed",
+    "message": "This card was changed somewhere else, so it now shows the latest version. Your last change wasn't saved: make it again if you still want it."
+  },
+  "cardChangedStart": {
+    "status": 409,
+    "error": "card_changed",
+    "message": "This card was changed somewhere else, so it now shows the latest version. Your last change wasn't saved: make it again if you still want it."
+  },
+  "cardClosed": {
+    "status": 409,
+    "error": "card_closed",
+    "message": "This card can't be changed any more."
+  },
+  "storylineTheirs": {
+    "status": 409,
+    "error": "storyline_theirs",
+    "message": "Only the analyst who asked for this deck can change its storyline. You can see it as it stands, or ask them for a change."
+  },
+  "changeFlagged": {
+    "status": 422,
+    "error": "change_flagged",
+    "message": "The new slide after 5 has nothing to draw on yet. Ask Moe to write what it shows first."
+  },
+  "slideFlagged": {
+    "status": 422,
+    "error": "change_flagged",
+    "message": "Slide 3 can't change yet. Nothing to draw on yet for simpledoc part “Suppliers”: Moe writes it first."
+  },
+  "gated": {
+    "status": 402,
+    "error": "account_paused",
+    "message": "Your balance is too low for this file. Add funds to make it."
+  },
+  "broke": {
+    "status": 402,
+    "error": "out_of_budget",
+    "message": "Your balance is 3¢, not enough for these slides. Add funds to make them."
+  }
+}

@@ -1,0 +1,4430 @@
+{
+  "deck": {
+    "kind": "simpleslides",
+    "v": 2,
+    "theme": "classic",
+    "title": "Global grid-scale battery storage outlook 2025–2030",
+    "css": "\n\n\n\n:root{--ground:#FFFFFF;--panel:#F2F5F9;--tint:#E6F4F2;--title:#14264A;--ink:#0F1B33;--body:#2B3547;--muted:#5B6576;--faint:#6E7787;--accent:#1F9A90;--accent-ink:#11766D;--highlight:#F5B83D;--bad:#C8423B;--rule:#D5DAE2;--grid:#E8EBF0;--grey:#B7BFCA;--track:#E8EBF0;--lead:#1F9A90;--series2:#2A5B9A;--series3:#E3A53F;--band:#14264A;--d-ground:#0B1730;--d-ground-to:#14264A;--d-panel:#1A2D52;--d-title:#FFFFFF;--d-body:#C8D2E2;--d-muted:#93A3BF;--d-faint:#8E9CB8;--d-accent:#3FC7B9;--d-rule:#2C4068;--d-lead:#3FC7B9;--d-context:#4A5F86;--d-track:#1A2D52;--paper:var(--ground);--eyebrow:var(--accent-ink);--band-ink:var(--d-title);--ss-font-text:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;--ss-font-mono:\"IBM Plex Mono\", \"Courier New\", monospace;--ss-size-xs:12px;--ss-size-s:14px;--ss-size-m:16px;--ss-size-l:20px;--ss-size-xl:36px;--ss-size-xxl:56px}\n*{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:var(--ground)}\nbody{width:1280px;height:720px;overflow:hidden;font-family:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;font-weight:400;color:var(--body);font-size:16px;line-height:1.45;font-kerning:none;-webkit-font-smoothing:antialiased}\n.ss-slide{position:relative;width:1280px;height:720px;overflow:hidden;padding:36px 64px 60px;display:flex;flex-direction:column;background:var(--ground)}\n.ss-ground-dark{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to))}\n.ss-head{flex:0 0 auto}\n.ss-labelrow{display:flex;justify-content:space-between;align-items:center;gap:24px;height:27px;border-bottom:1px solid var(--grid);font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;line-height:1.4;letter-spacing:0.16em;text-transform:none;white-space:nowrap;overflow:hidden}\n.ss-lab{color:var(--accent-ink);min-width:0;overflow:hidden;text-overflow:ellipsis}\n.ss-n{color:var(--faint);margin-right:1.2em}\n.ss-marker{color:var(--faint);flex:0 0 auto}\n.ss-title{margin:22px 0 0;font-size:38px;line-height:1.12;font-weight:300;letter-spacing:-.022em;color:var(--title);max-width:1152px;text-wrap:balance}\n.ss-title em{font-style:normal;font-weight:600;color:var(--accent)}\n.ss-body{position:relative;contain:paint;margin-top:22px;flex:1 1 auto;min-height:0;width:1152px;max-height:468px;overflow:hidden;display:flex;flex-direction:column;gap:16px}\n.ss-foot{position:absolute;left:64px;right:64px;bottom:0;height:48px;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:32px;border-top:1px solid var(--grid);padding:6px 0;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:1.35;letter-spacing:.02em;color:var(--faint)}\n.ss-source{flex:1 1 auto;min-width:0;max-height:30px;overflow:hidden}\n.ss-page{flex:0 0 auto;white-space:nowrap}\n.ss-fit{display:flex;flex-direction:column;gap:16px;flex:none;transform-origin:0 0}\n.ss-body p,.ss-body blockquote,.ss-body figure,.ss-body figcaption{margin:0}\n:where(.ss-body) h2,:where(.ss-body) h3,:where(.ss-body) h4{margin:0;color:var(--title);font-size:20px;line-height:1.25;font-weight:600}\n.ss-body b,.ss-body strong{font-weight:600;color:var(--ink)}\n.ss-body ul,.ss-body ol{margin:0;padding-left:22px}\n.ss-body li+li{margin-top:6px}\n.ss-row{display:flex;gap:24px;min-height:0}\n.ss-col{display:flex;flex-direction:column;gap:14px;min-width:0}\n.ss-grow{flex:1 1 0;min-width:0}\n.ss-grid-2,.ss-grid-3,.ss-grid-4{display:grid;gap:18px}\n.ss-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}\n.ss-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}\n.ss-grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}\n.ss-mono{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;letter-spacing:.02em}\n.ss-kicker{margin:0;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;line-height:1.4;letter-spacing:.16em;text-transform:none;color:var(--accent-ink)}\n.ss-card{background:var(--panel);border-top:3px solid var(--rule);padding:20px 22px;display:flex;flex-direction:column;gap:8px}\n.ss-card.ss-accent{border-top-color:var(--accent)}\n.ss-panel{border-left:3px solid var(--title);padding:6px 0 6px 18px;display:flex;flex-direction:column;gap:8px}\n.ss-tint{background:var(--tint)}\n.ss-dark{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:var(--band)}\n.ss-ground-dark .ss-dark{background:var(--d-panel)}\n.ss-card.ss-dark{border-top-color:var(--accent)}\n.ss-tile{background:var(--panel);border-top:3px solid var(--grey);padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:6px}\n.ss-tile.ss-accent{border-top-color:var(--accent)}\n.ss-tile-value{font-size:52px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--title)}\n.ss-tile-label{font-size:14px;line-height:1.35;color:var(--muted)}\n.ss-hero{display:flex;flex-direction:column;justify-content:center;gap:12px}\n.ss-hero-value{font-size:104px;line-height:.92;font-weight:600;letter-spacing:-.045em;color:var(--title)}\n.ss-hero-value .fig{white-space:nowrap}\n.ss-hero-value .fig:last-child>.ss-cite,.ss-tile-value .fig:last-child>.ss-cite{display:inline-block;width:0}\n.ss-nb{white-space:nowrap}\n.ss-hero-value .ss-unit{display:inline-block}\n.ss-hero-label{font-size:16px;line-height:1.4;color:var(--body)}\n.ss-hero-value .fig,.ss-tile-value .fig{color:inherit;font-weight:inherit}\n.ss-unit{font-weight:400;margin-left:.12em;letter-spacing:0}\n.ss-hero-value .ss-unit,.ss-hero-value .fig-u{font-size:.34em;color:var(--accent);font-weight:400;letter-spacing:0}\n.ss-tile-value .ss-unit,.ss-tile-value .fig-u{font-size:.4em;color:var(--accent-ink);font-weight:400;letter-spacing:0}\n.ss-lede{font-size:22px;line-height:1.38;color:var(--ink)}\n.ss-follow{color:var(--muted)}\n.ss-lede .ss-follow,.ss-lede b+.ss-follow{font-weight:400}\n.ss-note{font-size:13px;line-height:1.4;color:var(--muted)}\n.ss-muted{color:var(--muted)}\n.ss-key,.ss-accent-text{color:var(--accent-ink);font-weight:600}\n.ss-strip{margin-top:auto;border-top:1px solid var(--grid);padding-top:14px;display:flex;flex-direction:column;gap:6px}\n.ss-body>.ss-row,.ss-body>.ss-grid-2,.ss-body>.ss-grid-3,.ss-body>.ss-grid-4,.ss-body>.ss-card,.ss-body>.ss-tile{flex:1 0 auto}\n.ss-col>.ss-card,.ss-col>.ss-tile{flex:1 0 auto}\n.ss-points{list-style:none;margin:0;padding:0;counter-reset:pt;display:flex;flex-direction:column;gap:14px}\n.ss-points>li{counter-increment:pt;position:relative;padding-left:48px;margin:0}\n.ss-points>li::before{content:counter(pt,decimal-leading-zero);position:absolute;left:0;top:3px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:13px;letter-spacing:.06em;color:var(--accent-ink)}\n.ss-points.ss-points-lg>li{padding-left:72px}\n.ss-points.ss-points-lg>li::before{top:-2px;font-family:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;font-size:34px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--accent)}\n.ss-chip{display:inline-block;padding:3px 8px;border:1px solid var(--title);border-radius:3px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:1.3;letter-spacing:.1em;text-transform:none;color:var(--title)}\n.ss-chip.ss-good{background:var(--accent);border-color:var(--accent);color:var(--ground)}\n.ss-chip.ss-watch{background:var(--highlight);border-color:var(--highlight);color:var(--ink)}\n.ss-chip.ss-bad{background:var(--bad);border-color:var(--bad);color:var(--d-title)}\n.ss-rule{height:1px;background:var(--grid);border:0;margin:0}\n.ss-sources{margin:0;padding-left:28px;font-size:14px;line-height:1.4;color:var(--body)}\n.ss-body .ss-refs{list-style:none;margin:0;padding:0;padding-left:0;min-width:0}\n.ss-refs>.ss-ref{margin:0;margin-top:0;display:flex;gap:16px;align-items:flex-start;height:54px;padding:8px 0;border-bottom:1px solid var(--grid);overflow:hidden}\n.ss-body .ss-refs-c{list-style:none;margin:0;padding:0;padding-left:0;min-width:0}\n.ss-refs-c>.ss-ref{margin:0;margin-top:0;display:flex;gap:16px;align-items:flex-start;height:29px;padding:4px 0;border-bottom:1px solid var(--grid);overflow:hidden}\n.ss-ref-n{flex:0 0 auto;width:28px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:13px;line-height:20px;letter-spacing:.06em;color:var(--accent-ink)}\n.ss-ref-main{flex:1 1 0;min-width:0}\n.ss-ref-title{font-size:15px;line-height:20px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.ss-ref-meta{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:16px;letter-spacing:.02em;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.ss-ref-link{color:var(--accent-ink);text-decoration:none}\n.ss-refs-2{column-gap:48px}\n.ss-table{width:100%;border-collapse:collapse;font-size:15px}\n.ss-table th{text-align:left;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:none;color:var(--muted);border-bottom:1px solid var(--title);padding:6px 10px}\n.ss-table td{border-bottom:1px solid var(--grid);padding:8px 10px;vertical-align:top;color:var(--body)}\n.ss-table td.ss-num,.ss-table th.ss-num{text-align:right}\n.ss-table tr.ss-focus td{background:var(--tint);font-weight:600;color:var(--ink)}\n.ss-chart{position:relative;min-height:0}\n.ss-chart svg{display:block;width:100%;height:100%}\n.ss-picture{margin:0;position:relative;overflow:hidden;background:var(--tint);border-radius:2px;min-height:0}\n.ss-picture-img{display:block;width:100%;height:100%;object-fit:cover}\n.ss-picture-logo{background:transparent}\n.ss-picture-logo .ss-picture-img{object-fit:contain;object-position:left center}\n.ss-caption{font-size:13px;line-height:1.4;color:var(--muted);margin:0}\n.ss-cover-main.ss-pictured>.ss-picture-cover{position:absolute;inset:0;height:auto;border-radius:0;z-index:0}\n.ss-cover-main.ss-pictured::after{content:\"\";position:absolute;inset:0;background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to));opacity:.8;z-index:1}\n.ss-cover-main.ss-pictured>:not(.ss-picture){position:relative;z-index:2}\n.fig{font-weight:600;color:var(--title)}\n.ss-cite{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:0;letter-spacing:0;vertical-align:super;margin-left:1px;color:var(--accent-ink)}\n.ss-cover{display:grid;grid-template-columns:7fr 5fr;padding:0}\n.ss-cover-main{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to));padding:64px 56px 48px 64px;display:flex;flex-direction:column;justify-content:center;gap:22px;position:relative}\n.ss-cover-main .ss-title{margin:0;font-size:60px;line-height:1.04;color:var(--d-title)}\n.ss-cover-main .ss-title.ss-long{font-size:44px;line-height:1.08}\n.ss-cover-main .ss-title em{color:var(--d-accent)}\n.ss-cover-main .ss-kicker{color:var(--d-accent)}\n.ss-sub{font-size:20px;line-height:1.4;color:var(--body);max-width:620px}\n.ss-sub .fig{color:var(--d-title)}\n.ss-date{position:absolute;left:64px;bottom:40px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:none;color:var(--faint)}\n.ss-cover-side{background:var(--ground);padding:64px 48px 28px;display:flex;flex-direction:column;gap:28px;position:relative}\n.ss-cover-side .ss-hero-value{font-size:88px}\n.ss-cover-side .ss-hero-value.ss-s64{font-size:64px}\n.ss-cover-side .ss-hero-value.ss-s48{font-size:48px}\n.ss-meta{margin:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px;border-top:1px solid var(--grid);padding-top:20px}\n.ss-meta dt{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:none;color:var(--faint);padding-top:3px}\n.ss-meta dd{margin:0;font-size:15px;line-height:1.4;color:var(--ink)}\n.ss-cover-side .ss-foot{position:static;margin-top:-12px;padding:10px 0 0;height:auto;flex:none}\n.ss-cover-side .ss-source{max-height:45px}\n.ss-cover-side>.ss-meta:first-child{margin:auto 0}",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "html": "<section class=\"ss-slide ss-cover\"><div class=\"ss-cover-main\"><div class=\"ss-kicker\">For the investment committee</div><h1 class=\"ss-title\">Global grid-scale battery storage outlook 2025–2030</h1><div class=\"ss-date\">15 November 2026</div></div><div class=\"ss-cover-side\"><dl class=\"ss-meta\"><dt>For</dt><dd>the investment committee</dd><dt>Scope</dt><dd>6 slides + 1 source page, every figure traced to its source</dd><dt>Made on</dt><dd>15 November 2026</dd><dt>Sources</dt><dd>8 cited</dd></dl></div></section>",
+        "refs": [],
+        "charts": [],
+        "cover": {
+          "sentence": "Grid-scale battery storage is set to grow several-fold to 2030 — from ~150 GW installed at end-2024 to 790–1,500 GW under IEA scenarios — but returns hinge on policy support and supply-chain risks.",
+          "date": "15 November 2026"
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000010",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">02</span>Capacity outlook</span><span class=\"ss-marker\">Global grid-scale battery storage outlook</span></div><h1 class=\"ss-title\"><span class=\"ss-nb\">Grid-scale</span> battery storage capacity is set to grow <span class=\"ss-nb\">several-fold</span> by 2030.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-kicker\">Global installed battery storage capacity</div><div data-part=\"b2\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-panel\"><table class=\"ss-table\"><thead><tr><th>Period</th><th>Scenario</th><th class=\"ss-num\">Capacity</th></tr></thead><tbody><tr><td>End of 2024</td><td>Installed base</td><td class=\"ss-num\">~<span class=\"fig\" data-fig=\"S2:n1\" data-src=\"S2\">150<sup class=\"ss-cite\">1</sup></span> GW</td></tr><tr class=\"ss-focus\"><td>2030</td><td>IEA Stated Policies</td><td class=\"ss-num\"><span class=\"fig\" data-fig=\"S2:n2\" data-src=\"S2\">790<sup class=\"ss-cite\">1</sup></span> GW</td></tr><tr><td>2030</td><td>IEA Net Zero Emissions</td><td class=\"ss-num\"><span class=\"fig\" data-fig=\"S2:n3\" data-src=\"S2\">1,200–1,500<sup class=\"ss-cite\">1</sup></span> GW</td></tr></tbody></table></div><p class=\"ss-note\">The outlook spans distinct policy scenarios, not a single forecast range.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-kicker\">Stated-policy case</div><p class=\"ss-lede\"><span class=\"fig\" data-fig=\"S2:n2\" data-src=\"S2\">790<sup class=\"ss-cite\">1</sup></span> GW by 2030 puts substantial expansion inside the existing policy outlook.</p><div class=\"ss-kicker\">Policy-driven upside</div><p>Net zero requires <span class=\"fig\" data-fig=\"S2:n3\" data-src=\"S2\">1,200–1,500<sup class=\"ss-cite\">1</sup></span> GW by 2030—a materially larger deployment opportunity.</p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 1. Battery Energy Storage Systems: Energy Market Review, Challenges, and Opportunities in Frequency Control…</div><div class=\"ss-page\">02 / 07</div></footer></section>",
+        "refs": ["S2:n1", "S2:n2", "S2:n3"],
+        "charts": [],
+        "env": {
+          "label": "Capacity outlook",
+          "title": "Grid-scale battery storage capacity is set to grow several-fold by 2030.",
+          "html": "<div class=\"ss-kicker\">Global installed battery storage capacity</div><div class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-panel\"><table class=\"ss-table\"><thead><tr><th>Period</th><th>Scenario</th><th class=\"ss-num\">Capacity</th></tr></thead><tbody><tr><td>End of 2024</td><td>Installed base</td><td class=\"ss-num\">~{S2:n1}</td></tr><tr class=\"ss-focus\"><td>2030</td><td>IEA Stated Policies</td><td class=\"ss-num\">{S2:n2}</td></tr><tr><td>2030</td><td>IEA Net Zero Emissions</td><td class=\"ss-num\">{S2:n3}</td></tr></tbody></table></div><p class=\"ss-note\">The outlook spans distinct policy scenarios, not a single forecast range.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-kicker\">Stated-policy case</div><p class=\"ss-lede\">{S2:n2} by 2030 puts substantial expansion inside the existing policy outlook.</p><div class=\"ss-kicker\">Policy-driven upside</div><p>Net zero requires {S2:n3} by 2030—a materially larger deployment opportunity.</p></div></div>"
+        },
+        "row": {
+          "title": "Grid-scale battery storage capacity is set to grow several-fold by 2030.",
+          "settled": "Grid-scale battery storage capacity is set to grow several-fold by 2030.",
+          "sources": ["S2"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000011",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">03</span>Regional concentration</span><span class=\"ss-marker\">Global grid-scale battery storage outlook</span></div><h1 class=\"ss-title\">China, the US and Europe dominate global <span class=\"ss-nb\">grid-scale</span> battery storage capacity.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-kicker\">Share of global cumulative grid-scale BESS capacity</div><div style=\"height:360px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 740 360\" preserveAspectRatio=\"xMinYMin meet\" role=\"img\" aria-label=\"Share of global cumulative grid-scale BESS capacity\"><text x=\"0\" y=\"15\" font-weight=\"600\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">Share of global cumulative grid-scale BESS capacity</text><text x=\"0\" y=\"95.3\" font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--ink)\">China</text><rect x=\"96.7\" y=\"70.3\" width=\"520.3\" height=\"36\" style=\"fill:var(--track)\"/><rect x=\"96.7\" y=\"70.3\" width=\"312.2\" height=\"36\" style=\"fill:var(--lead)\"/><text x=\"740\" y=\"100.9\" text-anchor=\"end\" style=\"fill:var(--title)\"><tspan font-weight=\"600\" font-size=\"36\" style=\"font-size:var(--ss-size-xl,36px)\">60</tspan><tspan font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">%</tspan></text><text x=\"0\" y=\"204\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">US</text><rect x=\"96.7\" y=\"179\" width=\"520.3\" height=\"36\" style=\"fill:var(--track)\"/><rect x=\"96.7\" y=\"179\" width=\"106.1\" height=\"36\" style=\"fill:var(--grey)\"/><text x=\"740\" y=\"209.6\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"36\" style=\"font-size:var(--ss-size-xl,36px)\">20.4</tspan><tspan font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">%</tspan></text><text x=\"0\" y=\"312.7\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">Europe</text><rect x=\"96.7\" y=\"287.7\" width=\"520.3\" height=\"36\" style=\"fill:var(--track)\"/><rect x=\"96.7\" y=\"287.7\" width=\"45.8\" height=\"36\" style=\"fill:var(--grey)\"/><text x=\"740\" y=\"318.3\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"36\" style=\"font-size:var(--ss-size-xl,36px)\">8.8</tspan><tspan font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">%</tspan></text></svg></div><p class=\"ss-note\">Shares reflect cumulative capacity, not annual additions.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-panel\"><div class=\"ss-kicker\">Global installed base</div><div class=\"ss-tile-value\"><span class=\"fig\" data-fig=\"S3:n1\" data-src=\"S3\">126.1<sup class=\"ss-cite\">2</sup></span><span class=\"ss-unit\">GW</span></div><div class=\"ss-tile-label\">Cumulative grid-scale BESS capacity</div></div><p class=\"ss-lede\">China alone accounts for <span class=\"fig\" data-fig=\"S3:n2\" data-src=\"S3\">60%<sup class=\"ss-cite\">2</sup></span>—making it the primary market for assessing deployment scale.</p><p>The US holds <span class=\"fig\" data-fig=\"S3:n3\" data-src=\"S3\">20.4%<sup class=\"ss-cite\">2</sup></span> and Europe <span class=\"fig\" data-fig=\"S3:n4\" data-src=\"S3\">8.8%<sup class=\"ss-cite\">2</sup></span>, defining the next priorities for geographic exposure.</p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 2. Global Progress Toward Renewable Electricity: Tracking the Role of Solar (Version 5).</div><div class=\"ss-page\">03 / 07</div></footer></section>",
+        "refs": ["S3:n2", "S3:n3", "S3:n4", "S3:n1"],
+        "charts": ["c1"],
+        "env": {
+          "label": "Regional concentration",
+          "title": "China, the US and Europe dominate global grid-scale battery storage capacity.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-kicker\">Share of global cumulative grid-scale BESS capacity</div><div data-chart=\"c1\" style=\"height:360px\"></div><p class=\"ss-note\">Shares reflect cumulative capacity, not annual additions.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-panel\"><div class=\"ss-kicker\">Global installed base</div><div class=\"ss-tile-value\">{S3:n1}</div><div class=\"ss-tile-label\">Cumulative grid-scale BESS capacity</div></div><p class=\"ss-lede\">China alone accounts for {S3:n2}—making it the primary market for assessing deployment scale.</p><p>The US holds {S3:n3} and Europe {S3:n4}, defining the next priorities for geographic exposure.</p></div></div>",
+          "charts": [
+            {
+              "id": "c1",
+              "w": 740,
+              "h": 360,
+              "type": "bar_ranked",
+              "title": "Share of global cumulative grid-scale BESS capacity",
+              "items": [
+                { "label": "China", "value": { "ref": "S3:n2" } },
+                { "label": "US", "value": { "ref": "S3:n3" } },
+                { "label": "Europe", "value": { "ref": "S3:n4" } }
+              ],
+              "focus": "China"
+            }
+          ]
+        },
+        "row": {
+          "title": "China, the US and Europe dominate global grid-scale battery storage capacity.",
+          "settled": "China, the US and Europe dominate global grid-scale battery storage capacity.",
+          "sources": ["S3"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000012",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">04</span>Storage economics</span><span class=\"ss-marker\">Global grid-scale battery storage outlook</span></div><h1 class=\"ss-title\">Battery pack and system costs are falling sharply, improving <span class=\"ss-nb\">grid-scale</span> storage economics.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-kicker\">Pack cost reset</div><div style=\"height:340px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 555 255\" width=\"100%\" height=\"100%\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\"><defs><marker id=\"ss-arrow-c1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#5B6576\"/></marker></defs><text x=\"0\" y=\"11.23\" font-size=\"12\" style=\"font-size:calc(var(--ss-size-m,16px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"700\">Lithium-ion battery pack cost (USD/kWh)</tspan></text><text x=\"0\" y=\"29.27\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#5B6576\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">USD per kWh, 2023–2025</tspan></text><rect x=\"110.75\" y=\"65.27\" width=\"56\" height=\"171.13\" fill=\"#B7BFCA\" stroke=\"none\"/><text x=\"138.75\" y=\"61.5\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">139</tspan></text><rect x=\"388.25\" y=\"150.22\" width=\"56\" height=\"86.18\" fill=\"#1F9A90\" stroke=\"none\"/><text x=\"416.25\" y=\"146.45\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">70</tspan></text><line x1=\"0\" y1=\"236.4\" x2=\"555\" y2=\"236.4\" stroke=\"#D5DAE2\" stroke-width=\"0.75\"/><text x=\"138.75\" y=\"252.23\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#5B6576\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">2023</tspan></text><text x=\"416.25\" y=\"252.23\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">2025</tspan></text></svg></div><p class=\"ss-note\">The 2025 estimate is for stationary applications.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-panel ss-tint\"><div class=\"ss-kicker\">System cost outlook</div><p class=\"ss-lede\">BESS costs are projected to fall from <span class=\"fig\" data-fig=\"S4:n1\" data-src=\"S4\">USD 150<sup class=\"ss-cite\">4</sup></span>/kWh in 2020 to <span class=\"fig\" data-fig=\"S4:n2\" data-src=\"S4\">USD 52<sup class=\"ss-cite\">4</sup></span>/kWh by 2030.</p></div><p class=\"ss-lede\">Stationary packs reach roughly <span class=\"fig\" data-fig=\"S5:n2\" data-src=\"S5\">USD 70<sup class=\"ss-cite\">3</sup></span>/kWh by 2025, versus <span class=\"fig\" data-fig=\"S5:n1\" data-src=\"S5\">USD 139<sup class=\"ss-cite\">3</sup></span>/kWh in 2023.</p><p class=\"ss-note\">Pack prices and BESS costs use different units; they are not directly comparable.</p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Sources: 3. Energy Transition and Expansion of Renewable Energies. 4. Energy storage systems for deep decarbonization: A critical review.</div><div class=\"ss-page\">04 / 07</div></footer></section>",
+        "refs": ["S5:n1", "S5:n2", "S4:n1", "S4:n2"],
+        "charts": ["c1"],
+        "env": {
+          "label": "Storage economics",
+          "title": "Battery pack and system costs are falling sharply, improving grid-scale storage economics.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div class=\"ss-kicker\">Pack cost reset</div><div data-chart=\"c1\" style=\"height:340px\"></div><p class=\"ss-note\">The 2025 estimate is for stationary applications.</p></div><div class=\"ss-col ss-grow\"><div class=\"ss-panel ss-tint\"><div class=\"ss-kicker\">System cost outlook</div><p class=\"ss-lede\">BESS costs are projected to fall from {S4:n1} in 2020 to {S4:n2} by 2030.</p></div><p class=\"ss-lede\">Stationary packs reach roughly {S5:n2} by 2025, versus {S5:n1} in 2023.</p><p class=\"ss-note\">Pack prices and BESS costs use different units; they are not directly comparable.</p></div></div>",
+          "charts": [
+            {
+              "id": "c1",
+              "w": 740,
+              "h": 340,
+              "type": "column",
+              "title": "Lithium-ion battery pack cost (USD/kWh)",
+              "series": [
+                {
+                  "points": [
+                    { "label": "2023", "value": { "ref": "S5:n1" } },
+                    { "label": "2025", "value": { "ref": "S5:n2" } }
+                  ]
+                }
+              ],
+              "focus": "2025"
+            }
+          ]
+        },
+        "row": {
+          "title": "Battery pack and system costs are falling sharply, improving grid-scale storage economics.",
+          "settled": "Battery pack and system costs are falling sharply, improving grid-scale storage economics.",
+          "sources": ["S4", "S5"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000013",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">05</span>Deployment bottleneck</span><span class=\"ss-marker\">Global grid-scale battery storage outlook</span></div><h1 class=\"ss-title\">Interconnection is the biggest deployment bottleneck, with US queues exceeding twice the installed fleet.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-kicker\">US grid access constraint</div><div data-part=\"b2\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div style=\"height:400px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 740 400\" preserveAspectRatio=\"xMinYMin meet\" role=\"img\" aria-label=\"US capacity: active connection requests versus installed power-plant fleet\"><text x=\"0\" y=\"15\" font-weight=\"600\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">US capacity: active connection requests versus installed power-plant fleet</text><text x=\"0\" y=\"132.5\" font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--ink)\">Active connection requests</text><rect x=\"296.6\" y=\"107.5\" width=\"275\" height=\"36\" style=\"fill:var(--track)\"/><rect x=\"296.6\" y=\"107.5\" width=\"275\" height=\"36\" style=\"fill:var(--lead)\"/><text x=\"740\" y=\"138.1\" text-anchor=\"end\" style=\"fill:var(--title)\"><tspan font-weight=\"600\" font-size=\"36\" style=\"font-size:var(--ss-size-xl,36px)\">2,600</tspan><tspan font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\"> GW</tspan></text><text x=\"0\" y=\"315.5\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">Installed power-plant fleet</text><rect x=\"296.6\" y=\"290.5\" width=\"275\" height=\"36\" style=\"fill:var(--track)\"/><rect x=\"296.6\" y=\"290.5\" width=\"135.4\" height=\"36\" style=\"fill:var(--grey)\"/><text x=\"740\" y=\"321.1\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"36\" style=\"font-size:var(--ss-size-xl,36px)\">1,280</tspan><tspan font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\"> GW</tspan></text><text class=\"ss-gap\" x=\"444\" y=\"315.5\" font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--muted)\">2.0×</text></svg></div></div><div class=\"ss-col ss-grow\"><div class=\"ss-tile ss-accent\"><div class=\"ss-tile-value\"><span class=\"fig\" data-fig=\"S7:n1\" data-src=\"S7\">890<sup class=\"ss-cite\">6</sup></span><span class=\"ss-unit\">GW</span></div><div class=\"ss-tile-label\">Storage awaiting connection at end-2024: grid access gates an investable pipeline.</div></div><div class=\"ss-panel\"><p class=\"ss-lede\">Connection times rose <span class=\"fig\" data-fig=\"S6:n3\" data-src=\"S6\">70%<sup class=\"ss-cite\">5</sup></span> over the past decade, delaying revenue commencement.</p><hr class=\"ss-rule\"><p>Withdrawal rates of around <span class=\"fig\" data-fig=\"S8:n1\" data-src=\"S8\">80%<sup class=\"ss-cite\">7</sup></span> make queue position a weak proxy for deployable capacity.</p></div><div class=\"ss-tint\"><strong>Underwrite grid access before equipment:</strong> connection certainty is a prerequisite for committing capital.</div></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Sources: 5. Grid connection barriers to renewable energy deployment in the United States. 6. OSTI. 7. Impact Of FERC Policies On New Generator Interconnection Efficiency. Growth rates, shares, ratios and totals calculated from these figures.</div><div class=\"ss-page\">05 / 07</div></footer></section>",
+        "refs": ["S6:n1", "S6:n2", "S7:n1", "S6:n3", "S8:n1"],
+        "charts": ["c1"],
+        "env": {
+          "label": "Deployment bottleneck",
+          "title": "Interconnection is the biggest deployment bottleneck, with US queues exceeding twice the installed fleet.",
+          "html": "<div class=\"ss-kicker\">US grid access constraint</div><div class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div data-chart=\"c1\" style=\"height:400px\"></div></div><div class=\"ss-col ss-grow\"><div class=\"ss-tile ss-accent\"><div class=\"ss-tile-value\">{S7:n1}</div><div class=\"ss-tile-label\">Storage awaiting connection at end-2024: grid access gates an investable pipeline.</div></div><div class=\"ss-panel\"><p class=\"ss-lede\">Connection times rose {S6:n3} over the past decade, delaying revenue commencement.</p><hr class=\"ss-rule\" style=\"margin:12px 0\"><p>Withdrawal rates of around {S8:n1} make queue position a weak proxy for deployable capacity.</p></div><div class=\"ss-tint\" style=\"padding:16px 18px\"><strong>Underwrite grid access before equipment:</strong> connection certainty is a prerequisite for committing capital.</div></div></div>",
+          "charts": [
+            {
+              "id": "c1",
+              "w": 740,
+              "h": 400,
+              "type": "bar_ranked",
+              "title": "US capacity: active connection requests versus installed power-plant fleet",
+              "items": [
+                { "label": "Active connection requests", "value": { "ref": "S6:n1" } },
+                { "label": "Installed power-plant fleet", "value": { "ref": "S6:n2" } }
+              ],
+              "focus": "Active connection requests"
+            }
+          ]
+        },
+        "row": {
+          "title": "Interconnection is the biggest deployment bottleneck, with US queues exceeding twice the installed fleet.",
+          "settled": "Interconnection is the biggest deployment bottleneck, with US queues exceeding twice the installed fleet.",
+          "sources": ["S6", "S7", "S8"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000014",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">06</span>Investment implications</span><span class=\"ss-marker\">Global grid-scale battery storage outlook</span></div><h1 class=\"ss-title\">Storage's strong outlook demands returns resilient to policy and <span class=\"ss-nb\">supply-chain</span> risks.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-panel ss-tint\"><div class=\"ss-kicker\">Underwrite returns, not deployment</div><p class=\"ss-lede\">Taiwan's new-service price fell from <span class=\"fig\" data-fig=\"S9:n1\" data-src=\"S9\">USD 18<sup class=\"ss-cite\">8</sup></span>/MWh to <span class=\"fig\" data-fig=\"S9:n2\" data-src=\"S9\">6.25<sup class=\"ss-cite\">8</sup></span>/MWh within twelve months.</p></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 8. Economic and Regulatory Challenges for Energy Storage Integration: A Taiwan Case Study.</div><div class=\"ss-page\">06 / 07</div></footer></section>",
+        "refs": ["S9:n1", "S9:n2"],
+        "charts": [],
+        "env": {
+          "label": "Investment implications",
+          "title": "Storage's strong outlook demands returns resilient to policy and supply-chain risks.",
+          "html": "<div class=\"ss-panel ss-tint\"><div class=\"ss-kicker\">Underwrite returns, not deployment</div><p class=\"ss-lede\">Taiwan's new-service price fell from {S9:n1} to {S9:n2} within twelve months.</p></div>"
+        },
+        "row": {
+          "title": "Storage's strong outlook demands returns resilient to policy and supply-chain risks.",
+          "settled": "Storage's strong outlook demands returns resilient to policy and supply-chain risks.",
+          "sources": ["S9"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_sources0",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">07</span>Appendix</span><span class=\"ss-marker\">Global grid-scale battery storage outlook</span></div><h1 class=\"ss-title\">Sources</h1></header><main class=\"ss-body\"><ol data-part=\"b1\" class=\"ss-refs\"><li class=\"ss-ref\"><span class=\"ss-ref-n\">01</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Battery Energy Storage Systems: Energy Market Review, Challenges, and Opportunities in Frequency Control Ancillary Services</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">02</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Global Progress Toward Renewable Electricity: Tracking the Role of Solar (Version 5)</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">03</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Energy Transition and Expansion of Renewable Energies</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">04</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Energy storage systems for deep decarbonization: A critical review</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">05</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Grid connection barriers to renewable energy deployment in the United States</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">06</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">OSTI</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">07</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Impact Of FERC Policies On New Generator Interconnection Efficiency</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">08</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Economic and Regulatory Challenges for Energy Storage Integration: A Taiwan Case Study</div></div></li></ol></main><footer class=\"ss-foot\"><div class=\"ss-source\"></div><div class=\"ss-page\">07 / 07</div></footer></section>",
+        "refs": [],
+        "charts": [],
+        "end": "sources",
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      }
+    ],
+    "plan": { "v": 2, "rows": {} },
+    "kit": { "sha": "e22f22411926f11651d7041ffc02f8bb45e355f47e81bfd12fff62ad2db020eb" },
+    "sources": ["s:S2", "s:S3", "s:S5", "s:S4", "s:S6", "s:S7", "s:S8", "s:S9"]
+  },
+  "kit": {
+    "v": 1,
+    "input": {
+      "title": "Global grid-scale battery storage outlook 2025–2030",
+      "sources": [
+        {
+          "id": "S2",
+          "title": "Battery Energy Storage Systems: Energy Market Review, Challenges, and Opportunities in Frequency Control Ancillary Services",
+          "url": "https://www.mdpi.com/1996-1073/18/15/4174",
+          "text": "Global installed grid-scale battery storage capacity stood at ~150 GW at the end of 2024. Under the IEA Stated Policies Scenario it reaches 790 GW by 2030, and 1,200–1,500 GW under the Net Zero Emissions scenario."
+        },
+        {
+          "id": "S3",
+          "title": "Global Progress Toward Renewable Electricity: Tracking the Role of Solar (Version 5)",
+          "url": "https://www.osti.gov/servlets/purl/3011918",
+          "text": "Of the 126.1 GW cumulative grid-scale BESS reported, China holds 60%, the US 20.4% and Europe 8.8%."
+        },
+        {
+          "id": "S4",
+          "title": "Energy storage systems for deep decarbonization: A critical review",
+          "text": "BESS costs are projected to fall from USD 150/kWh in 2020 to USD 52/kWh by 2030."
+        },
+        {
+          "id": "S5",
+          "title": "Energy Transition and Expansion of Renewable Energies",
+          "text": "Lithium-ion pack prices were USD 139/kWh in 2023 and reach about USD 70/kWh for stationary applications in 2025."
+        },
+        {
+          "id": "S6",
+          "title": "Article Grid connection barriers to renewable energy deployment in the United States",
+          "text": "Active connection requests in the US total 2,600 GW, against an installed power-plant fleet of 1,280 GW. Connection times rose 70% over the past decade."
+        },
+        {
+          "id": "S7",
+          "title": "Search for All Records | OSTI.GOV",
+          "text": "About 890 GW of storage capacity was awaiting connection at the end of 2024."
+        },
+        {
+          "id": "S8",
+          "title": "Impact Of FERC Policies On New Generator Interconnection Efficiency",
+          "text": "Withdrawal rates of around 80% make queue position a weak proxy for deployable capacity."
+        },
+        {
+          "id": "S9",
+          "title": "Economic and Regulatory Challenges for Energy Storage Integration: A Taiwan Case Study",
+          "text": "Taiwan's new-service clearing price fell from USD 18/MWh to 6.25/MWh within twelve months."
+        },
+        {
+          "id": "S10",
+          "title": "Status and prospects of lithium iron phosphate manufacturing in the lithium battery industry | MRS Communications | Springer Nature Link",
+          "text": "LFP represents about 74% of China's cathode material shipments."
+        }
+      ]
+    },
+    "look": "classic",
+    "reader": "the investment committee"
+  },
+  "layouts": [
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": true,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 0, "y": 0, "w": 746.66, "h": 720 },
+          "fill": null,
+          "gradient": { "angle": 160, "stops": ["rgb(11, 23, 48)", "rgb(20, 38, 74)"] },
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-cover-main"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 255.02, "w": 626.66, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 255.02, "w": 255.38, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "For the investment committee",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 293.81, "w": 626.66, "h": 187.17 },
+          "lines": [
+            { "x": 64, "y": 285.81, "w": 442.75, "h": 78 },
+            { "x": 64, "y": 348.2, "w": 406.63, "h": 78 },
+            { "x": 64, "y": 410.59, "w": 540.25, "h": 78 }
+          ],
+          "align": "left",
+          "lineHeight": 62.4,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global grid-scale",
+              "font": {
+                "family": "Geist",
+                "size": 60,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -1.32,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "battery storage",
+              "font": {
+                "family": "Geist",
+                "size": 60,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -1.32,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            },
+            {
+              "text": "outlook 2025–2030",
+              "font": {
+                "family": "Geist",
+                "size": 60,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -1.32,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 662.61, "w": 145.92, "h": 17.39 },
+          "lines": [{ "x": 64, "y": 663.61, "w": 145.92, "h": 15 }],
+          "align": "left",
+          "lineHeight": 17.4,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "15 November 2026",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(142, 156, 184)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-date"
+        },
+        {
+          "k": "box",
+          "box": { "x": 746.66, "y": 0, "w": 533.33, "h": 720 },
+          "fill": "rgb(255, 255, 255)",
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-cover-side"
+        },
+        {
+          "k": "box",
+          "box": { "x": 794.66, "y": 297, "w": 437.33, "h": 162 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-meta"
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 321, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 321, "w": 25.09, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "For",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 318, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 319, "w": 183.17, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "the investment committee",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 354, "w": 58.53, "h": 39 },
+          "lines": [{ "x": 794.66, "y": 354, "w": 41.81, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Scope",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 351, "w": 358.8, "h": 42 },
+          "lines": [
+            { "x": 873.19, "y": 352, "w": 342.39, "h": 19 },
+            { "x": 873.19, "y": 373, "w": 47.31, "h": 19 }
+          ],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "6 slides + 1 source page, every figure traced to its source",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 408, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 408, "w": 58.53, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Made on",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 405, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 406, "w": 132.44, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "15 November 2026",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 441, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 441, "w": 58.53, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 438, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 439, "w": 47.89, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "8 cited",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 178.56, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 178.56, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Capacity outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 842.06, "y": 40.59, "w": 373.94, "h": 16.8 },
+          "lines": [{ "x": 842.06, "y": 40.59, "w": 373.94, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global grid-scale battery storage outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 85.09 },
+          "lines": [
+            { "x": 64, "y": 81, "w": 586.6, "h": 49 },
+            { "x": 64, "y": 123.55, "w": 590.54, "h": 49 }
+          ],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Grid-scale",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " battery storage capacity",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "is set to grow ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            },
+            {
+              "text": "several-fold",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " by 2030.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 192.09, "w": 1152, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 192.09, "w": 373.94, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global installed battery storage capacity",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 224.89, "w": 752, "h": 157.19 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": { "w": 3, "color": "rgb(20, 38, 74)" } },
+          "radius": 0,
+          "cls": "ss-panel"
+        },
+        {
+          "k": "table",
+          "box": { "x": 85, "y": 230.89, "w": 731, "h": 145.19 },
+          "cols": [
+            { "x": 85, "w": 180 },
+            { "x": 265, "w": 306 },
+            { "x": 571, "w": 245 }
+          ],
+          "rows": [
+            {
+              "box": { "x": 85, "y": 230.89, "w": 731, "h": 28.44 },
+              "cells": [
+                {
+                  "box": { "x": 85, "y": 230.89, "w": 179.98, "h": 28.44 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "Period",
+                      "font": {
+                        "family": "IBM Plex Mono",
+                        "size": 11,
+                        "weight": 500,
+                        "italic": false,
+                        "color": "rgb(91, 101, 118)",
+                        "letterSpacing": 1.32,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle",
+                  "pad": [6, 10, 6, 10],
+                  "lineHeight": 15.95,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(20, 38, 74)" }, "l": null },
+                  "head": true
+                },
+                {
+                  "box": { "x": 264.98, "y": 230.89, "w": 305.88, "h": 28.44 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "Scenario",
+                      "font": {
+                        "family": "IBM Plex Mono",
+                        "size": 11,
+                        "weight": 500,
+                        "italic": false,
+                        "color": "rgb(91, 101, 118)",
+                        "letterSpacing": 1.32,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle",
+                  "pad": [6, 10, 6, 10],
+                  "lineHeight": 15.95,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(20, 38, 74)" }, "l": null },
+                  "head": true
+                },
+                {
+                  "box": { "x": 570.86, "y": 230.89, "w": 245.14, "h": 28.44 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "Capacity",
+                      "font": {
+                        "family": "IBM Plex Mono",
+                        "size": 11,
+                        "weight": 500,
+                        "italic": false,
+                        "color": "rgb(91, 101, 118)",
+                        "letterSpacing": 1.32,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "right",
+                  "valign": "middle",
+                  "pad": [6, 10, 6, 10],
+                  "lineHeight": 15.95,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(20, 38, 74)" }, "l": null },
+                  "head": true
+                }
+              ]
+            },
+            {
+              "box": { "x": 85, "y": 259.33, "w": 731, "h": 38.75 },
+              "cells": [
+                {
+                  "box": { "x": 85, "y": 259.33, "w": 179.98, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "End of 2024",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 400,
+                        "italic": false,
+                        "color": "rgb(43, 53, 71)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                },
+                {
+                  "box": { "x": 264.98, "y": 259.33, "w": 305.88, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "Installed base",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 400,
+                        "italic": false,
+                        "color": "rgb(43, 53, 71)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                },
+                {
+                  "box": { "x": 570.86, "y": 259.33, "w": 245.14, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "~",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 400,
+                        "italic": false,
+                        "color": "rgb(43, 53, 71)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    },
+                    {
+                      "text": "150",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 600,
+                        "italic": false,
+                        "color": "rgb(20, 38, 74)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    },
+                    {
+                      "text": "1",
+                      "font": {
+                        "family": "IBM Plex Mono",
+                        "size": 11,
+                        "weight": 500,
+                        "italic": false,
+                        "color": "rgb(17, 118, 109)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "super"
+                      }
+                    },
+                    {
+                      "text": " GW",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 400,
+                        "italic": false,
+                        "color": "rgb(43, 53, 71)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "right",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                }
+              ]
+            },
+            {
+              "box": { "x": 85, "y": 298.08, "w": 731, "h": 38.75 },
+              "cells": [
+                {
+                  "box": { "x": 85, "y": 298.08, "w": 179.98, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "2030",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 600,
+                        "italic": false,
+                        "color": "rgb(15, 27, 51)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": "rgb(230, 244, 242)",
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                },
+                {
+                  "box": { "x": 264.98, "y": 298.08, "w": 305.88, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "IEA Stated Policies",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 600,
+                        "italic": false,
+                        "color": "rgb(15, 27, 51)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": "rgb(230, 244, 242)",
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                },
+                {
+                  "box": { "x": 570.86, "y": 298.08, "w": 245.14, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "790",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 600,
+                        "italic": false,
+                        "color": "rgb(20, 38, 74)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    },
+                    {
+                      "text": "1",
+                      "font": {
+                        "family": "IBM Plex Mono",
+                        "size": 11,
+                        "weight": 500,
+                        "italic": false,
+                        "color": "rgb(17, 118, 109)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "super"
+                      }
+                    },
+                    {
+                      "text": " GW",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 600,
+                        "italic": false,
+                        "color": "rgb(15, 27, 51)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "right",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": "rgb(230, 244, 242)",
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                }
+              ]
+            },
+            {
+              "box": { "x": 85, "y": 336.83, "w": 731, "h": 38.75 },
+              "cells": [
+                {
+                  "box": { "x": 85, "y": 336.83, "w": 179.98, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "2030",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 400,
+                        "italic": false,
+                        "color": "rgb(43, 53, 71)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                },
+                {
+                  "box": { "x": 264.98, "y": 336.83, "w": 305.88, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "IEA Net Zero Emissions",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 400,
+                        "italic": false,
+                        "color": "rgb(43, 53, 71)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                },
+                {
+                  "box": { "x": 570.86, "y": 336.83, "w": 245.14, "h": 38.75 },
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "runs": [
+                    {
+                      "text": "1,200–1,500",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 600,
+                        "italic": false,
+                        "color": "rgb(20, 38, 74)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    },
+                    {
+                      "text": "1",
+                      "font": {
+                        "family": "IBM Plex Mono",
+                        "size": 11,
+                        "weight": 500,
+                        "italic": false,
+                        "color": "rgb(17, 118, 109)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "super"
+                      }
+                    },
+                    {
+                      "text": " GW",
+                      "font": {
+                        "family": "Geist",
+                        "size": 15,
+                        "weight": 400,
+                        "italic": false,
+                        "color": "rgb(43, 53, 71)",
+                        "letterSpacing": 0,
+                        "transform": "none",
+                        "underline": false,
+                        "shift": "none"
+                      }
+                    }
+                  ],
+                  "align": "right",
+                  "valign": "top",
+                  "pad": [8, 10, 8, 10],
+                  "lineHeight": 21.75,
+                  "fill": null,
+                  "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+                  "head": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 382.08, "w": 752, "h": 18.19 },
+          "lines": [{ "x": 64, "y": 382.08, "w": 430.36, "h": 17 }],
+          "align": "left",
+          "lineHeight": 18.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "The outlook spans distinct policy scenarios, not a single forecast range.",
+              "font": {
+                "family": "Geist",
+                "size": 13,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-note"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 224.89, "w": 376, "h": 16.8 },
+          "lines": [{ "x": 840, "y": 224.89, "w": 164.17, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Stated-policy case",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 255.69, "w": 376, "h": 91.08 },
+          "lines": [
+            { "x": 840, "y": 256.69, "w": 352.89, "h": 28 },
+            { "x": 840, "y": 287.05, "w": 364.17, "h": 28 },
+            { "x": 840, "y": 317.41, "w": 82.38, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "790",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "1",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " GW by 2030 puts substantial expansion inside the existing policy outlook.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 360.77, "w": 376, "h": 16.8 },
+          "lines": [{ "x": 840, "y": 360.77, "w": 182.41, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Policy-driven upside",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 391.56, "w": 376, "h": 46.38 },
+          "lines": [
+            { "x": 840, "y": 391.23, "w": 356.14, "h": 22.33 },
+            { "x": 840, "y": 415.75, "w": 308.53, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Net zero requires ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "1,200–1,500",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "1",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " GW by 2030—a materially larger deployment opportunity.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 791.13, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 1. Battery Energy Storage Systems: Energy Market Review, Challenges, and Opportunities in Frequency Control…",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02 / 07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 233.3, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 233.3, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Regional concentration",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 842.06, "y": 40.59, "w": 373.94, "h": 16.8 },
+          "lines": [{ "x": 842.06, "y": 40.59, "w": 373.94, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global grid-scale battery storage outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 85.09 },
+          "lines": [
+            { "x": 64, "y": 81, "w": 695.22, "h": 49 },
+            { "x": 64, "y": 123.55, "w": 588.83, "h": 49 }
+          ],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "China, the US and Europe dominate global ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "grid-scale",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            },
+            {
+              "text": " battery storage capacity.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 192.09, "w": 752, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 192.09, "w": 465.13, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Share of global cumulative grid-scale BESS capacity",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        { "k": "chart", "id": "c1", "box": { "x": 64, "y": 208.89, "w": 752, "h": 360 } },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 568.89, "w": 752, "h": 18.19 },
+          "lines": [{ "x": 64, "y": 568.89, "w": 341.23, "h": 17 }],
+          "align": "left",
+          "lineHeight": 18.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Shares reflect cumulative capacity, not annual additions.",
+              "font": {
+                "family": "Geist",
+                "size": 13,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-note"
+        },
+        {
+          "k": "box",
+          "box": { "x": 840, "y": 192.09, "w": 376, "h": 115.69 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": { "w": 3, "color": "rgb(20, 38, 74)" } },
+          "radius": 0,
+          "cls": "ss-panel"
+        },
+        {
+          "k": "text",
+          "box": { "x": 861, "y": 198.09, "w": 355, "h": 16.8 },
+          "lines": [{ "x": 861, "y": 198.09, "w": 191.53, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global installed base",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 861, "y": 222.89, "w": 355, "h": 52 },
+          "lines": [{ "x": 861, "y": 214.89, "w": 158, "h": 67 }],
+          "align": "left",
+          "lineHeight": 52,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "126.1",
+              "font": {
+                "family": "Geist",
+                "size": 52,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -1.56,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 20.8,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "GW",
+              "font": {
+                "family": "Geist",
+                "size": 20.8,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 861, "y": 282.89, "w": 355, "h": 18.89 },
+          "lines": [{ "x": 861, "y": 282.89, "w": 241.25, "h": 18 }],
+          "align": "left",
+          "lineHeight": 18.9,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Cumulative grid-scale BESS capacity",
+              "font": {
+                "family": "Geist",
+                "size": 14,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-label"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 321.78, "w": 376, "h": 91.08 },
+          "lines": [
+            { "x": 840, "y": 322.78, "w": 334.28, "h": 28 },
+            { "x": 840, "y": 353.14, "w": 332.56, "h": 28 },
+            { "x": 840, "y": 383.5, "w": 292.52, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "China alone accounts for ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "60%",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": "—making it the primary market for assessing deployment scale.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 426.86, "w": 376, "h": 46.38 },
+          "lines": [
+            { "x": 840, "y": 426.53, "w": 361.18, "h": 22.33 },
+            { "x": 840, "y": 451.05, "w": 322.39, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "The US holds ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "20.4%",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " and Europe ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "8.8%",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": ", defining the next priorities for geographic exposure.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 654.72, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 2. Global Progress Toward Renewable Electricity: Tracking the Role of Solar (Version 5).",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03 / 07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 187.69, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 187.69, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Storage economics",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 842.06, "y": 40.59, "w": 373.94, "h": 16.8 },
+          "lines": [{ "x": 842.06, "y": 40.59, "w": 373.94, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global grid-scale battery storage outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 85.09 },
+          "lines": [
+            { "x": 64, "y": 81, "w": 690.2, "h": 49 },
+            { "x": 64, "y": 123.55, "w": 808.68, "h": 49 }
+          ],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Battery pack and system costs are falling",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "sharply, improving ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            },
+            {
+              "text": "grid-scale",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " storage economics.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 192.09, "w": 752, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 192.09, "w": 136.81, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Pack cost reset",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        { "k": "chart", "id": "c1", "box": { "x": 64, "y": 208.89, "w": 752, "h": 340 } },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 548.89, "w": 752, "h": 18.19 },
+          "lines": [{ "x": 64, "y": 548.89, "w": 292.64, "h": 17 }],
+          "align": "left",
+          "lineHeight": 18.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "The 2025 estimate is for stationary applications.",
+              "font": {
+                "family": "Geist",
+                "size": 13,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-note"
+        },
+        {
+          "k": "box",
+          "box": { "x": 840, "y": 192.09, "w": 376, "h": 127.88 },
+          "fill": "rgb(230, 244, 242)",
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": { "w": 3, "color": "rgb(20, 38, 74)" } },
+          "radius": 0,
+          "cls": "ss-panel ss-tint"
+        },
+        {
+          "k": "text",
+          "box": { "x": 861, "y": 198.09, "w": 355, "h": 16.8 },
+          "lines": [{ "x": 861, "y": 198.09, "w": 173.28, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "System cost outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 861, "y": 222.89, "w": 355, "h": 91.08 },
+          "lines": [
+            { "x": 861, "y": 223.89, "w": 324.77, "h": 28 },
+            { "x": 861, "y": 254.25, "w": 321.16, "h": 28 },
+            { "x": 861, "y": 284.61, "w": 240.74, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "BESS costs are projected to fall from ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "USD 150",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "4",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": "/kWh in 2020 to ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "USD 52",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "4",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": "/kWh by 2030.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 333.97, "w": 376, "h": 91.08 },
+          "lines": [
+            { "x": 840, "y": 334.97, "w": 370.52, "h": 28 },
+            { "x": 840, "y": 365.33, "w": 312.19, "h": 28 },
+            { "x": 840, "y": 395.69, "w": 190.63, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Stationary packs reach roughly ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "USD 70",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "3",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": "/kWh by 2025, versus ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "USD 139",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "3",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": "/kWh in 2023.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 439.05, "w": 376, "h": 36.38 },
+          "lines": [
+            { "x": 840, "y": 439.05, "w": 362.61, "h": 17 },
+            { "x": 840, "y": 457.23, "w": 123.08, "h": 17 }
+          ],
+          "align": "left",
+          "lineHeight": 18.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Pack prices and BESS costs use different units; they are not directly comparable.",
+              "font": {
+                "family": "Geist",
+                "size": 13,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-note"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 934.34, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources: 3. Energy Transition and Expansion of Renewable Energies. 4. Energy storage systems for deep decarbonization: A critical review.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04 / 07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 224.17, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 224.17, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Deployment bottleneck",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 842.06, "y": 40.59, "w": 373.94, "h": 16.8 },
+          "lines": [{ "x": 842.06, "y": 40.59, "w": 373.94, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global grid-scale battery storage outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 85.09 },
+          "lines": [
+            { "x": 64, "y": 81, "w": 897.72, "h": 49 },
+            { "x": 64, "y": 123.55, "w": 846.77, "h": 49 }
+          ],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Interconnection is the biggest deployment bottleneck,",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "with US queues exceeding twice the installed fleet.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 192.09, "w": 1152, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 192.09, "w": 228.02, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "US grid access constraint",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        { "k": "chart", "id": "c1", "box": { "x": 64, "y": 224.89, "w": 752, "h": 400 } },
+        {
+          "k": "box",
+          "box": { "x": 840, "y": 224.89, "w": 376, "h": 171.09 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(31, 154, 144)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-tile ss-accent"
+        },
+        {
+          "k": "text",
+          "box": { "x": 860, "y": 264.05, "w": 336, "h": 52 },
+          "lines": [{ "x": 860, "y": 256.05, "w": 140.78, "h": 67 }],
+          "align": "left",
+          "lineHeight": 52,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "890",
+              "font": {
+                "family": "Geist",
+                "size": 52,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -1.56,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "6",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 20.8,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "GW",
+              "font": {
+                "family": "Geist",
+                "size": 20.8,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 860, "y": 322.05, "w": 336, "h": 37.78 },
+          "lines": [
+            { "x": 860, "y": 322.05, "w": 305.45, "h": 18 },
+            { "x": 860, "y": 340.94, "w": 233.13, "h": 18 }
+          ],
+          "align": "left",
+          "lineHeight": 18.9,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Storage awaiting connection at end-2024: grid access gates an investable pipeline.",
+              "font": {
+                "family": "Geist",
+                "size": 14,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-label"
+        },
+        {
+          "k": "box",
+          "box": { "x": 840, "y": 409.98, "w": 376, "h": 166.45 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": { "w": 3, "color": "rgb(20, 38, 74)" } },
+          "radius": 0,
+          "cls": "ss-panel"
+        },
+        {
+          "k": "text",
+          "box": { "x": 861, "y": 415.98, "w": 355, "h": 91.08 },
+          "lines": [
+            { "x": 861, "y": 416.98, "w": 338.73, "h": 28 },
+            { "x": 861, "y": 447.34, "w": 349.5, "h": 28 },
+            { "x": 861, "y": 477.7, "w": 170.16, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Connection times rose ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "70%",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "5",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " over the past decade, delaying revenue commencement.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "box",
+          "box": { "x": 861, "y": 515.06, "w": 355, "h": 1 },
+          "fill": "rgb(232, 235, 240)",
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-rule"
+        },
+        {
+          "k": "text",
+          "box": { "x": 861, "y": 524.06, "w": 355, "h": 46.38 },
+          "lines": [
+            { "x": 861, "y": 523.73, "w": 344.27, "h": 22.33 },
+            { "x": 861, "y": 548.25, "w": 345.2, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Withdrawal rates of around ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "80%",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "7",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " make queue position a weak proxy for deployable capacity.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 840, "y": 590.44, "w": 376, "h": 69.56 },
+          "fill": "rgb(230, 244, 242)",
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-tint"
+        },
+        {
+          "k": "text",
+          "box": { "x": 840, "y": 590.44, "w": 376, "h": 69.56 },
+          "lines": [
+            { "x": 840, "y": 591.44, "w": 328.27, "h": 21 },
+            { "x": 840, "y": 614.63, "w": 302.08, "h": 21 },
+            { "x": 840, "y": 637.81, "w": 141.22, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Underwrite grid access before equipment:",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " connection certainty is a prerequisite for committing capital.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tint"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 681.66, "w": 1072.25, "h": 29.69 },
+          "lines": [
+            { "x": 64, "y": 681.66, "w": 968.44, "h": 14 },
+            { "x": 64, "y": 696.5, "w": 668.36, "h": 14 }
+          ],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources: 5. Grid connection barriers to renewable energy deployment in the United States. 6. OSTI. 7. Impact Of FERC Policies On New Generator Interconnection Efficiency. Growth rates, shares, ratios and totals calculated from these figures.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05 / 07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 242.41, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 242.41, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Investment implications",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 842.06, "y": 40.59, "w": 373.94, "h": 16.8 },
+          "lines": [{ "x": 842.06, "y": 40.59, "w": 373.94, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global grid-scale battery storage outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 85.09 },
+          "lines": [
+            { "x": 64, "y": 81, "w": 701.75, "h": 49 },
+            { "x": 64, "y": 123.55, "w": 670.11, "h": 49 }
+          ],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Storage's strong outlook demands returns",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "resilient to policy and ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            },
+            {
+              "text": "supply-chain",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " risks.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 192.09, "w": 1152, "h": 67.16 },
+          "fill": "rgb(230, 244, 242)",
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": { "w": 3, "color": "rgb(20, 38, 74)" } },
+          "radius": 0,
+          "cls": "ss-panel ss-tint"
+        },
+        {
+          "k": "text",
+          "box": { "x": 85, "y": 198.09, "w": 1131, "h": 16.8 },
+          "lines": [{ "x": 85, "y": 198.09, "w": 310.09, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Underwrite returns, not deployment",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 85, "y": 222.89, "w": 1131, "h": 30.36 },
+          "lines": [{ "x": 85, "y": 223.89, "w": 900.42, "h": 28 }],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Taiwan's new-service price fell from ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "USD 18",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "8",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": "/MWh to ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "6.25",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "8",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": "/MWh within twelve months.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 668.36, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 8. Economic and Regulatory Challenges for Energy Storage Integration: A Taiwan Case Study.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "06 / 07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 105.61, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 105.61, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Appendix",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 842.06, "y": 40.59, "w": 373.94, "h": 16.8 },
+          "lines": [{ "x": 842.06, "y": 40.59, "w": 373.94, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global grid-scale battery storage outlook",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 136.63, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 149.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 157.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 158.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "01",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 157.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 157.55, "w": 887.08, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Battery Energy Storage Systems: Energy Market Review, Challenges, and Opportunities in Frequency Control Ancillary Services",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 203.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 211.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 212.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 211.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 211.55, "w": 588.69, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Global Progress Toward Renewable Electricity: Tracking the Role of Solar (Version 5)",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 257.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 265.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 266.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 265.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 265.55, "w": 391.67, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Energy Transition and Expansion of Renewable Energies",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 311.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 319.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 320.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 319.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 319.55, "w": 467.23, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Energy storage systems for deep decarbonization: A critical review",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 365.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 373.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 374.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 373.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 373.55, "w": 544.11, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Grid connection barriers to renewable energy deployment in the United States",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 419.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 427.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 428.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 427.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 427.55, "w": 33.02, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "OSTI",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 473.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 481.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 482.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 481.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 481.55, "w": 488.47, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Impact Of FERC Policies On New Generator Interconnection Efficiency",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 527.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 535.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 536.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "08",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 535.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 535.55, "w": 630.83, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Economic and Regulatory Challenges for Energy Storage Integration: A Taiwan Case Study",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "07 / 07",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    }
+  ]
+}

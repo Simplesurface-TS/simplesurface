@@ -1,0 +1,74 @@
+{
+  "picks": {
+    "casual": {
+      "research": "deepseek-v4-pro",
+      "planner": "glm-5.3-flash",
+      "update": "glm-5.3-flash",
+      "voice": "deepseek-v4-flash",
+      "check": "glm-5.3-flash",
+      "slides": "deepseek-v4-pro",
+      "maker": "deepseek-v4-pro",
+      "slides_review": "glm-5.3-flash",
+      "slides_plan": "gpt-6.1-sol",
+      "slides_write": "gpt-6.1-sol",
+      "slides_fix": "gpt-6.1-sol",
+      "slides_look": "claude-sonnet-5.5",
+      "slides_edit": "claude-sonnet-5.5"
+    },
+    "serious": {
+      "research": "gpt-6.1-sol",
+      "planner": "gpt-6.1-sol",
+      "update": "gpt-6.1-sol",
+      "voice": "gpt-6-luna",
+      "check": "deepseek-v4-pro",
+      "slides": "gpt-6.1-sol",
+      "maker": "gpt-6.1-sol",
+      "slides_review": "glm-5.3-flash",
+      "slides_plan": "gpt-6.1-sol",
+      "slides_write": "gpt-6.1-sol",
+      "slides_fix": "gpt-6.1-sol",
+      "slides_look": "claude-sonnet-5.5",
+      "slides_edit": "claude-sonnet-5.5"
+    }
+  },
+  "checkers": {
+    "casual": {
+      "kimi-k3": "glm-5.3-flash",
+      "deepseek-v4-pro": "glm-5.3-flash",
+      "minimax-m3": "glm-5.3-flash",
+      "glm-5.3": "deepseek-v4-flash",
+      "glm-5.3-flash": "deepseek-v4-flash",
+      "deepseek-v4-flash": "glm-5.3-flash",
+      "gpt-6.1-sol": "glm-5.3-flash",
+      "gpt-6-sol": "glm-5.3-flash",
+      "gpt-6-luna": "glm-5.3-flash",
+      "claude-sonnet-5.5": "glm-5.3-flash",
+      "image-reader": "deepseek-v4-flash",
+      "voice-groq": "glm-5.3-flash",
+      "claude-haiku-5.5": "glm-5.3-flash",
+      "gpt-oss-120b": "glm-5.3-flash",
+      "glm-5.3-fastest": "deepseek-v4-flash",
+      "kimi-k3.1-pro": "glm-5.3-flash",
+      "gpt-6.1-sol-fast": "glm-5.3-flash"
+    },
+    "serious": {
+      "kimi-k3": "deepseek-v4-pro",
+      "deepseek-v4-pro": "glm-5.3-flash",
+      "minimax-m3": "deepseek-v4-pro",
+      "glm-5.3": "deepseek-v4-pro",
+      "glm-5.3-flash": "deepseek-v4-pro",
+      "deepseek-v4-flash": "glm-5.3-flash",
+      "gpt-6.1-sol": "deepseek-v4-pro",
+      "gpt-6-sol": "deepseek-v4-pro",
+      "gpt-6-luna": "deepseek-v4-pro",
+      "claude-sonnet-5.5": "deepseek-v4-pro",
+      "image-reader": "deepseek-v4-pro",
+      "voice-groq": "deepseek-v4-pro",
+      "claude-haiku-5.5": "deepseek-v4-pro",
+      "gpt-oss-120b": "deepseek-v4-pro",
+      "glm-5.3-fastest": "deepseek-v4-pro",
+      "kimi-k3.1-pro": "deepseek-v4-pro",
+      "gpt-6.1-sol-fast": "deepseek-v4-pro"
+    }
+  }
+}

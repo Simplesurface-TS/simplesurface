@@ -1,0 +1,129 @@
+{
+  "exa": [
+    {
+      "url": "https://api.exa.ai/search",
+      "body": {
+        "query": "capsule market size",
+        "type": "auto",
+        "numResults": 6,
+        "excludeDomains": [
+          "linkedin.com",
+          "facebook.com",
+          "instagram.com",
+          "x.com",
+          "twitter.com",
+          "tiktok.com",
+          "youtube.com",
+          "reddit.com",
+          "quora.com",
+          "medium.com",
+          "pinterest.com",
+          "openpr.com",
+          "einpresswire.com",
+          "issuewire.com"
+        ],
+        "contents": {
+          "highlights": {
+            "query": "capsule market size",
+            "maxCharacters": 900
+          }
+        }
+      }
+    },
+    {
+      "url": "https://api.exa.ai/contents",
+      "body": {
+        "urls": [
+          "https://long.example.com/p"
+        ],
+        "text": {
+          "maxCharacters": 200000
+        },
+        "highlights": {
+          "query": "the main facts and figures",
+          "maxCharacters": 2400
+        },
+        "livecrawlTimeout": 15000
+      }
+    },
+    {
+      "url": "https://api.exa.ai/contents",
+      "body": {
+        "urls": [
+          "https://wall.example.com/p"
+        ],
+        "text": {
+          "maxCharacters": 200000
+        },
+        "highlights": {
+          "query": "the main facts and figures",
+          "maxCharacters": 2400
+        },
+        "livecrawlTimeout": 15000
+      }
+    },
+    {
+      "url": "https://api.exa.ai/contents",
+      "body": {
+        "urls": [
+          "https://empty.example.com/p"
+        ],
+        "text": {
+          "maxCharacters": 200000
+        },
+        "highlights": {
+          "query": "the main facts and figures",
+          "maxCharacters": 2400
+        },
+        "livecrawlTimeout": 15000
+      }
+    },
+    {
+      "url": "https://api.exa.ai/contents",
+      "body": {
+        "urls": [
+          "https://long.example.com/p"
+        ],
+        "text": {
+          "maxCharacters": 200000
+        },
+        "highlights": {
+          "query": "revenue",
+          "maxCharacters": 2400
+        },
+        "livecrawlTimeout": 15000
+      }
+    }
+  ],
+  "results": {
+    "1. search {\"query\":\"capsule market size\"}": "Results for \"capsule market size\":\n\n[S1] Capsule market — statista.com — 2025-03-01\n  [S1.1] forty-one forty-one forty-one forty-one f\n  [S1.2] capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose. capsule sales rose.…",
+    "2. read {\"source\":\"https://long.example.com/p\",\"pages\":\"3-4\"}": "[S2] A page — long.example.com — passages about \"the main facts and figures\":\n\n[S2.1] Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report.\n\n[S2.1] Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report.\n\n[S2.1] Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report.\nRead the first part of this page. Passages from further down may be missing; ask with another focus to look for them.\nThis page has no page numbers, so pages does not apply; the passages are chosen by the focus.",
+    "3. read {\"source\":\"https://wall.example.com/p\"}": "S3: This page showed a sign-in, subscription, cookie or robot check instead of its content. Don't cite it; say you couldn't read it.",
+    "4. read {\"source\":\"https://empty.example.com/p\"}": "S3: This page came back nearly empty — it may need a sign-in or block readers. Don't cite it; say you couldn't read it.",
+    "5. read {\"source\":\"https://long.example.com/p\",\"focus\":\"revenue\"}": "[S2] A page — long.example.com — passages about \"revenue\":\n\n[S2.1] Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report.\n\n[S2.1] Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report.\n\n[S2.1] Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report. Revenue grew steadily across every region in the year under review, the company said in its annual report.\nRead the first part of this page. Passages from further down may be missing; ask with another focus to look for them.",
+    "6. read {\"source\":\"doc1\",\"focus\":\"revenue\"}": "[F1] doc1.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F1.1] Page 1: passage 1 on revenue.\n[F1.2] Page 2: passage 2 on costs.\n[F1.3] Page 3: passage 3 on costs.\n[F1.4] Page 4: passage 4 on revenue.\n[F1.5] Page 5: passage 5 on costs.\n[F1.6] Page 6: passage 6 on costs.\n[F1.7] Page 7: passage 7 on revenue.\n[F1.8] Page 8: passage 8 on costs.\n[F1.9] Page 9: passage 9 on costs.\n[F1.10] Page 10: passage 10 on revenue.\n[F1.11] Page 11: passage 11 on costs.\n[F1.12] Page 12: passage 12 on costs.\n[F1.13] Page 13: passage 13 on revenue.\n[F1.14] Page 14: passage 14 on costs.\n[F1.15] Page 16: passage 16 on revenue.\n[F1.16] Page 19: passage 19 on revenue.",
+    "7. read {\"source\":\"doc2\",\"focus\":\"revenue\"}": "[F2] doc2.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F2.1] Page 1: passage 1 on revenue.\n[F2.2] Page 2: passage 2 on costs.\n[F2.3] Page 3: passage 3 on costs.\n[F2.4] Page 4: passage 4 on revenue.\n[F2.5] Page 5: passage 5 on costs.\n[F2.6] Page 6: passage 6 on costs.\n[F2.7] Page 7: passage 7 on revenue.\n[F2.8] Page 8: passage 8 on costs.\n[F2.9] Page 9: passage 9 on costs.\n[F2.10] Page 10: passage 10 on revenue.\n[F2.11] Page 11: passage 11 on costs.\n[F2.12] Page 12: passage 12 on costs.\n[F2.13] Page 13: passage 13 on revenue.\n[F2.14] Page 14: passage 14 on costs.\n[F2.15] Page 16: passage 16 on revenue.\n[F2.16] Page 19: passage 19 on revenue.",
+    "8. read {\"source\":\"doc3\",\"focus\":\"revenue\"}": "[F3] doc3.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F3.1] Page 1: passage 1 on revenue.\n[F3.2] Page 2: passage 2 on costs.\n[F3.3] Page 3: passage 3 on costs.\n[F3.4] Page 4: passage 4 on revenue.\n[F3.5] Page 5: passage 5 on costs.\n[F3.6] Page 6: passage 6 on costs.\n[F3.7] Page 7: passage 7 on revenue.\n[F3.8] Page 8: passage 8 on costs.\n[F3.9] Page 9: passage 9 on costs.\n[F3.10] Page 10: passage 10 on revenue.\n[F3.11] Page 11: passage 11 on costs.\n[F3.12] Page 12: passage 12 on costs.\n[F3.13] Page 13: passage 13 on revenue.\n[F3.14] Page 14: passage 14 on costs.\n[F3.15] Page 16: passage 16 on revenue.\n[F3.16] Page 19: passage 19 on revenue.",
+    "9. read {\"source\":\"doc4\",\"focus\":\"revenue\"}": "[F4] doc4.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F4.1] Page 1: passage 1 on revenue.\n[F4.2] Page 2: passage 2 on costs.\n[F4.3] Page 3: passage 3 on costs.\n[F4.4] Page 4: passage 4 on revenue.\n[F4.5] Page 5: passage 5 on costs.\n[F4.6] Page 6: passage 6 on costs.\n[F4.7] Page 7: passage 7 on revenue.\n[F4.8] Page 8: passage 8 on costs.\n[F4.9] Page 9: passage 9 on costs.\n[F4.10] Page 10: passage 10 on revenue.\n[F4.11] Page 11: passage 11 on costs.\n[F4.12] Page 12: passage 12 on costs.\n[F4.13] Page 13: passage 13 on revenue.\n[F4.14] Page 14: passage 14 on costs.\n[F4.15] Page 16: passage 16 on revenue.\n[F4.16] Page 19: passage 19 on revenue.",
+    "10. read {\"source\":\"doc5\",\"focus\":\"revenue\"}": "[F5] doc5.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F5.1] Page 1: passage 1 on revenue.\n[F5.2] Page 2: passage 2 on costs.\n[F5.3] Page 3: passage 3 on costs.\n[F5.4] Page 4: passage 4 on revenue.\n[F5.5] Page 5: passage 5 on costs.\n[F5.6] Page 6: passage 6 on costs.\n[F5.7] Page 7: passage 7 on revenue.\n[F5.8] Page 8: passage 8 on costs.\n[F5.9] Page 9: passage 9 on costs.\n[F5.10] Page 10: passage 10 on revenue.\n[F5.11] Page 11: passage 11 on costs.\n[F5.12] Page 12: passage 12 on costs.\n[F5.13] Page 13: passage 13 on revenue.\n[F5.14] Page 14: passage 14 on costs.\n[F5.15] Page 16: passage 16 on revenue.\n[F5.16] Page 19: passage 19 on revenue.",
+    "11. read {\"source\":\"doc6\",\"focus\":\"revenue\"}": "[F6] doc6.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F6.1] Page 1: passage 1 on revenue.\n[F6.2] Page 2: passage 2 on costs.\n[F6.3] Page 3: passage 3 on costs.\n[F6.4] Page 4: passage 4 on revenue.\n[F6.5] Page 5: passage 5 on costs.\n[F6.6] Page 6: passage 6 on costs.\n[F6.7] Page 7: passage 7 on revenue.\n[F6.8] Page 8: passage 8 on costs.\n[F6.9] Page 9: passage 9 on costs.\n[F6.10] Page 10: passage 10 on revenue.\n[F6.11] Page 11: passage 11 on costs.\n[F6.12] Page 12: passage 12 on costs.\n[F6.13] Page 13: passage 13 on revenue.\n[F6.14] Page 14: passage 14 on costs.\n[F6.15] Page 16: passage 16 on revenue.\n[F6.16] Page 19: passage 19 on revenue.",
+    "12. read {\"source\":\"doc7\",\"focus\":\"revenue\"}": "[F7] doc7.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F7.1] Page 1: passage 1 on revenue.\n[F7.2] Page 2: passage 2 on costs.\n[F7.3] Page 3: passage 3 on costs.\n[F7.4] Page 4: passage 4 on revenue.\n[F7.5] Page 5: passage 5 on costs.\n[F7.6] Page 6: passage 6 on costs.\n[F7.7] Page 7: passage 7 on revenue.\n[F7.8] Page 8: passage 8 on costs.\n[F7.9] Page 9: passage 9 on costs.\n[F7.10] Page 10: passage 10 on revenue.\n[F7.11] Page 11: passage 11 on costs.\n[F7.12] Page 12: passage 12 on costs.\n[F7.13] Page 13: passage 13 on revenue.\n[F7.14] Page 14: passage 14 on costs.\n[F7.15] Page 16: passage 16 on revenue.\n[F7.16] Page 19: passage 19 on revenue.",
+    "13. read {\"source\":\"doc8\",\"focus\":\"revenue\"}": "[F8] doc8.pdf (These are the 16 of its 20 passages closest to the focus; read it again with another focus, or with pages, for others.). Quote and cite it with these ids:\n[F8.1] Page 1: passage 1 on revenue.\n[F8.2] Page 2: passage 2 on costs.\n[F8.3] Page 3: passage 3 on costs.\n[F8.4] Page 4: passage 4 on revenue.\n[F8.5] Page 5: passage 5 on costs.\n[F8.6] Page 6: passage 6 on costs.\n[F8.7] Page 7: passage 7 on revenue.\n[F8.8] Page 8: passage 8 on costs.\n[F8.9] Page 9: passage 9 on costs.\n[F8.10] Page 10: passage 10 on revenue.\n[F8.11] Page 11: passage 11 on costs.\n[F8.12] Page 12: passage 12 on costs.\n[F8.13] Page 13: passage 13 on revenue.\n[F8.14] Page 14: passage 14 on costs.\n[F8.15] Page 16: passage 16 on revenue.\n[F8.16] Page 19: passage 19 on revenue.",
+    "14. read {\"source\":\"doc9\",\"focus\":\"revenue\"}": "You have read enough workspace files for this question. Write the answer from what you have."
+  },
+  "activity": [
+    "search: Searched the web · 1 result",
+    "read: Read long.example.com: A page (first part of the page)",
+    "read: Could not read wall.example.com — the page came back nearly empty",
+    "read: Could not read empty.example.com — the page came back nearly empty",
+    "read: Read long.example.com: A page (first part of the page)",
+    "file: Read doc1.pdf",
+    "file: Read doc2.pdf",
+    "file: Read doc3.pdf",
+    "file: Read doc4.pdf",
+    "file: Read doc5.pdf",
+    "file: Read doc6.pdf",
+    "file: Read doc7.pdf",
+    "file: Read doc8.pdf"
+  ]
+}

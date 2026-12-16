@@ -1,0 +1,320 @@
+{
+  "asOf": "2026-09-24",
+  "fields": {
+    "market.demand:demand:2021": {
+      "value": 195.9,
+      "unit": "Mt",
+      "currency": null,
+      "sourceId": "S1.1",
+      "mode": "correct"
+    },
+    "market.demand:demand:2022": {
+      "value": 199.9,
+      "unit": "Mt",
+      "currency": null,
+      "sourceId": "S1.1",
+      "mode": "correct"
+    },
+    "market.demand:demand:2023": {
+      "value": 198,
+      "unit": "Mt",
+      "currency": null,
+      "sourceId": "S1.1",
+      "mode": "correct"
+    },
+    "market.demand:demand:2024": {
+      "value": 204.8,
+      "unit": "Mt",
+      "currency": null,
+      "sourceId": "S1.1",
+      "mode": "correct"
+    },
+    "market.demand:demand:2025": {
+      "value": 210,
+      "unit": "Mt",
+      "currency": null,
+      "sourceId": "S1.1",
+      "mode": "null"
+    },
+    "market.demand:demand:2026": {
+      "value": 214.2,
+      "unit": "Mt",
+      "currency": null,
+      "sourceId": "S1.2",
+      "mode": "correct"
+    },
+    "market.demand:demand:2027": {
+      "value": 218.5,
+      "unit": "Mt",
+      "currency": null,
+      "sourceId": "S1.2",
+      "mode": "correct"
+    },
+    "market.cost_structure:fibre:europe": {
+      "value": 38,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:energy:europe": {
+      "value": 21.5,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "distractor"
+    },
+    "market.cost_structure:labour:europe": {
+      "value": 14,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:chemicals:europe": {
+      "value": 7.5,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:freight:europe": {
+      "value": 11,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:other:europe": {
+      "value": 8,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:fibre:north_america": {
+      "value": 36.5,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:energy:north_america": {
+      "value": 16,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:labour:north_america": {
+      "value": 17.5,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:chemicals:north_america": {
+      "value": 8,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:freight:north_america": {
+      "value": 12,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:other:north_america": {
+      "value": 10,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S1.3",
+      "mode": "correct"
+    },
+    "market.cost_structure:fibre:asia": {
+      "value": 41,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S4.1",
+      "mode": "correct"
+    },
+    "market.cost_structure:energy:asia": {
+      "value": 17.5,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S4.1",
+      "mode": "correct"
+    },
+    "market.cost_structure:labour:asia": {
+      "value": 11,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S4.1",
+      "mode": "correct"
+    },
+    "market.cost_structure:chemicals:asia": {
+      "value": 8.2,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S4.1",
+      "mode": "correct"
+    },
+    "market.cost_structure:freight:asia": {
+      "value": 12.5,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S4.1",
+      "mode": "correct"
+    },
+    "market.cost_structure:other:asia": {
+      "value": 9,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S4.1",
+      "mode": "correct"
+    },
+    "market.trade:eu_asia:volume": {
+      "value": 2140,
+      "unit": "kt",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "correct"
+    },
+    "market.trade:eu_asia:change": {
+      "value": 9,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "correct"
+    },
+    "market.trade:asia_na:volume": {
+      "value": 1380,
+      "unit": "kt",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "correct"
+    },
+    "market.trade:asia_na:change": {
+      "value": -3.5,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "distractor"
+    },
+    "market.trade:na_latam:volume": {
+      "value": 960,
+      "unit": "kt",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "null"
+    },
+    "market.trade:na_latam:change": {
+      "value": 4.2,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "correct"
+    },
+    "market.trade:eu_africa:volume": {
+      "value": 720,
+      "unit": "kt",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "correct"
+    },
+    "market.trade:eu_africa:change": {
+      "value": 6.1,
+      "unit": "%",
+      "currency": null,
+      "sourceId": "S2.5",
+      "mode": "correct"
+    },
+    "market.energy:gas:Q2 2025": {
+      "value": 34.2,
+      "unit": "EUR/MWh",
+      "currency": "EUR",
+      "sourceId": "S5.1",
+      "mode": "correct"
+    },
+    "market.energy:occ:Q2 2025": {
+      "value": 92,
+      "unit": "EUR/t",
+      "currency": "EUR",
+      "sourceId": "S5.3",
+      "mode": "correct"
+    },
+    "market.energy:gas:Q3 2025": {
+      "value": 31.8,
+      "unit": "EUR/MWh",
+      "currency": "EUR",
+      "sourceId": "S5.1",
+      "mode": "correct"
+    },
+    "market.energy:occ:Q3 2025": {
+      "value": 88.5,
+      "unit": "EUR/t",
+      "currency": "EUR",
+      "sourceId": "S5.3",
+      "mode": "correct"
+    },
+    "market.energy:gas:Q4 2025": {
+      "value": 36.5,
+      "unit": "EUR/MWh",
+      "currency": "EUR",
+      "sourceId": "S5.1",
+      "mode": "correct"
+    },
+    "market.energy:occ:Q4 2025": {
+      "value": 95.3,
+      "unit": "EUR/t",
+      "currency": "EUR",
+      "sourceId": "S5.3",
+      "mode": "correct"
+    },
+    "market.energy:gas:Q1 2026": {
+      "value": 38.9,
+      "unit": "EUR/MWh",
+      "currency": "EUR",
+      "sourceId": "S5.1",
+      "mode": "null"
+    },
+    "market.energy:occ:Q1 2026": {
+      "value": 101.2,
+      "unit": "EUR/t",
+      "currency": "EUR",
+      "sourceId": "S5.3",
+      "mode": "correct"
+    },
+    "market.energy:gas:Q2 2026": {
+      "value": 33.1,
+      "unit": "EUR/MWh",
+      "currency": "EUR",
+      "sourceId": "S5.1",
+      "mode": "correct"
+    },
+    "market.energy:occ:Q2 2026": {
+      "value": 97.8,
+      "unit": "EUR/t",
+      "currency": "EUR",
+      "sourceId": "S5.3",
+      "mode": "correct"
+    },
+    "market.energy:gas:Q3 2026": {
+      "value": 35.4,
+      "unit": "EUR/MWh",
+      "currency": "EUR",
+      "sourceId": "S5.1",
+      "mode": "correct"
+    },
+    "market.energy:occ:Q3 2026": {
+      "value": 99.5,
+      "unit": "EUR/t",
+      "currency": "EUR",
+      "sourceId": "S5.3",
+      "mode": "correct"
+    }
+  }
+}

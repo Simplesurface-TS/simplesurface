@@ -1,0 +1,12 @@
+{
+  "fileReading1": "Reading the attached file",
+  "fileReading3": "Reading 3 attached files",
+  "fileUnread": "Couldn't read Q3 report.pdf",
+  "imageReading1": "Reading the attached image",
+  "imageReading2": "Reading 2 attached images",
+  "imageUnread": "Couldn't read image 2",
+  "researchBudget": "Research budget reached — writing the answer",
+  "reportBudget": "This chat is at its budget, so I'm answering from what I have",
+  "keptDraft": "Kept the full answer written with the last step",
+  "hostSlow": "The model service was slow, so Moe switched to its backup."
+}

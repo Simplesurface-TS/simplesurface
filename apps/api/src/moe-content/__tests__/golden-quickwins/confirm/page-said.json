@@ -1,0 +1,7 @@
+{
+  "gone": "Not made: the analyst's canvas did not take this (the block is no longer there). Don't say it is on the canvas; say plainly it was not made.",
+  "changed": "Not made: the analyst's canvas did not take this (the block was changed since you read it). Don't say it is on the canvas; say plainly it was not made.",
+  "refused": "Not made: the analyst's canvas did not take this (the canvas could not take it). Don't say it is on the canvas; say plainly it was not made.",
+  "pending": "Placed a table block \"Peers\" on the canvas as B3. The analyst's page has not confirmed it yet.",
+  "applied": "Placed a table block \"Peers\" on the canvas as B3."
+}

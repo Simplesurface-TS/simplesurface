@@ -1,0 +1,600 @@
+{
+  "_comment": "Section B (French pharmaceutical market), drafted 2026-09-25; the CTPO reviews and signs it off before any live run. Concept keys: a field's concept is a key here (market_sales, retail_consumption) or '<key>_<component>' (segment_sales_retail, financing_share_households, price_share_state, generics_share_volume, pharma_trade_exports), as section A's cost_share_<component>. Read in English and French (languages); the language words themselves are lang.ts's. Units: a percent family for share and growth fields, and a currency-amount family for the EUR bn fields -- the amount's unit is its scale word (bn, billion, milliard(s), Md, M, million ...), the currency (EUR, €, euro(s)) is its own dimension. scaleWords adds English 'm' for million ('€500m'); every other scale word comes from lang.ts. signWords: a trade balance's surplus is up, a deficit down. sourceGroups (2026-09-25): this topic's additions to data/sources.json, its tier 1-2 hosts the global list does not name (.gouv.fr, INSEE, the EU and WHO are global; OECD is a trusted analyst there, per the CEO's list).",
+  "languages": ["en", "fr"],
+  "regions": {
+    "france": ["France", "French", "français", "française", "françaises"],
+    "europe": ["Europe", "European", "européen", "européenne", "européens", "européennes"],
+    "world": ["world", "worldwide", "mondial", "mondiale", "mondiaux"],
+    "united_states": ["United States", "US", "USA", "U.S.", "U.S.A.", "États-Unis", "Etats-Unis"]
+  },
+  "otherRegions": [
+    "EU",
+    "EU-27",
+    "EU27",
+    "UE",
+    "UE-27",
+    "European Union",
+    "Union européenne",
+    "Eurozone",
+    "zone euro",
+    "Germany",
+    "German",
+    "Allemagne",
+    "allemand",
+    "allemande",
+    "Italy",
+    "Italian",
+    "Italie",
+    "italien",
+    "italienne",
+    "Spain",
+    "Spanish",
+    "Espagne",
+    "espagnol",
+    "espagnole",
+    "UK",
+    "United Kingdom",
+    "British",
+    "Royaume-Uni",
+    "britannique",
+    "Belgium",
+    "Belgique",
+    "Switzerland",
+    "Suisse",
+    "Ireland",
+    "Irlande",
+    "Netherlands",
+    "Pays-Bas",
+    "China",
+    "Chine",
+    "Japan",
+    "Japon",
+    "India",
+    "Inde"
+  ],
+  "concepts": {
+    "market_sales": {
+      "cueWords": [
+        "marché français du médicament",
+        "marché français des médicaments",
+        "marché pharmaceutique français",
+        "marché du médicament en France",
+        "marché des médicaments en France",
+        "chiffre d'affaires en France",
+        "chiffre d’affaires en France",
+        "chiffre d'affaires France",
+        "chiffre d’affaires France",
+        "ventes de médicaments en France",
+        "French pharmaceutical market",
+        "French medicines market",
+        "French drug market",
+        "pharmaceutical market in France",
+        "medicines market in France",
+        "pharmaceutical sales in France",
+        "medicine sales in France"
+      ],
+      "confusables": [
+        "exportations",
+        "exports",
+        "chiffre d'affaires total",
+        "chiffre d’affaires total",
+        "total turnover",
+        "consommation de médicaments",
+        "remboursements",
+        "montants remboursés",
+        "reimbursements",
+        "prix publics",
+        "public prices",
+        "TTC",
+        "production",
+        "marché de ville",
+        "marché hospitalier",
+        "retail market",
+        "hospital market",
+        "net des remises",
+        "net of rebates",
+        "génériques",
+        "generics",
+        "automédication",
+        "self-medication",
+        "OTC",
+        "marché mondial",
+        "world market"
+      ],
+      "otherProducts": [
+        "médicaments vétérinaires",
+        "veterinary medicines",
+        "santé animale",
+        "animal health",
+        "dispositifs médicaux",
+        "medical devices",
+        "compléments alimentaires",
+        "food supplements",
+        "cosmétiques",
+        "cosmetics",
+        "parapharmacie"
+      ],
+      "ownProduct": ["médicament", "medicine", "pharmaceutique", "pharmaceutical", "drug"]
+    },
+    "segment_sales": {
+      "cueWords": [
+        "chiffre d'affaires",
+        "chiffre d’affaires",
+        "ventes",
+        "sales",
+        "turnover",
+        "revenue",
+        "marché",
+        "market"
+      ],
+      "confusables": [
+        "en volume",
+        "in volume",
+        "by volume",
+        "boîtes",
+        "unités",
+        "units",
+        "packs",
+        "consommation",
+        "consumption",
+        "remboursements",
+        "reimbursements",
+        "dépenses",
+        "spending",
+        "expenditure"
+      ],
+      "otherProducts": [
+        "médicaments vétérinaires",
+        "veterinary medicines",
+        "santé animale",
+        "animal health",
+        "dispositifs médicaux",
+        "medical devices",
+        "compléments alimentaires",
+        "food supplements",
+        "cosmétiques",
+        "cosmetics",
+        "parapharmacie"
+      ],
+      "ownProduct": ["médicament", "medicine", "pharmaceutique", "pharmaceutical", "drug"],
+      "components": {
+        "retail": {
+          "cueWords": [
+            "ville",
+            "officine",
+            "officines",
+            "pharmacie d'officine",
+            "pharmacie d’officine",
+            "retail",
+            "community pharmacies",
+            "retail pharmacies",
+            "pharmacies"
+          ]
+        },
+        "hospital": {
+          "cueWords": [
+            "hôpital",
+            "hôpitaux",
+            "hospitalier",
+            "hospitalière",
+            "hospital",
+            "hospitals",
+            "établissements de santé"
+          ]
+        }
+      }
+    },
+    "retail_consumption": {
+      "cueWords": [
+        "consommation de médicaments",
+        "consommation de médicaments en ville",
+        "medicines consumption",
+        "consumption of medicines",
+        "pharmaceutical consumption"
+      ],
+      "confusables": [
+        "CSBM",
+        "consommation de soins et de biens médicaux",
+        "dépense courante de santé",
+        "chiffre d'affaires",
+        "chiffre d’affaires",
+        "prix fabricant",
+        "hors taxes",
+        "turnover",
+        "sales",
+        "remboursements",
+        "montants remboursés",
+        "reimbursements",
+        "hôpital",
+        "hospital",
+        "dispositifs médicaux",
+        "medical devices",
+        "biens médicaux",
+        "medical goods"
+      ]
+    },
+    "financing_share": {
+      "cueWords": [
+        "financement",
+        "financée",
+        "financé",
+        "finance",
+        "financent",
+        "financed",
+        "funded",
+        "funding",
+        "prise en charge",
+        "pris en charge",
+        "paid by"
+      ],
+      "confusables": [
+        "chiffre d'affaires",
+        "chiffre d’affaires",
+        "sales",
+        "turnover",
+        "part de marché",
+        "market share",
+        "taux de remboursement",
+        "reimbursement rate"
+      ],
+      "components": {
+        "social_security": {
+          "cueWords": [
+            "Sécurité sociale",
+            "assurance maladie obligatoire",
+            "AMO",
+            "social security",
+            "statutory health insurance",
+            "compulsory health insurance",
+            "mandatory health insurance"
+          ]
+        },
+        "complementary": {
+          "cueWords": [
+            "organismes complémentaires",
+            "complémentaires santé",
+            "complémentaire santé",
+            "assurance maladie complémentaire",
+            "AMC",
+            "mutuelles",
+            "complementary insurance",
+            "complementary health insurance",
+            "supplementary insurance",
+            "voluntary health insurance"
+          ]
+        },
+        "households": {
+          "cueWords": ["ménages", "reste à charge", "households", "household", "out-of-pocket", "out of pocket"]
+        }
+      }
+    },
+    "price_share": {
+      "cueWords": [
+        "prix public",
+        "prix de vente",
+        "prix du médicament",
+        "prix des médicaments",
+        "répartition du prix",
+        "structure du prix",
+        "retail price",
+        "public price",
+        "price of a medicine",
+        "price structure",
+        "price breakdown"
+      ],
+      "confusables": [
+        "chiffre d'affaires",
+        "chiffre d’affaires",
+        "sales",
+        "turnover",
+        "financement",
+        "financing",
+        "remboursement",
+        "reimbursement"
+      ],
+      "components": {
+        "manufacturer": {
+          "cueWords": [
+            "entreprises du médicament",
+            "laboratoires",
+            "laboratoire",
+            "industriels",
+            "fabricant",
+            "fabricants",
+            "prix fabricant",
+            "manufacturer",
+            "manufacturers",
+            "pharmaceutical companies",
+            "industry"
+          ]
+        },
+        "wholesaler": {
+          "cueWords": [
+            "grossistes",
+            "grossiste",
+            "grossistes-répartiteurs",
+            "grossiste-répartiteur",
+            "répartiteurs",
+            "wholesalers",
+            "wholesaler",
+            "wholesale"
+          ]
+        },
+        "pharmacist": {
+          "cueWords": [
+            "pharmaciens",
+            "pharmacien",
+            "officines",
+            "officine",
+            "pharmacists",
+            "pharmacist",
+            "pharmacy",
+            "pharmacies"
+          ]
+        },
+        "state": {
+          "cueWords": ["TVA", "VAT", "État"]
+        }
+      }
+    },
+    "generics_share": {
+      "cueWords": ["génériques", "générique", "generics", "generic medicines", "generic drugs", "generic"],
+      "confusables": [
+        "répertoire",
+        "repertoire",
+        "répertoire des génériques",
+        "taux de substitution",
+        "substitution rate",
+        "biosimilaires",
+        "biosimilars",
+        "hybrides",
+        "hybrids"
+      ],
+      "components": {
+        "volume": {
+          "cueWords": [
+            "en volume",
+            "in volume",
+            "by volume",
+            "volume",
+            "volumes",
+            "boîtes",
+            "unités",
+            "units",
+            "packs",
+            "quantités"
+          ]
+        },
+        "value": {
+          "cueWords": [
+            "en valeur",
+            "in value",
+            "by value",
+            "valeur",
+            "value",
+            "chiffre d'affaires",
+            "chiffre d’affaires",
+            "revenue"
+          ]
+        }
+      }
+    },
+    "pharma_trade": {
+      "cueWords": [
+        "produits pharmaceutiques",
+        "pharmaceutical products",
+        "pharmaceuticals",
+        "pharmaceutique",
+        "pharmaceutiques",
+        "pharmaceutical",
+        "médicaments",
+        "medicines",
+        "pharmacie"
+      ],
+      "confusables": [
+        "chimie",
+        "chemicals",
+        "cosmétiques",
+        "cosmetics",
+        "parfums",
+        "perfumes",
+        "aéronautique",
+        "aerospace",
+        "agroalimentaire",
+        "agri-food",
+        "automobile",
+        "énergie",
+        "energy"
+      ],
+      "otherProducts": [
+        "chimie",
+        "produits chimiques",
+        "chemicals",
+        "cosmétiques",
+        "cosmetics",
+        "parfums",
+        "perfumes",
+        "dispositifs médicaux",
+        "medical devices",
+        "santé animale",
+        "veterinary"
+      ],
+      "ownProduct": ["médicament", "medicine", "pharmaceutique", "pharmaceutical", "drug", "pharmacie"],
+      "components": {
+        "exports": {
+          "cueWords": ["exportations", "exportation", "exports", "export", "exported", "exporté", "exportés"]
+        },
+        "imports": {
+          "cueWords": ["importations", "importation", "imports", "import", "imported", "importé", "importés"]
+        },
+        "balance": {
+          "cueWords": [
+            "solde commercial",
+            "solde",
+            "excédent commercial",
+            "excédent",
+            "excédentaire",
+            "balance commerciale",
+            "trade balance",
+            "trade surplus",
+            "surplus",
+            "déficit",
+            "deficit"
+          ]
+        }
+      }
+    }
+  },
+  "conceptPhrases": {
+    "market_sales": "medicines market sales at ex-factory prices",
+    "segment_sales_retail": "retail (ville) medicines sales",
+    "segment_sales_hospital": "hospital medicines sales",
+    "retail_consumption": "retail medicines consumption",
+    "financing_share_social_security": "share of retail medicines consumption paid by social security",
+    "financing_share_complementary": "share of retail medicines consumption paid by complementary insurers",
+    "financing_share_households": "share of retail medicines consumption paid by households",
+    "price_share_manufacturer": "manufacturers' share of a reimbursable medicine's public price",
+    "price_share_wholesaler": "wholesalers' share of a reimbursable medicine's public price",
+    "price_share_pharmacist": "pharmacists' share of a reimbursable medicine's public price",
+    "price_share_state": "State (VAT) share of a reimbursable medicine's public price",
+    "generics_share_volume": "generics' share of the reimbursable retail market by volume",
+    "generics_share_value": "generics' share of the reimbursable retail market by value",
+    "pharma_trade_exports": "pharmaceutical exports",
+    "pharma_trade_imports": "pharmaceutical imports",
+    "pharma_trade_balance": "pharmaceutical trade balance"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1, "pour cent": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/index)",
+        "pp": "'{token}' is not '%' (percentage points/pp/index)",
+        "index": "'{token}' is not '%' (percentage points/pp/index)",
+        "points de pourcentage": "'{token}' is not '%' (percentage points/pp/index)",
+        "points": "'{token}' is not '%' (percentage points/pp/index)",
+        "point": "'{token}' is not '%' (percentage points/pp/index)",
+        "indice": "'{token}' is not '%' (percentage points/pp/index)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "eur_amount": {
+      "kind": "amount",
+      "for": ["EUR bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, milliards, Md, M, million)"
+    }
+  },
+  "scaleWords": { "m": 1 },
+  "currencies": {
+    "EUR": ["EUR", "€", "euro", "euros"],
+    "USD": ["USD", "US$", "$", "dollar", "dollars"]
+  },
+  "signWords": {
+    "up": ["excédent", "excédentaire", "surplus"],
+    "down": ["déficit", "déficitaire", "deficit"]
+  },
+  "usPageRule": {
+    "hostSuffixes": [],
+    "textMarkers": []
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "statistics offices, public agencies and intergovernmental bodies",
+      "hostPatterns": [
+        ".gouv.fr",
+        "insee.fr",
+        "ameli.fr",
+        "securite-sociale.fr",
+        "has-sante.fr",
+        "ansm.sante.fr",
+        "ccomptes.fr",
+        "assemblee-nationale.fr",
+        "senat.fr",
+        "ec.europa.eu",
+        "oecd.org",
+        "who.int"
+      ]
+    },
+    "2": {
+      "label": "associations and company filings",
+      "hostPatterns": ["leem.org", "efpia.eu", "ordre.pharmacien.fr"]
+    },
+    "3": {
+      "label": "trade press",
+      "hostPatterns": []
+    },
+    "4": {
+      "label": "other",
+      "hostPatterns": []
+    }
+  },
+  "sourceGroups": [
+    {
+      "domain": "leem.org",
+      "group": "official",
+      "note": "LEEM, the French pharmaceutical companies' association (trade association)"
+    },
+    {
+      "domain": "efpia.eu",
+      "group": "official",
+      "note": "EFPIA, the European pharmaceutical industry association (trade association)"
+    },
+    {
+      "domain": "ordre.pharmacien.fr",
+      "group": "official",
+      "note": "Ordre national des pharmaciens, the statutory body of French pharmacists"
+    },
+    {
+      "domain": "ameli.fr",
+      "group": "official",
+      "note": "Assurance Maladie, French public health insurance: reimbursement statistics"
+    },
+    {
+      "domain": "securite-sociale.fr",
+      "group": "official",
+      "note": "French social security: accounts and commission reports"
+    },
+    {
+      "domain": "has-sante.fr",
+      "group": "official",
+      "note": "HAS, the French health technology assessment authority (regulator)"
+    },
+    { "domain": "ansm.sante.fr", "group": "official", "note": "ANSM, the French medicines regulator" },
+    { "domain": "ccomptes.fr", "group": "official", "note": "Cour des comptes, the French public audit court" },
+    {
+      "domain": "assemblee-nationale.fr",
+      "group": "official",
+      "note": "French National Assembly: parliamentary reports"
+    },
+    { "domain": "senat.fr", "group": "official", "note": "French Senate: parliamentary reports" }
+  ],
+  "queryTemplates": {
+    "T1": {
+      "A": "marché français du médicament chiffre d'affaires France milliards d'euros prix fabricant hors taxes 2019 2025",
+      "B": "French pharmaceutical market sales ex-factory prices EUR billion 2019 2025"
+    },
+    "T2-T3": {
+      "A": "marché {segment_fr} médicaments chiffre d'affaires 2025 évolution 2021 2022 2023 2024 France",
+      "B": "France {segment_en} medicines market sales 2025 growth 2021 2024 EUR billion"
+    },
+    "T4-T5": {
+      "A": "consommation de médicaments en ville {year} financement Sécurité sociale organismes complémentaires ménages reste à charge",
+      "B": "France retail medicines consumption {year} financing social security complementary insurance households out-of-pocket share"
+    },
+    "T6": {
+      "A": "répartition du prix public médicament remboursable 2024 entreprises du médicament grossistes-répartiteurs pharmaciens TVA",
+      "B": "France reimbursable medicine public price breakdown 2024 manufacturer wholesaler pharmacist VAT share"
+    },
+    "T7": {
+      "A": "part des génériques marché remboursable en volume en valeur 2021 2022 2023 2024 2025",
+      "B": "France generic medicines share of reimbursable market by volume by value 2025"
+    },
+    "T8-T10": {
+      "A": "{flow_fr} produits pharmaceutiques France 2025 2024 milliards d'euros",
+      "B": "France pharmaceutical {flow_en} 2025 2024 EUR billion change"
+    }
+  },
+  "knownUrls": []
+}

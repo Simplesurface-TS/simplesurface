@@ -1,0 +1,12 @@
+{
+  "over": "40 is the most in one set, so this offer is for 40.",
+  "at": null,
+  "clamp": [
+    1,
+    1,
+    39,
+    40,
+    40,
+    40
+  ]
+}

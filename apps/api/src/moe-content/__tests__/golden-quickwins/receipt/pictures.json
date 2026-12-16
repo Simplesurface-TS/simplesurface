@@ -1,0 +1,31 @@
+{
+  "placed": {
+    "ok": true,
+    "placement": {
+      "kind": "image",
+      "title": "A lighthouse",
+      "content": {
+        "imageId": "00000000-0000-4000-8000-0000000000a1",
+        "alt": "A lighthouse"
+      },
+      "sources": {}
+    }
+  },
+  "no_id": {
+    "ok": false,
+    "message": "An image block needs `imageId`: the id of a picture from the briefing's list of pictures."
+  },
+  "not_this_chat": {
+    "ok": false,
+    "message": "Nothing was placed: 00000000-0000-4000-8000-0000000000b2 is not a picture of this chat. Use an id from the briefing's list of pictures."
+  },
+  "drawn_on_canvas": {
+    "ok": false,
+    "message": "Nothing was placed: that picture went onto the canvas when you drew it, so it is there already."
+  },
+  "drawn_chat_only": {
+    "ok": false,
+    "message": "Nothing was placed: that picture was drawn into the chat only (the canvas is closed and the ask does not name it), so it stays in the chat. The analyst can put it on the canvas from under the picture."
+  },
+  "gone": "Nothing was placed: that picture can no longer be found."
+}

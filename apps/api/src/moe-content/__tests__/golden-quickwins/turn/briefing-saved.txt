@@ -1,0 +1,62 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (0)
+None.
+
+SAVED SOURCES (17)
+- "Saved page 1" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000700
+- "Saved page 2" · ibef.org · saved 3 Nov · saved://00000000-0000-4000-8000-000000000701
+- "Saved page 3" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000702
+- "Saved page 4" · ibef.org · saved 3 Nov · saved://00000000-0000-4000-8000-000000000703
+- "Saved page 5" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000704
+- "Saved page 6" · ibef.org · saved 3 Nov · saved://00000000-0000-4000-8000-000000000705
+- "Saved page 7" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000706
+- "Saved page 8" · ibef.org · saved 3 Nov · saved://00000000-0000-4000-8000-000000000707
+- "Saved page 9" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000708
+- "Saved page 10" · ibef.org · saved 3 Nov · saved://00000000-0000-4000-8000-000000000709
+- "Saved page 11" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000710
+- "Saved page 12" · ibef.org · saved 3 Nov · saved://00000000-0000-4000-8000-000000000711
+- "Saved page 13" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000712
+- "Saved page 14" · ibef.org · saved 3 Nov · saved://00000000-0000-4000-8000-000000000713
+- "Saved page 15" · saved 3 Nov · saved://00000000-0000-4000-8000-000000000714
+- and 2 more saved sources
+
+REPORT
+None yet: everything filed into it was taken back out by the analyst, so the chat has no simpledoc now. Earlier messages that say it was started or filed are out of date; say there is no simpledoc.
+
+PLAN
+No simpledoc, so no plan.
+
+ATTENTION
+The app did not say what is open.
+
+CANVAS
+Closed · 0 blocks. You can place blocks on it.
+
+THREAD
+0 answers so far.
+
+---
+
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (0)
+None.
+
+SAVED SOURCES (0)
+None.
+
+REPORT
+None yet: everything filed into it was taken back out by the analyst, so the chat has no simpledoc now. Earlier messages that say it was started or filed are out of date; say there is no simpledoc.
+
+PLAN
+No simpledoc, so no plan.
+
+ATTENTION
+The app did not say what is open.
+
+CANVAS
+Closed · 0 blocks. You can place blocks on it.
+
+THREAD
+0 answers so far.

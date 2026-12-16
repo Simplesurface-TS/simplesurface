@@ -1,0 +1,10 @@
+{
+  "figures": [
+    "S1:n1 40%",
+    "S1:n2 20%"
+  ],
+  "usd": [
+    "The fact for S1:n1 (40%) is rejected: the sources don't give it in USD"
+  ],
+  "doubts": []
+}

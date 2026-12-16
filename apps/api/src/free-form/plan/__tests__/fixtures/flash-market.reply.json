@@ -1,0 +1,27 @@
+{
+  "recordedAt": "2026-09-27T07:27:42.608Z",
+  "input": {
+    "brief": "India's electric two-wheeler market: how big it is and how fast it is growing, who leads it, what government support there is, and where it is heading to 2030. For an investor looking at the sector.",
+    "family": "market-size",
+    "mustHaves": [
+      "India electric two-wheeler sales, units, FY2025",
+      "Ola Electric market share, %, FY2025",
+      "PM E-DRIVE subsidy per electric two-wheeler, INR"
+    ],
+    "regions": ["India"],
+    "period": "FY2020–FY2030",
+    "currency": "INR"
+  },
+  "model": "deepseek-v4-flash",
+  "usd": 0.00009142000000000002,
+  "ms": 1560,
+  "reply": {
+    "subject": "electric two-wheelers",
+    "title": "India Electric Two-Wheeler Market Outlook to 2030",
+    "region": "India",
+    "period": "FY2020-FY2030",
+    "currency": "INR",
+    "optional": ["end-use-segments", "policy-regulation", "investment"],
+    "place": ["market-size", "competitive-landscape", "policy-regulation"]
+  }
+}

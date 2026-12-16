@@ -1,0 +1,12 @@
+-- Migration 0136: the version Moe's last change to a file left it at (walk 5 Nov b, Check A).
+--
+-- An OnlyOffice editing session is keyed `${file_id}_v${version}` as of when the editor opened it
+-- (lib/onlyoffice-config.ts), and keeps that key while its own saves move `version` on. When Moe's change to slides is
+-- saved over the file (routes/moe/deck-edit-services.ts replaceDocument), an editor opened before it still holds the
+-- copy from before the change, and the Document Server sends that copy when the session closes. The save callback
+-- (routes/documents/index.ts) reads this column: a save from a session keyed below it is kept as a version of its own
+-- and never becomes the file, so Moe's change is never written over.
+--
+-- Nullable, no default, no backfill: a file Moe never changed has none, and every save behaves as before. Adding a
+-- nullable column without a default takes no table rewrite. Re-runnable.
+ALTER TABLE documents ADD COLUMN IF NOT EXISTS replaced_version integer;

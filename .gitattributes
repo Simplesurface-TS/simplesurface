@@ -1,0 +1,27 @@
+# Normalize all text files to LF in git and on disk, everywhere.
+#
+# Why: Cloud Build (Linux) runs Prettier with endOfLine: "lf".
+# Previously, Windows checkouts with core.autocrlf=true were
+# committing CRLF line endings for some files, causing
+# pnpm format:check to fail in CI even though it passed locally.
+#
+# This file overrides per-user autocrlf config and guarantees
+# every checkout — Windows, macOS, Linux, CI — sees LF for text
+# files. Binary files are left untouched.
+* text=auto eol=lf
+
+# Explicit binary entries — keep these as-is.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.pptx binary

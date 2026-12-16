@@ -1,0 +1,17 @@
+{
+  "extends": "@simplesurface/tsconfig/node.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    // FIXES 2026-08-09 (2b) — safe-hostname.ts uses the global `URL`
+    // constructor. This package is consumed by BOTH the server (apps/api)
+    // and the browser (apps/web), so it deliberately carries no @types/node
+    // (unlike packages/knowledge and packages/registry, which are
+    // server-only). `URL` is a standard Web Platform API, not a Node
+    // built-in — Node just also implements it — so "DOM" is the correct,
+    // runtime-neutral source of its type: it doesn't pull in Node-only
+    // ambient globals (process, Buffer) the way @types/node would.
+    "lib": ["ES2022", "DOM"]
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,76 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (26)
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 1 Sep · read by Moe · document://00000000-0000-4000-8000-000000000200
+- "Supplier request for information responses from the northern region warehouses,…" · PDF · added 2 Sep · not read yet · document://00000000-0000-4000-8000-000000000201
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 3 Sep · read by Moe · document://00000000-0000-4000-8000-000000000202
+- "Supplier request for information responses from the northern region warehouses,…" · PDF · added 4 Sep · not read yet · document://00000000-0000-4000-8000-000000000203
+- "Supplier request for information responses from the northern region warehouses,…" · XLSX · added 5 Sep · read by Moe · document://00000000-0000-4000-8000-000000000204
+- and 21 more files
+
+REPORT "Cold chain" · document://00000000-0000-4000-8000-000000000001
+This is the simpledoc as it stands now; an earlier message in this chat may describe it differently.
+- "1 · Part 1" · 50 words
+- "2 · Part 2" · 51 words
+- "3 · Part 3" · 52 words
+- "4 · Part 4" · 53 words
+- "5 · Part 5" · 54 words
+- "6 · Part 6" · 55 words
+- "7 · Part 7" · 56 words
+- "8 · Part 8" · 57 words
+- "9 · Part 9" · 58 words
+- "10 · Part 10" · 59 words
+- "11 · Part 11" · 60 words
+- "12 · Part 12" · 61 words
+- "13 · Part 13" · 62 words
+- "14 · Part 14" · 63 words
+- "15 · Part 15" · 64 words
+- "16 · Part 16" · 65 words
+- "17 · Part 17" · 66 words
+- "18 · Part 18" · 67 words
+- "19 · Part 19" · 68 words
+- "20 · Part 20" · 69 words
+- "21 · Part 21" · 70 words
+- "22 · Part 22" · 71 words
+- "23 · Part 23" · 72 words
+- "24 · Part 24" · 73 words
+- "25 · Part 25" · 74 words
+- "26 · Part 26" · 75 words
+- "27 · Part 27" · 76 words
+- "28 · Part 28" · 77 words
+- "29 · Part 29" · 78 words
+- "30 · Part 30" · 79 words
+- "31 · Part 31" · 80 words
+- "32 · Part 32" · 81 words
+- "33 · Part 33" · 82 words
+- "34 · Part 34" · 83 words
+- "35 · Part 35" · 84 words
+- "36 · Part 36" · 85 words
+- "37 · Part 37" · 86 words
+- "38 · Part 38" · 87 words
+- "39 · Part 39" · 88 words
+- "40 · Part 40" · 89 words
+- "41 · Part 41" · 90 words
+- "42 · Part 42" · 91 words
+- "43 · Part 43" · 92 words
+- "44 · Part 44" · 93 words
+- "45 · Part 45" · 94 words
+- "46 · Part 46" · 95 words
+- "47 · Part 47" · 96 words
+- "48 · Part 48" · 97 words
+- "49 · Part 49" · 98 words
+- "50 · Part 50" · 99 words
+
+PLAN
+50 of 50 parts have material, 900 words. No part is empty.
+
+ATTENTION
+Open now: "Supplier request for information responses from the northern region warehouses,…".
+Open tabs: "Supplier request for information responses from the northern region warehouses,…" and 6 more.
+
+CANVAS
+Open · 10 blocks. You can place blocks on it.
+
+THREAD
+9 answers so far.
+Suggestions Moe made: file at answer 8 (declined).

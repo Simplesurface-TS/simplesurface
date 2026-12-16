@@ -1,0 +1,651 @@
+{
+  "_comment": "id-e2w (Indonesia electric two-wheelers), drafted blind on 2026-09-26 as a replication of section-c (India) for probe0's stress test: no search, page or number was looked at; words come from general knowledge of how Indonesian ministries, industry bodies and press write about the market, in English and Bahasa Indonesia. Read in English only (languages ['en']): there is no Bahasa pack, so Indonesian words appear here only where the registry takes words (cue words, confusables, product words, scale words, sign words, share-clause patterns) -- Bahasa level phrases ('sebesar', 'mencapai') and period phrases are lang.ts's and are not covered. Calendar years throughout; rupiah amounts are two amount families (IDR bn for the aid budget, IDR m for the aid per unit) whose unit is the scale word (juta, miliar, triliun, million, bn, trillion; registry scaleWords are in millions). 'million per unit' and 'juta per unit' are scale words too: without them the aid's 'per unit' binds 'unit' as a second unit beside the scale word and the value is refused as unit-ambiguous (checked offline 2026-09-26). The market value stays USD-only as in section-c: an amount field's unit names one currency, so a rupiah market value would be recorded under 'USD bn'. Vehicle and station counts use the 'mass' kind; Bahasa writes counts with 'unit' ('70 ribu unit'), so 'unit' is accepted and scalable. Charging stations (SPKLU) and battery swap stations (SPBKLU) are separate concepts and refuse each other's words. Maker names (United E-Motor, Polytron, Alva, Gesits, Volta) are a blind guess at the leaders; bare 'United' is left out (United States, United Nations). Source groups: none here; the publishers go to data/sources.json by hand.",
+  "languages": ["en"],
+  "regions": {
+    "indonesia": ["Indonesia", "Indonesian"]
+  },
+  "otherRegions": [
+    "global",
+    "globally",
+    "worldwide",
+    "India",
+    "Indian",
+    "China",
+    "Chinese",
+    "Vietnam",
+    "Vietnamese",
+    "Thailand",
+    "Philippines",
+    "Malaysia",
+    "Taiwan",
+    "Southeast Asia",
+    "ASEAN",
+    "Asia Pacific",
+    "Asia-Pacific",
+    "APAC",
+    "Europe",
+    "European",
+    "United States",
+    "DKI Jakarta",
+    "West Java",
+    "Central Java",
+    "East Java",
+    "Jawa Barat",
+    "Jawa Tengah",
+    "Jawa Timur",
+    "Banten",
+    "Bali",
+    "North Sumatra",
+    "Sumatera Utara"
+  ],
+  "concepts": {
+    "e2w_sales": {
+      "cueWords": [
+        "electric motorcycle sales",
+        "e-motorcycle sales",
+        "electric two-wheeler sales",
+        "E2W sales",
+        "penjualan motor listrik",
+        "penjualan sepeda motor listrik",
+        "sales",
+        "sold",
+        "registrations",
+        "registered",
+        "retail sales",
+        "penjualan",
+        "terjual"
+      ],
+      "confusables": [
+        "production",
+        "produced",
+        "manufactured",
+        "produksi",
+        "exports",
+        "exported",
+        "ekspor",
+        "bookings",
+        "orders",
+        "installed capacity",
+        "kapasitas produksi",
+        "conversions",
+        "converted",
+        "konversi",
+        "population",
+        "populasi",
+        "aid recipients",
+        "penerima bantuan",
+        "quota",
+        "kuota"
+      ],
+      "otherProducts": [
+        "EV sales",
+        "electric vehicle sales",
+        "all EVs",
+        "total EV",
+        "electric car",
+        "electric passenger vehicle",
+        "electric four-wheeler",
+        "mobil listrik",
+        "electric bus",
+        "e-bus",
+        "bus listrik",
+        "electric three-wheeler",
+        "total motorcycle",
+        "overall motorcycle",
+        "motorcycle industry",
+        "petrol motorcycle",
+        "ICE motorcycle",
+        "internal combustion",
+        "electric bicycle",
+        "e-bike",
+        "sepeda listrik"
+      ],
+      "ownProduct": [
+        "electric motorcycle",
+        "electric motorbike",
+        "e-motorcycle",
+        "electric two-wheeler",
+        "electric two wheeler",
+        "E2W",
+        "e-2W",
+        "electric scooter",
+        "e-scooter",
+        "sepeda motor listrik",
+        "motor listrik",
+        "kendaraan listrik roda dua"
+      ]
+    },
+    "e2w_market_value": {
+      "cueWords": [
+        "market size",
+        "market value",
+        "valued at",
+        "market was valued",
+        "market revenue",
+        "worth",
+        "size of the market",
+        "nilai pasar"
+      ],
+      "confusables": ["units", "volume", "CAGR", "battery market", "components market", "nickel"],
+      "otherProducts": [
+        "electric car",
+        "electric passenger vehicle",
+        "mobil listrik",
+        "electric bus",
+        "EV battery",
+        "lithium-ion",
+        "charging infrastructure market",
+        "EV market"
+      ],
+      "ownProduct": [
+        "electric motorcycle",
+        "electric motorbike",
+        "e-motorcycle",
+        "electric two-wheeler",
+        "electric two wheeler",
+        "E2W",
+        "e-2W",
+        "electric scooter"
+      ]
+    },
+    "e2w_penetration": {
+      "cueWords": [
+        "penetration",
+        "penetration rate",
+        "EV penetration",
+        "electrification rate",
+        "share of total motorcycle sales",
+        "share of motorcycle sales",
+        "of total motorcycle sales",
+        "of all motorcycle sales",
+        "of total two-wheeler sales",
+        "EV share",
+        "penetrasi"
+      ],
+      "confusables": ["market share", "percentage points", "target", "by 2030", "population", "populasi"],
+      "otherProducts": [
+        "electric car",
+        "electric passenger vehicle",
+        "electric four-wheeler",
+        "mobil listrik",
+        "electric bus",
+        "e-bus",
+        "bus listrik",
+        "electric three-wheeler",
+        "all vehicle",
+        "overall vehicle"
+      ],
+      "ownProduct": [
+        "electric motorcycle",
+        "e-motorcycle",
+        "electric two-wheeler",
+        "E2W",
+        "e-2W",
+        "motorcycle",
+        "two-wheeler",
+        "sepeda motor"
+      ]
+    },
+    "oem_share": {
+      "cueWords": ["market share", "share", "shares", "sales", "sold", "volumes", "pangsa pasar", "penjualan"],
+      "confusables": ["revenue share", "share price", "shareholding", "stake", "percentage points", "saham"],
+      "otherProducts": [
+        "electric car",
+        "electric passenger vehicle",
+        "mobil listrik",
+        "petrol",
+        "ICE",
+        "total motorcycle",
+        "overall motorcycle"
+      ],
+      "ownProduct": [
+        "electric motorcycle",
+        "e-motorcycle",
+        "electric two-wheeler",
+        "E2W",
+        "e-2W",
+        "electric scooter",
+        "motor listrik"
+      ],
+      "components": {
+        "united": {
+          "cueWords": ["United E-Motor", "United E-Motors", "United E Motor", "Terang Dunia Internusa"]
+        },
+        "polytron": {
+          "cueWords": ["Polytron", "Fox-R"]
+        },
+        "alva": {
+          "cueWords": ["Alva", "Alva One", "Alva Cervo", "Ilectra Motor Group", "Ilectra"]
+        },
+        "gesits": {
+          "cueWords": ["Gesits", "WIKA Industri Manufaktur", "WIMA"]
+        },
+        "volta": {
+          "cueWords": ["Volta", "Volta Indonesia", "Volta Indonesia Semesta"]
+        },
+        "others": {
+          "cueWords": [
+            "others",
+            "other brands",
+            "other makers",
+            "other manufacturers",
+            "rest of the market",
+            "lainnya",
+            "merek lainnya"
+          ],
+          "residual": {
+            "rowLabels": [
+              "others",
+              "other",
+              "other brands",
+              "other makers",
+              "others (combined)",
+              "lainnya",
+              "lain-lain",
+              "merek lainnya"
+            ]
+          }
+        }
+      }
+    },
+    "aid_budget": {
+      "cueWords": ["budget", "total budget", "allocation", "allocated", "outlay", "anggaran", "pagu"],
+      "confusables": [
+        "disbursed",
+        "paid out",
+        "realised",
+        "realized",
+        "realisasi",
+        "tersalurkan",
+        "spent",
+        "claims",
+        "per unit"
+      ],
+      "otherProducts": [
+        "electric car",
+        "electric passenger vehicle",
+        "electric four-wheeler",
+        "mobil listrik",
+        "electric bus",
+        "e-bus",
+        "bus listrik",
+        "electric three-wheeler",
+        "conversion",
+        "konversi"
+      ],
+      "ownProduct": [
+        "electric motorcycle",
+        "electric motorbike",
+        "e-motorcycle",
+        "electric two-wheeler",
+        "electric two wheeler",
+        "E2W",
+        "e-2W",
+        "electric scooter",
+        "e-scooter",
+        "sepeda motor listrik",
+        "motor listrik",
+        "kendaraan listrik roda dua"
+      ]
+    },
+    "e2w_aid_per_unit": {
+      "cueWords": [
+        "purchase aid",
+        "government aid",
+        "purchase subsidy",
+        "subsidy",
+        "incentive",
+        "bantuan pemerintah",
+        "bantuan pembelian",
+        "bantuan",
+        "subsidi",
+        "insentif"
+      ],
+      "confusables": [
+        "budget",
+        "anggaran",
+        "quota",
+        "kuota",
+        "conversion",
+        "konversi",
+        "discount",
+        "diskon",
+        "road tax",
+        "PKB",
+        "BBNKB"
+      ],
+      "otherProducts": [
+        "electric car",
+        "electric passenger vehicle",
+        "electric four-wheeler",
+        "mobil listrik",
+        "electric bus",
+        "e-bus",
+        "bus listrik",
+        "electric three-wheeler"
+      ],
+      "ownProduct": [
+        "electric motorcycle",
+        "electric motorbike",
+        "e-motorcycle",
+        "electric two-wheeler",
+        "electric two wheeler",
+        "E2W",
+        "e-2W",
+        "electric scooter",
+        "e-scooter",
+        "sepeda motor listrik",
+        "motor listrik",
+        "kendaraan listrik roda dua"
+      ]
+    },
+    "e2w_vat_incentive": {
+      "cueWords": [
+        "VAT incentive",
+        "government-borne VAT",
+        "VAT borne by the government",
+        "PPN DTP",
+        "PPN ditanggung pemerintah",
+        "value-added tax incentive",
+        "VAT relief"
+      ],
+      "confusables": [
+        "PPnBM",
+        "luxury tax",
+        "luxury-goods sales tax",
+        "import duty",
+        "bea masuk",
+        "VAT rate",
+        "tarif PPN"
+      ],
+      "otherProducts": [
+        "electric car",
+        "electric passenger vehicle",
+        "electric four-wheeler",
+        "mobil listrik",
+        "electric bus",
+        "e-bus",
+        "bus listrik",
+        "electric three-wheeler",
+        "four-wheeler",
+        "roda empat"
+      ],
+      "ownProduct": [
+        "electric motorcycle",
+        "electric motorbike",
+        "e-motorcycle",
+        "electric two-wheeler",
+        "electric two wheeler",
+        "E2W",
+        "e-2W",
+        "electric scooter",
+        "e-scooter",
+        "sepeda motor listrik",
+        "motor listrik",
+        "kendaraan listrik roda dua"
+      ]
+    },
+    "public_charging_stations": {
+      "cueWords": [
+        "public charging stations",
+        "public EV charging stations",
+        "charging stations",
+        "SPKLU",
+        "public charging infrastructure"
+      ],
+      "confusables": [
+        "charging points",
+        "chargers",
+        "connectors",
+        "battery swap",
+        "swap stations",
+        "SPBKLU",
+        "home charging",
+        "planned",
+        "target"
+      ]
+    },
+    "battery_swap_stations": {
+      "cueWords": [
+        "battery swap stations",
+        "battery swapping stations",
+        "swap stations",
+        "swapping stations",
+        "SPBKLU",
+        "battery exchange stations"
+      ],
+      "confusables": [
+        "batteries",
+        "battery cabinets",
+        "cabinets",
+        "slots",
+        "charging stations",
+        "SPKLU",
+        "planned",
+        "target"
+      ]
+    }
+  },
+  "conceptPhrases": {
+    "e2w_sales": "electric two-wheeler sales",
+    "e2w_market_value": "electric two-wheeler market value",
+    "e2w_penetration": "electric two-wheelers' share of all motorcycle sales",
+    "oem_share_united": "United E-Motor's share of electric two-wheeler sales",
+    "oem_share_polytron": "Polytron's share of electric two-wheeler sales",
+    "oem_share_alva": "Alva's share of electric two-wheeler sales",
+    "oem_share_gesits": "Gesits's share of electric two-wheeler sales",
+    "oem_share_volta": "Volta's share of electric two-wheeler sales",
+    "oem_share_others": "all other makers' share of electric two-wheeler sales",
+    "aid_budget": "budget of the government purchase aid for electric two-wheelers",
+    "e2w_aid_per_unit": "government purchase aid per electric two-wheeler",
+    "e2w_vat_incentive": "VAT borne by the government on electric two-wheelers",
+    "public_charging_stations": "public EV charging stations (SPKLU)",
+    "battery_swap_stations": "battery swap stations (SPBKLU)"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1, "persen": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/bps)",
+        "percentage point": "'{token}' is not '%' (percentage points/pp/bps)",
+        "pp": "'{token}' is not '%' (percentage points/pp/bps)",
+        "bps": "'{token}' is not '%' (percentage points/pp/bps)",
+        "basis points": "'{token}' is not '%' (percentage points/pp/bps)",
+        "poin persentase": "'{token}' is not '%' (percentage points/pp/bps)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "vehicles": {
+      "kind": "mass",
+      "for": ["units"],
+      "accept": {
+        "units": 1,
+        "unit": 1,
+        "vehicles": 1,
+        "electric motorcycles": 1,
+        "e-motorcycles": 1,
+        "motorcycles": 1,
+        "thousand units": 1000,
+        "ribu unit": 1000,
+        "million units": 1000000,
+        "juta unit": 1000000
+      },
+      "scalable": ["units", "unit", "vehicles", "motorcycles"],
+      "otherwise": "'{token}' is not a count of vehicles (units)"
+    },
+    "stations": {
+      "kind": "mass",
+      "for": ["stations"],
+      "accept": {
+        "stations": 1,
+        "charging stations": 1,
+        "public charging stations": 1,
+        "EV charging stations": 1,
+        "public EV charging stations": 1,
+        "SPKLU": 1,
+        "unit SPKLU": 1,
+        "unit": 1,
+        "units": 1
+      },
+      "refuse": {
+        "charging points": "'{token}' counts charging points, not stations (a station has several)",
+        "chargers": "'{token}' counts chargers, not stations (a station has several)",
+        "connectors": "'{token}' counts connectors, not stations (a station has several)",
+        "swap stations": "'{token}' are battery swap stations, not charging stations",
+        "battery swap stations": "'{token}' are battery swap stations, not charging stations",
+        "SPBKLU": "'{token}' are battery swap stations, not charging stations",
+        "unit SPBKLU": "'{token}' are battery swap stations, not charging stations"
+      },
+      "scalable": ["stations", "unit", "units"],
+      "otherwise": "'{token}' is not a count of charging stations"
+    },
+    "swap_stations": {
+      "kind": "mass",
+      "for": ["swap stations"],
+      "accept": {
+        "swap stations": 1,
+        "battery swap stations": 1,
+        "battery swapping stations": 1,
+        "swapping stations": 1,
+        "SPBKLU": 1,
+        "unit SPBKLU": 1,
+        "stations": 1,
+        "unit": 1,
+        "units": 1
+      },
+      "refuse": {
+        "charging stations": "'{token}' are charging stations, not battery swap stations",
+        "public charging stations": "'{token}' are charging stations, not battery swap stations",
+        "SPKLU": "'{token}' are charging stations, not battery swap stations",
+        "unit SPKLU": "'{token}' are charging stations, not battery swap stations",
+        "cabinets": "'{token}' counts battery cabinets, not stations (a station has several)",
+        "batteries": "'{token}' counts batteries, not stations"
+      },
+      "scalable": ["swap stations", "stations", "unit", "units"],
+      "otherwise": "'{token}' is not a count of battery swap stations"
+    },
+    "usd_amount": {
+      "kind": "amount",
+      "for": ["USD bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, million, m)"
+    },
+    "idr_budget": {
+      "kind": "amount",
+      "for": ["IDR bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a rupiah amount (triliun, trillion, miliar, bn, juta, million)"
+    },
+    "idr_per_unit": {
+      "kind": "amount",
+      "for": ["IDR m"],
+      "scale": "m",
+      "otherwise": "'{token}' is not a scale for a rupiah amount (juta, million, m)"
+    }
+  },
+  "scaleWords": {
+    "m": 1,
+    "mn": 1,
+    "million": 1,
+    "thousand": 0.001,
+    "juta": 1,
+    "ribu": 0.001,
+    "miliar": 1000,
+    "milyar": 1000,
+    "trillion": 1000000,
+    "tn": 1000000,
+    "triliun": 1000000,
+    "million per unit": 1,
+    "million per vehicle": 1,
+    "million per motorcycle": 1,
+    "juta per unit": 1,
+    "juta/unit": 1
+  },
+  "currencies": {
+    "IDR": ["IDR", "Rp", "Rp.", "rupiah"],
+    "USD": ["USD", "US$", "$", "dollars", "dollar"]
+  },
+  "signWords": {
+    "up": ["surged", "jumped", "soared", "climbed", "naik", "meningkat", "melonjak", "tumbuh"],
+    "down": ["slipped", "dipped", "plunged", "slumped", "turun", "menurun", "anjlok", "merosot"]
+  },
+  "measurePatterns": {
+    "shareInClause": [
+      "\\bmarket\\s+shares?\\b",
+      "\\bpangsa\\s+pasar\\b",
+      "\\bpenetration\\b",
+      "\\bpenetrasi\\b",
+      "%\\s*of\\s+(?:the\\s+)?(?:total|overall|all)\\s+(?:domestic\\s+)?(?:motorcycle|motorbike|two-wheeler|two wheeler|2W)",
+      "\\bPPN\\s+DTP\\b",
+      "\\bVAT\\s+borne\\s+by\\s+the\\s+government\\b",
+      "\\bgovernment-borne\\s+VAT\\b"
+    ]
+  },
+  "usPageRule": {
+    "hostSuffixes": [],
+    "textMarkers": []
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "government ministries, statistics office, regulators, parliament and state utility",
+      "hostPatterns": [".go.id", "pln.co.id"]
+    },
+    "2": {
+      "label": "industry associations, stock exchange and company filings",
+      "hostPatterns": ["aisi.or.id", "gaikindo.or.id", "idx.co.id", "astra.co.id", "astra-honda.com"]
+    },
+    "3": {
+      "label": "trade press",
+      "hostPatterns": []
+    },
+    "4": {
+      "label": "other",
+      "hostPatterns": []
+    }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "Indonesia electric motorcycle sales 2025 2024 2023 2022 2021 units annual growth AISMOLI AISI Ministry of Industry",
+      "B": "penjualan sepeda motor listrik Indonesia 2025 2024 2023 unit AISMOLI Kemenperin year-on-year growth e-motorcycle"
+    },
+    "T2": {
+      "A": "Indonesia electric two-wheeler market size 2025 2024 USD million billion",
+      "B": "Indonesia electric motorcycle market value 2024 2025 revenue USD market overview"
+    },
+    "T3": {
+      "A": "electric motorcycle penetration Indonesia share of total motorcycle sales 2025 2024 2023 2022 2021 AISI",
+      "B": "Indonesia e-motorcycle share of two-wheeler sales EV penetration rate 2024 2025 per cent"
+    },
+    "T4": {
+      "A": "Indonesia electric motorcycle market share 2025 by brand United E-Motor Polytron Alva Gesits Volta",
+      "B": "motor listrik terlaris 2025 pangsa pasar merek Indonesia United Polytron Alva Gesits Volta market share"
+    },
+    "T5": {
+      "A": "Indonesia electric motorcycle market share 2024 by brand United E-Motor Polytron Alva Gesits Volta",
+      "B": "motor listrik terlaris 2024 pangsa pasar merek Indonesia United Polytron Alva Gesits Volta market share"
+    },
+    "T6": {
+      "A": "Indonesia electric motorcycle purchase subsidy IDR 7 million budget 2023 2024 trillion Ministry of Industry quota units",
+      "B": "anggaran bantuan pemerintah motor listrik Rp7 juta 2023 2024 triliun Kemenperin kuota unit"
+    },
+    "T7": {
+      "A": "Indonesia electric motorcycle subsidy per unit IDR 7 million 2024 2025 Ministry of Industry regulation local content 40%",
+      "B": "bantuan Rp7 juta per unit motor listrik 2025 2024 Permenperin TKDN 40 persen lanjut"
+    },
+    "T8": {
+      "A": "Indonesia VAT incentive electric motorcycle PPN DTP 2025 2024 Ministry of Finance regulation government-borne VAT",
+      "B": "insentif PPN DTP motor listrik 2025 2024 PMK Kemenkeu VAT borne by government electric two-wheeler"
+    },
+    "T9": {
+      "A": "number of public EV charging stations SPKLU Indonesia end of 2025 2024 PLN Ministry of Energy ESDM",
+      "B": "jumlah SPKLU Indonesia 2025 2024 unit PLN ESDM public charging stations operational"
+    },
+    "T10": {
+      "A": "number of battery swap stations SPBKLU Indonesia end of 2025 2024 electric motorcycle Ministry of Energy ESDM",
+      "B": "jumlah SPBKLU Indonesia 2025 2024 unit battery swapping stations electric motorcycle"
+    }
+  },
+  "knownUrls": []
+}

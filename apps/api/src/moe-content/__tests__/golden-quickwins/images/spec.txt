@@ -1,0 +1,41 @@
+{
+  "type": "function",
+  "function": {
+    "name": "generate_image",
+    "description": "Draw an original picture from a description. It shows under your answer in the chat. The result tells you if it also went on the canvas; say so only then. Each picture costs money.\n\nDraw when the analyst asks for a picture: an illustration, a cover image, an icon, a mood picture, a simple concept sketch. The picture shows in the chat under your answer. Whether it went on the canvas too, the tool's result says, and the briefing's list of pictures says where each one is now. A picture that is only in the chat goes on the canvas when you place it there; until you have, never say it is on the canvas.\n\nNever draw a chart, a graph, a table, a dashboard or anything that shows figures, even made-up ones. A drawn chart looks like data but holds none, and the analyst would sign numbers no source gave. Say so in one line, then offer what holds real numbers: a sourced table on the canvas, or a chart in a simpledoc built from cited figures.\n\nNever draw a real, named person (a CEO, a politician, a celebrity) or a real company's logo, trademark or brand mark. Offer an original figure or an original mark in the same spirit instead, and draw that if the analyst agrees.\n\nIf the ask is vague (\"make something nice for the cover\"), propose a one-line description of the picture first and draw once the analyst agrees. Each image costs money.\n\nWrite the prompt as a short, concrete description: the subject, the style (flat illustration, line drawing, watercolour, photo-like), the colours and what is left out. No text inside the picture unless the analyst asks for it.\n\nUse the default quality unless the analyst asks for a polished or a rough picture. Go wide or tall only when the analyst asks for that shape, or for a cover or a banner.\n\nAfter drawing, say one short line about what you drew. Do not describe the picture back; the analyst can see it. Don't say where it went: the app shows under your answer what you drew and what went on the canvas.\n\nWhen the tool says it cannot draw, tell the analyst in its words and offer the alternative it names. Never retry the same picture with a reworded prompt to get past a refusal.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "description": "The picture: subject, style (flat illustration, line drawing, photo-like), colours, composition, and what to leave out."
+        },
+        "size": {
+          "type": "string",
+          "enum": [
+            "1024x1024",
+            "1536x1024",
+            "1024x1536"
+          ],
+          "description": "1024x1024 (square, the default), 1536x1024 (wide) or 1024x1536 (tall). Wide or tall only when asked."
+        },
+        "quality": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "description": "Leave it out for the default. low for a rough sketch, high only when asked for a polished picture."
+        },
+        "alt": {
+          "type": "string",
+          "description": "One sentence saying what the picture shows, for the caption and for screen readers."
+        }
+      },
+      "required": [
+        "prompt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "ignoreBinaries": ["tsx"],
+  "ignoreWorkspaces": ["packages/tsconfig"],
+  "ignoreDependencies": ["lint-staged"],
+  "rules": {
+    "files": "error",
+    "dependencies": "error",
+    "devDependencies": "error",
+    "unlisted": "error",
+    "binaries": "error",
+    "unresolved": "error",
+    "exports": "warn",
+    "types": "warn",
+    "nsExports": "warn",
+    "nsTypes": "warn",
+    "duplicates": "warn",
+    "enumMembers": "warn",
+    "classMembers": "warn"
+  },
+  "workspaces": {
+    ".": {
+      "entry": ["scripts/*.{mjs,ts}", "scripts/dev/**/*.mjs"],
+      "project": ["scripts/**/*.{mjs,ts}"],
+      "ignoreDependencies": ["postgres"]
+    },
+    "apps/api": {
+      "entry": [
+        "src/server.ts",
+        "src/db/migrate.ts",
+        "src/db/seed-templates.ts",
+        "src/db/seed-predicates.ts",
+        "src/db/seed-dev.ts",
+        "src/db/seed-marketing-content.ts",
+        "src/db/backfill-credit-accounts.ts",
+        "scripts/**/*.{ts,mjs}",
+        "drizzle.config.ts",
+        "trigger.config.ts",
+        "src/registry-tools/**/*.ts",
+        "src/probe0/cli.ts",
+        "src/deep-research/evals/cli.ts",
+        "src/engine-runs/job.ts"
+      ],
+      "project": ["src/**/*.ts", "scripts/**/*.ts"],
+      "ignore": ["scripts/probe0-export-plan.ts"],
+      "ignoreDependencies": [
+        "pino-pretty",
+        "@fontsource/archivo",
+        "@fontsource/dm-sans",
+        "@fontsource/eb-garamond",
+        "@fontsource/fraunces",
+        "@fontsource/libre-caslon-text",
+        "@fontsource/lora",
+        "@fontsource/manrope",
+        "@fontsource/merriweather",
+        "@fontsource/playfair-display",
+        "@fontsource/public-sans",
+        "@fontsource/source-serif-4",
+        "@fontsource/space-grotesk",
+        "@fontsource/work-sans"
+      ]
+    },
+    "apps/web": {
+      "entry": ["scripts/**/*.mjs"],
+      "project": ["**/*.{ts,tsx}"],
+      "ignore": ["plugin-src/**", "app/onlyoffice-plugin/**", "components/workspace/moe-agent-switcher.tsx"],
+      "ignoreDependencies": [
+        "@fontsource/arimo",
+        "@fontsource/geist",
+        "@fontsource/ibm-plex-mono",
+        "@fontsource/ibm-plex-sans",
+        "@fontsource/inter",
+        "@fontsource/jetbrains-mono",
+        "@fontsource/newsreader",
+        "pdfjs-dist",
+        "postcss",
+        "tailwindcss"
+      ]
+    },
+    "apps/slide-render": {
+      "entry": ["src/server.ts"],
+      "project": ["src/**/*.ts"]
+    },
+    "packages/registry": {
+      "entry": ["src/index.ts"],
+      "project": ["src/**/*.ts"],
+      "ignore": ["__tests__/fixtures/**"]
+    },
+    "packages/knowledge": {
+      "entry": ["src/index.ts"],
+      "project": ["src/**/*.ts"]
+    },
+    "packages/simpledoc": {
+      "entry": ["src/index.ts", "src/client.ts"],
+      "project": ["src/**/*.ts"]
+    },
+    "packages/shared": {
+      "entry": ["src/index.ts"],
+      "project": ["src/**/*.ts"]
+    },
+    "packages/ui": {
+      "entry": ["src/index.ts", "src/index.tsx"],
+      "project": ["src/**/*.{ts,tsx}"]
+    },
+    "packages/sheets-engine": {
+      "entry": ["src/index.ts"],
+      "project": ["src/**/*.ts"],
+      "ignoreDependencies": ["@ironcalc/nodejs"]
+    },
+    "packages/simple-data": {
+      "entry": ["src/cli/**/*.ts", "test/fixtures/record-fixtures.ts"],
+      "project": ["src/**/*.ts"]
+    },
+    "packages/tsconfig": {
+      "entry": ["**/*.json"],
+      "project": ["**/*.json"]
+    }
+  }
+}

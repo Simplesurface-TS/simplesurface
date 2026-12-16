@@ -1,0 +1,30 @@
+[
+  {
+    "name": "change_on_canvas",
+    "text": "Nothing happened: change_on_canvas isn't offered on this turn. Don't call it again in this answer. If the analyst asked for what it does, say in one line that you can't do it right now; never that the tool doesn't exist.",
+    "lines": [
+      "Changing the canvas isn't available this turn"
+    ],
+    "entry": {
+      "tool": "change_on_canvas",
+      "outcome": "refused",
+      "what": "not offered this turn",
+      "ids": {},
+      "landed": false
+    }
+  },
+  {
+    "name": "gather",
+    "text": "There is no tool called \"gather\".",
+    "lines": [
+      "A step isn't available this turn"
+    ],
+    "entry": {
+      "tool": "gather",
+      "outcome": "refused",
+      "what": "not offered this turn",
+      "ids": {},
+      "landed": false
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "kimi-k3": {
+    "host": "api.together.xyz",
+    "temperature": 1
+  },
+  "deepseek-v4-pro": {
+    "host": "api.together.xyz",
+    "temperature": 0.6
+  },
+  "minimax-m3": {
+    "host": "api.together.xyz",
+    "temperature": 0.6
+  },
+  "glm-5.3": {
+    "host": "api.together.xyz",
+    "temperature": 0.6
+  },
+  "glm-5.3-flash": {
+    "host": "api.together.xyz",
+    "temperature": 0.6
+  },
+  "deepseek-v4-flash": {
+    "host": "api.together.xyz",
+    "temperature": 0.6
+  },
+  "image-reader": {
+    "host": "api.together.xyz",
+    "temperature": 0.2
+  },
+  "voice-groq": {
+    "host": "api.groq.com",
+    "temperature": 0.3
+  },
+  "glm-5.3 asked 0.25": {
+    "host": "api.together.xyz",
+    "temperature": 0.25
+  }
+}

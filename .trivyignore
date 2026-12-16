@@ -1,0 +1,25 @@
+# .trivyignore
+#
+# Trivy reads this file at the repository root and skips the CVE ids
+# listed in it (see the `trivy-fs` job in .github/workflows/ci.yml).
+#
+# Rules:
+#   1. Every entry carries a comment above it saying why it is accepted
+#      and when to look at it again (six months at most).
+#   2. Never ignore a whole severity or path.
+#   3. If a fixed version exists, upgrade instead of adding a line here.
+#
+# Format: one CVE-YYYY-NNNNN per line.
+
+# xlsx (SheetJS) 0.18.5: no fixed release on the npm registry.
+CVE-2023-30533
+CVE-2024-22363
+
+# picomatch, bundled inside next: fixed only by a Next.js upgrade.
+CVE-2026-33671
+
+# OpenTelemetry Prometheus exporter: fixed only on a newer major line.
+CVE-2026-44902
+
+# zod 3.x: fixed only in zod 4.
+CVE-2023-54404

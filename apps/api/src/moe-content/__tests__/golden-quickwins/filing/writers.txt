@@ -1,0 +1,50 @@
+{
+  "calls": {
+    "forced": 12,
+    "newDocument": [
+      {
+        "maxTokens": 12000,
+        "timeoutMs": 120000
+      }
+    ],
+    "sixParts": {
+      "writers": [
+        {
+          "maxTokens": 6000,
+          "timeoutMs": 120000
+        },
+        {
+          "maxTokens": 6000,
+          "timeoutMs": 120000
+        },
+        {
+          "maxTokens": 6000,
+          "timeoutMs": 120000
+        },
+        {
+          "maxTokens": 6000,
+          "timeoutMs": 120000
+        },
+        {
+          "maxTokens": 6000,
+          "timeoutMs": 120000
+        },
+        {
+          "maxTokens": 6000,
+          "timeoutMs": 120000
+        }
+      ],
+      "atOnce": 4
+    }
+  },
+  "pieces": [
+    [
+      "A3",
+      30000
+    ],
+    [
+      "A2",
+      30000
+    ]
+  ]
+}

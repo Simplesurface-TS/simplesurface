@@ -1,0 +1,25 @@
+{
+  "recordedAt": "2026-09-27T07:27:46.076Z",
+  "input": {
+    "brief": "Vietnam: the economy and its electronics manufacturing sector, for a company deciding whether to open an assembly plant there.",
+    "family": "country-overview",
+    "mustHaves": [
+      "Foreign direct investment into Vietnam's electronics sector, USD, 2024",
+      "Vietnam electronics exports, USD, 2024"
+    ],
+    "regions": [],
+    "currency": null
+  },
+  "model": "deepseek-v4-flash",
+  "usd": 0.0000777,
+  "ms": 1146,
+  "reply": {
+    "subject": "electronics manufacturing",
+    "title": "Vietnam: Economy and Electronics Manufacturing",
+    "region": "Vietnam",
+    "period": "2024-2027",
+    "currency": "USD",
+    "optional": ["investment", "business-environment", "risks"],
+    "place": ["investment", "trade"]
+  }
+}

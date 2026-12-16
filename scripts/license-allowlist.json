@@ -1,0 +1,10 @@
+{
+  "$comment": "Reviewed exceptions for scripts/check-licenses.mjs. Each key is package@version (or package@* for any version). Values are a short reason.",
+  "packages": {
+    "@simplesurface/*@*": "Our own workspace packages (AGPL-3.0-only, this repository).",
+    "@img/sharp-libvips-*@*": "sharp's optional platform natives declare LGPL-3.0-or-later for bundled libvips. We use sharp for image processing in the web/api toolchain; Cloud Run ships the linux build. Accepted with the same caveat as other sharp platform packages — revisit if we redistribute a desktop binary.",
+    "@img/sharp-win32-x64@*": "Optional Windows native of sharp; Apache-2.0 AND LGPL-3.0-or-later from bundled libvips bits. Accepted for local/Windows builds.",
+    "@img/sharp-linux-*@*": "Optional Linux native of sharp (same libvips LGPL story as sharp-libvips-*).",
+    "@sesamecare-oss/redlock@*": "Declared UNLICENSED on npm; upstream is a maintained fork of node-redlock used for distributed locks. Accept temporarily; follow-up: confirm LICENSE in the GitHub repo or replace with ioredis-friendly alternative that has an SPDX licence."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "question": "Your report says $16.1B. Today's sources say $18.2B for the same thing. Which should the report use? The line under that answer asks which to use.",
+  "question+started": "Started a new simpledoc, \"EV Market Report\". Your report says $16.1B. Today's sources say $18.2B for the same thing. Which should the report use? The line under that answer asks which to use.",
+  "offPlan": "Water use isn't part of the report's plan yet. The line under that answer offers to add it as a part.",
+  "offPlan+started": "Started a new simpledoc, \"EV Market Report\". Water use isn't part of the report's plan yet. The line under that answer offers to add it as a part.",
+  "filed": "Filed in \"EV Market Report\": a table added to part 1 · Market size; new part 3 · Outlook with 2 paragraphs.",
+  "filed+started": "Started a new simpledoc, \"EV Market Report\". Filed in \"EV Market Report\": a table added to part 1 · Market size; new part 3 · Outlook with 2 paragraphs.",
+  "filedNotes": "Filed in \"EV Market Report\": text added to part 1 · Market size. Nothing was added: that part changed while Moe was writing. I left out 1 sentence: its figure had no source. Second note.",
+  "filedNotes+started": "Started a new simpledoc, \"EV Market Report\". Filed in \"EV Market Report\": text added to part 1 · Market size. Nothing was added: that part changed while Moe was writing. I left out 1 sentence: its figure had no source. Second note.",
+  "filedEmptyParts": "Filed in \"EV Market Report\": 2 new parts with nothing in them yet: 1. Summary, 2. Market.",
+  "filedEmptyParts+started": "Started a new simpledoc, \"EV Market Report\". Filed in \"EV Market Report\": 2 new parts with nothing in them yet: 1. Summary, 2. Market.",
+  "notAdded": "Not added: fits no part. A note.",
+  "notAdded+started": "Started a new simpledoc, \"EV Market Report\". Not added: fits no part. A note.",
+  "notFiled": "Your balance is empty, so nothing was added.",
+  "notFiled+started": "Started a new simpledoc, \"EV Market Report\". Your balance is empty, so nothing was added.",
+  "nothing": "Nothing was added: that answer has nothing new for the simpledoc.",
+  "nothing+started": "Started a new simpledoc, \"EV Market Report\". Nothing was added: that answer has nothing new for the simpledoc.",
+  "nothingNotes": "Nothing was added: that answer has nothing new for the simpledoc. A note.",
+  "nothingNotes+started": "Started a new simpledoc, \"EV Market Report\". Nothing was added: that answer has nothing new for the simpledoc. A note.",
+  "untitled": "Filed in the simpledoc: text added to part 1 · Market size.",
+  "untitled+started": "Started a new simpledoc, the simpledoc. Filed in the simpledoc: text added to part 1 · Market size."
+}

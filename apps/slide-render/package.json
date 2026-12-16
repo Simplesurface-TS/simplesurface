@@ -1,0 +1,28 @@
+{
+  "name": "@simplesurface/slide-render",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "clean": "rm -rf dist",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@simplesurface/shared": "workspace:*",
+    "playwright-core": "1.59.1"
+  },
+  "devDependencies": {
+    "@simplesurface/tsconfig": "workspace:*",
+    "@types/node": "^22",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4"
+  }
+}

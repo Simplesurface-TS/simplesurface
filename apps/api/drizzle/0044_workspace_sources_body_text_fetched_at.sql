@@ -1,0 +1,36 @@
+-- Migration 0044: workspace_sources.body_text_fetched_at — provenance
+-- timestamp for lazily-backfilled snapshot bodies.
+--
+-- Sources Phase 1.7 follow-up (2026-05-21). Joshua's question: "can't
+-- the text from this webpage be scraped and displayed in the viewer?"
+-- (re: a source pinned during Phase 1, before #293's eager
+-- recordSource-with-bodyText path landed — so body_text was NULL with
+-- no recovery path). Phase 1.7 adds a lazy backfill on first open
+-- (POST /workspaces/:wsid/sources/:sid/snapshot) that re-runs
+-- Firecrawl and persists the markdown. This column distinguishes the
+-- two write paths:
+--
+--   - body_text set + body_text_fetched_at IS NULL
+--       → captured at original scrape time (Phase 1.5 eager-write).
+--         The `retrieved_at` column IS the snapshot date.
+--   - body_text set + body_text_fetched_at IS NOT NULL
+--       → backfilled later by an explicit POST .../snapshot. The
+--         markdown reflects the URL's state on `body_text_fetched_at`,
+--         which may differ from what the skill saw on `retrieved_at`.
+--         The WebUrlSourceRenderer surfaces this distinction in the
+--         snapshot block's label ("Snapshot · captured at scrape time"
+--         vs "Snapshot · fetched 2026-05-21") so analysts can read
+--         provenance off the chrome alone.
+--   - body_text NULL
+--       → no snapshot yet (pre-Phase-1.5 + never opened). The renderer
+--         auto-fires the backfill on first open.
+--
+-- Phase 2 plan (separate PR) will lift body_text + body_text_fetched_at
+-- into a shared `source_blobs` table keyed by content_hash, with a
+-- proper `fetched_at` column on the blob layer. This column on
+-- workspace_sources gets dropped at that point — it's transient
+-- scaffolding to honor the provenance contract Phase 1.5 set up
+-- without needing the full Phase 2 model now.
+
+ALTER TABLE workspace_sources
+  ADD COLUMN body_text_fetched_at TIMESTAMPTZ;

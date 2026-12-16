@@ -1,0 +1,15 @@
+{
+  "concurrent": [
+    "Another of your questions is still running. Ask this one when it finishes.",
+    "Another of your questions is still running. Ask this one when it finishes.",
+    "2 of your questions are still running. Ask this one when one of them finishes.",
+    "5 of your questions are still running. Ask this one when one of them finishes."
+  ],
+  "lines": {
+    "eval_closed": "This evaluation has stopped, so this chat takes no more questions.",
+    "agents_paused": "Custom agents are paused while Moe moves to its new research engine. Start a new chat with Moe.",
+    "retry_running": "Moe is already trying this question again. The answer will appear here when it's ready.",
+    "run_running": "Moe is still answering in this chat.",
+    "billing_unavailable": "Moe couldn't set up billing for your account, so it didn't start on your question. Please try again in a few minutes."
+  }
+}

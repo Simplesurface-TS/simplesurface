@@ -1,0 +1,50 @@
+{
+  "rounds": {
+    "outcome": "problems-left",
+    "rounds": 5,
+    "calls": 5
+  },
+  "callTimeoutMs": 900000,
+  "tight": {
+    "outcome": "clean",
+    "stopNote": null,
+    "calls": 1
+  },
+  "inline": [
+    "### /work/in/answer.md: the answer in the chat this file is made from, with its [n] citations (…) (the first 30,000 of 40,000 characters; the full file is at /work/in/answer.md)",
+    "### /work/in/notes.txt: the analyst's upload \"notes.txt\", as uploaded (…) (the first 12,000 of 20,000 characters; the full file is at /work/in/notes.txt)",
+    "### /work/in/source-1.txt: source [1] of the answer, read in full: Source 1 (https://x.test/1) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-1.txt)",
+    "### /work/in/source-2.txt: source [2] of the answer, read in full: Source 2 (https://x.test/2) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-2.txt)",
+    "### /work/in/source-3.txt: source [3] of the answer, read in full: Source 3 (https://x.test/3) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-3.txt)",
+    "### /work/in/source-4.txt: source [4] of the answer, read in full: Source 4 (https://x.test/4) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-4.txt)",
+    "### /work/in/source-5.txt: source [5] of the answer, read in full: Source 5 (https://x.test/5) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-5.txt)",
+    "### /work/in/source-6.txt: source [6] of the answer, read in full: Source 6 (https://x.test/6) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-6.txt)",
+    "### /work/in/source-7.txt: source [7] of the answer, read in full: Source 7 (https://x.test/7) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-7.txt)",
+    "### /work/in/source-8.txt: source [8] of the answer, read in full: Source 8 (https://x.test/8) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-8.txt)",
+    "### /work/in/source-9.txt: source [9] of the answer, read in full: Source 9 (https://x.test/9) (…) (the first 4,000 of 6,044 characters; the full file is at /work/in/source-9.txt)",
+    "### /work/in/source-10.txt: source [10] of the answer, read in full: Source 10 (https://x.test/10) (…) (the first 4,000 of 6,047 characters; the full file is at /work/in/source-10.txt)",
+    "### /work/in/source-11.txt: source [11] of the answer, read in full: Source 11 (https://x.test/11) (…) (the first 4,000 of 6,047 characters; the full file is at /work/in/source-11.txt)",
+    "### /work/in/source-12.txt: source [12] of the answer, read in full: Source 12 (https://x.test/12) (…) (the first 4,000 of 6,047 characters; the full file is at /work/in/source-12.txt)",
+    "### /work/in/source-13.txt: source [13] of the answer, read in full: Source 13 (https://x.test/13) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-13.txt)",
+    "### /work/in/source-14.txt: source [14] of the answer, read in full: Source 14 (https://x.test/14) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-14.txt)",
+    "### /work/in/source-15.txt: source [15] of the answer, read in full: Source 15 (https://x.test/15) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-15.txt)",
+    "### /work/in/source-16.txt: source [16] of the answer, read in full: Source 16 (https://x.test/16) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-16.txt)",
+    "### /work/in/source-17.txt: source [17] of the answer, read in full: Source 17 (https://x.test/17) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-17.txt)",
+    "### /work/in/source-18.txt: source [18] of the answer, read in full: Source 18 (https://x.test/18) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-18.txt)",
+    "### /work/in/source-19.txt: source [19] of the answer, read in full: Source 19 (https://x.test/19) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-19.txt)",
+    "### /work/in/source-20.txt: source [20] of the answer, read in full: Source 20 (https://x.test/20) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-20.txt)",
+    "### /work/in/source-21.txt: source [21] of the answer, read in full: Source 21 (https://x.test/21) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-21.txt)",
+    "### /work/in/source-22.txt: source [22] of the answer, read in full: Source 22 (https://x.test/22) (…) (the first 0 of 6,047 characters; the full file is at /work/in/source-22.txt)"
+  ],
+  "inlineChars": 95054,
+  "kept": {
+    "untraced": 40,
+    "problemsLeft": 40
+  },
+  "noFigures": "Not made: none of the inputs had figures I could use. Ask for the figures in the chat first, then make the spreadsheet again.",
+  "noFiguresMade": {
+    "outcome": "failed",
+    "stopNote": "None of the inputs had figures I could use. Ask for the figures in the chat first, then make the spreadsheet again.",
+    "line": "Not made: none of the inputs had figures I could use. Ask for the figures in the chat first, then make the spreadsheet again."
+  }
+}

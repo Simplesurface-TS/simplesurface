@@ -1,0 +1,91 @@
+{
+  "ended": "answered",
+  "lines": [
+    {
+      "kind": "canvas",
+      "text": "Placed on the canvas: a table. Removed from the canvas: a text block",
+      "ids": [
+        "b1"
+      ]
+    },
+    {
+      "kind": "filed",
+      "text": "Added to the simpledoc",
+      "ids": [
+        "f1"
+      ]
+    },
+    {
+      "kind": "simpledoc_edited",
+      "text": "Changed the simpledoc",
+      "ids": [
+        "f2"
+      ]
+    },
+    {
+      "kind": "picture_drawn",
+      "text": "Drew 2 pictures",
+      "ids": [
+        "i1",
+        "i2"
+      ]
+    },
+    {
+      "kind": "file_offered",
+      "text": "Offered a file",
+      "ids": [
+        "o1"
+      ]
+    },
+    {
+      "kind": "workflow_run",
+      "text": "Ran Weekly digest"
+    }
+  ],
+  "words": {
+    "canvas": {
+      "placed": "Placed on the canvas: {{kinds}}",
+      "changed": "Changed on the canvas: {{kinds}}",
+      "both": "Placed on the canvas: {{placed}}. Changed: {{changed}}",
+      "removed": "Removed from the canvas: {{kinds}}",
+      "joiner": ". ",
+      "one_note": "a note",
+      "many_note": "{{count}} notes",
+      "one_text": "a text block",
+      "many_text": "{{count}} text blocks",
+      "one_table": "a table",
+      "many_table": "{{count}} tables",
+      "one_chart": "a chart",
+      "many_chart": "{{count}} charts",
+      "one_image": "a picture",
+      "many_image": "{{count}} pictures",
+      "one_code": "a code block",
+      "many_code": "{{count}} code blocks",
+      "one_block": "a block",
+      "many_block": "{{count}} blocks",
+      "list": ", ",
+      "and": " and "
+    },
+    "skipped": {
+      "placed": "Not placed on the canvas: {{kind}}",
+      "changed": "Not changed on the canvas: {{kind}}"
+    },
+    "filed": {
+      "line": "Added to the simpledoc",
+      "added": "Added {{what}} to {{where}}",
+      "added_to": "Added to {{where}}",
+      "several": "Added {{count}} parts to the simpledoc: {{names}}",
+      "nothing_yet": "nothing yet",
+      "repeats": "repeats {{where}}",
+      "repeated_one": "1 line already there, not repeated",
+      "repeated_many": "{{count}} lines already there, not repeated",
+      "and_more": "{{names}} and {{count}} more",
+      "in_doc": "in {{title}}"
+    },
+    "picture": {
+      "drawn": "Drew a picture",
+      "drawn_many": "Drew {{count}} pictures",
+      "on_canvas": "Also on the canvas"
+    }
+  }
+}

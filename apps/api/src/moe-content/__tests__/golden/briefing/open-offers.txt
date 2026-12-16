@@ -1,0 +1,4 @@
+OPEN FILE OFFER
+- slides "Market deck" · offer://o1: offered, not started.
+- XLSX workbook "Cold chain model" · offer://o2: offered, not started.
+A file starts only from the "Make …" button on its card. Asked for it again or to start it, offer it again this turn, after anything its line asks first: your answer shows the card or a link to it. Never point to a card you did not offer this turn.

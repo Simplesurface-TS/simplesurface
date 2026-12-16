@@ -1,0 +1,7 @@
+{
+  "setting:jobs.stale_ms": 60000,
+  "setting:voice.sofar_every_ms": 20000,
+  "setting:voice.sofar_min_rounds": 2,
+  "setting:voice.max_replies": 3,
+  "setting:quotes.history_chars": 300
+}

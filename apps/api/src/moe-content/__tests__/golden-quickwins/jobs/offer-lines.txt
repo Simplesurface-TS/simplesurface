@@ -1,0 +1,24 @@
+{
+  "balanceThese": "Your balance is 5¢, not enough for these slides. Add funds to make them.",
+  "balanceThis": "Your balance is $4.10, not enough for this DOCX file. Add funds to make it.",
+  "tooShortSlides": {
+    "reason": "too_short",
+    "text": "The simpledoc has 3 words. Slides need at least 50. Keep adding to it, then try again."
+  },
+  "tooShortWord": {
+    "reason": "too_short",
+    "text": "The simpledoc has 3 words. DOCX file needs at least 50. Keep adding to it, then try again."
+  },
+  "emptySlides": {
+    "reason": "too_short",
+    "text": "The simpledoc has nothing in it yet, so there is nothing to make slides from. Add something to it, then try again."
+  },
+  "emptyWord": {
+    "reason": "too_short",
+    "text": "The simpledoc has nothing in it yet, so there is nothing to make a DOCX file from. Add something to it, then try again."
+  },
+  "notFound": {
+    "reason": "no_report",
+    "text": "The simpledoc for this chat can't be found. Open one, then try again."
+  }
+}

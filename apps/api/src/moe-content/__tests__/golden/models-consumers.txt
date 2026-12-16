@@ -1,0 +1,77 @@
+{
+  "tiers": [
+    {
+      "id": "casual",
+      "label": "Everyday",
+      "models": [
+        {
+          "role": "Research and writing",
+          "name": "DeepSeek V4 Pro"
+        },
+        {
+          "role": "Planning and edits",
+          "name": "GLM-5.3 Flash"
+        },
+        {
+          "role": "Quick lines",
+          "name": "DeepSeek V4 Flash"
+        },
+        {
+          "role": "Checks",
+          "name": "GLM-5.3 Flash"
+        }
+      ],
+      "cost": "Quick and economical, for most questions and simpledocs.",
+      "speed": "Faster: a deep research pass is held to about 8 minutes."
+    },
+    {
+      "id": "serious",
+      "label": "In-depth",
+      "models": [
+        {
+          "role": "Research and writing",
+          "name": "GPT-6.1 Sol"
+        },
+        {
+          "role": "Planning and edits",
+          "name": "GPT-6.1 Sol"
+        },
+        {
+          "role": "Quick lines",
+          "name": "GPT-6 Luna"
+        },
+        {
+          "role": "Checks",
+          "name": "DeepSeek V4 Pro"
+        }
+      ],
+      "cost": "Stronger models for deeper work; costs more each time.",
+      "speed": "Slower: a deep research pass is held to about 12 minutes."
+    }
+  ],
+  "fallback": {
+    "kimi-k3": null,
+    "deepseek-v4-pro": null,
+    "minimax-m3": null,
+    "glm-5.3": null,
+    "glm-5.3-flash": null,
+    "deepseek-v4-flash": null,
+    "gpt-6.1-sol": "deepseek-v4-pro",
+    "gpt-6-sol": null,
+    "gpt-6-luna": "deepseek-v4-flash",
+    "claude-sonnet-5.5": null,
+    "image-reader": null,
+    "voice-groq": null,
+    "claude-haiku-5.5": null,
+    "gpt-oss-120b": null,
+    "glm-5.3-fastest": null,
+    "kimi-k3.1-pro": null,
+    "gpt-6.1-sol-fast": null
+  },
+  "defaults": {
+    "slides": "deepseek-v4-pro",
+    "maker": "deepseek-v4-pro",
+    "update": "glm-5.3-flash",
+    "typicalExcelUsd": 0.1782
+  }
+}

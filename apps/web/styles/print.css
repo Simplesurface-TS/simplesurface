@@ -1,0 +1,39 @@
+/**
+ * Print stylesheet — Pass 28 (post-SuperDoc migration).
+ *
+ * SuperDoc owns document pagination, @page rules, and content print
+ * layout via its bundled stylesheet. Our only job here is to hide
+ * Blitz-specific chrome (app header, sidebar, canvas behind the doc,
+ * Moe prompt, resize handles) so that Cmd+P produces only the
+ * document itself.
+ */
+
+@media print {
+  body > header,
+  nav[aria-label="Primary"],
+  [data-workspace-canvas],
+  [data-app-sidebar],
+  [data-app-header],
+  [data-doc-panel-header],
+  [data-doc-panel-footer],
+  [data-moe-prompt],
+  [data-panel-resize-handle] {
+    display: none !important;
+  }
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  [data-doc-panel] {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+}

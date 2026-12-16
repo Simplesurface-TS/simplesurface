@@ -1,0 +1,47 @@
+{
+  "excerpts": [
+    "Sentence 0 says the market grew by 0% in the year. Sentence 1 says the market grew by 1% in the year. Sentence 2 says the market grew by 2% in the year. Sentence 3 says the market grew by 3% in the year. Sentence 4 says the market grew by 4% in the year. Sentence 5 says the market grew by 5% in the year. Sentence 6 says the market grew by 6% in the year. Sentence 7 says the market grew by 7% in th"
+  ],
+  "segments": [
+    {
+      "type": "text",
+      "text": "The market grew"
+    },
+    {
+      "type": "cite",
+      "toolUseId": "cite-1",
+      "sourceIds": [
+        "s1"
+      ],
+      "passages": [
+        {
+          "sourceId": "s1",
+          "excerpt": "Sentence 0 says the market grew by 0% in the year. Sentence 1 says the market grew by 1% in the year. Sentence 2 says the market grew by 2% in the year. Sentence 3 says the market grew by 3% in the year. Sentence 4 says the market grew by 4% in the year. Sentence 5 says the market grew by 5% in the year. Sentence 6 says the market grew by 6% in the year. Sentence 7 says the market grew by 7% in th"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": ". It grew again"
+    },
+    {
+      "type": "cite",
+      "toolUseId": "cite-2",
+      "sourceIds": [
+        "s1"
+      ],
+      "page": 3,
+      "passages": [
+        {
+          "sourceId": "s1",
+          "page": 3,
+          "excerpt": "Sentence 0 says the market grew by 0% in the year. Sentence 1 says the market grew by 1% in the year. Sentence 2 says the market grew by 2% in the year. Sentence 3 says the market grew by 3% in the year. Sentence 4 says the market grew by 4% in the year. Sentence 5 says the market grew by 5% in the year. Sentence 6 says the market grew by 6% in the year. Sentence 7 says the market grew by 7% in th"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "."
+    }
+  ]
+}

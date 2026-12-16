@@ -1,0 +1,24 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (0)
+None.
+
+REPORT
+None yet.
+
+PLAN
+No simpledoc, so no plan.
+
+ATTENTION
+The app did not say what is open.
+
+CANVAS
+Open · 1 block. You can place blocks on it.
+
+IMAGES
+Pictures you drew in this chat, oldest first. Each id is for your tools only: never write an id in your answer; name a picture by what it shows.
+- img-1111 · "A lighthouse at dusk" · on the canvas · drawn in answer 1
+- img-2222 · "A market stall" · not on the canvas · drawn in answer 2
+
+THREAD
+2 answers so far.

@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <!-- Sprint 32 (rebrand) — Blitz → Simplesurface display name. -->
+    <title>Simplesurface Bridge</title>
+    <!--
+      plugins.js is served by the OnlyOffice Document Server, not from
+      this web origin. The absolute URL is hard-coded because the DS
+      URL is a deploy-time constant. (If you run against a different
+      DS, update both here and ONLYOFFICE_URL in the API env.)
+      See https://api.onlyoffice.com/docs/plugin-and-macros/getting-started/
+
+      Sprint 32 (rebrand) — fixed stale Cloud Run URL retired in
+      Sprint 11.5. The pre-32 src pointed at
+      `a retired Cloud Run URL` — a Cloud Run
+      Document Server that was decommissioned when the OnlyOffice DS
+      moved to the Compute Engine VM behind the
+      `onlyoffice-staging.simplesurface.ai` Caddy frontend
+      (deploy/cloudbuild.yaml `_ONLYOFFICE_URL`). The stale URL had
+      been silently serving 404s on plugin load — the bridge plugin
+      is `isVisual:false` so the failure was invisible to users but
+      meant any future feature relying on the DS-side plugin runtime
+      would fail. This is a latent bug separate from the rebrand
+      but co-located in the same file, so we land it together rather
+      than chase a one-line follow-up commit.
+    -->
+    <script
+      type="text/javascript"
+      src="https://onlyoffice-staging.simplesurface.ai/sdkjs-plugins/v1/plugins.js"
+    ></script>
+    <script type="text/javascript" src="pluginCode.js"></script>
+  </head>
+  <body></body>
+</html>

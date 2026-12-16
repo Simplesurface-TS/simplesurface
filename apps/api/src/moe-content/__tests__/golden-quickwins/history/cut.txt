@@ -1,0 +1,68 @@
+{
+  "one": {
+    "turnsKept": 3,
+    "turnsCut": 1,
+    "history": [
+      {
+        "role": "user",
+        "text": "[The earliest turn of this chat is not shown: it did not fit.]\n\nQuestion 2? xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "role": "assistant",
+        "text": "[Answer 2]\nAnswer 2."
+      },
+      {
+        "role": "user",
+        "text": "Question 3? xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "role": "assistant",
+        "text": "[Answer 3]\nAnswer 3."
+      },
+      {
+        "role": "user",
+        "text": "Question 4? xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "role": "assistant",
+        "text": "[Answer 4]\nAnswer 4."
+      }
+    ]
+  },
+  "many": {
+    "turnsKept": 2,
+    "turnsCut": 2,
+    "history": [
+      {
+        "role": "user",
+        "text": "[The 2 earliest turns of this chat are not shown: they did not fit.]\n\nQuestion 3? xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "role": "assistant",
+        "text": "[Answer 3]\nAnswer 3."
+      },
+      {
+        "role": "user",
+        "text": "Question 4? xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "role": "assistant",
+        "text": "[Answer 4]\nAnswer 4."
+      }
+    ]
+  },
+  "opensOnAnswer": {
+    "turnsKept": 0,
+    "turnsCut": 4,
+    "history": [
+      {
+        "role": "user",
+        "text": "[The 4 earliest turns of this chat are not shown: they did not fit.]"
+      },
+      {
+        "role": "assistant",
+        "text": "[Answer 4]\nAnswer 4."
+      }
+    ]
+  }
+}

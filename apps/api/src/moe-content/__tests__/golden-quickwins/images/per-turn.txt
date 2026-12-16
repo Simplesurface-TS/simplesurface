@@ -1,0 +1,5 @@
+{
+  "text": "Nothing was drawn. Tell the analyst in these words, and offer what they name: \"That's the most images for now.\" Do not try the same picture again with other words.",
+  "activity": [],
+  "checks": []
+}

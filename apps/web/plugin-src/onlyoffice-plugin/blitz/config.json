@@ -1,0 +1,23 @@
+{
+  "name": "Simplesurface Bridge",
+  "guid": "asc.blitz-bridge-v1-0000-0000-000000000001",
+  "help": "",
+  "baseUrl": "",
+  "variations": [
+    {
+      "description": "Programmatic editing bridge between Simplesurface and OnlyOffice editors.",
+      "url": "index.html",
+      "icons": [],
+      "isViewer": true,
+      "EditorsSupport": ["word", "cell", "slide"],
+      "isVisual": false,
+      "isModal": false,
+      "isInsideMode": false,
+      "initDataType": "none",
+      "initData": "",
+      "buttons": [],
+      "size": [0, 0],
+      "events": ["onDocumentContentReady", "onContextMenuShow", "onContextMenuClick", "onToolbarMenuClick"]
+    }
+  ]
+}

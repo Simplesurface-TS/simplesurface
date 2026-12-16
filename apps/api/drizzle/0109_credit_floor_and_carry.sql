@@ -1,0 +1,37 @@
+-- Migration 0109: floor-and-carry remainder on credit_accounts.
+--
+-- Replaces the CEO-ruled 2026-07-16 "1 credit minimum per billable
+-- settlement" policy (docs/runbooks/credit-rounding-policy.md), which
+-- was itself the overcharge: `estimateCreditsForCost` ceiled every
+-- billable settlement's fractional credits up to at least 1, so a
+-- $0.0008 canvas-summarize call (~0.01 credits with margin) billed a
+-- WHOLE credit every time it settled alone — while the same call
+-- folded into a batch of 30 billed 1 credit total for the batch. Same
+-- work, ~30x apart, decided by which entry point happened to record it.
+--
+-- One nullable-free column: pending_credit_fraction, a NUMERIC in
+-- CREDIT units (never USD), NOT NULL DEFAULT 0. Every existing account
+-- starts at exactly 0 carried remainder — correct, since nothing was
+-- ever carried before this column existed; every settlement up to this
+-- migration already ceiled to a whole number, so there is no fractional
+-- history to backfill.
+--
+-- credit-fraction (not USD) is deliberate: every event already converts
+-- its own provider cost using its own SNAPSHOTTED creditValueUsd before
+-- reaching settlement (mixed-peg-safe, same as the existing
+-- creditFraction summation in lib/credits/metered-usage.ts). A carried
+-- remainder in credit units survives a later re-peg unchanged; a
+-- USD-denominated remainder would need to be re-converted at the NEXT
+-- settlement using an ambiguous choice of peg.
+--
+-- precision 20, scale 10: generous headroom against thousands of tiny
+-- accumulations (a remainder is always in [0, 1)) without floating-point
+-- drift across many settlements on a long-lived account.
+--
+-- Idempotent: ADD COLUMN IF NOT EXISTS; re-running on a caught-up DB is
+-- a no-op. Adding a NOT NULL column WITH a constant DEFAULT is a
+-- metadata-only change on modern Postgres — no full-table rewrite, safe
+-- against the currently-running release.
+
+ALTER TABLE credit_accounts
+  ADD COLUMN IF NOT EXISTS pending_credit_fraction numeric(20, 10) NOT NULL DEFAULT 0;

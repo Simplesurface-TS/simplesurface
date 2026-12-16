@@ -1,0 +1,83 @@
+{
+  "name": "@simplesurface/shared",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./src/index.ts",
+        "default": "./dist/index.js"
+      },
+      "default": "./src/index.ts"
+    },
+    "./types": {
+      "import": {
+        "types": "./src/types/index.ts",
+        "default": "./dist/types/index.js"
+      },
+      "default": "./src/types/index.ts"
+    },
+    "./validation": {
+      "import": {
+        "types": "./src/validation/index.ts",
+        "default": "./dist/validation/index.js"
+      },
+      "default": "./src/validation/index.ts"
+    },
+    "./report-numbers": {
+      "import": {
+        "types": "./src/report-numbers/index.ts",
+        "default": "./dist/report-numbers/index.js"
+      },
+      "default": "./src/report-numbers/index.ts"
+    },
+    "./figures": {
+      "import": {
+        "types": "./src/figures/index.ts",
+        "default": "./dist/figures/index.js"
+      },
+      "default": "./src/figures/index.ts"
+    },
+    "./design": {
+      "import": {
+        "types": "./src/design/index.ts",
+        "default": "./dist/design/index.js"
+      },
+      "default": "./src/design/index.ts"
+    },
+    "./skills": {
+      "import": {
+        "types": "./src/skills/index.ts",
+        "default": "./dist/skills/index.js"
+      },
+      "default": "./src/skills/index.ts"
+    },
+    "./help": {
+      "import": {
+        "types": "./src/help/index.ts",
+        "default": "./dist/help/index.js"
+      },
+      "default": "./src/help/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@simplesurface/tsconfig": "workspace:*",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "turn": {
+    "answer": "Short answer.",
+    "stats": {
+      "rounds": 3,
+      "searches": 0,
+      "reads": 0,
+      "forcedWrite": false
+    },
+    "activity": [
+      "calc: Worked out sum 1 · 2"
+    ]
+  },
+  "calls": [
+    {
+      "max_tokens": 16000,
+      "temperature": 0.6,
+      "tool_choice": "auto",
+      "after": []
+    },
+    {
+      "max_tokens": 16000,
+      "temperature": 0.6,
+      "tool_choice": "auto",
+      "after": [
+        {
+          "role": "assistant",
+          "content": null,
+          "calls": 1
+        },
+        {
+          "role": "tool",
+          "content": "[C1] 1 + 1 = 2, sum 1"
+        }
+      ]
+    },
+    {
+      "max_tokens": 16000,
+      "temperature": 0.6,
+      "tool_choice": "auto",
+      "after": [
+        {
+          "role": "assistant",
+          "content": null,
+          "calls": 1
+        },
+        {
+          "role": "tool",
+          "content": "[C1] 1 + 1 = 2, sum 1"
+        },
+        {
+          "role": "assistant",
+          "content": null
+        },
+        {
+          "role": "user",
+          "content": "Your thinking used the whole allowance and you wrote nothing. Think briefly now: write the answer from what you have."
+        }
+      ]
+    }
+  ]
+}

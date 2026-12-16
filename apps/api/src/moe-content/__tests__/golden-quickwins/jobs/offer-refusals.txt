@@ -1,0 +1,17 @@
+{
+  "noAgent": {
+    "status": 422,
+    "error": "format_unavailable",
+    "message": "Those files can't be made here yet."
+  },
+  "noReport": {
+    "status": 422,
+    "error": "no_report",
+    "message": "There's no simpledoc in this chat yet."
+  },
+  "routeNoReport": {
+    "status": 422,
+    "error": "no_report",
+    "message": "Slides and DOCX files are made from this chat's simpledoc, and there is none yet."
+  }
+}

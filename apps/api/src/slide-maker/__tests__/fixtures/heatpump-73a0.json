@@ -1,0 +1,402 @@
+{
+  "plan": {
+    "version": 1,
+    "cover": true,
+    "title": "UK heat pump installer market",
+    "reader": null,
+    "question": null,
+    "date": "16 October 2026",
+    "asked": 11,
+    "sections": [
+      {
+        "title": "Executive summary",
+        "point": "The UK heat pump installer market is growing fast but remains fragmented and installer-constrained."
+      },
+      {
+        "title": "Market size and growth",
+        "point": "Heat pump installations and installer-services value are rising rapidly from a low base."
+      },
+      {
+        "title": "Leading installers",
+        "point": "A few national players lead a fragmented market, but the installer base is the main constraint."
+      },
+      {
+        "title": "Growth outlook",
+        "point": "Hitting the 2028 target requires sustained growth far above recent rates."
+      }
+    ],
+    "slides": [
+      {
+        "section": "Leading installers",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["bar_ranked"],
+          "headline": "The top 30 installers account for only {R2:n13} of Boiler Upgrade Scheme applications.",
+          "focus": "Top 30 installers",
+          "exhibit": "Share of BUS applications held by top 30 installers",
+          "from": ["R2.p2"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "The top 30 installers account for only {R2:n13} of Boiler Upgrade Scheme applications.",
+          "sowhat": "Scale remains up for grabs as the market expands.",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Share of BUS applications held by top 30 installers",
+              "items": [
+                { "icon": "target", "heading": "Top 30 installers", "text": "{R2:n13}" },
+                {
+                  "icon": "lightbulb",
+                  "heading": "Fragmented market",
+                  "text": "No installer group holds a dominant share of applications in the scheme's first year."
+                },
+                {
+                  "icon": "lightbulb",
+                  "heading": "Long tail",
+                  "text": "The remaining share is spread across many smaller installers, limiting scale advantages."
+                }
+              ]
+            }
+          ],
+          "from": ["R2.p2"],
+          "facts": [
+            {
+              "ref": "R2:n13",
+              "label": "Share of BUS applications held by top 30 installers",
+              "period": "scheme's first year",
+              "unit": "%",
+              "quote": "the top 30 installers accounted for 38.1% of Boiler Upgrade Scheme applications in the scheme's first year"
+            }
+          ]
+        }
+      },
+      {
+        "section": "Leading installers",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["kpi_tiles"],
+          "headline": "Only {R2:n14} certified companies and {R2:n15} installers serve a market needing {R2:n16} by 2028.",
+          "exhibit": "Installer base against 2028 requirement",
+          "from": ["R2.p3"]
+        },
+        "slide": {
+          "skeleton": "panel",
+          "headline": "Only {R2:n14} certified companies and {R2:n15} installers serve a market needing {R2:n16} by 2028.",
+          "takeaways": [
+            { "lead": "Capacity gap", "text": "The installer base is the sector's main constraint on growth." },
+            {
+              "lead": "Scale of shortfall",
+              "text": "Certified installers are about one-eighth of the 2028 requirement."
+            },
+            {
+              "lead": "Certification",
+              "text": "MCS certification limits who can install under the Boiler Upgrade Scheme."
+            }
+          ],
+          "sowhat": "The market can grow only if installer capacity expands alongside demand.",
+          "blocks": [
+            {
+              "type": "kpi_tiles",
+              "title": "Installer base against 2028 requirement",
+              "tiles": [
+                { "value": { "ref": "R2:n14" }, "label": "MCS-certified heat pump installation companies" },
+                { "value": { "ref": "R2:n15" }, "label": "Certified installers" },
+                { "value": { "ref": "R2:n16" }, "label": "Installers needed by 2028" }
+              ]
+            }
+          ],
+          "from": ["R2.p3"],
+          "facts": [
+            {
+              "ref": "R2:n14",
+              "label": "MCS-certified heat pump installation companies",
+              "period": "",
+              "unit": "companies",
+              "quote": "roughly 1,100 MCS-certified heat pump installation companies"
+            },
+            {
+              "ref": "R2:n15",
+              "label": "Certified installers",
+              "period": "",
+              "unit": "installers",
+              "quote": "about 5,000 certified installers"
+            },
+            {
+              "ref": "R2:n16",
+              "label": "Installers needed by 2028",
+              "period": "2028",
+              "unit": "installers",
+              "quote": "an estimated 41,000 needed by 2028"
+            }
+          ]
+        }
+      },
+      {
+        "section": "Growth outlook",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["line"],
+          "headline": "Sales growth slowed from {R1:n13} in 2024 to {R1:n15} in 2025, below the {R1:n18} needed.",
+          "focus": "2025",
+          "exhibit": "Annual heat pump sales growth, 2024-2025, against required pace",
+          "from": ["R1.p3", "R1.p4"]
+        },
+        "slide": {
+          "skeleton": "panel",
+          "headline": "Sales growth slowed from {R1:n13} in 2024 to {R1:n15} in 2025, below the {R1:n18} needed.",
+          "takeaways": [
+            {
+              "lead": "Base effect",
+              "text": "The 2024 jump of {R1:n13} made the 2025 gain of {R1:n15} look modest by comparison."
+            },
+            {
+              "lead": "Required pace",
+              "text": "Aira puts the annual growth needed for the 2028 target at about {R1:n18}."
+            }
+          ],
+          "sowhat": "The slowdown widens the gap to the 2028 target.",
+          "blocks": [
+            {
+              "type": "kpi_tiles",
+              "title": "Annual heat pump sales growth, 2024-2025, against required pace",
+              "tiles": [
+                { "label": "2024 growth", "value": { "ref": "R1:n13" } },
+                { "label": "2025 growth", "value": { "ref": "R1:n15" } },
+                { "label": "Required annual growth", "value": { "ref": "R1:n18" } }
+              ]
+            }
+          ],
+          "from": ["R1.p3", "R1.p4"],
+          "facts": [
+            {
+              "ref": "R1:n13",
+              "label": "Sales growth 2024",
+              "period": "2024",
+              "unit": "%",
+              "quote": "Sales jumped 63% in 2024"
+            },
+            {
+              "ref": "R1:n15",
+              "label": "Sales growth 2025",
+              "period": "2025",
+              "unit": "%",
+              "quote": "then a further 27% in 2025"
+            },
+            {
+              "ref": "R1:n18",
+              "label": "Required annual growth",
+              "period": "2028",
+              "unit": "%",
+              "quote": "Aira estimates the target needs annual growth of about 50%"
+            }
+          ]
+        }
+      },
+      {
+        "section": "Growth outlook",
+        "summary": false,
+        "planned": {
+          "skeleton": "panel",
+          "blocks": ["kpi_tiles"],
+          "headline": "Boiler Upgrade Scheme applications rose {R1:n16} in 2025, signalling continued demand.",
+          "exhibit": "BUS application growth in 2025",
+          "from": ["R1.p3"]
+        },
+        "slide": {
+          "skeleton": "full",
+          "headline": "Boiler Upgrade Scheme applications rose {R1:n16} in 2025, signalling continued demand.",
+          "sowhat": "Demand signals remain positive for installers planning capacity.",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Boiler Upgrade Scheme applications, 2025",
+              "items": [
+                { "icon": "target", "heading": "Growth in applications, 2025", "text": "{R1:n16}" },
+                {
+                  "icon": "lightbulb",
+                  "heading": "Policy support",
+                  "text": "The scheme remains a key driver of demand as installs grow from a low base."
+                },
+                {
+                  "icon": "lightbulb",
+                  "heading": "Slower than sales",
+                  "text": "Applications grew less than the {R1:n15} rise in heat pump sales in 2025."
+                }
+              ]
+            }
+          ],
+          "from": ["R1.p3"],
+          "facts": [
+            {
+              "ref": "R1:n16",
+              "label": "Growth in Boiler Upgrade Scheme applications",
+              "period": "2025",
+              "unit": "%",
+              "quote": "Boiler Upgrade Scheme applications rose 36% [R1:n16] in 2025"
+            }
+          ]
+        }
+      }
+    ],
+    "countNote": "6 planned slides were left out because their facts do not support them as planned.",
+    "dropped": [
+      {
+        "headline": "UK heat pump installs hit a record 125,000 in 2025, yet the market stays far below the 2028 target.",
+        "why": "the sources give 125,000 next to no 2025"
+      },
+      {
+        "headline": "UK heat pump sales jumped {growth 98,468 125,000} in 2025 to a record 125,000 units.",
+        "why": "The slide prints internal ids: take them out"
+      },
+      {
+        "headline": "Installer-services value is roughly £400m, about {share £400m £1.3bn} of the total installed value.",
+        "why": "The slide prints internal ids: take them out"
+      },
+      {
+        "headline": "At 125,000 installs, the market is only about {share 125,000 600,000} of the 2028 target.",
+        "why": "The slide prints internal ids: take them out"
+      },
+      {
+        "headline": "Octopus Energy leads with 10,000 units built, ahead of British Gas and new entrant Aira.",
+        "why": "The slide does not match the schema (blocks.0.items.0.heading: Required)"
+      },
+      {
+        "headline": "The market can grow only if installer capacity expands alongside demand.",
+        "why": "the sources give 1,100 next to no 2025"
+      }
+    ],
+    "untraced": [],
+    "problems": [
+      {
+        "page": 2,
+        "text": "Large empty area: middle band between the three cards and the SO WHAT bar is blank (~40% of slide); expand cards or add a chart."
+      },
+      {
+        "page": 3,
+        "text": "Large empty area below the three stat cards and Key Takeaways box down to the SO WHAT bar (~half the slide is blank)."
+      },
+      {
+        "page": 4,
+        "text": "Large empty area: content ends ~halfway down; blank region between stat cards/takeaways and SO WHAT bar. A growth chart would fit here."
+      },
+      {
+        "page": 5,
+        "text": "Large empty area: same layout as slide 2 — blank band between the three cards and SO WHAT bar covers ~40% of the slide."
+      }
+    ]
+  },
+  "facts": {
+    "title": "UK heat pump installer market — client briefing",
+    "sources": [
+      {
+        "id": "R1",
+        "title": "1 · Market size and growth",
+        "text": "## Market size and growth \n\nThe UK installed a record number of heat pumps in 2025. The government puts sales at 125,000 units, a 27% rise on 2024 [[1]](https://www.gov.uk/government/publications/carbon-budget-and-growth-delivery-plan-heat-and-buildings-factsheet/cbgdp-investor-factsheet-heat-and-buildings-web-accessible), while the Heat Pump Association reports over 110,000 sold [[2]](https://www.gov.uk/government/news/research-reveals-strong-satisfaction-among-heat-pump-trainees). MCS-certified installations alone passed over 60,000 in 2025, the most ever [[3]](https://mcscertified.com/the-2025-low-carbon-landscape/).\n\nOn value, heat pumps are about 15% of the £1.48bn UK residential central-heating market, roughly £222m of equipment [[4]](https://barbour-abi.com/uk-residential-heating-market-hit-1-48bn-2025-driven-low-carbon-growth/). Using the MCS average installed cost of £12,088 [[5]](https://doi.org/10.1016/j.isci.2025.111784), 110,000 installs imply a total installed value of about £1.3bn. The installation and labour component, at £3,680 per job [[6]](https://doi.org/10.2139/ssrn.4837627), is roughly £400m — an estimate of the installer-services market.\n\nGrowth has been rapid but from a low base. Sales jumped 63% in 2024 to 98,468 units [[7]](https://iifiir.org/en/news/uk-record-sales-of-heat-pumps-in-2024), then a further 27% in 2025 [[1]](https://www.gov.uk/government/publications/carbon-budget-and-growth-delivery-plan-heat-and-buildings-factsheet/cbgdp-investor-factsheet-heat-and-buildings-web-accessible). Boiler Upgrade Scheme applications rose 36% in 2025 [[2]](https://www.gov.uk/government/news/research-reveals-strong-satisfaction-among-heat-pump-trainees).\n\nEven at that pace the market is far short of the government's 600,000-a-year target for 2028 [[8]](https://link.springer.com/article/10.1007/s43979-024-00084-w). Aira estimates the target needs annual growth of about 50% [[9]](https://www.installeronline.co.uk/heating/uk-on-track-for-600000-heat-pump-installs-by-2028-aira-research-finds/).",
+        "publisher": "UK heat pump installer market — client briefing"
+      },
+      {
+        "id": "R2",
+        "title": "2 · Leading installers",
+        "text": "## Leading installers \n\nThe UK heat pump installation market is fragmented but consolidating around a few national players. Octopus Energy is the largest UK heat pump installer, marked its 10,000th Cosy unit and received more than 200,000 heat pump enquiries in 2024 [[10]](https://www.acrjournal.uk/heat-pumps/anew-installer-partnership-programme-octopus-energy/), [[11]](https://octopus.energy/press/more-news-press-releases/pump-it-up-octopus-energy-celebrates-10-000th-cosy-heat-pump-made-in-northern-ireland/), [[12]](https://octopus.energy/press/hot-property-200000-homeowners-eye-octopus-heat-pumps/). British Gas was an early leader, claiming more heat pumps than any other company in 2023 with over 2,300 installed by January of that year [[13]](https://www.centrica.com/media-centre/news/2023/british-gas-to-drive-demand-for-heat-pumps-with-lowest-price-guarantee/). Aira, a Swedish entrant that arrived in late 2023, has committed £300m to the UK and targets 1 million homes and up to 8,000 jobs [[14]](https://renewableenergyinstaller.co.uk/2025/03/how-aira-is-working-with-installers-to-slash-uk-emissions/), [[15]](https://www.hvnplus.co.uk/news/aira-and-hive-combine-to-supercharge-heat-pump-uptake-17-02-2025/).\n\n\n\n| Installer | Position | Source |\n| --- | --- | --- |\n| Octopus Energy | Largest UK heat pump installer; 10,000th Cosy unit built; 200,000+ enquiries in 2024 | [10], [11], [12] |\n| British Gas | Early leader, \"more heat pumps than any other company\" (2023); 2,300+ installed by Jan 2023 | [13] |\n| Aira | Swedish entrant (late 2023), £300m UK investment, targets 1m homes and up to 8,000 jobs | [14], [15] |\n\nConcentration remains modest: the top 30 installers accounted for 38.1% of Boiler Upgrade Scheme applications in the scheme's first year [[16]](https://www.ofgem.gov.uk/sites/default/files/2023-07/BUS%20Annual%20Report%20-%202022-23.pdf).\n\nThe installer base is the sector's main constraint. There are roughly 1,100 MCS-certified heat pump installation companies [[8]](https://link.springer.com/article/10.1007/s43979-024-00084-w), [[17]](https://doi.org/10.1007/978-3-031-67583-6_9) and about 5,000 certified installers, against an estimated 41,000 needed by 2028 [[18]](https://www.airahome.com/en-gb/news/aira-academy-one-year-sheffield-training).",
+        "publisher": "UK heat pump installer market — client briefing"
+      }
+    ],
+    "citations": [
+      {
+        "n": 1,
+        "title": "CBGDP investor factsheet: Heat and buildings (web accessible) - GOV.UK",
+        "url": "https://www.gov.uk/government/publications/carbon-budget-and-growth-delivery-plan-heat-and-buildings-factsheet/cbgdp-investor-factsheet-heat-and-buildings-web-accessible"
+      },
+      {
+        "n": 2,
+        "title": "Research reveals strong satisfaction among heat pump trainees - GOV.UK",
+        "url": "https://www.gov.uk/government/news/research-reveals-strong-satisfaction-among-heat-pump-trainees"
+      },
+      {
+        "n": 3,
+        "title": "The 2025 Low Carbon Landscape - MCS",
+        "url": "https://mcscertified.com/the-2025-low-carbon-landscape/"
+      },
+      {
+        "n": 4,
+        "title": "UK Residential Heating Market Growth- Barbour ABI",
+        "url": "https://barbour-abi.com/uk-residential-heating-market-hit-1-48bn-2025-driven-low-carbon-growth/"
+      },
+      {
+        "n": 5,
+        "title": "Total cost of ownership of heat pumps and policy choice: The case of Great Britain",
+        "url": "https://doi.org/10.1016/j.isci.2025.111784"
+      },
+      {
+        "n": 6,
+        "title": "Jobs, Skills and Regional Implications of the Low Carbon Residential Heat Transition in the UK",
+        "url": "https://doi.org/10.2139/ssrn.4837627"
+      },
+      {
+        "n": 7,
+        "title": "UK: record sales of heat pumps in 2024 | 2025/02/07",
+        "url": "https://iifiir.org/en/news/uk-record-sales-of-heat-pumps-in-2024"
+      },
+      {
+        "n": 8,
+        "title": "Increasing heat pump adoption: analysing multiple perspectives on preparing homes for heat pumps in the UK | Carbon Neutrality | Springer Nature Link",
+        "url": "https://link.springer.com/article/10.1007/s43979-024-00084-w"
+      },
+      {
+        "n": 9,
+        "title": "UK on track for 600,000 heat pump installs by 2028, Aira research finds - Installer Online",
+        "url": "https://www.installeronline.co.uk/heating/uk-on-track-for-600000-heat-pump-installs-by-2028-aira-research-finds/"
+      },
+      {
+        "n": 10,
+        "title": "Octopus Energy fires up heat pump rollout with new installer partnership programme - ACR Journal",
+        "url": "https://www.acrjournal.uk/heat-pumps/anew-installer-partnership-programme-octopus-energy/"
+      },
+      {
+        "n": 11,
+        "title": "Pump it up! Octopus Energy celebrates 10,000th Cosy heat pump made in Northern Ireland | Octopus Energy",
+        "url": "https://octopus.energy/press/more-news-press-releases/pump-it-up-octopus-energy-celebrates-10-000th-cosy-heat-pump-made-in-northern-ireland/"
+      },
+      {
+        "n": 12,
+        "title": "Hot property: 200,000 homeowners eye Octopus’ heat pumps | Octopus Energy",
+        "url": "https://octopus.energy/press/hot-property-200000-homeowners-eye-octopus-heat-pumps/"
+      },
+      {
+        "n": 13,
+        "title": "British Gas to Drive Demand for Heat Pumps with Lowest Price Guarantee",
+        "url": "https://www.centrica.com/media-centre/news/2023/british-gas-to-drive-demand-for-heat-pumps-with-lowest-price-guarantee/"
+      },
+      {
+        "n": 14,
+        "title": "How Aira is working with installers to slash UK emissions  - Heat Pumps & Renewables",
+        "url": "https://renewableenergyinstaller.co.uk/2025/03/how-aira-is-working-with-installers-to-slash-uk-emissions/"
+      },
+      {
+        "n": 15,
+        "title": "Aira and Hive combine services to ‘supercharge’ heat pump uptake - Heating and Ventilation News",
+        "url": "https://www.hvnplus.co.uk/news/aira-and-hive-combine-to-supercharge-heat-pump-uptake-17-02-2025/"
+      },
+      {
+        "n": 16,
+        "title": "BUS Annual Report - 2022-23",
+        "url": "https://www.ofgem.gov.uk/sites/default/files/2023-07/BUS%20Annual%20Report%20-%202022-23.pdf"
+      },
+      {
+        "n": 17,
+        "title": "Policy, Market, and Skills Barriers to Heat Pump Deployment in the United Kingdom",
+        "url": "https://doi.org/10.1007/978-3-031-67583-6_9"
+      },
+      {
+        "n": 18,
+        "title": "Aira marks first year of its green skills training academy with Toby Perkins MP",
+        "url": "https://www.airahome.com/en-gb/news/aira-academy-one-year-sheffield-training"
+      }
+    ],
+    "checkNotes": 1
+  }
+}

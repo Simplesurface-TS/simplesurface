@@ -1,0 +1,16 @@
+{
+  "recordedAt": "2026-09-27T07:27:43.820Z",
+  "instruction": "Add a section on prices and one on the charging and dealer network; drop the policy section's detail into the outlook.",
+  "model": "deepseek-v4-flash",
+  "usd": 0.00006789,
+  "ms": 1203,
+  "reply": {
+    "subject": "electric two-wheelers",
+    "title": "India Electric Two-Wheeler Market Outlook to 2030",
+    "region": "India",
+    "period": "FY2020-FY2030",
+    "currency": "INR",
+    "optional": ["prices", "distribution"],
+    "place": ["market-size", "competitive-landscape", "policy-regulation"]
+  }
+}

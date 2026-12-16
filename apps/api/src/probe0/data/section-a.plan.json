@@ -1,0 +1,1028 @@
+{
+  "asOf": "2026-09-24",
+  "title": "Containerboard market",
+  "section": "market",
+  "definitions": {
+    "demand": {
+      "definition": "Global demand (apparent consumption) for containerboard (linerboard and fluting/medium): a calendar-year total, in million tonnes.",
+      "notThis": [
+        "containerboard production capacity",
+        "total paper and board demand or production",
+        "corrugated box shipments or area",
+        "a market value in currency"
+      ]
+    },
+    "cost_share_fibre": {
+      "definition": "Fibre (recovered paper such as OCC, and virgin fibre) as a share of the total cost of producing containerboard in the region named in the label, in % of total production cost, for the year.",
+      "notThis": [
+        "a fibre cost in currency per tonne or per 1000 boxes",
+        "a share for pulp, boxboard or all paper and board",
+        "a cost increase or inflation rate",
+        "a global share, or one for another year",
+        "raw materials in general, where fibre is not separated"
+      ]
+    },
+    "cost_share_energy": {
+      "definition": "Energy (fuel, gas and power) as a share of the total cost of producing containerboard in the region named in the label, in % of total production cost, for the year.",
+      "notThis": [
+        "a energy cost in currency per tonne or per 1000 boxes",
+        "a share for pulp, boxboard or all paper and board",
+        "a cost increase or inflation rate",
+        "a global share, or one for another year"
+      ]
+    },
+    "cost_share_labour": {
+      "definition": "Labour as a share of the total cost of producing containerboard in the region named in the label, in % of total production cost, for the year.",
+      "notThis": [
+        "a labour cost in currency per tonne or per 1000 boxes",
+        "a share for pulp, boxboard or all paper and board",
+        "a cost increase or inflation rate",
+        "a global share, or one for another year"
+      ]
+    },
+    "cost_share_chemicals": {
+      "definition": "Chemicals as a share of the total cost of producing containerboard in the region named in the label, in % of total production cost, for the year.",
+      "notThis": [
+        "a chemicals cost in currency per tonne or per 1000 boxes",
+        "a share for pulp, boxboard or all paper and board",
+        "a cost increase or inflation rate",
+        "a global share, or one for another year"
+      ]
+    },
+    "cost_share_freight": {
+      "definition": "Freight and distribution as a share of the total cost of producing containerboard in the region named in the label, in % of total production cost, for the year.",
+      "notThis": [
+        "a freight cost in currency per tonne or per 1000 boxes",
+        "a share for pulp, boxboard or all paper and board",
+        "a cost increase or inflation rate",
+        "a global share, or one for another year"
+      ]
+    },
+    "cost_share_other": {
+      "definition": "Every cost other than fibre, energy, labour, chemicals and freight as a share of the total cost of producing containerboard in the region named in the label, in % of total production cost, for the year.",
+      "notThis": [
+        "a other cost in currency per tonne or per 1000 boxes",
+        "a share for pulp, boxboard or all paper and board",
+        "a cost increase or inflation rate",
+        "a global share, or one for another year"
+      ]
+    },
+    "trade_volume": {
+      "definition": "Containerboard tonnage shipped from the origin region to the destination region named in the label (that lane only): a calendar-year total, in thousand tonnes.",
+      "notThis": [
+        "a region's total imports or exports from or to all origins",
+        "all paper and board, or case materials in general",
+        "a share of a region's exports",
+        "one mill's or company's shipments"
+      ]
+    },
+    "trade_volume_change": {
+      "definition": "The % change on the previous calendar year in containerboard tonnage shipped on the lane named in the label (origin to destination).",
+      "notThis": [
+        "the change in a region's total imports or exports from all origins",
+        "the change for all paper and board",
+        "a part-year change (e.g. January to September)"
+      ]
+    },
+    "gas_price": {
+      "definition": "The European benchmark natural gas price (Dutch TTF) averaged over the quarter named in the label, in EUR/MWh or US$/MMBtu.",
+      "notThis": [
+        "a single day's or month's price",
+        "a US (Henry Hub) or Asian (JKM) gas price",
+        "an electricity price"
+      ]
+    },
+    "occ_price": {
+      "definition": "The European price of recovered fibre OCC (old corrugated containers) averaged over the quarter named in the label, in EUR per tonne.",
+      "notThis": [
+        "a single month's or point-in-time price",
+        "a UK export price in GBP",
+        "one country's contract price for one month"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.demand:demand:2021",
+      "exhibitId": "market.demand",
+      "targetId": "T1",
+      "label": "Global demand 2021–2027 · Demand · 2021",
+      "concept": "demand",
+      "measure": "level",
+      "units": ["Mt", "kt", "t", "million tonnes", "metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2021",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.demand:demand:2022",
+      "exhibitId": "market.demand",
+      "targetId": "T1",
+      "label": "Global demand 2021–2027 · Demand · 2022",
+      "concept": "demand",
+      "measure": "level",
+      "units": ["Mt", "kt", "t", "million tonnes", "metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.demand:demand:2023",
+      "exhibitId": "market.demand",
+      "targetId": "T1",
+      "label": "Global demand 2021–2027 · Demand · 2023",
+      "concept": "demand",
+      "measure": "level",
+      "units": ["Mt", "kt", "t", "million tonnes", "metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.demand:demand:2024",
+      "exhibitId": "market.demand",
+      "targetId": "T1",
+      "label": "Global demand 2021–2027 · Demand · 2024",
+      "concept": "demand",
+      "measure": "level",
+      "units": ["Mt", "kt", "t", "million tonnes", "metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.demand:demand:2025",
+      "exhibitId": "market.demand",
+      "targetId": "T1",
+      "label": "Global demand 2021–2027 · Demand · 2025",
+      "concept": "demand",
+      "measure": "level",
+      "units": ["Mt", "kt", "t", "million tonnes", "metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.demand:demand:2026",
+      "exhibitId": "market.demand",
+      "targetId": "T1",
+      "label": "Global demand 2021–2027 · Demand · 2026",
+      "concept": "demand",
+      "measure": "level",
+      "units": ["Mt", "kt", "t", "million tonnes", "metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2026",
+      "granularity": "year",
+      "forecast": true,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.demand:demand:2027",
+      "exhibitId": "market.demand",
+      "targetId": "T1",
+      "label": "Global demand 2021–2027 · Demand · 2027",
+      "concept": "demand",
+      "measure": "level",
+      "units": ["Mt", "kt", "t", "million tonnes", "metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2027",
+      "granularity": "year",
+      "forecast": true,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:fibre:europe",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T2",
+      "label": "Cost structure · Fibre · Europe",
+      "concept": "cost_share_fibre",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "europe",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:energy:europe",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T2",
+      "label": "Cost structure · Energy · Europe",
+      "concept": "cost_share_energy",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "europe",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:labour:europe",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T2",
+      "label": "Cost structure · Labour · Europe",
+      "concept": "cost_share_labour",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "europe",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:chemicals:europe",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T2",
+      "label": "Cost structure · Chemicals · Europe",
+      "concept": "cost_share_chemicals",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "europe",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:freight:europe",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T2",
+      "label": "Cost structure · Freight · Europe",
+      "concept": "cost_share_freight",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "europe",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:other:europe",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T2",
+      "label": "Cost structure · Other · Europe",
+      "concept": "cost_share_other",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "europe",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:fibre:north_america",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T3",
+      "label": "Cost structure · Fibre · North America",
+      "concept": "cost_share_fibre",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "north_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:energy:north_america",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T3",
+      "label": "Cost structure · Energy · North America",
+      "concept": "cost_share_energy",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "north_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:labour:north_america",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T3",
+      "label": "Cost structure · Labour · North America",
+      "concept": "cost_share_labour",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "north_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:chemicals:north_america",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T3",
+      "label": "Cost structure · Chemicals · North America",
+      "concept": "cost_share_chemicals",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "north_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:freight:north_america",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T3",
+      "label": "Cost structure · Freight · North America",
+      "concept": "cost_share_freight",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "north_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:other:north_america",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T3",
+      "label": "Cost structure · Other · North America",
+      "concept": "cost_share_other",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "north_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:fibre:asia",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T4",
+      "label": "Cost structure · Fibre · Asia",
+      "concept": "cost_share_fibre",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "asia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:energy:asia",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T4",
+      "label": "Cost structure · Energy · Asia",
+      "concept": "cost_share_energy",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "asia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:labour:asia",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T4",
+      "label": "Cost structure · Labour · Asia",
+      "concept": "cost_share_labour",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "asia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:chemicals:asia",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T4",
+      "label": "Cost structure · Chemicals · Asia",
+      "concept": "cost_share_chemicals",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "asia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:freight:asia",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T4",
+      "label": "Cost structure · Freight · Asia",
+      "concept": "cost_share_freight",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "asia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.cost_structure:other:asia",
+      "exhibitId": "market.cost_structure",
+      "targetId": "T4",
+      "label": "Cost structure · Other · Asia",
+      "concept": "cost_share_other",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "asia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.trade:eu_asia:volume",
+      "exhibitId": "market.trade",
+      "targetId": "T5",
+      "label": "Trade flows · Europe to Asia · Volume 2025 (kt)",
+      "concept": "trade_volume",
+      "measure": "level",
+      "units": ["kt", "thousand tonnes"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "Europe",
+        "to": "Asia"
+      },
+      "signed": false
+    },
+    {
+      "id": "market.trade:eu_asia:change",
+      "exhibitId": "market.trade",
+      "targetId": "T5",
+      "label": "Trade flows · Europe to Asia · Change on 2024",
+      "concept": "trade_volume_change",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "Europe",
+        "to": "Asia"
+      },
+      "signed": true
+    },
+    {
+      "id": "market.trade:asia_na:volume",
+      "exhibitId": "market.trade",
+      "targetId": "T6",
+      "label": "Trade flows · Asia to North America · Volume 2025 (kt)",
+      "concept": "trade_volume",
+      "measure": "level",
+      "units": ["kt", "thousand tonnes"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "Asia",
+        "to": "North America"
+      },
+      "signed": false
+    },
+    {
+      "id": "market.trade:asia_na:change",
+      "exhibitId": "market.trade",
+      "targetId": "T6",
+      "label": "Trade flows · Asia to North America · Change on 2024",
+      "concept": "trade_volume_change",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "Asia",
+        "to": "North America"
+      },
+      "signed": true
+    },
+    {
+      "id": "market.trade:na_latam:volume",
+      "exhibitId": "market.trade",
+      "targetId": "T7",
+      "label": "Trade flows · North America to Latin America · Volume 2025 (kt)",
+      "concept": "trade_volume",
+      "measure": "level",
+      "units": ["kt", "thousand tonnes"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "North America",
+        "to": "Latin America"
+      },
+      "signed": false
+    },
+    {
+      "id": "market.trade:na_latam:change",
+      "exhibitId": "market.trade",
+      "targetId": "T7",
+      "label": "Trade flows · North America to Latin America · Change on 2024",
+      "concept": "trade_volume_change",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "North America",
+        "to": "Latin America"
+      },
+      "signed": true
+    },
+    {
+      "id": "market.trade:eu_africa:volume",
+      "exhibitId": "market.trade",
+      "targetId": "T8",
+      "label": "Trade flows · Europe to Africa · Volume 2025 (kt)",
+      "concept": "trade_volume",
+      "measure": "level",
+      "units": ["kt", "thousand tonnes"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "Europe",
+        "to": "Africa"
+      },
+      "signed": false
+    },
+    {
+      "id": "market.trade:eu_africa:change",
+      "exhibitId": "market.trade",
+      "targetId": "T8",
+      "label": "Trade flows · Europe to Africa · Change on 2024",
+      "concept": "trade_volume_change",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": {
+        "from": "Europe",
+        "to": "Africa"
+      },
+      "signed": true
+    },
+    {
+      "id": "market.energy:gas:Q2 2025",
+      "exhibitId": "market.energy",
+      "targetId": "T9",
+      "label": "Energy and fibre costs · Natural gas · Q2 2025",
+      "concept": "gas_price",
+      "measure": "price",
+      "units": ["EUR/MWh", "USD/MMBtu"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q2 2025",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:gas:Q3 2025",
+      "exhibitId": "market.energy",
+      "targetId": "T9",
+      "label": "Energy and fibre costs · Natural gas · Q3 2025",
+      "concept": "gas_price",
+      "measure": "price",
+      "units": ["EUR/MWh", "USD/MMBtu"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q3 2025",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:gas:Q4 2025",
+      "exhibitId": "market.energy",
+      "targetId": "T9",
+      "label": "Energy and fibre costs · Natural gas · Q4 2025",
+      "concept": "gas_price",
+      "measure": "price",
+      "units": ["EUR/MWh", "USD/MMBtu"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q4 2025",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:gas:Q1 2026",
+      "exhibitId": "market.energy",
+      "targetId": "T9",
+      "label": "Energy and fibre costs · Natural gas · Q1 2026",
+      "concept": "gas_price",
+      "measure": "price",
+      "units": ["EUR/MWh", "USD/MMBtu"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q1 2026",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:gas:Q2 2026",
+      "exhibitId": "market.energy",
+      "targetId": "T9",
+      "label": "Energy and fibre costs · Natural gas · Q2 2026",
+      "concept": "gas_price",
+      "measure": "price",
+      "units": ["EUR/MWh", "USD/MMBtu"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q2 2026",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:gas:Q3 2026",
+      "exhibitId": "market.energy",
+      "targetId": "T9",
+      "label": "Energy and fibre costs · Natural gas · Q3 2026",
+      "concept": "gas_price",
+      "measure": "price",
+      "units": ["EUR/MWh", "USD/MMBtu"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q3 2026",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:occ:Q2 2025",
+      "exhibitId": "market.energy",
+      "targetId": "T10",
+      "label": "Energy and fibre costs · Recovered fibre (OCC) · Q2 2025",
+      "concept": "occ_price",
+      "measure": "price",
+      "units": ["EUR/t", "USD/t"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q2 2025",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:occ:Q3 2025",
+      "exhibitId": "market.energy",
+      "targetId": "T10",
+      "label": "Energy and fibre costs · Recovered fibre (OCC) · Q3 2025",
+      "concept": "occ_price",
+      "measure": "price",
+      "units": ["EUR/t", "USD/t"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q3 2025",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:occ:Q4 2025",
+      "exhibitId": "market.energy",
+      "targetId": "T10",
+      "label": "Energy and fibre costs · Recovered fibre (OCC) · Q4 2025",
+      "concept": "occ_price",
+      "measure": "price",
+      "units": ["EUR/t", "USD/t"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q4 2025",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:occ:Q1 2026",
+      "exhibitId": "market.energy",
+      "targetId": "T10",
+      "label": "Energy and fibre costs · Recovered fibre (OCC) · Q1 2026",
+      "concept": "occ_price",
+      "measure": "price",
+      "units": ["EUR/t", "USD/t"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q1 2026",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:occ:Q2 2026",
+      "exhibitId": "market.energy",
+      "targetId": "T10",
+      "label": "Energy and fibre costs · Recovered fibre (OCC) · Q2 2026",
+      "concept": "occ_price",
+      "measure": "price",
+      "units": ["EUR/t", "USD/t"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q2 2026",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.energy:occ:Q3 2026",
+      "exhibitId": "market.energy",
+      "targetId": "T10",
+      "label": "Energy and fibre costs · Recovered fibre (OCC) · Q3 2026",
+      "concept": "occ_price",
+      "measure": "price",
+      "units": ["EUR/t", "USD/t"],
+      "currencies": ["EUR", "USD"],
+      "region": "europe",
+      "period": "Q3 2026",
+      "granularity": "quarter",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.demand:demand:2021",
+        "market.demand:demand:2022",
+        "market.demand:demand:2023",
+        "market.demand:demand:2024",
+        "market.demand:demand:2025",
+        "market.demand:demand:2026",
+        "market.demand:demand:2027"
+      ],
+      "queries": [
+        "global containerboard demand million tonnes 2021 2025 forecast 2027",
+        "world containerboard consumption outlook 2026 2027"
+      ],
+      "highlightQuery": "containerboard demand global million tonnes 2021 2025 2026 2027"
+    },
+    {
+      "id": "T2",
+      "fieldIds": [
+        "market.cost_structure:fibre:europe",
+        "market.cost_structure:energy:europe",
+        "market.cost_structure:labour:europe",
+        "market.cost_structure:chemicals:europe",
+        "market.cost_structure:freight:europe",
+        "market.cost_structure:other:europe"
+      ],
+      "queries": [
+        "containerboard Europe production cost breakdown fibre energy labour share 2025",
+        "corrugated Europe cost structure percent of total cost 2025"
+      ],
+      "highlightQuery": "cost structure Europe fibre energy labour chemicals freight other percent 2025"
+    },
+    {
+      "id": "T3",
+      "fieldIds": [
+        "market.cost_structure:fibre:north_america",
+        "market.cost_structure:energy:north_america",
+        "market.cost_structure:labour:north_america",
+        "market.cost_structure:chemicals:north_america",
+        "market.cost_structure:freight:north_america",
+        "market.cost_structure:other:north_america"
+      ],
+      "queries": [
+        "containerboard North America production cost breakdown fibre energy labour share 2025",
+        "corrugated North America cost structure percent of total cost 2025"
+      ],
+      "highlightQuery": "cost structure North America fibre energy labour chemicals freight other percent 2025"
+    },
+    {
+      "id": "T4",
+      "fieldIds": [
+        "market.cost_structure:fibre:asia",
+        "market.cost_structure:energy:asia",
+        "market.cost_structure:labour:asia",
+        "market.cost_structure:chemicals:asia",
+        "market.cost_structure:freight:asia",
+        "market.cost_structure:other:asia"
+      ],
+      "queries": [
+        "containerboard Asia production cost breakdown fibre energy labour share 2025",
+        "corrugated Asia cost structure percent of total cost 2025"
+      ],
+      "highlightQuery": "cost structure Asia fibre energy labour chemicals freight other percent 2025"
+    },
+    {
+      "id": "T5",
+      "fieldIds": ["market.trade:eu_asia:volume", "market.trade:eu_asia:change"],
+      "queries": [
+        "containerboard exports Europe to Asia 2025 thousand tonnes",
+        "kraftliner testliner trade Europe Asia 2025 change"
+      ],
+      "highlightQuery": "containerboard exports Europe Asia thousand tonnes change 2025"
+    },
+    {
+      "id": "T6",
+      "fieldIds": ["market.trade:asia_na:volume", "market.trade:asia_na:change"],
+      "queries": [
+        "containerboard exports Asia to North America 2025 thousand tonnes",
+        "kraftliner testliner trade Asia North America 2025 change"
+      ],
+      "highlightQuery": "containerboard exports Asia North America thousand tonnes change 2025"
+    },
+    {
+      "id": "T7",
+      "fieldIds": ["market.trade:na_latam:volume", "market.trade:na_latam:change"],
+      "queries": [
+        "containerboard exports North America to Latin America 2025 thousand tonnes",
+        "kraftliner testliner trade North America Latin America 2025 change"
+      ],
+      "highlightQuery": "containerboard exports North America Latin America thousand tonnes change 2025"
+    },
+    {
+      "id": "T8",
+      "fieldIds": ["market.trade:eu_africa:volume", "market.trade:eu_africa:change"],
+      "queries": [
+        "containerboard exports Europe to Africa 2025 thousand tonnes",
+        "kraftliner testliner trade Europe Africa 2025 change"
+      ],
+      "highlightQuery": "containerboard exports Europe Africa thousand tonnes change 2025"
+    },
+    {
+      "id": "T9",
+      "fieldIds": [
+        "market.energy:gas:Q2 2025",
+        "market.energy:gas:Q3 2025",
+        "market.energy:gas:Q4 2025",
+        "market.energy:gas:Q1 2026",
+        "market.energy:gas:Q2 2026",
+        "market.energy:gas:Q3 2026"
+      ],
+      "queries": ["TTF natural gas price quarterly average 2025 2026", "European gas price Q3 2026 average EUR/MWh"],
+      "highlightQuery": "TTF gas price EUR/MWh quarterly 2025 2026"
+    },
+    {
+      "id": "T10",
+      "fieldIds": [
+        "market.energy:occ:Q2 2025",
+        "market.energy:occ:Q3 2025",
+        "market.energy:occ:Q4 2025",
+        "market.energy:occ:Q1 2026",
+        "market.energy:occ:Q2 2026",
+        "market.energy:occ:Q3 2026"
+      ],
+      "queries": [
+        "OCC recovered paper price Europe quarterly 2025 2026",
+        "old corrugated containers price Europe 2026 EUR per tonne"
+      ],
+      "highlightQuery": "OCC recovered fibre price EUR per tonne quarterly 2025 2026"
+    }
+  ],
+  "exhibits": ["market.demand", "market.cost_structure", "market.trade", "market.energy"]
+}

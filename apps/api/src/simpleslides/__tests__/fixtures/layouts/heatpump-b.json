@@ -1,0 +1,3684 @@
+{
+  "deck": {
+    "kind": "simpleslides",
+    "v": 2,
+    "theme": "classic",
+    "title": "European residential heat pump market 2025–2030",
+    "css": "\n\n\n\n:root{--ground:#FFFFFF;--panel:#F2F5F9;--tint:#E6F4F2;--title:#14264A;--ink:#0F1B33;--body:#2B3547;--muted:#5B6576;--faint:#6E7787;--accent:#1F9A90;--accent-ink:#11766D;--highlight:#F5B83D;--bad:#C8423B;--rule:#D5DAE2;--grid:#E8EBF0;--grey:#B7BFCA;--track:#E8EBF0;--lead:#1F9A90;--series2:#2A5B9A;--series3:#E3A53F;--band:#14264A;--d-ground:#0B1730;--d-ground-to:#14264A;--d-panel:#1A2D52;--d-title:#FFFFFF;--d-body:#C8D2E2;--d-muted:#93A3BF;--d-faint:#8E9CB8;--d-accent:#3FC7B9;--d-rule:#2C4068;--d-lead:#3FC7B9;--d-context:#4A5F86;--d-track:#1A2D52;--paper:var(--ground);--eyebrow:var(--accent-ink);--band-ink:var(--d-title);--ss-font-text:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;--ss-font-mono:\"IBM Plex Mono\", \"Courier New\", monospace;--ss-size-xs:12px;--ss-size-s:14px;--ss-size-m:16px;--ss-size-l:20px;--ss-size-xl:36px;--ss-size-xxl:56px}\n*{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:var(--ground)}\nbody{width:1280px;height:720px;overflow:hidden;font-family:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;font-weight:400;color:var(--body);font-size:16px;line-height:1.45;font-kerning:none;-webkit-font-smoothing:antialiased}\n.ss-slide{position:relative;width:1280px;height:720px;overflow:hidden;padding:36px 64px 60px;display:flex;flex-direction:column;background:var(--ground)}\n.ss-ground-dark{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to))}\n.ss-head{flex:0 0 auto}\n.ss-labelrow{display:flex;justify-content:space-between;align-items:center;gap:24px;height:27px;border-bottom:1px solid var(--grid);font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;line-height:1.4;letter-spacing:0.16em;text-transform:none;white-space:nowrap;overflow:hidden}\n.ss-lab{color:var(--accent-ink);min-width:0;overflow:hidden;text-overflow:ellipsis}\n.ss-n{color:var(--faint);margin-right:1.2em}\n.ss-marker{color:var(--faint);flex:0 0 auto}\n.ss-title{margin:22px 0 0;font-size:38px;line-height:1.12;font-weight:300;letter-spacing:-.022em;color:var(--title);max-width:1152px;text-wrap:balance}\n.ss-title em{font-style:normal;font-weight:600;color:var(--accent)}\n.ss-body{position:relative;contain:paint;margin-top:22px;flex:1 1 auto;min-height:0;width:1152px;max-height:468px;overflow:hidden;display:flex;flex-direction:column;gap:16px}\n.ss-foot{position:absolute;left:64px;right:64px;bottom:0;height:48px;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:32px;border-top:1px solid var(--grid);padding:6px 0;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:1.35;letter-spacing:.02em;color:var(--faint)}\n.ss-source{flex:1 1 auto;min-width:0;max-height:30px;overflow:hidden}\n.ss-page{flex:0 0 auto;white-space:nowrap}\n.ss-fit{display:flex;flex-direction:column;gap:16px;flex:none;transform-origin:0 0}\n.ss-body p,.ss-body blockquote,.ss-body figure,.ss-body figcaption{margin:0}\n:where(.ss-body) h2,:where(.ss-body) h3,:where(.ss-body) h4{margin:0;color:var(--title);font-size:20px;line-height:1.25;font-weight:600}\n.ss-body b,.ss-body strong{font-weight:600;color:var(--ink)}\n.ss-body ul,.ss-body ol{margin:0;padding-left:22px}\n.ss-body li+li{margin-top:6px}\n.ss-row{display:flex;gap:24px;min-height:0}\n.ss-col{display:flex;flex-direction:column;gap:14px;min-width:0}\n.ss-grow{flex:1 1 0;min-width:0}\n.ss-grid-2,.ss-grid-3,.ss-grid-4{display:grid;gap:18px}\n.ss-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}\n.ss-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}\n.ss-grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}\n.ss-mono{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;letter-spacing:.02em}\n.ss-kicker{margin:0;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;line-height:1.4;letter-spacing:.16em;text-transform:none;color:var(--accent-ink)}\n.ss-card{background:var(--panel);border-top:3px solid var(--rule);padding:20px 22px;display:flex;flex-direction:column;gap:8px}\n.ss-card.ss-accent{border-top-color:var(--accent)}\n.ss-panel{border-left:3px solid var(--title);padding:6px 0 6px 18px;display:flex;flex-direction:column;gap:8px}\n.ss-tint{background:var(--tint)}\n.ss-dark{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:var(--band)}\n.ss-ground-dark .ss-dark{background:var(--d-panel)}\n.ss-card.ss-dark{border-top-color:var(--accent)}\n.ss-tile{background:var(--panel);border-top:3px solid var(--grey);padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:6px}\n.ss-tile.ss-accent{border-top-color:var(--accent)}\n.ss-tile-value{font-size:52px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--title)}\n.ss-tile-label{font-size:14px;line-height:1.35;color:var(--muted)}\n.ss-hero{display:flex;flex-direction:column;justify-content:center;gap:12px}\n.ss-hero-value{font-size:104px;line-height:.92;font-weight:600;letter-spacing:-.045em;color:var(--title)}\n.ss-hero-value .fig{white-space:nowrap}\n.ss-hero-value .fig:last-child>.ss-cite,.ss-tile-value .fig:last-child>.ss-cite{display:inline-block;width:0}\n.ss-nb{white-space:nowrap}\n.ss-hero-value .ss-unit{display:inline-block}\n.ss-hero-label{font-size:16px;line-height:1.4;color:var(--body)}\n.ss-hero-value .fig,.ss-tile-value .fig{color:inherit;font-weight:inherit}\n.ss-unit{font-weight:400;margin-left:.12em;letter-spacing:0}\n.ss-hero-value .ss-unit,.ss-hero-value .fig-u{font-size:.34em;color:var(--accent);font-weight:400;letter-spacing:0}\n.ss-tile-value .ss-unit,.ss-tile-value .fig-u{font-size:.4em;color:var(--accent-ink);font-weight:400;letter-spacing:0}\n.ss-lede{font-size:22px;line-height:1.38;color:var(--ink)}\n.ss-follow{color:var(--muted)}\n.ss-lede .ss-follow,.ss-lede b+.ss-follow{font-weight:400}\n.ss-note{font-size:13px;line-height:1.4;color:var(--muted)}\n.ss-muted{color:var(--muted)}\n.ss-key,.ss-accent-text{color:var(--accent-ink);font-weight:600}\n.ss-strip{margin-top:auto;border-top:1px solid var(--grid);padding-top:14px;display:flex;flex-direction:column;gap:6px}\n.ss-body>.ss-row,.ss-body>.ss-grid-2,.ss-body>.ss-grid-3,.ss-body>.ss-grid-4,.ss-body>.ss-card,.ss-body>.ss-tile{flex:1 0 auto}\n.ss-col>.ss-card,.ss-col>.ss-tile{flex:1 0 auto}\n.ss-points{list-style:none;margin:0;padding:0;counter-reset:pt;display:flex;flex-direction:column;gap:14px}\n.ss-points>li{counter-increment:pt;position:relative;padding-left:48px;margin:0}\n.ss-points>li::before{content:counter(pt,decimal-leading-zero);position:absolute;left:0;top:3px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:13px;letter-spacing:.06em;color:var(--accent-ink)}\n.ss-points.ss-points-lg>li{padding-left:72px}\n.ss-points.ss-points-lg>li::before{top:-2px;font-family:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;font-size:34px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--accent)}\n.ss-chip{display:inline-block;padding:3px 8px;border:1px solid var(--title);border-radius:3px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:1.3;letter-spacing:.1em;text-transform:none;color:var(--title)}\n.ss-chip.ss-good{background:var(--accent);border-color:var(--accent);color:var(--ground)}\n.ss-chip.ss-watch{background:var(--highlight);border-color:var(--highlight);color:var(--ink)}\n.ss-chip.ss-bad{background:var(--bad);border-color:var(--bad);color:var(--d-title)}\n.ss-rule{height:1px;background:var(--grid);border:0;margin:0}\n.ss-sources{margin:0;padding-left:28px;font-size:14px;line-height:1.4;color:var(--body)}\n.ss-body .ss-refs{list-style:none;margin:0;padding:0;padding-left:0;min-width:0}\n.ss-refs>.ss-ref{margin:0;margin-top:0;display:flex;gap:16px;align-items:flex-start;height:54px;padding:8px 0;border-bottom:1px solid var(--grid);overflow:hidden}\n.ss-body .ss-refs-c{list-style:none;margin:0;padding:0;padding-left:0;min-width:0}\n.ss-refs-c>.ss-ref{margin:0;margin-top:0;display:flex;gap:16px;align-items:flex-start;height:29px;padding:4px 0;border-bottom:1px solid var(--grid);overflow:hidden}\n.ss-ref-n{flex:0 0 auto;width:28px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:13px;line-height:20px;letter-spacing:.06em;color:var(--accent-ink)}\n.ss-ref-main{flex:1 1 0;min-width:0}\n.ss-ref-title{font-size:15px;line-height:20px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.ss-ref-meta{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:16px;letter-spacing:.02em;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.ss-ref-link{color:var(--accent-ink);text-decoration:none}\n.ss-refs-2{column-gap:48px}\n.ss-table{width:100%;border-collapse:collapse;font-size:15px}\n.ss-table th{text-align:left;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:none;color:var(--muted);border-bottom:1px solid var(--title);padding:6px 10px}\n.ss-table td{border-bottom:1px solid var(--grid);padding:8px 10px;vertical-align:top;color:var(--body)}\n.ss-table td.ss-num,.ss-table th.ss-num{text-align:right}\n.ss-table tr.ss-focus td{background:var(--tint);font-weight:600;color:var(--ink)}\n.ss-chart{position:relative;min-height:0}\n.ss-chart svg{display:block;width:100%;height:100%}\n.ss-picture{margin:0;position:relative;overflow:hidden;background:var(--tint);border-radius:2px;min-height:0}\n.ss-picture-img{display:block;width:100%;height:100%;object-fit:cover}\n.ss-picture-logo{background:transparent}\n.ss-picture-logo .ss-picture-img{object-fit:contain;object-position:left center}\n.ss-caption{font-size:13px;line-height:1.4;color:var(--muted);margin:0}\n.ss-cover-main.ss-pictured>.ss-picture-cover{position:absolute;inset:0;height:auto;border-radius:0;z-index:0}\n.ss-cover-main.ss-pictured::after{content:\"\";position:absolute;inset:0;background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to));opacity:.8;z-index:1}\n.ss-cover-main.ss-pictured>:not(.ss-picture){position:relative;z-index:2}\n.fig{font-weight:600;color:var(--title)}\n.ss-cite{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:0;letter-spacing:0;vertical-align:super;margin-left:1px;color:var(--accent-ink)}\n.ss-cover{display:grid;grid-template-columns:7fr 5fr;padding:0}\n.ss-cover-main{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to));padding:64px 56px 48px 64px;display:flex;flex-direction:column;justify-content:center;gap:22px;position:relative}\n.ss-cover-main .ss-title{margin:0;font-size:60px;line-height:1.04;color:var(--d-title)}\n.ss-cover-main .ss-title.ss-long{font-size:44px;line-height:1.08}\n.ss-cover-main .ss-title em{color:var(--d-accent)}\n.ss-cover-main .ss-kicker{color:var(--d-accent)}\n.ss-sub{font-size:20px;line-height:1.4;color:var(--body);max-width:620px}\n.ss-sub .fig{color:var(--d-title)}\n.ss-date{position:absolute;left:64px;bottom:40px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:none;color:var(--faint)}\n.ss-cover-side{background:var(--ground);padding:64px 48px 28px;display:flex;flex-direction:column;gap:28px;position:relative}\n.ss-cover-side .ss-hero-value{font-size:88px}\n.ss-cover-side .ss-hero-value.ss-s64{font-size:64px}\n.ss-cover-side .ss-hero-value.ss-s48{font-size:48px}\n.ss-meta{margin:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px;border-top:1px solid var(--grid);padding-top:20px}\n.ss-meta dt{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:none;color:var(--faint);padding-top:3px}\n.ss-meta dd{margin:0;font-size:15px;line-height:1.4;color:var(--ink)}\n.ss-cover-side .ss-foot{position:static;margin-top:-12px;padding:10px 0 0;height:auto;flex:none}\n.ss-cover-side .ss-source{max-height:45px}\n.ss-cover-side>.ss-meta:first-child{margin:auto 0}",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "html": "<section class=\"ss-slide ss-cover\"><div class=\"ss-cover-main\"><div class=\"ss-kicker\">For the board</div><h1 class=\"ss-title\">European residential heat pump market 2025–2030</h1><div class=\"ss-date\">23 November 2026</div></div><div class=\"ss-cover-side\"><dl class=\"ss-meta\"><dt>For</dt><dd>the board</dd><dt>Scope</dt><dd>5 slides + 1 source page, every figure traced to its source</dd><dt>Made on</dt><dd>23 November 2026</dd><dt>Sources</dt><dd>6 cited</dd></dl></div></section>",
+        "refs": [],
+        "charts": [],
+        "cover": { "sentence": null, "date": "23 November 2026" },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000010",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">02</span>Market size</span><span class=\"ss-marker\">European residential heat pump market</span></div><h1 class=\"ss-title\">Europe’s heat pump market is <em>large and established</em>.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-card ss-dark ss-hero\" style=\"flex:2\"><p class=\"ss-kicker\">Installed base</p><div class=\"ss-hero-value\"><span class=\"fig\" data-fig=\"P1:n1\" data-src=\"P1\">26<span class=\"fig-u\"> million</span><sup class=\"ss-cite\">1</sup></span></div><p class=\"ss-hero-label\">Heat pumps already installed across Europe</p></div><div class=\"ss-tile ss-grow\"><p class=\"ss-kicker\">Industry turnover</p><div class=\"ss-tile-value\"><span class=\"fig\" data-fig=\"P1:n2\" data-src=\"P1\">EUR 41<span class=\"fig-u\"> billion</span><sup class=\"ss-cite\">2,3</sup></span></div><p class=\"ss-tile-label\">2020 revenue demonstrates industrial scale</p></div><div class=\"ss-tile ss-grow\"><p class=\"ss-kicker\">Direct employment</p><div class=\"ss-tile-value\"><span class=\"fig\" data-fig=\"P1:n3\" data-src=\"P1\">170,000<sup class=\"ss-cite\">2,3</sup></span></div><p class=\"ss-tile-label\">Direct jobs supported by the industry</p></div></div><div data-part=\"b2\" class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>An established installed base anchors the market.</b> <span class=\"ss-follow\">Expansion builds on a substantial industry, not an emerging technology niche.</span></p></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Sources: 1. Heat pump sales drop 21% in 2024, leading to thousands of European job losses - European Heat Pump Association. 2. Meeting 2030 Targets: Heat Pump Installation Scenarios in Italy. 3. Pump it down: why heat pump sales dropped in 2024 (EHPA 2025).</div><div class=\"ss-page\">02 / 06</div></footer></section>",
+        "refs": ["P1:n1", "P1:n2", "P1:n3"],
+        "charts": [],
+        "env": {
+          "label": "Market size",
+          "title": "Europe’s heat pump market is <em>large and established</em>.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-card ss-dark ss-hero\" style=\"flex:2\"><p class=\"ss-kicker\">Installed base</p><div class=\"ss-hero-value\">{P1:n1}</div><p class=\"ss-hero-label\">Heat pumps already installed across Europe</p></div><div class=\"ss-tile ss-grow\"><p class=\"ss-kicker\">Industry turnover</p><div class=\"ss-tile-value\">{P1:n2}</div><p class=\"ss-tile-label\">2020 revenue demonstrates industrial scale</p></div><div class=\"ss-tile ss-grow\"><p class=\"ss-kicker\">Direct employment</p><div class=\"ss-tile-value\">{P1:n3}</div><p class=\"ss-tile-label\">Direct jobs supported by the industry</p></div></div><div class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>An established installed base anchors the market.</b> <span class=\"ss-follow\">Expansion builds on a substantial industry, not an emerging technology niche.</span></p></div>"
+        },
+        "row": {
+          "title": "Europe’s heat pump market is <em>large and established</em>.",
+          "settled": "Europe’s heat pump market is <em>large and established</em>.",
+          "sources": ["P1"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000011",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">03</span>Fragile recovery</span><span class=\"ss-marker\">European residential heat pump market</span></div><h1 class=\"ss-title\">Heat pump sales are recovering, but <em>confidence remains fragile</em>.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-card ss-dark ss-hero\"><p class=\"ss-kicker\">H1 2025 rebound</p><div class=\"ss-hero-value\"><span class=\"fig\" data-fig=\"P5:n1\" data-src=\"P5\">9<span class=\"fig-u\">%</span><sup class=\"ss-cite\">4</sup></span></div><p class=\"ss-hero-label\">sales growth across surveyed European markets</p></div><div class=\"ss-grow\" style=\"flex:2\"><div style=\"height:320px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 435 240\" width=\"100%\" height=\"100%\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\"><defs><marker id=\"ss-arrow-c1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#5B6576\"/></marker></defs><text x=\"0\" y=\"11.23\" font-size=\"12\" style=\"font-size:calc(var(--ss-size-m,16px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"700\">Heat pump sales</tspan></text><text x=\"0\" y=\"29.27\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#5B6576\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">2025</tspan></text><rect x=\"80.75\" y=\"76.54\" width=\"56\" height=\"144.86\" fill=\"#B7BFCA\" stroke=\"none\"/><text x=\"108.75\" y=\"72.77\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">898,000</tspan></text><rect x=\"298.25\" y=\"63.31\" width=\"56\" height=\"158.09\" fill=\"#1F9A90\" stroke=\"none\"/><text x=\"326.25\" y=\"59.54\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">980,000</tspan></text><line x1=\"0\" y1=\"221.4\" x2=\"435\" y2=\"221.4\" stroke=\"#D5DAE2\" stroke-width=\"0.75\"/><text x=\"108.75\" y=\"237.23\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#5B6576\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">Comparison baseline</tspan></text><text x=\"326.25\" y=\"237.23\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">H1 2025 · up to</tspan></text></svg></div></div><div class=\"ss-card\"><p class=\"ss-kicker\">Recovery conditions</p><p><b>Policy stability remains critical.</b> <span class=\"ss-follow\">Reduced incentives weigh on confidence; lower electricity prices support cautious optimism in France.</span></p></div></div><div data-part=\"b2\" class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>The <span class=\"fig\" data-fig=\"P5:n1\" data-src=\"P5\">9%<sup class=\"ss-cite\">4</sup></span> rebound is an early recovery signal, not a return to peak confidence.</b> <span class=\"ss-follow\">Keep expansion conditional on sustained sales and stable policy.</span></p></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 4. Heat pump sales up 9% in 2025 so far - European Heat Pump Association.</div><div class=\"ss-page\">03 / 06</div></footer></section>",
+        "refs": ["P5:n1", "P5:n3", "P5:n2"],
+        "charts": ["c1"],
+        "env": {
+          "label": "Fragile recovery",
+          "title": "Heat pump sales are recovering, but <em>confidence remains fragile</em>.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-card ss-dark ss-hero\"><p class=\"ss-kicker\">H1 2025 rebound</p><div class=\"ss-hero-value\">{P5:n1}</div><p class=\"ss-hero-label\">sales growth across surveyed European markets</p></div><div class=\"ss-grow\" style=\"flex:2\"><div data-chart=\"c1\" style=\"height:320px\"></div></div><div class=\"ss-card\"><p class=\"ss-kicker\">Recovery conditions</p><p><b>Policy stability remains critical.</b> <span class=\"ss-follow\">Reduced incentives weigh on confidence; lower electricity prices support cautious optimism in France.</span></p></div></div><div class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>The {P5:n1} rebound is an early recovery signal, not a return to peak confidence.</b> <span class=\"ss-follow\">Keep expansion conditional on sustained sales and stable policy.</span></p></div>",
+          "charts": [
+            {
+              "id": "c1",
+              "w": 580,
+              "h": 320,
+              "type": "column",
+              "title": "Heat pump sales",
+              "series": [
+                {
+                  "points": [
+                    { "label": "Comparison baseline", "value": { "ref": "P5:n3" } },
+                    { "label": "H1 2025 · up to", "value": { "ref": "P5:n2" } }
+                  ]
+                }
+              ],
+              "focus": "H1 2025 · up to"
+            }
+          ]
+        },
+        "row": {
+          "title": "Heat pump sales are recovering, but <em>confidence remains fragile</em>.",
+          "settled": "Heat pump sales are recovering, but <em>confidence remains fragile</em>.",
+          "sources": ["P5"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000012",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">04</span>Policy framework</span><span class=\"ss-marker\">European residential heat pump market</span></div><h1 class=\"ss-title\">EU policy <em>underpins the 2030 target</em> through buildings and refrigerant rules.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-grid-3\"><div class=\"ss-card\"><p class=\"ss-kicker\">Strategic direction</p><p><b>The Heat Pump Action Plan sets the direction.</b> <span class=\"ss-follow\">Renovation Wave and REPowerEU reinforce the policy framework.</span></p></div><div class=\"ss-card ss-accent\"><p class=\"ss-kicker\">Building decarbonisation</p><p><b>The revised EPBD anchors the long-term transition.</b> <span class=\"ss-follow\">Its goal is a fully decarbonised building stock.</span></p></div><div class=\"ss-card\"><p class=\"ss-kicker\">Refrigerant transition</p><p><b>F-gas rules reshape product requirements.</b> <span class=\"ss-follow\">The regulation phases out fluorinated refrigerants, pushing the sector toward propane.</span></p></div></div><div data-part=\"b2\" class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>Policy direction still needs funding: an estimated <span class=\"fig\" data-fig=\"P6:n1\" data-src=\"P6\">EUR 13 billion<sup class=\"ss-cite\">5</sup></span> in annual EU subsidies.</b> <span class=\"ss-follow\">Regulatory support alone does not guarantee delivery of climate targets.</span></p></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 5. European Union needs large heat pump and targeted renovation subsidies to meet heating targets.</div><div class=\"ss-page\">04 / 06</div></footer></section>",
+        "refs": ["P6:n1"],
+        "charts": [],
+        "env": {
+          "label": "Policy framework",
+          "title": "EU policy <em>underpins the 2030 target</em> through buildings and refrigerant rules.",
+          "html": "<div class=\"ss-grid-3\"><div class=\"ss-card\"><p class=\"ss-kicker\">Strategic direction</p><p><b>The Heat Pump Action Plan sets the direction.</b> <span class=\"ss-follow\">Renovation Wave and REPowerEU reinforce the policy framework.</span></p></div><div class=\"ss-card ss-accent\"><p class=\"ss-kicker\">Building decarbonisation</p><p><b>The revised EPBD anchors the long-term transition.</b> <span class=\"ss-follow\">Its goal is a fully decarbonised building stock.</span></p></div><div class=\"ss-card\"><p class=\"ss-kicker\">Refrigerant transition</p><p><b>F-gas rules reshape product requirements.</b> <span class=\"ss-follow\">The regulation phases out fluorinated refrigerants, pushing the sector toward propane.</span></p></div></div><div class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>Policy direction still needs funding: an estimated {P6:n1} in annual EU subsidies.</b> <span class=\"ss-follow\">Regulatory support alone does not guarantee delivery of climate targets.</span></p></div>"
+        },
+        "row": {
+          "title": "EU policy <em>underpins the 2030 target</em> through buildings and refrigerant rules.",
+          "settled": "EU policy <em>underpins the 2030 target</em> through buildings and refrigerant rules.",
+          "sources": ["P6"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000013",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">05</span>Capacity expansion</span><span class=\"ss-marker\">European residential heat pump market</span></div><h1 class=\"ss-title\">Leading manufacturers are expanding capacity through <em>major investment commitments</em>.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-card ss-dark ss-hero\"><p class=\"ss-kicker\">Nearly</p><div class=\"ss-hero-value\"><span class=\"fig\" data-fig=\"P9:n1\" data-src=\"P9\">EUR 5<span class=\"fig-u\"> billion</span><sup class=\"ss-cite\">6</sup></span></div><p class=\"ss-hero-label\">Announced manufacturing investment tallied by EHPA</p></div><div class=\"ss-grow\"><div style=\"height:320px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 320\" preserveAspectRatio=\"xMinYMin meet\" role=\"img\" aria-label=\"Announced investment by manufacturer\"><text x=\"0\" y=\"15\" font-weight=\"600\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">Announced investment by manufacturer</text><text x=\"0\" y=\"64.8\" font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--ink)\">Daikin</text><rect x=\"161\" y=\"48.3\" width=\"280.3\" height=\"19.1\" style=\"fill:var(--track)\"/><rect x=\"161\" y=\"48.3\" width=\"280.3\" height=\"19.1\" style=\"fill:var(--lead)\"/><text x=\"600\" y=\"64.8\" text-anchor=\"end\" style=\"fill:var(--title)\"><tspan font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">EUR 1.2</tspan><tspan font-weight=\"400\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px)\"> billion</tspan></text><text x=\"0\" y=\"112.5\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">Viessmann</text><rect x=\"161\" y=\"96\" width=\"280.3\" height=\"19.1\" style=\"fill:var(--track)\"/><rect x=\"161\" y=\"96\" width=\"233.6\" height=\"19.1\" style=\"fill:var(--grey)\"/><text x=\"600\" y=\"112.5\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">EUR 1</tspan><tspan font-weight=\"400\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px)\"> billion</tspan></text><text x=\"0\" y=\"160.2\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">Bosch</text><rect x=\"161\" y=\"143.6\" width=\"280.3\" height=\"19.1\" style=\"fill:var(--track)\"/><rect x=\"161\" y=\"143.6\" width=\"163.5\" height=\"19.1\" style=\"fill:var(--grey)\"/><text x=\"600\" y=\"160.2\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">EUR 700</tspan><tspan font-weight=\"400\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px)\"> million</tspan></text><text x=\"0\" y=\"207.8\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">Stiebel Eltron</text><rect x=\"161\" y=\"191.3\" width=\"280.3\" height=\"19.1\" style=\"fill:var(--track)\"/><rect x=\"161\" y=\"191.3\" width=\"140.2\" height=\"19.1\" style=\"fill:var(--grey)\"/><text x=\"600\" y=\"207.8\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">EUR 600</tspan><tspan font-weight=\"400\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px)\"> million</tspan></text><text x=\"0\" y=\"255.5\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">NIBE</text><rect x=\"161\" y=\"239\" width=\"280.3\" height=\"19.1\" style=\"fill:var(--track)\"/><rect x=\"161\" y=\"239\" width=\"107.5\" height=\"19.1\" style=\"fill:var(--grey)\"/><text x=\"600\" y=\"255.5\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">EUR 460</tspan><tspan font-weight=\"400\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px)\"> million</tspan></text><text x=\"0\" y=\"303.2\" font-weight=\"400\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px);fill:var(--body)\">Panasonic</text><rect x=\"161\" y=\"286.6\" width=\"280.3\" height=\"19.1\" style=\"fill:var(--track)\"/><rect x=\"161\" y=\"286.6\" width=\"33.9\" height=\"19.1\" style=\"fill:var(--grey)\"/><text x=\"600\" y=\"303.2\" text-anchor=\"end\" style=\"fill:var(--muted)\"><tspan font-weight=\"600\" font-size=\"20\" style=\"font-size:var(--ss-size-l,20px)\">EUR 145</tspan><tspan font-weight=\"400\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px)\"> million</tspan></text></svg></div></div></div><div data-part=\"b2\" class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>Nearly <span class=\"fig\" data-fig=\"P9:n1\" data-src=\"P9\">EUR 5 billion<sup class=\"ss-cite\">6</sup></span> signals substantial supply-side commitment.</b> <span class=\"ss-follow\">A mid-size challenger should stage expansion against demand and installer readiness—not match incumbents’ spending.</span></p></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 6. Heat pump manufacturer investments.</div><div class=\"ss-page\">05 / 06</div></footer></section>",
+        "refs": ["P9:n1", "P9:n2", "P9:n3", "P9:n4", "P9:n5", "P9:n6", "P9:n7"],
+        "charts": ["c1"],
+        "env": {
+          "label": "Capacity expansion",
+          "title": "Leading manufacturers are expanding capacity through <em>major investment commitments</em>.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-card ss-dark ss-hero\"><p class=\"ss-kicker\">Nearly</p><div class=\"ss-hero-value\">{P9:n1}</div><p class=\"ss-hero-label\">Announced manufacturing investment tallied by EHPA</p></div><div class=\"ss-grow\"><div data-chart=\"c1\" style=\"height:320px\"></div></div></div><div class=\"ss-strip\"><p class=\"ss-kicker\">So what</p><p class=\"ss-lede\"><b>Nearly {P9:n1} signals substantial supply-side commitment.</b> <span class=\"ss-follow\">A mid-size challenger should stage expansion against demand and installer readiness—not match incumbents’ spending.</span></p></div>",
+          "charts": [
+            {
+              "id": "c1",
+              "w": 600,
+              "h": 320,
+              "type": "bar_ranked",
+              "title": "Announced investment by manufacturer",
+              "items": [
+                { "label": "Daikin", "value": { "ref": "P9:n2" } },
+                { "label": "Viessmann", "value": { "ref": "P9:n3" } },
+                { "label": "Bosch", "value": { "ref": "P9:n4" } },
+                { "label": "Stiebel Eltron", "value": { "ref": "P9:n5" } },
+                { "label": "NIBE", "value": { "ref": "P9:n6" } },
+                { "label": "Panasonic", "value": { "ref": "P9:n7" } }
+              ],
+              "focus": "Daikin"
+            }
+          ]
+        },
+        "row": {
+          "title": "Leading manufacturers are expanding capacity through <em>major investment commitments</em>.",
+          "settled": "Leading manufacturers are expanding capacity through <em>major investment commitments</em>.",
+          "sources": ["P9"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_sources0",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">06</span>Appendix</span><span class=\"ss-marker\">European residential heat pump market</span></div><h1 class=\"ss-title\">Sources</h1></header><main class=\"ss-body\"><ol data-part=\"b1\" class=\"ss-refs\"><li class=\"ss-ref\"><span class=\"ss-ref-n\">01</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Heat pump sales drop 21% in 2024, leading to thousands of European job losses - European Heat Pump Association</div><div class=\"ss-ref-meta\">EHPA · <a class=\"ss-ref-link\" href=\"https://www.ehpa.org/news-and-resources/news/heat-pump-sales-drop-21-in-2024/\" target=\"_blank\" rel=\"noopener noreferrer\">ehpa.org</a></div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">02</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Meeting 2030 Targets: Heat Pump Installation Scenarios in Italy</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">03</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Pump it down: why heat pump sales dropped in 2024 (EHPA 2025)</div><div class=\"ss-ref-meta\">EHPA · 2025 · <a class=\"ss-ref-link\" href=\"https://www.ehpa.org/wp-content/uploads/2025/02/Pump-it-down_EHPA-2025.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ehpa.org</a></div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">04</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Heat pump sales up 9% in 2025 so far - European Heat Pump Association</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">05</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">European Union needs large heat pump and targeted renovation subsidies to meet heating targets</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">06</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Heat pump manufacturer investments</div><div class=\"ss-ref-meta\">EHPA · <a class=\"ss-ref-link\" href=\"https://www.ehpa.org/wp-content/uploads/2023/05/Heat-pump-manufacturer-investments.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ehpa.org</a></div></div></li></ol></main><footer class=\"ss-foot\"><div class=\"ss-source\"></div><div class=\"ss-page\">06 / 06</div></footer></section>",
+        "refs": [],
+        "charts": [],
+        "end": "sources",
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      }
+    ],
+    "plan": { "v": 2, "rows": {} },
+    "kit": { "sha": "c5328b26e6933f42dd6e3217924e282e99cf6532da33242c778573b59c7da2e1" },
+    "sources": [
+      "u:https://www.ehpa.org/news-and-resources/news/heat-pump-sales-drop-21-in-2024",
+      "t:Meeting 2030 Targets: Heat Pump Installation Scenarios in Italy",
+      "u:https://www.ehpa.org/wp-content/uploads/2025/02/Pump-it-down_EHPA-2025.pdf",
+      "t:Heat pump sales up 9% in 2025 so far - European Heat Pump Association",
+      "t:European Union needs large heat pump and targeted renovation subsidies to meet heating targets",
+      "u:https://www.ehpa.org/wp-content/uploads/2023/05/Heat-pump-manufacturer-investments.pdf"
+    ]
+  },
+  "kit": {
+    "v": 1,
+    "input": {
+      "title": "European residential heat pump market 2025–2030",
+      "sources": [
+        {
+          "id": "P1",
+          "title": "Market size",
+          "publisher": "",
+          "text": "Europe has about 26 million heat pumps installed [1]. The industry's turnover was EUR 41 billion in 2020 [2], and it supports 170,000 direct jobs [3]."
+        },
+        {
+          "id": "P5",
+          "title": "Fragile recovery",
+          "publisher": "",
+          "text": "Heat pump sales across the surveyed European markets rose 9% in H1 2025 [6]. Sales reached up to 980,000 in H1 2025, against 898,000 a year earlier [6]. Policy stability remains critical: reduced incentives weigh on confidence, while lower electricity prices support cautious optimism in France [6]."
+        },
+        {
+          "id": "P6",
+          "title": "Policy framework",
+          "publisher": "",
+          "text": "The Heat Pump Action Plan sets the direction, reinforced by the Renovation Wave and REPowerEU [5]. The revised EPBD aims at a fully decarbonised building stock [5]. The F-gas regulation phases out fluorinated refrigerants, pushing the sector toward propane [5]. Meeting the heating targets needs an estimated EUR 13 billion in annual EU subsidies [7]."
+        },
+        {
+          "id": "P9",
+          "title": "Capacity expansion",
+          "publisher": "",
+          "text": "EHPA tallies nearly EUR 5 billion of announced manufacturing investment [9]. The largest announcements are Daikin's EUR 1.2 billion, Viessmann's EUR 1 billion, Bosch's EUR 700 million, Stiebel Eltron's EUR 600 million, NIBE's EUR 460 million and Panasonic's EUR 145 million [9]."
+        }
+      ],
+      "citations": [
+        {
+          "n": 1,
+          "title": "Heat pump sales drop 21% in 2024, leading to thousands of European job losses - European Heat Pump Association",
+          "url": "https://www.ehpa.org/news-and-resources/news/heat-pump-sales-drop-21-in-2024/"
+        },
+        { "n": 2, "title": "Meeting 2030 Targets: Heat Pump Installation Scenarios in Italy" },
+        {
+          "n": 3,
+          "title": "Pump it down: why heat pump sales dropped in 2024_EHPA 2025",
+          "url": "https://www.ehpa.org/wp-content/uploads/2025/02/Pump-it-down_EHPA-2025.pdf"
+        },
+        { "n": 4, "title": "Competitiveness of the heat pump sector in Europe" },
+        { "n": 5, "title": "Regulatory framework for the promotion of heat pumps in the European Union" },
+        { "n": 6, "title": "Heat pump sales up 9% in 2025 so far - European Heat Pump Association" },
+        {
+          "n": 7,
+          "title": "European Union needs large heat pump and targeted renovation subsidies to meet heating targets"
+        },
+        { "n": 8, "title": "Domestic heat pumps: A rapid assessment of an emerging UK market" },
+        {
+          "n": 9,
+          "title": "Heatpumpmanufacturerinvestments",
+          "url": "https://www.ehpa.org/wp-content/uploads/2023/05/Heat-pump-manufacturer-investments.pdf"
+        }
+      ]
+    },
+    "look": "classic",
+    "reader": "the board"
+  },
+  "layouts": [
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": true,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 0, "y": 0, "w": 746.66, "h": 720 },
+          "fill": null,
+          "gradient": { "angle": 160, "stops": ["rgb(11, 23, 48)", "rgb(20, 38, 74)"] },
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-cover-main"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 255.02, "w": 626.66, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 255.02, "w": 118.56, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "For the board",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 293.81, "w": 626.66, "h": 187.17 },
+          "lines": [
+            { "x": 64, "y": 285.81, "w": 537.97, "h": 78 },
+            { "x": 64, "y": 348.2, "w": 486.84, "h": 78 },
+            { "x": 64, "y": 410.59, "w": 326.83, "h": 78 }
+          ],
+          "align": "left",
+          "lineHeight": 62.4,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "European residential",
+              "font": {
+                "family": "Geist",
+                "size": 60,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -1.32,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "heat pump market",
+              "font": {
+                "family": "Geist",
+                "size": 60,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -1.32,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            },
+            {
+              "text": "2025–2030",
+              "font": {
+                "family": "Geist",
+                "size": 60,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -1.32,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 662.61, "w": 145.92, "h": 17.39 },
+          "lines": [{ "x": 64, "y": 663.61, "w": 145.92, "h": 15 }],
+          "align": "left",
+          "lineHeight": 17.4,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "23 November 2026",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(142, 156, 184)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-date"
+        },
+        {
+          "k": "box",
+          "box": { "x": 746.66, "y": 0, "w": 533.33, "h": 720 },
+          "fill": "rgb(255, 255, 255)",
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-cover-side"
+        },
+        {
+          "k": "box",
+          "box": { "x": 794.66, "y": 297, "w": 437.33, "h": 162 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-meta"
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 321, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 321, "w": 25.09, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "For",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 318, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 319, "w": 67.16, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "the board",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 354, "w": 58.53, "h": 39 },
+          "lines": [{ "x": 794.66, "y": 354, "w": 41.81, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Scope",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 351, "w": 358.8, "h": 42 },
+          "lines": [
+            { "x": 873.19, "y": 352, "w": 342.88, "h": 19 },
+            { "x": 873.19, "y": 373, "w": 47.31, "h": 19 }
+          ],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "5 slides + 1 source page, every figure traced to its source",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 408, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 408, "w": 58.53, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Made on",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 405, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 406, "w": 135.78, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "23 November 2026",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 441, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 441, "w": 58.53, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 438, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 439, "w": 47.72, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "6 cited",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 132.97, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 132.97, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Market size",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 878.55, "y": 40.59, "w": 337.45, "h": 16.8 },
+          "lines": [{ "x": 878.55, "y": 40.59, "w": 337.45, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "European residential heat pump market",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 890.91, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Europe’s heat pump market is ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "large and established",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(31, 154, 144)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": ".",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 149.55, "w": 534, "h": 353.48 },
+          "fill": "rgb(20, 38, 74)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(63, 199, 185)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card ss-dark ss-hero"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 248.36, "w": 490, "h": 16.8 },
+          "lines": [{ "x": 86, "y": 248.36, "w": 127.69, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Installed base",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 277.16, "w": 490, "h": 95.67 },
+          "lines": [
+            { "x": 86, "y": 256.16, "w": 245.78, "h": 136 },
+            { "x": 207.38, "y": 325.16, "w": 116.8, "h": 46 }
+          ],
+          "align": "left",
+          "lineHeight": 95.68,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "26",
+              "font": {
+                "family": "Geist",
+                "size": 104,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -4.68,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " million",
+              "font": {
+                "family": "Geist",
+                "size": 35.36,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "1",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-hero-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 384.83, "w": 490, "h": 22.39 },
+          "lines": [{ "x": 86, "y": 384.83, "w": 326.78, "h": 21 }],
+          "align": "left",
+          "lineHeight": 22.4,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Heat pumps already installed across Europe",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(200, 210, 226)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-hero-label"
+        },
+        {
+          "k": "box",
+          "box": { "x": 622, "y": 149.55, "w": 285, "h": 353.48 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(183, 191, 202)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-tile ss-grow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 642, "y": 268.5, "w": 245, "h": 16.8 },
+          "lines": [{ "x": 642, "y": 268.5, "w": 155.05, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Industry turnover",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 642, "y": 291.3, "w": 245, "h": 52 },
+          "lines": [{ "x": 642, "y": 283.3, "w": 246.36, "h": 67 }],
+          "align": "left",
+          "lineHeight": 52,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "EUR 41",
+              "font": {
+                "family": "Geist",
+                "size": 52,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -1.56,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " billion",
+              "font": {
+                "family": "Geist",
+                "size": 20.8,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2,3",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 642, "y": 349.3, "w": 245, "h": 37.78 },
+          "lines": [
+            { "x": 642, "y": 349.3, "w": 186.48, "h": 18 },
+            { "x": 642, "y": 368.19, "w": 98.61, "h": 18 }
+          ],
+          "align": "left",
+          "lineHeight": 18.9,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "2020 revenue demonstrates industrial scale",
+              "font": {
+                "family": "Geist",
+                "size": 14,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-label"
+        },
+        {
+          "k": "box",
+          "box": { "x": 931, "y": 149.55, "w": 285, "h": 353.48 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(183, 191, 202)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-tile ss-grow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 951, "y": 277.94, "w": 245, "h": 16.8 },
+          "lines": [{ "x": 951, "y": 277.94, "w": 155.05, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Direct employment",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 951, "y": 300.73, "w": 245, "h": 52 },
+          "lines": [{ "x": 951, "y": 292.73, "w": 213.84, "h": 67 }],
+          "align": "left",
+          "lineHeight": 52,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "170,000",
+              "font": {
+                "family": "Geist",
+                "size": 52,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -1.56,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2,3",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 951, "y": 358.73, "w": 245, "h": 18.89 },
+          "lines": [{ "x": 951, "y": 358.73, "w": 242.03, "h": 18 }],
+          "align": "left",
+          "lineHeight": 18.9,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Direct jobs supported by the industry",
+              "font": {
+                "family": "Geist",
+                "size": 14,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-label"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 519.03, "w": 1152, "h": 98.52 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-strip"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 534.03, "w": 1152, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 534.03, "w": 63.84, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "So what",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 556.83, "w": 1152, "h": 60.72 },
+          "lines": [
+            { "x": 64, "y": 557.83, "w": 1147.88, "h": 28 },
+            { "x": 64, "y": 588.19, "w": 179.72, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "An established installed base anchors the market.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Expansion builds on a substantial industry, not an emerging technology niche.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 681.66, "w": 1072.25, "h": 29.69 },
+          "lines": [
+            { "x": 64, "y": 681.66, "w": 1043.45, "h": 14 },
+            { "x": 64, "y": 696.5, "w": 702.45, "h": 14 }
+          ],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources: 1. Heat pump sales drop 21% in 2024, leading to thousands of European job losses - European Heat Pump Association. 2. Meeting 2030 Targets: Heat Pump Installation Scenarios in Italy. 3. Pump it down: why heat pump sales dropped in 2024 (EHPA 2025).",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02 / 06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 178.56, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 178.56, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Fragile recovery",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 878.55, "y": 40.59, "w": 337.45, "h": 16.8 },
+          "lines": [{ "x": 878.55, "y": 40.59, "w": 337.45, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "European residential heat pump market",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 1085.7, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Heat pump sales are recovering, but ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "confidence remains fragile",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(31, 154, 144)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": ".",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 149.55, "w": 312.59, "h": 353.48 },
+          "fill": "rgb(20, 38, 74)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(63, 199, 185)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card ss-dark ss-hero"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 237.16, "w": 268.59, "h": 16.8 },
+          "lines": [{ "x": 86, "y": 237.16, "w": 136.81, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "H1 2025 rebound",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 265.95, "w": 268.59, "h": 95.67 },
+          "lines": [
+            { "x": 86, "y": 244.95, "w": 95.56, "h": 136 },
+            { "x": 145.59, "y": 313.95, "w": 28.36, "h": 46 }
+          ],
+          "align": "left",
+          "lineHeight": 95.68,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "9",
+              "font": {
+                "family": "Geist",
+                "size": 104,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -4.68,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "%",
+              "font": {
+                "family": "Geist",
+                "size": 35.36,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "4",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-hero-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 373.63, "w": 268.59, "h": 44.78 },
+          "lines": [
+            { "x": 86, "y": 373.63, "w": 221.77, "h": 21 },
+            { "x": 86, "y": 396.02, "w": 136.61, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 22.4,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "sales growth across surveyed European markets",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(200, 210, 226)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-hero-label"
+        },
+        { "k": "chart", "id": "c1", "box": { "x": 400.59, "y": 149.55, "w": 0, "h": 320 } },
+        {
+          "k": "box",
+          "box": { "x": 424.59, "y": 149.55, "w": 791.41, "h": 353.48 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(213, 218, 226)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card"
+        },
+        {
+          "k": "text",
+          "box": { "x": 446.59, "y": 172.55, "w": 747.41, "h": 16.8 },
+          "lines": [{ "x": 446.59, "y": 172.55, "w": 173.28, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Recovery conditions",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 446.59, "y": 197.34, "w": 747.41, "h": 46.38 },
+          "lines": [
+            { "x": 446.59, "y": 198.34, "w": 729.84, "h": 21 },
+            { "x": 446.59, "y": 221.53, "w": 274.58, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Policy stability remains critical.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Reduced incentives weigh on confidence; lower electricity prices support cautious optimism in France.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 519.03, "w": 1152, "h": 98.52 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-strip"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 534.03, "w": 1152, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 534.03, "w": 63.84, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "So what",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 556.83, "w": 1152, "h": 60.72 },
+          "lines": [
+            { "x": 64, "y": 557.83, "w": 1130.97, "h": 28 },
+            { "x": 64, "y": 588.19, "w": 341.75, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "The ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "9%",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "4",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " rebound is an early recovery signal, not a return to peak confidence.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Keep expansion conditional on sustained sales and stable policy.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 552.42, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 4. Heat pump sales up 9% in 2025 so far - European Heat Pump Association.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03 / 06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 178.56, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 178.56, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Policy framework",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 878.55, "y": 40.59, "w": 337.45, "h": 16.8 },
+          "lines": [{ "x": 878.55, "y": 40.59, "w": 337.45, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "European residential heat pump market",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 85.09 },
+          "lines": [
+            { "x": 64, "y": 81, "w": 630.62, "h": 49 },
+            { "x": 64, "y": 123.55, "w": 643.69, "h": 49 }
+          ],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "EU policy ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "underpins the 2030 target",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(31, 154, 144)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "through buildings and refrigerant rules.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 192.09, "w": 372, "h": 353.39 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(213, 218, 226)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 215.09, "w": 328, "h": 16.8 },
+          "lines": [{ "x": 86, "y": 215.09, "w": 173.28, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Strategic direction",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 239.89, "w": 328, "h": 69.56 },
+          "lines": [
+            { "x": 86, "y": 240.89, "w": 277.72, "h": 21 },
+            { "x": 86, "y": 264.08, "w": 238.91, "h": 21 },
+            { "x": 86, "y": 287.27, "w": 326.23, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "The Heat Pump Action Plan sets the direction.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Renovation Wave and REPowerEU reinforce the policy framework.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 454, "y": 192.09, "w": 372, "h": 353.39 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(31, 154, 144)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card ss-accent"
+        },
+        {
+          "k": "text",
+          "box": { "x": 476, "y": 215.09, "w": 328, "h": 16.8 },
+          "lines": [{ "x": 476, "y": 215.09, "w": 218.89, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Building decarbonisation",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 476, "y": 239.89, "w": 328, "h": 69.56 },
+          "lines": [
+            { "x": 476, "y": 240.89, "w": 314.56, "h": 21 },
+            { "x": 476, "y": 264.08, "w": 308.64, "h": 21 },
+            { "x": 476, "y": 287.27, "w": 108.28, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "The revised EPBD anchors the long-term transition.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Its goal is a fully decarbonised building stock.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 844, "y": 192.09, "w": 372, "h": 353.39 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(213, 218, 226)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card"
+        },
+        {
+          "k": "text",
+          "box": { "x": 866, "y": 215.09, "w": 328, "h": 16.8 },
+          "lines": [{ "x": 866, "y": 215.09, "w": 200.66, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Refrigerant transition",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 866, "y": 239.89, "w": 328, "h": 92.75 },
+          "lines": [
+            { "x": 866, "y": 240.89, "w": 219.69, "h": 21 },
+            { "x": 866, "y": 264.08, "w": 304.91, "h": 21 },
+            { "x": 866, "y": 287.27, "w": 320.41, "h": 21 },
+            { "x": 866, "y": 310.45, "w": 121.53, "h": 21 }
+          ],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "F-gas rules reshape product requirements.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "The regulation phases out fluorinated refrigerants, pushing the sector toward propane.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 561.48, "w": 1152, "h": 98.52 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-strip"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 576.48, "w": 1152, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 576.48, "w": 63.84, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "So what",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 599.28, "w": 1152, "h": 60.72 },
+          "lines": [
+            { "x": 64, "y": 600.28, "w": 1128.4, "h": 28 },
+            { "x": 64, "y": 630.64, "w": 538.98, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Policy direction still needs funding: an estimated ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "EUR 13 billion",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "5",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " in annual EU subsidies.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Regulatory support alone does not guarantee delivery of climate targets.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 722.92, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 5. European Union needs large heat pump and targeted renovation subsidies to meet heating targets.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04 / 06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 196.81, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 196.81, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Capacity expansion",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 878.55, "y": 40.59, "w": 337.45, "h": 16.8 },
+          "lines": [{ "x": 878.55, "y": 40.59, "w": 337.45, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "European residential heat pump market",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 85.09 },
+          "lines": [
+            { "x": 64, "y": 81, "w": 784.3, "h": 49 },
+            { "x": 64, "y": 123.55, "w": 712.98, "h": 49 }
+          ],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Leading manufacturers are expanding capacity",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "through ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              },
+              "br": true
+            },
+            {
+              "text": "major investment commitments",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(31, 154, 144)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": ".",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 192.09, "w": 447.84, "h": 353.39 },
+          "fill": "rgb(20, 38, 74)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(63, 199, 185)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card ss-dark ss-hero"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 290.86, "w": 403.84, "h": 16.8 },
+          "lines": [{ "x": 86, "y": 290.86, "w": 54.73, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Nearly",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 319.66, "w": 403.84, "h": 95.67 },
+          "lines": [
+            { "x": 86, "y": 298.66, "w": 392.13, "h": 136 },
+            { "x": 363.69, "y": 367.66, "w": 106.83, "h": 46 }
+          ],
+          "align": "left",
+          "lineHeight": 95.68,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "EUR 5",
+              "font": {
+                "family": "Geist",
+                "size": 104,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -4.68,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " billion",
+              "font": {
+                "family": "Geist",
+                "size": 35.36,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "6",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-hero-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 86, "y": 427.33, "w": 403.84, "h": 22.39 },
+          "lines": [{ "x": 86, "y": 427.33, "w": 403.84, "h": 21 }],
+          "align": "left",
+          "lineHeight": 22.4,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Announced manufacturing investment tallied by EHPA",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(200, 210, 226)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-hero-label"
+        },
+        { "k": "chart", "id": "c1", "box": { "x": 535.84, "y": 192.09, "w": 680.16, "h": 320 } },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 561.48, "w": 1152, "h": 98.52 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-strip"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 576.48, "w": 1152, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 576.48, "w": 63.84, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "So what",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 599.28, "w": 1152, "h": 60.72 },
+          "lines": [
+            { "x": 64, "y": 600.28, "w": 1065.49, "h": 28 },
+            { "x": 64, "y": 630.64, "w": 869.72, "h": 28 }
+          ],
+          "align": "left",
+          "lineHeight": 30.36,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Nearly ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "EUR 5 billion",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "6",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " signals substantial supply-side commitment.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "A mid-size challenger should stage expansion against demand and installer readiness—not match incumbents’ spending.",
+              "font": {
+                "family": "Geist",
+                "size": 22,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-lede"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 313.72, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 6. Heat pump manufacturer investments.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05 / 06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 105.61, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 105.61, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Appendix",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 878.55, "y": 40.59, "w": 337.45, "h": 16.8 },
+          "lines": [{ "x": 878.55, "y": 40.59, "w": 337.45, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "European residential heat pump market",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 136.63, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 149.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 157.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 158.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "01",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 157.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 157.55, "w": 801.78, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Heat pump sales drop 21% in 2024, leading to thousands of European job losses - European Heat Pump Association",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 177.55, "w": 1108, "h": 16 },
+          "lines": [{ "x": 108, "y": 178.55, "w": 102.31, "h": 14 }],
+          "align": "left",
+          "lineHeight": 16,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "EHPA · ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "ehpa.org",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-meta"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 203.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 211.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 212.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 211.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 211.55, "w": 446.33, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Meeting 2030 Targets: Heat Pump Installation Scenarios in Italy",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 257.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 265.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 266.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 265.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 265.55, "w": 464.63, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Pump it down: why heat pump sales dropped in 2024 (EHPA 2025)",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 285.55, "w": 1108, "h": 16 },
+          "lines": [{ "x": 108, "y": 286.55, "w": 150.04, "h": 14 }],
+          "align": "left",
+          "lineHeight": 16,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "EHPA · 2025 · ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "ehpa.org",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-meta"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 311.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 319.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 320.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 319.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 319.55, "w": 510.41, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Heat pump sales up 9% in 2025 so far - European Heat Pump Association",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 365.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 373.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 374.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 373.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 373.55, "w": 683.7, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "European Union needs large heat pump and targeted renovation subsidies to meet heating targets",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 419.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 427.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 428.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 427.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 427.55, "w": 266.05, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Heat pump manufacturer investments",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 447.55, "w": 1108, "h": 16 },
+          "lines": [{ "x": 108, "y": 448.55, "w": 102.31, "h": 14 }],
+          "align": "left",
+          "lineHeight": 16,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "EHPA · ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "ehpa.org",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-meta"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "06 / 06",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    }
+  ]
+}

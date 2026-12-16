@@ -1,0 +1,933 @@
+{
+  "asOf": "2026-09-24",
+  "title": "Global pet food market (from scratch, consultant)",
+  "section": "market",
+  "definitions": {
+    "petfood_market_value:level": {
+      "definition": "The size of the global pet food market by value in the calendar year: worldwide sales of food and treats for pets (dogs, cats and other pets), as a market study or industry tracker sizes it, in USD bn.",
+      "notThis": [
+        "the whole pet industry or pet care market (pet food together with supplies, veterinary care, services or insurance)",
+        "one country's or region's pet food market (e.g. United States pet industry spending)",
+        "one segment's market (dog food, cat food, treats, wet or dry food, premium or natural pet food)",
+        "pet food production or sales volume in tonnes",
+        "pet food ingredients, palatants or packaging markets",
+        "one company's sales, or the leading companies' sales added together",
+        "a CAGR",
+        "a forecast value for a later year"
+      ]
+    },
+    "petfood_market_value:growth": {
+      "definition": "The % change on the previous calendar year in the value of worldwide pet food sales.",
+      "notThis": [
+        "a multi-year CAGR",
+        "volume growth in tonnes",
+        "one country's or region's growth",
+        "one company's organic or reported sales growth",
+        "one segment's growth (e.g. treats, wet food)",
+        "growth of the whole pet industry or pet care market",
+        "a forecast growth rate"
+      ]
+    },
+    "petfood_production": {
+      "definition": "Worldwide production of pet food (manufactured output for all pets) in the calendar year, in million tonnes.",
+      "notThis": [
+        "total animal feed or compound feed production (livestock, poultry, aqua and pet feed together)",
+        "pet food sales value in USD",
+        "pet food consumption, exports or imports",
+        "one country's or region's pet food production",
+        "plant production capacity",
+        "a growth rate"
+      ]
+    },
+    "petfood_animal_share_dog": {
+      "definition": "Dog food's share of the global pet food market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "dogs' share of the pet population or of pet-owning households",
+        "a share by volume (tonnes) rather than by value",
+        "a share of one country's or region's market",
+        "a share of the whole pet care market (pet food with supplies and services)",
+        "a share of one company's sales",
+        "a change in percentage points",
+        "a growth rate or CAGR",
+        "a forecast share for a later year"
+      ]
+    },
+    "petfood_animal_share_cat": {
+      "definition": "Cat food's share of the global pet food market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "cats' share of the pet population or of pet-owning households",
+        "a share by volume (tonnes) rather than by value",
+        "a share of one country's or region's market",
+        "a share of the whole pet care market (pet food with supplies and services)",
+        "a share of one company's sales",
+        "a change in percentage points",
+        "a growth rate or CAGR",
+        "a forecast share for a later year"
+      ]
+    },
+    "petfood_animal_share_other": {
+      "definition": "The combined share of food for pets other than dogs and cats (fish, birds, small mammals, reptiles and other pets) in the global pet food market by value in the calendar year, in %.",
+      "notThis": [
+        "other pets' share of the pet population or of pet-owning households",
+        "dogs' or cats' share",
+        "an 'others' share from a split by food type (dry, wet, treats, other)",
+        "an 'others' share from a regional split",
+        "a share by volume (tonnes) rather than by value",
+        "a share of one country's or region's market",
+        "a share of the whole pet care market (pet food with supplies and services)",
+        "a share of one company's sales",
+        "a change in percentage points",
+        "a growth rate or CAGR",
+        "a forecast share for a later year"
+      ]
+    },
+    "petfood_type_share_dry": {
+      "definition": "Dry pet food's (kibble) share of the global pet food market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "dry food's share of the dog food or the cat food segment only (e.g. of dog food)",
+        "a share by volume (tonnes) rather than by value",
+        "a share of one country's or region's market",
+        "a share of the whole pet care market (pet food with supplies and services)",
+        "a share of one company's sales",
+        "a change in percentage points",
+        "a growth rate or CAGR",
+        "a forecast share for a later year"
+      ]
+    },
+    "petfood_type_share_wet": {
+      "definition": "Wet pet food's (cans, pouches, trays) share of the global pet food market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "wet food's share of the dog food or the cat food segment only (e.g. of dog food)",
+        "a share by volume (tonnes) rather than by value",
+        "a share of one country's or region's market",
+        "a share of the whole pet care market (pet food with supplies and services)",
+        "a share of one company's sales",
+        "a change in percentage points",
+        "a growth rate or CAGR",
+        "a forecast share for a later year"
+      ]
+    },
+    "petfood_type_share_treats": {
+      "definition": "Treats' and snacks' (chews included) share of the global pet food market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "treats's share of the dog food or the cat food segment only (e.g. of dog food)",
+        "pet supplements' or veterinary diets' share",
+        "a share by volume (tonnes) rather than by value",
+        "a share of one country's or region's market",
+        "a share of the whole pet care market (pet food with supplies and services)",
+        "a share of one company's sales",
+        "a change in percentage points",
+        "a growth rate or CAGR",
+        "a forecast share for a later year"
+      ]
+    },
+    "petfood_region_share": {
+      "definition": "The field's region's share (North America, Europe, Asia Pacific, Latin America, or the Middle East & Africa, as the field says) of the global pet food market by value in the calendar year, in % of the global market.",
+      "notThis": [
+        "a single country's share (e.g. the United States, China, Brazil)",
+        "a sub-region's share (Western Europe, Eastern Europe, Southeast Asia)",
+        "a region's share of the pet population or of pet ownership",
+        "the region's market value in USD",
+        "the region's growth rate or CAGR",
+        "a share of the whole pet care market",
+        "a share by volume (tonnes)",
+        "a change in percentage points"
+      ]
+    },
+    "company_petfood_sales_nestle": {
+      "definition": "Nestlé's worldwide sales in its PetCare (Purina) product category in the calendar year, as Nestlé reports them, in CHF bn.",
+      "notThis": [
+        "Nestlé group total sales",
+        "one geographic zone's PetCare sales (e.g. Zone North America)",
+        "a USD or EUR conversion of the figure",
+        "a growth rate (organic, real internal or reported, in %)",
+        "operating profit, margin or EBIT",
+        "a single quarter's or half-year's sales",
+        "one region's or one brand's sales",
+        "a market share"
+      ]
+    },
+    "company_petfood_sales_hills": {
+      "definition": "Hill's Pet Nutrition's worldwide net sales in the calendar year, as Colgate-Palmolive reports them, in USD bn.",
+      "notThis": [
+        "Colgate-Palmolive's total net sales",
+        "Hill's share of Colgate-Palmolive's sales",
+        "a growth rate (organic, real internal or reported, in %)",
+        "operating profit, margin or EBIT",
+        "a single quarter's or half-year's sales",
+        "one region's or one brand's sales",
+        "a market share"
+      ]
+    },
+    "company_petfood_sales_mars": {
+      "definition": "Mars Petcare's worldwide pet food sales (Royal Canin, Pedigree, Whiskas, Sheba, Cesar and its other pet food brands) in the calendar year, in USD bn -- a published estimate, since Mars is private.",
+      "notThis": [
+        "Mars Petcare's total revenue including its veterinary hospitals and services (Banfield, VCA, BluePearl, AniCura, Linnaeus)",
+        "Mars, Incorporated's total revenue (confectionery, food and pet care together)",
+        "Royal Canin's sales alone",
+        "a growth rate (organic, real internal or reported, in %)",
+        "operating profit, margin or EBIT",
+        "a single quarter's or half-year's sales",
+        "one region's or one brand's sales",
+        "a market share"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.size:value:2022",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Global pet food market · Market value (USD bn) · 2022",
+      "concept": "petfood_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2023",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Global pet food market · Market value (USD bn) · 2023",
+      "concept": "petfood_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Global pet food market · Market value (USD bn) · 2024",
+      "concept": "petfood_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Global pet food market · Market value (USD bn) · 2025",
+      "concept": "petfood_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value_growth:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Global pet food market · Market value change on the previous year · 2024",
+      "concept": "petfood_market_value",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:value_growth:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Global pet food market · Market value change on the previous year · 2025",
+      "concept": "petfood_market_value",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:value:2030",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Global pet food market · Market value, forecast (USD bn) · 2030",
+      "concept": "petfood_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2030",
+      "granularity": "year",
+      "forecast": true,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false,
+      "definition": "The size of the global pet food market by value (worldwide sales of pet food and treats) forecast for calendar year 2030, in USD bn.",
+      "notThis": [
+        "a forecast for another year (2029, 2031, 2032, 2033)",
+        "the whole pet industry's or pet care market's forecast (pet food with supplies, veterinary care and services)",
+        "a CAGR",
+        "an actual value for a past year",
+        "one region's, country's or segment's forecast",
+        "a volume forecast in tonnes"
+      ]
+    },
+    {
+      "id": "market.size:production:2024",
+      "exhibitId": "market.size",
+      "targetId": "T2",
+      "label": "Global pet food market · Pet food production (Mt) · 2024",
+      "concept": "petfood_production",
+      "measure": "level",
+      "units": ["Mt", "million tonnes", "million metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:production:2025",
+      "exhibitId": "market.size",
+      "targetId": "T2",
+      "label": "Global pet food market · Pet food production (Mt) · 2025",
+      "concept": "petfood_production",
+      "measure": "level",
+      "units": ["Mt", "million tonnes", "million metric tons"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.animal:dog:2024",
+      "exhibitId": "market.animal",
+      "targetId": "T3",
+      "label": "Split by animal · Dog food share of global market value · 2024",
+      "concept": "petfood_animal_share_dog",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.animal:cat:2024",
+      "exhibitId": "market.animal",
+      "targetId": "T3",
+      "label": "Split by animal · Cat food share of global market value · 2024",
+      "concept": "petfood_animal_share_cat",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.animal:other:2024",
+      "exhibitId": "market.animal",
+      "targetId": "T3",
+      "label": "Split by animal · Other pets share of global market value · 2024",
+      "concept": "petfood_animal_share_other",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.animal:dog:2025",
+      "exhibitId": "market.animal",
+      "targetId": "T4",
+      "label": "Split by animal · Dog food share of global market value · 2025",
+      "concept": "petfood_animal_share_dog",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.animal:cat:2025",
+      "exhibitId": "market.animal",
+      "targetId": "T4",
+      "label": "Split by animal · Cat food share of global market value · 2025",
+      "concept": "petfood_animal_share_cat",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.animal:other:2025",
+      "exhibitId": "market.animal",
+      "targetId": "T4",
+      "label": "Split by animal · Other pets share of global market value · 2025",
+      "concept": "petfood_animal_share_other",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.type:dry:2024",
+      "exhibitId": "market.type",
+      "targetId": "T5",
+      "label": "Split by food type · Dry food share of global market value · 2024",
+      "concept": "petfood_type_share_dry",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.type:wet:2024",
+      "exhibitId": "market.type",
+      "targetId": "T5",
+      "label": "Split by food type · Wet food share of global market value · 2024",
+      "concept": "petfood_type_share_wet",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.type:treats:2024",
+      "exhibitId": "market.type",
+      "targetId": "T5",
+      "label": "Split by food type · Treats and snacks share of global market value · 2024",
+      "concept": "petfood_type_share_treats",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.type:dry:2025",
+      "exhibitId": "market.type",
+      "targetId": "T6",
+      "label": "Split by food type · Dry food share of global market value · 2025",
+      "concept": "petfood_type_share_dry",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.type:wet:2025",
+      "exhibitId": "market.type",
+      "targetId": "T6",
+      "label": "Split by food type · Wet food share of global market value · 2025",
+      "concept": "petfood_type_share_wet",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.type:treats:2025",
+      "exhibitId": "market.type",
+      "targetId": "T6",
+      "label": "Split by food type · Treats and snacks share of global market value · 2025",
+      "concept": "petfood_type_share_treats",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.regions:north_america:2025",
+      "exhibitId": "market.regions",
+      "targetId": "T7",
+      "label": "Regional split · North America share of global market value · 2025",
+      "concept": "petfood_region_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "north_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.regions:europe:2025",
+      "exhibitId": "market.regions",
+      "targetId": "T7",
+      "label": "Regional split · Europe share of global market value · 2025",
+      "concept": "petfood_region_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "europe",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.regions:asia_pacific:2025",
+      "exhibitId": "market.regions",
+      "targetId": "T7",
+      "label": "Regional split · Asia Pacific share of global market value · 2025",
+      "concept": "petfood_region_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "asia_pacific",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.regions:latin_america:2025",
+      "exhibitId": "market.regions",
+      "targetId": "T7",
+      "label": "Regional split · Latin America share of global market value · 2025",
+      "concept": "petfood_region_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "latin_america",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.regions:middle_east_africa:2025",
+      "exhibitId": "market.regions",
+      "targetId": "T7",
+      "label": "Regional split · Middle East & Africa share of global market value · 2025",
+      "concept": "petfood_region_share",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "middle_east_africa",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:nestle:2022",
+      "exhibitId": "market.companies",
+      "targetId": "T8",
+      "label": "Leading companies · Nestlé Purina PetCare sales (CHF bn) · 2022",
+      "concept": "company_petfood_sales_nestle",
+      "measure": "level",
+      "units": ["CHF bn", "CHF m", "billion Swiss francs"],
+      "currencies": ["CHF"],
+      "region": "global",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:nestle:2023",
+      "exhibitId": "market.companies",
+      "targetId": "T8",
+      "label": "Leading companies · Nestlé Purina PetCare sales (CHF bn) · 2023",
+      "concept": "company_petfood_sales_nestle",
+      "measure": "level",
+      "units": ["CHF bn", "CHF m", "billion Swiss francs"],
+      "currencies": ["CHF"],
+      "region": "global",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:nestle:2024",
+      "exhibitId": "market.companies",
+      "targetId": "T8",
+      "label": "Leading companies · Nestlé Purina PetCare sales (CHF bn) · 2024",
+      "concept": "company_petfood_sales_nestle",
+      "measure": "level",
+      "units": ["CHF bn", "CHF m", "billion Swiss francs"],
+      "currencies": ["CHF"],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:nestle:2025",
+      "exhibitId": "market.companies",
+      "targetId": "T8",
+      "label": "Leading companies · Nestlé Purina PetCare sales (CHF bn) · 2025",
+      "concept": "company_petfood_sales_nestle",
+      "measure": "level",
+      "units": ["CHF bn", "CHF m", "billion Swiss francs"],
+      "currencies": ["CHF"],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:hills:2022",
+      "exhibitId": "market.companies",
+      "targetId": "T9",
+      "label": "Leading companies · Hill's Pet Nutrition net sales (USD bn) · 2022",
+      "concept": "company_petfood_sales_hills",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:hills:2023",
+      "exhibitId": "market.companies",
+      "targetId": "T9",
+      "label": "Leading companies · Hill's Pet Nutrition net sales (USD bn) · 2023",
+      "concept": "company_petfood_sales_hills",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:hills:2024",
+      "exhibitId": "market.companies",
+      "targetId": "T9",
+      "label": "Leading companies · Hill's Pet Nutrition net sales (USD bn) · 2024",
+      "concept": "company_petfood_sales_hills",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:hills:2025",
+      "exhibitId": "market.companies",
+      "targetId": "T9",
+      "label": "Leading companies · Hill's Pet Nutrition net sales (USD bn) · 2025",
+      "concept": "company_petfood_sales_hills",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:mars:2023",
+      "exhibitId": "market.companies",
+      "targetId": "T10",
+      "label": "Leading companies · Mars Petcare pet food sales (USD bn) · 2023",
+      "concept": "company_petfood_sales_mars",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:mars:2024",
+      "exhibitId": "market.companies",
+      "targetId": "T10",
+      "label": "Leading companies · Mars Petcare pet food sales (USD bn) · 2024",
+      "concept": "company_petfood_sales_mars",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.companies:mars:2025",
+      "exhibitId": "market.companies",
+      "targetId": "T10",
+      "label": "Leading companies · Mars Petcare pet food sales (USD bn) · 2025",
+      "concept": "company_petfood_sales_mars",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "global",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.size:value:2022",
+        "market.size:value:2023",
+        "market.size:value:2024",
+        "market.size:value:2025",
+        "market.size:value_growth:2024",
+        "market.size:value_growth:2025",
+        "market.size:value:2030"
+      ],
+      "queries": [
+        "global pet food market size 2025 2024 2023 2022 USD billion forecast 2030",
+        "worldwide pet food sales value 2024 2025 growth Euromonitor Petfood Industry global pet food market billion"
+      ],
+      "highlightQuery": "global pet food market valued at USD billion 2022 2023 2024 2025 2030 growth %"
+    },
+    {
+      "id": "T2",
+      "fieldIds": ["market.size:production:2024", "market.size:production:2025"],
+      "queries": [
+        "global pet food production 2025 2024 million metric tons Alltech Agri-Food Outlook",
+        "Alltech Agri-Food Outlook 2026 2025 pet food feed production million tonnes world"
+      ],
+      "highlightQuery": "pet food production million metric tons 2024 2025 global"
+    },
+    {
+      "id": "T3",
+      "fieldIds": ["market.animal:dog:2024", "market.animal:cat:2024", "market.animal:other:2024"],
+      "queries": [
+        "global pet food market share by pet type dog food cat food others 2024 %",
+        "pet food market by animal type dog cat other pets revenue share 2024 global"
+      ],
+      "highlightQuery": "dog food cat food other pets share of global pet food market % 2024"
+    },
+    {
+      "id": "T4",
+      "fieldIds": ["market.animal:dog:2025", "market.animal:cat:2025", "market.animal:other:2025"],
+      "queries": [
+        "global pet food market share by pet type dog food cat food others 2025 %",
+        "pet food market by animal type dog cat other pets revenue share 2025 global"
+      ],
+      "highlightQuery": "dog food cat food other pets share of global pet food market % 2025"
+    },
+    {
+      "id": "T5",
+      "fieldIds": ["market.type:dry:2024", "market.type:wet:2024", "market.type:treats:2024"],
+      "queries": [
+        "global pet food market share by product type dry food wet food treats and snacks 2024 %",
+        "pet food market segmentation dry wet snacks treats revenue share 2024 global"
+      ],
+      "highlightQuery": "dry food wet food treats snacks share of global pet food market % 2024"
+    },
+    {
+      "id": "T6",
+      "fieldIds": ["market.type:dry:2025", "market.type:wet:2025", "market.type:treats:2025"],
+      "queries": [
+        "global pet food market share by product type dry food wet food treats and snacks 2025 %",
+        "pet food market segmentation dry wet snacks treats revenue share 2025 global"
+      ],
+      "highlightQuery": "dry food wet food treats snacks share of global pet food market % 2025"
+    },
+    {
+      "id": "T7",
+      "fieldIds": [
+        "market.regions:north_america:2025",
+        "market.regions:europe:2025",
+        "market.regions:asia_pacific:2025",
+        "market.regions:latin_america:2025",
+        "market.regions:middle_east_africa:2025"
+      ],
+      "queries": [
+        "global pet food market share by region North America Europe Asia Pacific Latin America Middle East Africa 2025 %",
+        "pet food market regional analysis revenue share 2025 North America Europe Asia Pacific Latin America MEA"
+      ],
+      "highlightQuery": "North America Europe Asia Pacific Latin America Middle East Africa share of global pet food market % 2025"
+    },
+    {
+      "id": "T8",
+      "fieldIds": [
+        "market.companies:nestle:2022",
+        "market.companies:nestle:2023",
+        "market.companies:nestle:2024",
+        "market.companies:nestle:2025"
+      ],
+      "queries": [
+        "Nestlé PetCare Purina sales CHF billion 2025 2024 2023 2022 annual report",
+        "Nestlé full-year results PetCare sales CHF 2025 2024 Purina PetCare product category"
+      ],
+      "highlightQuery": "PetCare sales CHF billion Purina 2025 2024 2023 2022"
+    },
+    {
+      "id": "T9",
+      "fieldIds": [
+        "market.companies:hills:2022",
+        "market.companies:hills:2023",
+        "market.companies:hills:2024",
+        "market.companies:hills:2025"
+      ],
+      "queries": [
+        "Hill's Pet Nutrition net sales 2025 2024 2023 2022 Colgate-Palmolive annual report 10-K",
+        "Colgate-Palmolive Hill's Pet Nutrition segment net sales million 2025 2024"
+      ],
+      "highlightQuery": "Hill's Pet Nutrition net sales million 2025 2024 2023 2022"
+    },
+    {
+      "id": "T10",
+      "fieldIds": ["market.companies:mars:2023", "market.companies:mars:2024", "market.companies:mars:2025"],
+      "queries": [
+        "Mars Petcare pet food revenue 2025 2024 2023 USD billion top pet food companies Petfood Industry",
+        "largest pet food companies revenue Mars Petcare Nestlé Purina Hill's billion 2024 2025 ranking"
+      ],
+      "highlightQuery": "Mars Petcare pet food revenue USD billion 2023 2024 2025"
+    }
+  ],
+  "exhibits": ["market.size", "market.animal", "market.type", "market.regions", "market.companies"]
+}

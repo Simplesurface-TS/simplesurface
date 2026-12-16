@@ -1,0 +1,11 @@
+-- Closeout brief item 4: some IDS (source 6) indicators are catalogued but
+-- the World Bank's data endpoint reports them not-found at any source
+-- filter, forever. Deleting the catalog row would lose the fact WB may
+-- restore them; leaving `in_default_corpus` untouched just keeps inflating
+-- the advertised indicator count with rows that can never return data.
+--
+-- This column is set by `warmCoverage` on a definitive WB not-found (never
+-- guessed or hardcoded) and cleared the moment a later warm succeeds — see
+-- sync/coverage.ts. `syncCatalog` preserves `in_default_corpus` while this
+-- is set, so a routine catalog resync does not silently resurrect them.
+ALTER TABLE indicators ADD COLUMN wb_confirmed_missing_at timestamptz;

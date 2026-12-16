@@ -1,0 +1,196 @@
+/* Sprint 28.A — the Google Fonts `@import` that lived here pre-28.A was
+ * silently stripped by Tailwind v4's PostCSS pipeline (CSS spec: any
+ * `@import` after a non-`@import` rule is invalid → discarded). Fonts
+ * are now self-hosted via `next/font/google` in
+ * `apps/web/app/layout.tsx`, which exposes `--ff-display`, `--ff-body`,
+ * and `--ff-mono` CSS variables that the typography tokens below
+ * consume. Same look, no FOUT, no Google-CDN runtime dependency, no
+ * PostCSS-pipeline silent stripping. */
+
+:root {
+  /* Paper tones (backgrounds) */
+  --paper-white: #fff8f0;
+  --paper-cream: #f5edde;
+  --paper-sand: #ede3d1;
+  --paper-parchment: #ded4c2;
+
+  /* Ink tones (text) */
+  --ink-black: #1a1a1a;
+  --ink-dark: #3d3d3d;
+  --ink-medium: #6b6b6b;
+  --ink-light: #9b9b9b;
+
+  /* Accent */
+  --accent-amber: #d4a843;
+  --accent-amber-light: #e8c96a;
+  --accent-amber-dark: #b08a2e;
+
+  /* Semantic */
+  --semantic-success: #5b8c5a;
+  --semantic-warning: #c4943e;
+  --semantic-error: #b85c5c;
+  --semantic-info: #5c7a9b;
+
+  /* Canvas */
+  --canvas-bg: #f5edde;
+  --canvas-grid: #e5dbc8;
+  --block-bg: #fffbf5;
+  --block-border: #ded4c2;
+  --block-selected: #d4a843;
+  --moe-result-bg: #f0ebe0;
+
+  /* Typography — Sprint 28.F. `--ff-*` variables are injected by
+   * `next/font/google` in `apps/web/app/layout.tsx` on the <html>
+   * element. The chain keeps existing Tailwind class consumers
+   * (`font-body`, `font-display`, `font-mono`) working without any
+   * rename across the app.
+   *
+   * Display = Geist Sans (was Instrument Serif pre-28.F) — see
+   * layout.tsx header comment for the voice rationale. Fallback to
+   * "Inter" + system sans, NOT a serif, so the brief swap window
+   * before next/font kicks in still reads sans rather than briefly
+   * flashing the old literary-serif character. */
+  --font-display: var(--ff-display), "Geist", "Inter", "Helvetica Neue", sans-serif;
+  --font-body: var(--ff-body), "Inter", "Helvetica Neue", sans-serif;
+  --font-mono: var(--ff-mono), "JetBrains Mono", "Fira Code", monospace;
+  /* Italic-serif — Sprint 28.D. Newsreader Italic via next/font/google
+   * for the editorial register: AI rationale lines, hint strips,
+   * citation source-name secondaries, empty-state asides, landing-page
+   * pull quotes. Distinct from Geist/Inter italic (which read as
+   * obliqued sans, not editorial). Fallback to Georgia (a screen-
+   * readable transitional serif shipped with every OS) before the
+   * generic serif so the brief swap window doesn't flash a mono or
+   * sans-italic in its place. */
+  --font-italic: var(--ff-italic), "Newsreader", "Georgia", "Times New Roman", serif;
+
+  /* Type scale */
+  --text-xs: 12px;
+  --text-xs-lh: 1.5;
+  --text-sm: 13px;
+  --text-sm-lh: 1.5;
+  --text-base: 14px;
+  --text-base-lh: 1.6;
+  --text-md: 16px;
+  --text-md-lh: 1.5;
+  --text-lg: 20px;
+  --text-lg-lh: 1.4;
+  --text-xl: 24px;
+  --text-xl-lh: 1.3;
+  /* Sprint 28.C — intermediate display step between xl (24) and 2xl (32).
+   * Pre-28.C the scale jumped 24→32 with no in-between, so any UI
+   * surface that wanted "bigger than xl but not full hero" had to
+   * shoulder one of the two existing values awkwardly. Likely
+   * consumers: workspace breadcrumb headers, folder titles in the
+   * sidebar, doc heads. Decide per-page; this is just the token. */
+  --text-xxl: 28px;
+  --text-xxl-lh: 1.25;
+  --text-2xl: 32px;
+  --text-2xl-lh: 1.2;
+
+  /* Spacing (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Elevation */
+  --elevation-0: none;
+  --elevation-1: 0 1px 2px rgba(26, 26, 26, 0.06);
+  --elevation-2: 0 2px 8px rgba(26, 26, 26, 0.08);
+
+  /* Border radius */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+
+  /* Transitions */
+  --transition-fast: 120ms ease-out;
+  --transition-base: 200ms ease-out;
+  --transition-slow: 350ms ease-out;
+}
+
+/* Dark-mode overrides for the legacy (non-@theme) variable names.
+ *
+ * globals.css already overrides the Tailwind @theme tokens (--color-*),
+ * but broadsheet.css styles rules against the unprefixed names
+ * (--paper-*, --ink-*, --accent-*, etc.). Without these overrides the
+ * body background and any component still using the legacy names stay
+ * cream in dark mode, while Tailwind-styled components flip dark — the
+ * exact mismatch that made the dashboard cards look broken. */
+.dark {
+  --paper-white: #1c1a17;
+  --paper-cream: #232019;
+  --paper-sand: #2c2820;
+  --paper-parchment: #3d3730;
+
+  --ink-black: #e8e0d4;
+  --ink-dark: #c8c0b4;
+  --ink-medium: #8a8278;
+  --ink-light: #6b6358;
+
+  --accent-amber: #e0b84d;
+  --accent-amber-light: #f0d878;
+  --accent-amber-dark: #c49a38;
+
+  --semantic-success: #6fa06e;
+  --semantic-warning: #d4a44e;
+  --semantic-error: #d06868;
+  --semantic-info: #7094b8;
+
+  --canvas-bg: #1f1d18;
+  --canvas-grid: #2a2722;
+  --block-bg: #252220;
+  --block-border: #3d3730;
+  --block-selected: #e0b84d;
+  --moe-result-bg: #2a2620;
+
+  --elevation-1: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --elevation-2: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--text-base-lh);
+  color: var(--ink-black);
+  background-color: var(--paper-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Sprint 28.B — tabular-nums applied at the document level so every
+   * digit-bearing surface (cost chips, timestamps, numeric table cells,
+   * skill-runs panel rows, prompt-block status text) gets columns of
+   * digits that line up. Critical for a research/markets product
+   * where mis-aligned figures undercut credibility. Body inherits;
+   * mono inherits; surfaces that don't want tabular-nums (e.g. a
+   * marketing landing-page hero number) opt out via `font-variant-
+   * numeric: normal`. */
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--ink-black);
+}
+
+code,
+pre,
+kbd {
+  font-family: var(--font-mono);
+  /* Mono is already monospaced (every glyph is the same width), but
+   * `tabular-nums` is still meaningful: it forces the OpenType
+   * tabular-figures variant when the font ships proportional figures
+   * by default (JetBrains Mono does NOT, but the rule is harmless
+   * insurance against a future mono swap that might). */
+  font-variant-numeric: tabular-nums;
+}

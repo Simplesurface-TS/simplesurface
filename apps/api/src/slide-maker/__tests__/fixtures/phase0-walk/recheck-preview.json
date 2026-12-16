@@ -1,0 +1,1708 @@
+[
+  {
+    "page": 1,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 0, "y": 0, "w": 960, "h": 540 }, "fill": "#FFFFFF" },
+        { "kind": "rect", "box": { "x": 0, "y": 0, "w": 10, "h": 540 }, "fill": "#14264A" },
+        { "kind": "rect", "box": { "x": 680, "y": 0, "w": 280, "h": 540 }, "fill": "#14264A" },
+        { "kind": "shape", "shape": "diamond", "box": { "x": 755, "y": 170, "w": 150, "h": 150 }, "fill": "#1F9A90" },
+        { "kind": "shape", "shape": "diamond", "box": { "x": 835, "y": 290, "w": 150, "h": 150 }, "fill": "#184F63" },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 50, "w": 300, "h": 16 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 80.71 }]
+        },
+        { "kind": "rect", "box": { "x": 72, "y": 150, "w": 40, "h": 4 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 168, "w": 460, "h": 13.2 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "SLIDES", "bold": true }],
+          "lines": [{ "runs": [{ "text": "SLIDES", "bold": true }], "width": 39.73 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 190, "w": 560, "h": 86.4 },
+          "size": 36,
+          "lineHeight": 43.2,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": true }],
+          "lines": [
+            { "runs": [{ "text": "The Indian Cold-Chain Logistics", "bold": true }], "width": 550 },
+            { "runs": [{ "text": "Market", "bold": true }], "width": 116.05 }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 480, "w": 560, "h": 16 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "5 November 2026 · Prepared with Simplesurface", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "5 November 2026 · Prepared with Simplesurface", "bold": false }], "width": 237.84 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": [],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 2,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "India's cold chain market is worth ", "bold": true },
+            { "text": "INR 2,28,700 crore", "bold": true, "num": { "key": "A1:n1", "check": false } },
+            { "text": " and set to nearly triple by 2033", "bold": true }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "India's cold chain market is worth ", "bold": true },
+                { "text": "INR 2,28,700 crore ", "bold": true, "num": { "key": "A1:n1", "check": false } },
+                { "text": "and set to nearly triple by", "bold": true }
+              ],
+              "width": 821.95
+            },
+            { "runs": [{ "text": "2033", "bold": true }], "width": 48.94 }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 472, "w": 864, "h": 24 },
+          "size": 8,
+          "lineHeight": 9.6,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Sources: How Cold Chain Infrastructure Transforms Agriculture; India cold chain hits US$24.85B as subsidy scheme expires.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Sources: How Cold Chain Infrastructure Transforms Agriculture; India cold chain hits US$24.85B as subsidy scheme expires.",
+                  "bold": false
+                }
+              ],
+              "width": 442.42
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }], "width": 157.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "2", "bold": true }],
+          "lines": [{ "runs": [{ "text": "2", "bold": true }], "width": 5.01 }]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Market size — India's cold chain market stood at ", "bold": false },
+            { "text": "INR 2,28,700 crore", "bold": false, "num": { "key": "A1:n1", "check": false } },
+            { "text": " (", "bold": false },
+            { "text": "$26.60 billion", "bold": false, "num": { "key": "A1:n2", "check": false } },
+            { "text": ") in 2024, and IMARC projects a ", "bold": false },
+            { "text": "10.86%", "bold": false, "num": { "key": "A1:n3", "check": false } },
+            { "text": " CAGR to ", "bold": false },
+            { "text": "INR 6,06,100 crore", "bold": false, "num": { "key": "A1:n4", "check": false } },
+            { "text": " (", "bold": false },
+            { "text": "$70.50 billion", "bold": false, "num": { "key": "A1:n5", "check": false } },
+            { "text": ") by 2033.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Market size — India's cold chain market stood at ", "bold": false },
+                { "text": "INR 2,28,700 crore", "bold": false, "num": { "key": "A1:n1", "check": false } }
+              ],
+              "width": 332.25
+            },
+            {
+              "runs": [
+                { "text": "(", "bold": false },
+                { "text": "$26.60 billion", "bold": false, "num": { "key": "A1:n2", "check": false } },
+                { "text": ") in 2024, and IMARC projects a ", "bold": false },
+                { "text": "10.86% ", "bold": false, "num": { "key": "A1:n3", "check": false } },
+                { "text": "CAGR to", "bold": false }
+              ],
+              "width": 312.44
+            },
+            {
+              "runs": [
+                { "text": "INR 6,06,100 crore ", "bold": false, "num": { "key": "A1:n4", "check": false } },
+                { "text": "(", "bold": false },
+                { "text": "$70.50 billion", "bold": false, "num": { "key": "A1:n5", "check": false } },
+                { "text": ") by 2033.", "bold": false }
+              ],
+              "width": 213.4
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Mordor Intelligence puts it lower — ", "bold": false },
+            { "text": "$24.85 billion", "bold": false, "num": { "key": "A1:n6", "check": false } },
+            { "text": " in 2026, growing to ", "bold": false },
+            { "text": "$33.12 billion", "bold": false, "num": { "key": "A1:n7", "check": false } },
+            { "text": " by 2031 (", "bold": false },
+            { "text": "5.91%", "bold": false, "num": { "key": "A1:n8", "check": false } },
+            { "text": " CAGR) — with cold chain transportation the fastest-growing segment at ~", "bold": false },
+            { "text": "11%", "bold": false, "num": { "key": "A1:n9", "check": false } },
+            { "text": " CAGR.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Mordor Intelligence puts it lower — ", "bold": false },
+                { "text": "$24.85 billion ", "bold": false, "num": { "key": "A1:n6", "check": false } },
+                { "text": "in 2026, growing to", "bold": false }
+              ],
+              "width": 333.24
+            },
+            {
+              "runs": [
+                { "text": "$33.12 billion ", "bold": false, "num": { "key": "A1:n7", "check": false } },
+                { "text": "by 2031 (", "bold": false },
+                { "text": "5.91% ", "bold": false, "num": { "key": "A1:n8", "check": false } },
+                { "text": "CAGR) — with cold chain transportation the fastest-", "bold": false }
+              ],
+              "width": 400.49
+            },
+            {
+              "runs": [
+                { "text": "growing segment at ~", "bold": false },
+                { "text": "11% ", "bold": false, "num": { "key": "A1:n9", "check": false } },
+                { "text": "CAGR.", "bold": false }
+              ],
+              "width": 165.39
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 243.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 243.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 257.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 262.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "I've gathered the key facts.", "bold": false }],
+          "lines": [{ "runs": [{ "text": "I've gathered the key facts.", "bold": false }], "width": 131.12 }]
+        },
+        { "kind": "rect", "box": { "x": 487, "y": 243.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 487, "y": 243.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 257.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 262.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Here's what I found, and the deck outline is on the card below.", "bold": false }],
+          "lines": [
+            {
+              "runs": [{ "text": "Here's what I found, and the deck outline is on the card below.", "bold": false }],
+              "width": 302.95
+            }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": ["A1:n1", "A1:n2", "A1:n3", "A1:n4", "A1:n5", "A1:n6", "A1:n7", "A1:n8", "A1:n9"],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 3,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Snowman Logistics leads a fragmented market that is ", "bold": true },
+            { "text": "80–85%", "bold": true, "num": { "key": "A1:n12", "check": false } },
+            { "text": " unorganised", "bold": true }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Snowman Logistics leads a fragmented market that is ", "bold": true },
+                { "text": "80–85% ", "bold": true, "num": { "key": "A1:n12", "check": false } },
+                { "text": "unorganised", "bold": true }
+              ],
+              "width": 787.35
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 864, "h": 36 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 4.32, "h": 36 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 61.2, "y": 426.24, "w": 72, "h": 36 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "middle",
+          "tracking": 1,
+          "runs": [{ "text": "SO WHAT", "bold": true }],
+          "lines": [{ "runs": [{ "text": "SO WHAT", "bold": true }], "width": 42.5 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 140.4, "y": 426.24, "w": 756, "h": 36 },
+          "size": 14,
+          "lineHeight": 16.8,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "middle",
+          "runs": [
+            {
+              "text": "Scale and compliance gaps remain concentrated among smaller, unorganised operators.",
+              "bold": true
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Scale and compliance gaps remain concentrated among smaller, unorganised operators.",
+                  "bold": true
+                }
+              ],
+              "width": 591.29
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 472, "w": 864, "h": 24 },
+          "size": 8,
+          "lineHeight": 9.6,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Sources: Literature Review on Social Opportunities for the Solar Cold Chain System in India-An Exploratory Study; Cold Chain Supply in Dairy Industry in India; Adani Forays into Cold Chain Logistics with INR 296 Cr acquisition of Snowman Logistics.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Sources: Literature Review on Social Opportunities for the Solar Cold Chain System in India-An Exploratory Study; Cold Chain Supply in Dairy Industry in India; Adani Forays into Cold Chain Logistics with INR 296 Cr acquisition of Snowman",
+                  "bold": false
+                }
+              ],
+              "width": 849.3
+            },
+            { "runs": [{ "text": "Logistics.", "bold": false }], "width": 33.35 }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }], "width": 157.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "3", "bold": true }],
+          "lines": [{ "runs": [{ "text": "3", "bold": true }], "width": 5.01 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 133.2, "w": 568.8, "h": 18 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Organised share of Snowman vs unorganised share of market", "bold": true }],
+          "lines": [
+            {
+              "runs": [{ "text": "Organised share of Snowman vs unorganised share of market", "bold": true }],
+              "width": 354.1
+            }
+          ]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 48, "y": 159.2, "w": 278.4, "h": 104 },
+          "fill": "#FFFFFF",
+          "stroke": "#D5DAE2",
+          "strokeWidth": 0.75
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 278.4, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 171.2, "w": 254.39999999999998, "h": 33.6 },
+          "size": 28,
+          "lineHeight": 33.6,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "30%", "bold": true, "num": { "key": "A1:n10", "check": false } }],
+          "lines": [
+            { "runs": [{ "text": "30%", "bold": true, "num": { "key": "A1:n10", "check": false } }], "width": 56.04 }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 207.79999999999998, "w": 254.39999999999998, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#5B6576",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Snowman Logistics share of organised capacity", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "Snowman Logistics share of organised capacity", "bold": false }], "width": 211.23 }
+          ]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 338.4, "y": 159.2, "w": 278.4, "h": 104 },
+          "fill": "#FFFFFF",
+          "stroke": "#D5DAE2",
+          "strokeWidth": 0.75
+        },
+        { "kind": "rect", "box": { "x": 338.4, "y": 159.2, "w": 278.4, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 350.4, "y": 171.2, "w": 254.39999999999998, "h": 33.6 },
+          "size": 28,
+          "lineHeight": 33.6,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "80–85%", "bold": true, "num": { "key": "A1:n12", "check": false } }],
+          "lines": [
+            {
+              "runs": [{ "text": "80–85%", "bold": true, "num": { "key": "A1:n12", "check": false } }],
+              "width": 102.76
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 350.4, "y": 207.79999999999998, "w": 254.39999999999998, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#5B6576",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Unorganised share of market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "Unorganised share of market", "bold": false }], "width": 128.96 }]
+        },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 142.8 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 2.88 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 150.48, "w": 241.2, "h": 15.84 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }],
+          "lines": [{ "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }], "width": 79 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 172.32, "w": 241.2, "h": 39.599999999999994 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Leader's share. ", "bold": true },
+            { "text": "Snowman holds over ", "bold": false },
+            { "text": "30%", "bold": false, "num": { "key": "A1:n10", "check": false } },
+            { "text": " of organised capacity, yet the wider market is ", "bold": false },
+            { "text": "80–85%", "bold": false, "num": { "key": "A1:n12", "check": false } },
+            { "text": " unorganised.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Leader's share. ", "bold": true },
+                { "text": "Snowman holds over ", "bold": false },
+                { "text": "30% ", "bold": false, "num": { "key": "A1:n10", "check": false } },
+                { "text": "of", "bold": false }
+              ],
+              "width": 223.35
+            },
+            { "runs": [{ "text": "organised capacity, yet the wider market is", "bold": false }], "width": 207.87 },
+            {
+              "runs": [
+                { "text": "80–85% ", "bold": false, "num": { "key": "A1:n12", "check": false } },
+                { "text": "unorganised.", "bold": false }
+              ],
+              "width": 107.03
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 222, "w": 241.2, "h": 39.599999999999994 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Fragmentation. ", "bold": true },
+            { "text": "The unorganised share of ", "bold": false },
+            { "text": "80–85%", "bold": false, "num": { "key": "A1:n12", "check": false } },
+            { "text": " leaves most cold-chain capacity outside organised players.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Fragmentation. ", "bold": true },
+                { "text": "The unorganised share of", "bold": false }
+              ],
+              "width": 207.87
+            },
+            {
+              "runs": [
+                { "text": "80–85% ", "bold": false, "num": { "key": "A1:n12", "check": false } },
+                { "text": "leaves most cold-chain capacity outside", "bold": false }
+              ],
+              "width": 237.25
+            },
+            { "runs": [{ "text": "organised players.", "bold": false }], "width": 89.89 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": ["A1:n12", "A1:n10"],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 4,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "The central subsidy scheme that underwrote the build-out expired in March 2026", "bold": true }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "The central subsidy scheme that underwrote the build-out expired in March 2026",
+                  "bold": true
+                }
+              ],
+              "width": 842.29
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 864, "h": 36 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 4.32, "h": 36 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 61.2, "y": 426.24, "w": 72, "h": 36 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "middle",
+          "tracking": 1,
+          "runs": [{ "text": "SO WHAT", "bold": true }],
+          "lines": [{ "runs": [{ "text": "SO WHAT", "bold": true }], "width": 42.5 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 140.4, "y": 426.24, "w": 756, "h": 36 },
+          "size": 14,
+          "lineHeight": 16.8,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "middle",
+          "runs": [{ "text": "Watch for replacement support or a slowdown in new cold-chain projects.", "bold": true }],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Watch for replacement support or a slowdown in new cold-chain projects.", "bold": true }
+              ],
+              "width": 491.62
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 472, "w": 864, "h": 24 },
+          "size": 8,
+          "lineHeight": 9.6,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Source: India cold chain hits US$24.85B as subsidy scheme expires.", "bold": false }],
+          "lines": [
+            {
+              "runs": [{ "text": "Source: India cold chain hits US$24.85B as subsidy scheme expires.", "bold": false }],
+              "width": 243.69
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }], "width": 157.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "4", "bold": true }],
+          "lines": [{ "runs": [{ "text": "4", "bold": true }], "width": 5.01 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 133.2, "w": 568.8, "h": 18 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Scheme timeline: approvals, operational projects, expiry", "bold": true }],
+          "lines": [
+            {
+              "runs": [{ "text": "Scheme timeline: approvals, operational projects, expiry", "bold": true }],
+              "width": 322.11
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 171.2, "x2": 616.8, "y2": 171.2, "color": "#D5DAE2", "width": 1.5 },
+        {
+          "kind": "ellipse",
+          "box": { "x": 137.8, "y": 166.2, "w": 10, "h": 10 },
+          "fill": "#1F9A90",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        { "kind": "line", "x1": 142.8, "y1": 176.2, "x2": 142.8, "y2": 181.2, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 54.000000000000014, "y": 183.2, "w": 177.6, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#14264A",
+          "align": "center",
+          "valign": "top",
+          "runs": [{ "text": "2026", "bold": true }],
+          "lines": [{ "runs": [{ "text": "2026", "bold": true }], "width": 22.25 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 54.000000000000014, "y": 198.2, "w": 177.6, "h": 24 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#1A2233",
+          "align": "center",
+          "valign": "top",
+          "runs": [
+            { "text": "376", "bold": false, "num": { "key": "A1:n13", "check": false } },
+            { "text": " projects approved under the scheme", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "376 ", "bold": false, "num": { "key": "A1:n13", "check": false } },
+                { "text": "projects approved under the", "bold": false }
+              ],
+              "width": 143.99
+            },
+            { "runs": [{ "text": "scheme", "bold": false }], "width": 35.01 }
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "box": { "x": 327.4, "y": 166.2, "w": 10, "h": 10 },
+          "fill": "#1F9A90",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        { "kind": "line", "x1": 332.4, "y1": 176.2, "x2": 332.4, "y2": 181.2, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 243.59999999999997, "y": 183.2, "w": 177.6, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#14264A",
+          "align": "center",
+          "valign": "top",
+          "runs": [{ "text": "2026", "bold": true }],
+          "lines": [{ "runs": [{ "text": "2026", "bold": true }], "width": 22.25 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 243.59999999999997, "y": 198.2, "w": 177.6, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#1A2233",
+          "align": "center",
+          "valign": "top",
+          "runs": [
+            { "text": "268", "bold": false, "num": { "key": "A1:n14", "check": false } },
+            { "text": " projects operationalised", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "268 ", "bold": false, "num": { "key": "A1:n14", "check": false } },
+                { "text": "projects operationalised", "bold": false }
+              ],
+              "width": 125.08
+            }
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "box": { "x": 517, "y": 166.2, "w": 10, "h": 10 },
+          "fill": "#1F9A90",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        { "kind": "line", "x1": 522, "y1": 176.2, "x2": 522, "y2": 181.2, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 433.2, "y": 183.2, "w": 177.6, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#14264A",
+          "align": "center",
+          "valign": "top",
+          "runs": [{ "text": "Mar 2026", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Mar 2026", "bold": true }], "width": 42.81 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 433.2, "y": 198.2, "w": 177.6, "h": 24 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#1A2233",
+          "align": "center",
+          "valign": "top",
+          "runs": [{ "text": "Scheme expires; no new approvals after this date", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "Scheme expires; no new approvals", "bold": false }], "width": 155.64 },
+            { "runs": [{ "text": "after this date", "bold": false }], "width": 60.59 }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 129.6 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 2.88 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 150.48, "w": 241.2, "h": 15.84 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }],
+          "lines": [{ "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }], "width": 79 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 172.32, "w": 241.2, "h": 39.599999999999994 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Approvals vs operations. ", "bold": true },
+            { "text": "Of ", "bold": false },
+            { "text": "376", "bold": false, "num": { "key": "A1:n13", "check": false } },
+            { "text": " approved projects, ", "bold": false },
+            { "text": "268", "bold": false, "num": { "key": "A1:n14", "check": false } },
+            { "text": " were operationalised before the scheme ended.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Approvals vs operations. ", "bold": true },
+                { "text": "Of ", "bold": false },
+                { "text": "376 ", "bold": false, "num": { "key": "A1:n13", "check": false } },
+                { "text": "approved", "bold": false }
+              ],
+              "width": 216.43
+            },
+            {
+              "runs": [
+                { "text": "projects, ", "bold": false },
+                { "text": "268 ", "bold": false, "num": { "key": "A1:n14", "check": false } },
+                { "text": "were operationalised before the", "bold": false }
+              ],
+              "width": 220.14
+            },
+            { "runs": [{ "text": "scheme ended.", "bold": false }], "width": 75.22 }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 222, "w": 241.2, "h": 26.4 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Expiry. ", "bold": true },
+            { "text": "The scheme ran through March 2026, leaving no new approvals after that date.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Expiry. ", "bold": true },
+                { "text": "The scheme ran through March 2026,", "bold": false }
+              ],
+              "width": 223.79
+            },
+            { "runs": [{ "text": "leaving no new approvals after that date.", "bold": false }], "width": 198.13 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": ["A1:n13", "A1:n14"],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 5,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Reefer transport is the widest gap: ~", "bold": true },
+            { "text": "9,000", "bold": true, "num": { "key": "A1:n15", "check": false } },
+            { "text": " trucks against a need of over ", "bold": true },
+            { "text": "600,000", "bold": true, "num": { "key": "A1:n16", "check": false } }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Reefer transport is the widest gap: ~", "bold": true },
+                { "text": "9,000 ", "bold": true, "num": { "key": "A1:n15", "check": false } },
+                { "text": "trucks against a need of over ", "bold": true },
+                { "text": "600,000", "bold": true, "num": { "key": "A1:n16", "check": false } }
+              ],
+              "width": 832.05
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 864, "h": 36 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 4.32, "h": 36 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 61.2, "y": 426.24, "w": 72, "h": 36 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "middle",
+          "tracking": 1,
+          "runs": [{ "text": "SO WHAT", "bold": true }],
+          "lines": [{ "runs": [{ "text": "SO WHAT", "bold": true }], "width": 42.5 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 140.4, "y": 426.24, "w": 756, "h": 36 },
+          "size": 14,
+          "lineHeight": 16.8,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "middle",
+          "runs": [{ "text": "The reefer shortfall is the binding constraint on cold-chain growth.", "bold": true }],
+          "lines": [
+            {
+              "runs": [
+                { "text": "The reefer shortfall is the binding constraint on cold-chain growth.", "bold": true }
+              ],
+              "width": 442.59
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 472, "w": 864, "h": 24 },
+          "size": 8,
+          "lineHeight": 9.6,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Sources: IEA/HPT Annex 53 Advanced Cooling/Refrigeration Technologies Development – Task 1 Report; Indiaʼs Post-Harvest Paradox: Exploring Infrastructure Deficits and Opportunities for Food Security.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Sources: IEA/HPT Annex 53 Advanced Cooling/Refrigeration Technologies Development – Task 1 Report; Indiaʼs Post-Harvest Paradox: Exploring Infrastructure Deficits and Opportunities for Food Security.",
+                  "bold": false
+                }
+              ],
+              "width": 733.69
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }], "width": 157.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "5", "bold": true }],
+          "lines": [{ "runs": [{ "text": "5", "bold": true }], "width": 5.01 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 133.2, "w": 568.8, "h": 18 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Reefer trucks vs required, cold storage vs target", "bold": true }],
+          "lines": [
+            { "runs": [{ "text": "Reefer trucks vs required, cold storage vs target", "bold": true }], "width": 276.11 }
+          ]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 48, "y": 159.2, "w": 181.6, "h": 104 },
+          "fill": "#FFFFFF",
+          "stroke": "#D5DAE2",
+          "strokeWidth": 0.75
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 181.6, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 171.2, "w": 157.6, "h": 33.6 },
+          "size": 28,
+          "lineHeight": 33.6,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "9,000", "bold": true, "num": { "key": "A1:n15", "check": false } }],
+          "lines": [
+            { "runs": [{ "text": "9,000", "bold": true, "num": { "key": "A1:n15", "check": false } }], "width": 70.07 }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 207.79999999999998, "w": 157.6, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#5B6576",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Reefer trucks", "bold": false }],
+          "lines": [{ "runs": [{ "text": "Reefer trucks", "bold": false }], "width": 59.46 }]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 241.6, "y": 159.2, "w": 181.6, "h": 104 },
+          "fill": "#FFFFFF",
+          "stroke": "#D5DAE2",
+          "strokeWidth": 0.75
+        },
+        { "kind": "rect", "box": { "x": 241.6, "y": 159.2, "w": 181.6, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 253.6, "y": 171.2, "w": 157.6, "h": 33.6 },
+          "size": 28,
+          "lineHeight": 33.6,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "600,000", "bold": true, "num": { "key": "A1:n16", "check": false } }],
+          "lines": [
+            {
+              "runs": [{ "text": "600,000", "bold": true, "num": { "key": "A1:n16", "check": false } }],
+              "width": 101.21
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 253.6, "y": 207.79999999999998, "w": 157.6, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#5B6576",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Reefer trucks needed", "bold": false }],
+          "lines": [{ "runs": [{ "text": "Reefer trucks needed", "bold": false }], "width": 95.61 }]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 435.2, "y": 159.2, "w": 181.6, "h": 104 },
+          "fill": "#FFFFFF",
+          "stroke": "#D5DAE2",
+          "strokeWidth": 0.75
+        },
+        { "kind": "rect", "box": { "x": 435.2, "y": 159.2, "w": 181.6, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 447.2, "y": 171.2, "w": 157.6, "h": 33.6 },
+          "size": 28,
+          "lineHeight": 33.6,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "35 million", "bold": true, "num": { "key": "A1:n17", "check": false } }],
+          "lines": [
+            {
+              "runs": [{ "text": "35 million", "bold": true, "num": { "key": "A1:n17", "check": false } }],
+              "width": 129.14
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 447.2, "y": 207.79999999999998, "w": 157.6, "h": 12 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#5B6576",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Cold storage capacity", "bold": false }],
+          "lines": [{ "runs": [{ "text": "Cold storage capacity", "bold": false }], "width": 96.16 }]
+        },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 116.4 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 2.88 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 150.48, "w": 241.2, "h": 15.84 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }],
+          "lines": [{ "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }], "width": 79 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 172.32, "w": 241.2, "h": 26.4 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Cold storage closer. ", "bold": true },
+            { "text": "Capacity is ", "bold": false },
+            { "text": "35 million", "bold": false, "num": { "key": "A1:n17", "check": false } },
+            { "text": " tonnes against a target of ", "bold": false },
+            { "text": "35 million", "bold": false, "num": { "key": "A1:n17", "check": false } },
+            { "text": ".", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Cold storage closer. ", "bold": true },
+                { "text": "Capacity is ", "bold": false },
+                { "text": "35 million", "bold": false, "num": { "key": "A1:n17", "check": false } }
+              ],
+              "width": 212.13
+            },
+            {
+              "runs": [
+                { "text": "tonnes against a target of ", "bold": false },
+                { "text": "35 million", "bold": false, "num": { "key": "A1:n17", "check": false } },
+                { "text": ".", "bold": false }
+              ],
+              "width": 176.72
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 208.79999999999998, "w": 241.2, "h": 26.4 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Reefer gap. ", "bold": true },
+            { "text": "Roughly ", "bold": false },
+            { "text": "9,000", "bold": false, "num": { "key": "A1:n15", "check": false } },
+            { "text": " trucks serve a need of over ", "bold": false },
+            { "text": "600,000", "bold": false, "num": { "key": "A1:n16", "check": false } },
+            { "text": ".", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Reefer gap. ", "bold": true },
+                { "text": "Roughly ", "bold": false },
+                { "text": "9,000 ", "bold": false, "num": { "key": "A1:n15", "check": false } },
+                { "text": "trucks serve a need", "bold": false }
+              ],
+              "width": 232.96
+            },
+            {
+              "runs": [
+                { "text": "of over ", "bold": false },
+                { "text": "600,000", "bold": false, "num": { "key": "A1:n16", "check": false } },
+                { "text": ".", "bold": false }
+              ],
+              "width": 79.5
+            }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": ["A1:n15", "A1:n16", "A1:n17"],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 6,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Demand is broadening from pharma to dairy, fresh produce and quick commerce", "bold": true }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Demand is broadening from pharma to dairy, fresh produce and quick commerce", "bold": true }
+              ],
+              "width": 847.19
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 864, "h": 36 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 426.24, "w": 4.32, "h": 36 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 61.2, "y": 426.24, "w": 72, "h": 36 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "middle",
+          "tracking": 1,
+          "runs": [{ "text": "SO WHAT", "bold": true }],
+          "lines": [{ "runs": [{ "text": "SO WHAT", "bold": true }], "width": 42.5 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 140.4, "y": 426.24, "w": 756, "h": 36 },
+          "size": 14,
+          "lineHeight": 16.8,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "middle",
+          "runs": [
+            {
+              "text": "Cold-chain providers should widen capacity beyond pharma to capture perishable food demand.",
+              "bold": true
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Cold-chain providers should widen capacity beyond pharma to capture perishable food demand.",
+                  "bold": true
+                }
+              ],
+              "width": 642.55
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 472, "w": 864, "h": 24 },
+          "size": 8,
+          "lineHeight": 9.6,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Sources: Beyond vaccines, what’s next for India’s cold chain?; Cold chain infrastructure for fruit and vegetable crops in India: Challenges and prospects.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Sources: Beyond vaccines, what’s next for India’s cold chain?; Cold chain infrastructure for fruit and vegetable crops in India: Challenges and prospects.",
+                  "bold": false
+                }
+              ],
+              "width": 538.07
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian Cold-Chain Logistics Market", "bold": false }], "width": 157.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "6", "bold": true }],
+          "lines": [{ "runs": [{ "text": "6", "bold": true }], "width": 5.01 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 133.2, "w": 568.8, "h": 18 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Demand shifts across segments", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Demand shifts across segments", "bold": true }], "width": 184.07 }]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 180.26666666666665, "h": 114.6 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 180.26666666666665, "h": 2.5 }, "fill": "#1F9A90" },
+        { "kind": "icon", "box": { "x": 60, "y": 173.2, "w": 21.6, "h": 21.6 }, "name": "leaf", "color": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 202.79999999999998, "w": 156.26666666666665, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Fresh produce", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Fresh produce", "bold": true }], "width": 83.35 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 222.2, "w": 156.26666666666665, "h": 39.599999999999966 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Fruits and vegetables are ", "bold": false },
+            { "text": "33%", "bold": false, "num": { "key": "A1:n18", "check": false } },
+            { "text": " of agri output, with about a third lost annually.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Fruits and vegetables are ", "bold": false },
+                { "text": "33%", "bold": false, "num": { "key": "A1:n18", "check": false } }
+              ],
+              "width": 149.2
+            },
+            { "runs": [{ "text": "of agri output, with about a third", "bold": false }], "width": 154.1 },
+            { "runs": [{ "text": "lost annually.", "bold": false }], "width": 64.21 }
+          ]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 242.26666666666665, "y": 159.2, "w": 180.26666666666665, "h": 114.6 },
+          "fill": "#EDF6F5"
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 242.26666666666665, "y": 159.2, "w": 180.26666666666665, "h": 2.5 },
+          "fill": "#1F9A90"
+        },
+        {
+          "kind": "icon",
+          "box": { "x": 254.26666666666665, "y": 173.2, "w": 21.6, "h": 21.6 },
+          "name": "package",
+          "color": "#1F9A90"
+        },
+        {
+          "kind": "text",
+          "box": { "x": 254.26666666666665, "y": 202.79999999999998, "w": 156.26666666666665, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Dairy and frozen", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Dairy and frozen", "bold": true }], "width": 94.02 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 254.26666666666665, "y": 222.2, "w": 156.26666666666665, "h": 39.599999999999966 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Dairy, frozen foods and quick commerce are adding to pharma demand.", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "Dairy, frozen foods and quick", "bold": false }], "width": 142.46 },
+            { "runs": [{ "text": "commerce are adding to", "bold": false }], "width": 118.62 },
+            { "runs": [{ "text": "pharma demand.", "bold": false }], "width": 83.16 }
+          ]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 436.5333333333333, "y": 159.2, "w": 180.26666666666665, "h": 114.6 },
+          "fill": "#EDF6F5"
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 436.5333333333333, "y": 159.2, "w": 180.26666666666665, "h": 2.5 },
+          "fill": "#1F9A90"
+        },
+        {
+          "kind": "icon",
+          "box": { "x": 448.5333333333333, "y": 173.2, "w": 21.6, "h": 21.6 },
+          "name": "flask-conical",
+          "color": "#1F9A90"
+        },
+        {
+          "kind": "text",
+          "box": { "x": 448.5333333333333, "y": 202.79999999999998, "w": 156.26666666666665, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Pharma", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Pharma", "bold": true }], "width": 44.02 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 448.5333333333333, "y": 222.2, "w": 156.26666666666665, "h": 39.599999999999966 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Pharma remains the traditional stronghold, but demand is broadening.", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "Pharma remains the traditional", "bold": false }], "width": 149.79 },
+            { "runs": [{ "text": "stronghold, but demand is", "bold": false }], "width": 126.58 },
+            { "runs": [{ "text": "broadening.", "bold": false }], "width": 58.1 }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 142.8 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 642, "y": 133.2, "w": 270, "h": 2.88 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 150.48, "w": 241.2, "h": 15.84 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }],
+          "lines": [{ "runs": [{ "text": "KEY TAKEAWAYS", "bold": true }], "width": 79 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 172.32, "w": 241.2, "h": 39.599999999999994 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Produce dominates. ", "bold": true },
+            { "text": "Fruits and vegetables are ", "bold": false },
+            { "text": "33%", "bold": false, "num": { "key": "A1:n18", "check": false } },
+            { "text": " of agri output, with about a third lost annually.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Produce dominates. ", "bold": true },
+                { "text": "Fruits and vegetables are", "bold": false }
+              ],
+              "width": 232.32
+            },
+            {
+              "runs": [
+                { "text": "33% ", "bold": false, "num": { "key": "A1:n18", "check": false } },
+                { "text": "of agri output, with about a third lost", "bold": false }
+              ],
+              "width": 199.34
+            },
+            { "runs": [{ "text": "annually.", "bold": false }], "width": 44.03 }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 656.4, "y": 222, "w": 241.2, "h": 39.599999999999994 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "Pharma no longer sole. ", "bold": true },
+            { "text": "Dairy, fresh produce, frozen foods and quick commerce now add to pharma demand.", "bold": false }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Pharma no longer sole. ", "bold": true },
+                { "text": "Dairy, fresh produce,", "bold": false }
+              ],
+              "width": 226.79
+            },
+            { "runs": [{ "text": "frozen foods and quick commerce now add to", "bold": false }], "width": 221.96 },
+            { "runs": [{ "text": "pharma demand.", "bold": false }], "width": 83.16 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": ["A1:n18"],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  }
+]

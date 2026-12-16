@@ -1,0 +1,804 @@
+{
+  "_comment": "br-soy (Brazil soybean exports), drafted blind on 2026-09-26 for the probe0 stress test: no search, page or number was looked at; words come from general knowledge of how CONAB, MDIC/Comex Stat, ABIOVE, IBGE, the USDA and the Brazilian farm press write. Report type: an official-data commodity section, sources mostly in Portuguese. The engine has no Portuguese language pack: languages ['en'] as asked, and Portuguese enters only where a registry takes words (regions, concept cues, confusables, products, unit tokens, scale words, currencies, sign words, share patterns). Clause cuts, period words ('em 2025', 'safra'), part-year words ('acumulado de janeiro a agosto'), forecast words ('projeção', 'estimativa'), qualifiers ('cerca de', 'mais de') and level/growth verbs ('atingiu', 'somaram', 'alta de') stay English-only. Crop years: the plan's production and area fields are granularity 'fiscal_year' (FY2025 = safra 2024/25), the fail-safe choice: under 'en' the split year '2024/25' is never a fiscal-year token (only en-in spells them), so those fields are expected to gap rather than bind '2025' of '2025/26' to the wrong crop, as a 'year' field would. Concept keys as sections A-C: a key or '<key>_<component>'. soy_exports_volume/_value are family soy_exports with no components (told apart by unit), so 'exportações' stays an 'other' cue for production, crush and meal fields; meal_exports is its own family whose cues are meal words (and meal-export compounds), with bean words as confusables. Destinations and ports are component families (like section C's OEM shares); China and EU words are component cues, not otherRegions, so a China share clause still binds region Brazil. Brazilian states are otherRegions (a state's crop is not Brazil's). Units: 'MT' is Mato Grosso's abbreviation in Brazilian text, so only 'Mt' binds (unitCase); tonnes, hectares and prices take Portuguese tokens ('milhões de toneladas', 'mil t', 'mi ha', 'a tonelada'); reais (R$) are listed so they are never read as dollars. sourceGroups: none here -- the publishers are listed for the CEO to add to data/sources.json (gov.br and gov are already official there).",
+  "languages": ["en"],
+  "regions": {
+    "brazil": ["Brazil", "Brazilian", "Brasil", "brasileira", "brasileiras", "brasileiro", "brasileiros"]
+  },
+  "otherRegions": [
+    "global",
+    "globally",
+    "world",
+    "worldwide",
+    "mundial",
+    "mundo",
+    "United States",
+    "US",
+    "USA",
+    "U.S.",
+    "Estados Unidos",
+    "EUA",
+    "Argentina",
+    "Paraguay",
+    "Paraguai",
+    "Mato Grosso",
+    "Mato Grosso do Sul",
+    "Paraná",
+    "Rio Grande do Sul",
+    "Goiás",
+    "Bahia",
+    "Minas Gerais",
+    "Tocantins",
+    "Maranhão",
+    "Piauí",
+    "Pará",
+    "Rondônia",
+    "Matopiba",
+    "MATOPIBA"
+  ],
+  "concepts": {
+    "soy_production": {
+      "cueWords": [
+        "production",
+        "produção",
+        "produced",
+        "produziu",
+        "produzidas",
+        "produzidos",
+        "output",
+        "soybean crop",
+        "safra de soja",
+        "colheita de soja",
+        "estimativa de produção"
+      ],
+      "confusables": [
+        "exports",
+        "exportações",
+        "embarques",
+        "crush",
+        "esmagamento",
+        "processamento",
+        "imports",
+        "importações",
+        "stocks",
+        "estoques",
+        "consumption",
+        "consumo",
+        "yield",
+        "produtividade",
+        "planted area",
+        "área plantada"
+      ],
+      "otherProducts": [
+        "farelo",
+        "farelo de soja",
+        "soybean meal",
+        "soymeal",
+        "soy meal",
+        "óleo de soja",
+        "soybean oil",
+        "soy oil",
+        "complexo soja",
+        "soy complex",
+        "soybean complex",
+        "milho",
+        "corn",
+        "maize",
+        "algodão",
+        "cotton",
+        "trigo",
+        "wheat",
+        "produção de grãos",
+        "safra de grãos",
+        "grain production",
+        "grain crop",
+        "total grain"
+      ],
+      "ownProduct": ["soja", "soybean", "soybeans", "soy", "soja em grão"]
+    },
+    "soy_area": {
+      "cueWords": [
+        "planted area",
+        "área plantada",
+        "área semeada",
+        "sown area",
+        "area planted",
+        "área cultivada",
+        "area harvested",
+        "harvested area",
+        "área colhida",
+        "hectares"
+      ],
+      "confusables": ["yield", "produtividade", "production", "produção"],
+      "otherProducts": [
+        "milho",
+        "corn",
+        "maize",
+        "algodão",
+        "cotton",
+        "trigo",
+        "wheat",
+        "área de grãos",
+        "grain area",
+        "total grain",
+        "pastagem",
+        "pasture",
+        "cana",
+        "sugarcane"
+      ],
+      "ownProduct": ["soja", "soybean", "soybeans", "soy", "soja em grão"]
+    },
+    "soy_exports": {
+      "cueWords": [
+        "exports",
+        "exportações",
+        "exportacoes",
+        "exported",
+        "exportou",
+        "exportadas",
+        "exportados",
+        "export volume",
+        "volume exportado",
+        "embarques",
+        "shipments",
+        "shipped",
+        "embarcou",
+        "vendas externas",
+        "export revenue",
+        "receita de exportação",
+        "receita",
+        "faturamento",
+        "soybean exports",
+        "exportações de soja"
+      ],
+      "confusables": [
+        "imports",
+        "importações",
+        "production",
+        "produção",
+        "line-up",
+        "lineup",
+        "programação de navios",
+        "projeção"
+      ],
+      "otherProducts": [
+        "farelo",
+        "farelo de soja",
+        "soybean meal",
+        "soymeal",
+        "soy meal",
+        "óleo de soja",
+        "soybean oil",
+        "soy oil",
+        "complexo soja",
+        "soy complex",
+        "soybean complex",
+        "milho",
+        "corn",
+        "maize",
+        "algodão",
+        "cotton",
+        "trigo",
+        "wheat",
+        "produção de grãos",
+        "safra de grãos",
+        "grain production",
+        "grain crop",
+        "total grain",
+        "agronegócio",
+        "agribusiness"
+      ],
+      "ownProduct": ["soja", "soybean", "soybeans", "soy", "soja em grão"]
+    },
+    "meal_exports": {
+      "cueWords": [
+        "farelo",
+        "farelo de soja",
+        "soybean meal",
+        "soymeal",
+        "soy meal",
+        "soymeal exports",
+        "soybean meal exports",
+        "meal exports",
+        "exportações de farelo",
+        "exportações de farelo de soja",
+        "embarques de farelo",
+        "exports of soybean meal",
+        "exports of soymeal"
+      ],
+      "confusables": ["soja em grão", "soybeans", "soybean", "soja", "óleo de soja", "soybean oil"],
+      "otherProducts": [
+        "óleo de soja",
+        "soybean oil",
+        "soy oil",
+        "soja em grão",
+        "whole soybeans",
+        "complexo soja",
+        "soy complex",
+        "soybean complex",
+        "produção de farelo",
+        "soymeal production",
+        "soybean meal production",
+        "meal output",
+        "consumo de farelo",
+        "domestic consumption",
+        "consumo doméstico",
+        "milho",
+        "corn"
+      ],
+      "ownProduct": ["farelo", "farelo de soja", "soybean meal", "soymeal", "soy meal"]
+    },
+    "export_dest_share": {
+      "cueWords": [
+        "share",
+        "participação",
+        "fatia",
+        "accounted for",
+        "respondeu por",
+        "responderam por",
+        "share of exports",
+        "share of soybean exports",
+        "share of Brazil's soybean exports",
+        "share of Brazilian soybean exports",
+        "share of Brazil's exports",
+        "of Brazil's soybean exports",
+        "of Brazilian soybean exports",
+        "of soybean exports",
+        "das exportações",
+        "das exportações de soja",
+        "das exportações brasileiras",
+        "das exportações brasileiras de soja",
+        "nas exportações",
+        "nas exportações de soja",
+        "participação nas exportações",
+        "dos embarques",
+        "dos embarques de soja",
+        "destination",
+        "destinations",
+        "destino",
+        "destinos",
+        "buyer",
+        "comprador",
+        "compradores",
+        "principal destino",
+        "main destination"
+      ],
+      "confusables": ["value", "valor", "receita", "revenue", "imports", "importações"],
+      "otherProducts": [
+        "farelo",
+        "farelo de soja",
+        "soybean meal",
+        "soymeal",
+        "soy meal",
+        "óleo de soja",
+        "soybean oil",
+        "soy oil",
+        "complexo soja",
+        "soy complex",
+        "soybean complex",
+        "milho",
+        "corn",
+        "maize",
+        "algodão",
+        "cotton",
+        "trigo",
+        "wheat",
+        "produção de grãos",
+        "safra de grãos",
+        "grain production",
+        "grain crop",
+        "total grain",
+        "China's imports",
+        "China's soybean imports",
+        "Chinese imports",
+        "importações chinesas",
+        "importações da China",
+        "importações de soja da China"
+      ],
+      "ownProduct": ["soja", "soybean", "soybeans", "soy", "soja em grão"],
+      "components": {
+        "china": {
+          "cueWords": ["China", "Chinese", "chinesa", "chineses", "chinês", "mercado chinês"]
+        },
+        "eu": {
+          "cueWords": ["European Union", "União Europeia", "EU", "UE", "EU-27", "bloco europeu"]
+        },
+        "others": {
+          "cueWords": [
+            "others",
+            "outros",
+            "outros destinos",
+            "other destinations",
+            "demais destinos",
+            "rest of the world",
+            "resto do mundo"
+          ],
+          "residual": {
+            "rowLabels": ["Outros", "Others", "Demais", "Demais países", "Other", "Outros países", "Demais destinos"]
+          }
+        }
+      }
+    },
+    "port_share": {
+      "cueWords": [
+        "share",
+        "participação",
+        "fatia",
+        "accounted for",
+        "respondeu por",
+        "responderam por",
+        "share of exports",
+        "share of soybean exports",
+        "share of Brazil's soybean exports",
+        "share of Brazilian soybean exports",
+        "share of Brazil's exports",
+        "of Brazil's soybean exports",
+        "of Brazilian soybean exports",
+        "of soybean exports",
+        "das exportações",
+        "das exportações de soja",
+        "das exportações brasileiras",
+        "das exportações brasileiras de soja",
+        "nas exportações",
+        "nas exportações de soja",
+        "participação nas exportações",
+        "dos embarques",
+        "dos embarques de soja",
+        "port",
+        "ports",
+        "porto",
+        "portos",
+        "terminal",
+        "terminals",
+        "terminais",
+        "corredor",
+        "corridor",
+        "movimentação",
+        "movimentou"
+      ],
+      "confusables": ["all cargo", "total cargo", "carga total", "granéis", "containers", "contêineres"],
+      "otherProducts": [
+        "farelo",
+        "farelo de soja",
+        "soybean meal",
+        "soymeal",
+        "soy meal",
+        "óleo de soja",
+        "soybean oil",
+        "soy oil",
+        "complexo soja",
+        "soy complex",
+        "soybean complex",
+        "milho",
+        "corn",
+        "maize",
+        "algodão",
+        "cotton",
+        "trigo",
+        "wheat",
+        "produção de grãos",
+        "safra de grãos",
+        "grain production",
+        "grain crop",
+        "total grain",
+        "carga total",
+        "total cargo",
+        "all cargo",
+        "contêineres",
+        "containers",
+        "fertilizantes",
+        "fertilizers",
+        "açúcar",
+        "sugar",
+        "minério",
+        "iron ore"
+      ],
+      "ownProduct": ["soja", "soybean", "soybeans", "soy", "soja em grão"],
+      "components": {
+        "santos": {
+          "cueWords": ["Santos", "porto de Santos", "Port of Santos"]
+        },
+        "paranagua": {
+          "cueWords": ["Paranaguá", "Paranagua", "porto de Paranaguá", "Port of Paranaguá"]
+        },
+        "rio_grande": {
+          "cueWords": ["Rio Grande", "porto do Rio Grande", "porto de Rio Grande", "Port of Rio Grande"]
+        },
+        "arco_norte": {
+          "cueWords": [
+            "Arco Norte",
+            "Northern Arc",
+            "Northern Arch",
+            "northern ports",
+            "portos do Norte",
+            "portos do Arco Norte",
+            "Arco Norte ports"
+          ]
+        },
+        "others": {
+          "cueWords": ["other ports", "outros portos", "demais portos"],
+          "residual": {
+            "rowLabels": ["Outros", "Others", "Demais", "Outros portos", "Demais portos"]
+          }
+        }
+      }
+    },
+    "soy_export_price": {
+      "cueWords": [
+        "average price",
+        "preço médio",
+        "export price",
+        "preço de exportação",
+        "preço médio de exportação",
+        "average export price",
+        "unit value",
+        "valor unitário",
+        "price per tonne",
+        "preço por tonelada",
+        "price",
+        "prices",
+        "preço",
+        "preços"
+      ],
+      "confusables": [
+        "Chicago",
+        "CBOT",
+        "bushel",
+        "bushels",
+        "saca",
+        "sacas",
+        "prêmio",
+        "premium",
+        "basis",
+        "futures",
+        "futuros",
+        "Cepea"
+      ],
+      "otherProducts": [
+        "farelo",
+        "farelo de soja",
+        "soybean meal",
+        "soymeal",
+        "soy meal",
+        "óleo de soja",
+        "soybean oil",
+        "soy oil",
+        "complexo soja",
+        "soy complex",
+        "soybean complex",
+        "milho",
+        "corn",
+        "maize",
+        "algodão",
+        "cotton",
+        "trigo",
+        "wheat",
+        "produção de grãos",
+        "safra de grãos",
+        "grain production",
+        "grain crop",
+        "total grain"
+      ],
+      "ownProduct": ["soja", "soybean", "soybeans", "soy", "soja em grão"]
+    },
+    "soy_crush": {
+      "cueWords": [
+        "crush",
+        "crushing",
+        "crushed",
+        "esmagamento",
+        "processamento",
+        "processed",
+        "processadas",
+        "processamento de soja",
+        "soybean crush"
+      ],
+      "confusables": ["capacity", "capacidade", "capacidade instalada", "installed capacity", "biodiesel"],
+      "otherProducts": [
+        "produção de farelo",
+        "produção de óleo",
+        "soymeal production",
+        "soybean oil production",
+        "milho",
+        "corn",
+        "canola",
+        "algodão",
+        "cotton",
+        "girassol",
+        "sunflower"
+      ],
+      "ownProduct": ["soja", "soybean", "soybeans", "soy", "soja em grão"]
+    }
+  },
+  "conceptPhrases": {
+    "soy_production": "Brazil's soybean production (crop year)",
+    "soy_area": "Brazil's soybean planted area (crop year)",
+    "soy_exports_volume": "Brazil's soybean export volume",
+    "soy_exports_value": "Brazil's soybean export value (FOB)",
+    "meal_exports": "Brazil's soybean meal exports",
+    "export_dest_share_china": "China's share of Brazil's soybean export volume",
+    "export_dest_share_eu": "the EU's share of Brazil's soybean export volume",
+    "export_dest_share_others": "other destinations' share of Brazil's soybean export volume",
+    "port_share_santos": "the Port of Santos' share of Brazil's soybean export volume",
+    "port_share_paranagua": "the Port of Paranaguá's share of Brazil's soybean export volume",
+    "port_share_rio_grande": "the Port of Rio Grande's share of Brazil's soybean export volume",
+    "port_share_arco_norte": "the northern-arc ports' share of Brazil's soybean export volume",
+    "port_share_others": "other ports' share of Brazil's soybean export volume",
+    "soy_export_price": "Brazil's average soybean export price",
+    "soy_crush": "Brazil's soybean crush"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1, "por cento": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp)",
+        "percentage point": "'{token}' is not '%' (percentage points/pp)",
+        "pp": "'{token}' is not '%' (percentage points/pp)",
+        "p.p.": "'{token}' is not '%' (percentage points/pp)",
+        "pontos percentuais": "'{token}' is not '%' (percentage points/pp)",
+        "ponto percentual": "'{token}' is not '%' (percentage points/pp)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "mass": {
+      "kind": "mass",
+      "for": ["Mt"],
+      "accept": {
+        "t": 1,
+        "tonne": 1,
+        "tonnes": 1,
+        "metric tons": 1,
+        "tonelada": 1,
+        "toneladas": 1,
+        "kt": 1000,
+        "thousand tonnes": 1000,
+        "thousand metric tons": 1000,
+        "mil toneladas": 1000,
+        "mil t": 1000,
+        "Mt": 1000000,
+        "MMT": 1000000,
+        "million tonnes": 1000000,
+        "million metric tons": 1000000,
+        "milhões de toneladas": 1000000,
+        "milhão de toneladas": 1000000,
+        "milhões de t": 1000000,
+        "mi t": 1000000,
+        "mi de toneladas": 1000000,
+        "mi toneladas": 1000000
+      },
+      "shortTons": {
+        "words": ["tons", "ton"],
+        "readAs": "metric tons",
+        "reason": "'tons' on a US page (short tons)"
+      },
+      "scalable": ["t", "tonnes", "tonne", "toneladas", "tons", "ton"],
+      "scalablePrefixes": ["metric"],
+      "refuse": {
+        "per tonne": "'{token}' is a price per tonne, not a mass",
+        "per ton": "'{token}' is a price per tonne, not a mass",
+        "/t": "'{token}' is a price per tonne, not a mass",
+        "/tonelada": "'{token}' is a price per tonne, not a mass",
+        "por tonelada": "'{token}' is a price per tonne, not a mass",
+        "a tonelada": "'{token}' is a price per tonne, not a mass",
+        "sacas": "'{token}' counts 60-kg bags (sacas), not tonnes",
+        "milhões de sacas": "'{token}' counts 60-kg bags (sacas), not tonnes",
+        "bushels": "'{token}' is bushels, not tonnes"
+      },
+      "otherwise": "'{token}' does not convert to the field unit '{canonical}'"
+    },
+    "area": {
+      "kind": "mass",
+      "for": ["Mha"],
+      "accept": {
+        "ha": 1,
+        "hectare": 1,
+        "hectares": 1,
+        "mil ha": 1000,
+        "mil hectares": 1000,
+        "thousand hectares": 1000,
+        "Mha": 1000000,
+        "million hectares": 1000000,
+        "milhões de hectares": 1000000,
+        "milhão de hectares": 1000000,
+        "milhões de ha": 1000000,
+        "mi ha": 1000000,
+        "mi hectares": 1000000
+      },
+      "scalable": ["ha", "hectares"],
+      "refuse": {
+        "acres": "'{token}' is acres, not hectares",
+        "million acres": "'{token}' is acres, not hectares",
+        "kg/ha": "'{token}' is a yield, not an area",
+        "t/ha": "'{token}' is a yield, not an area",
+        "sacas/ha": "'{token}' is a yield, not an area",
+        "sc/ha": "'{token}' is a yield, not an area",
+        "sacas por hectare": "'{token}' is a yield, not an area"
+      },
+      "otherwise": "'{token}' does not convert to the field unit '{canonical}'"
+    },
+    "usd_per_tonne": {
+      "kind": "price",
+      "for": ["USD/t"],
+      "accept": {
+        "USD/t": "t",
+        "US$/t": "t",
+        "US$/ton": "t",
+        "US$/tonelada": "t",
+        "/t": "t",
+        "/ton": "t",
+        "/tonne": "t",
+        "/tonelada": "t",
+        "per tonne": "t",
+        "per ton": "t",
+        "per metric ton": "t",
+        "a tonelada": "t",
+        "por tonelada": "t"
+      },
+      "refuse": {
+        "/saca": "'{token}' is a price per 60-kg bag (saca), not per tonne",
+        "por saca": "'{token}' is a price per 60-kg bag (saca), not per tonne",
+        "a saca": "'{token}' is a price per 60-kg bag (saca), not per tonne",
+        "R$/saca": "'{token}' is a price per 60-kg bag (saca), not per tonne",
+        "R$/sc": "'{token}' is a price per 60-kg bag (saca), not per tonne",
+        "/sc": "'{token}' is a price per 60-kg bag (saca), not per tonne",
+        "/bushel": "'{token}' is a price per bushel, not per tonne",
+        "per bushel": "'{token}' is a price per bushel, not per tonne",
+        "/bu": "'{token}' is a price per bushel, not per tonne",
+        "cents/bu": "'{token}' is a price per bushel, not per tonne"
+      },
+      "otherwise": "'{token}' is not a price per tonne"
+    },
+    "usd_amount": {
+      "kind": "amount",
+      "for": ["USD bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, bilhões, bi, million, milhões, mi)"
+    }
+  },
+  "unitCase": {
+    "Mt": {
+      "forms": ["Mt"],
+      "reason": "'MT' in Brazilian text is usually Mato Grosso (the state) and 'mt' is unclear: only 'Mt' is megatonnes -- not accepted"
+    }
+  },
+  "scaleWords": {
+    "m": 1,
+    "thousand": 0.001,
+    "mil": 0.001,
+    "million": 1,
+    "mn": 1,
+    "milhões": 1,
+    "milhão": 1,
+    "mi": 1,
+    "billion": 1000,
+    "bn": 1000,
+    "bilhões": 1000,
+    "bilhão": 1000,
+    "bi": 1000
+  },
+  "currencies": {
+    "USD": ["USD", "US$", "U$", "$", "dollars", "dollar", "dólares", "dólar"],
+    "BRL": ["R$", "BRL", "reais"]
+  },
+  "signWords": {
+    "up": [
+      "alta",
+      "aumento",
+      "aumentou",
+      "cresceu",
+      "crescimento",
+      "avançou",
+      "avanço",
+      "subiu",
+      "surged",
+      "jumped",
+      "climbed"
+    ],
+    "down": ["queda", "caiu", "recuo", "recuou", "diminuiu", "redução", "retração", "slipped", "dipped", "slumped"]
+  },
+  "measurePatterns": {
+    "shareInClause": [
+      "\\bparticipa[çc][ãa]o\\b",
+      "\\bfatia\\b",
+      "\\brespond(?:eu|eram)\\s+por\\b",
+      "%\\s*d[oa]s?\\s+(?:total|volume|embarques|exporta[çc]\\S*)",
+      "%\\s*of\\s+(?:Brazil'?s?\\s+|Brazilian\\s+|total\\s+|all\\s+)?(?:soybean\\s+|soy\\s+)?(?:exports|shipments|export volume)",
+      "\\bmarket\\s+share\\b"
+    ]
+  },
+  "usPageRule": {
+    "hostSuffixes": [".gov"],
+    "textMarkers": ["short ton", "short tons"]
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "government, statistics offices and public agencies (Brazil, USDA)",
+      "hostPatterns": [
+        "conab.gov.br",
+        "gov.br",
+        "ibge.gov.br",
+        "comexstat.mdic.gov.br",
+        "mdic.gov.br",
+        "agricultura.gov.br",
+        "antaq.gov.br",
+        "usda.gov",
+        "fas.usda.gov",
+        "embrapa.br"
+      ]
+    },
+    "2": {
+      "label": "industry associations, research centres and port authorities",
+      "hostPatterns": [
+        "abiove.org.br",
+        "anec.com.br",
+        "aprosojabrasil.com.br",
+        "cnabrasil.org.br",
+        "cepea.esalq.usp.br",
+        "portodesantos.com.br"
+      ]
+    },
+    "3": {
+      "label": "farm and business press",
+      "hostPatterns": [
+        "canalrural.com.br",
+        "noticiasagricolas.com.br",
+        "agrolink.com.br",
+        "globorural.globo.com",
+        "valor.globo.com",
+        "reuters.com"
+      ]
+    },
+    "4": {
+      "label": "other",
+      "hostPatterns": []
+    }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "produção de soja Brasil safra 2025/26 2024/25 2023/24 2022/23 2021/22 milhões de toneladas Conab levantamento de safra",
+      "B": "Brazil soybean production 2025/26 2024/25 2023/24 2022/23 2021/22 million metric tons CONAB USDA"
+    },
+    "T2": {
+      "A": "área plantada de soja Brasil safra 2025/26 2024/25 2023/24 milhões de hectares Conab",
+      "B": "Brazil soybean planted area 2025/26 2024/25 2023/24 million hectares CONAB"
+    },
+    "T3": {
+      "A": "projeção safra de soja 2026/27 Brasil produção milhões de toneladas USDA Conab estimativa",
+      "B": "USDA WASDE Brazil soybean production 2026/27 projection million metric tons"
+    },
+    "T4": {
+      "A": "exportações de soja em grão Brasil 2025 2024 2023 2022 milhões de toneladas Comex Stat Secex anual",
+      "B": "Brazil soybean exports 2025 2024 2023 2022 million tonnes calendar year Secex annual volume"
+    },
+    "T5": {
+      "A": "exportações de soja receita US$ bilhões 2025 2024 2023 2022 Brasil Comex Stat MDIC valor FOB",
+      "B": "Brazil soybean export revenue 2025 2024 2023 2022 USD billion FOB value"
+    },
+    "T6": {
+      "A": "destino das exportações de soja brasileira 2025 China participação União Europeia % volume",
+      "B": "Brazil soybean exports by destination 2025 China share European Union percent"
+    },
+    "T7": {
+      "A": "destino das exportações de soja brasileira 2024 China participação União Europeia % volume",
+      "B": "Brazil soybean exports by destination 2024 China share European Union percent"
+    },
+    "T8": {
+      "A": "exportações de soja por porto 2025 Santos Paranaguá Rio Grande Arco Norte participação %",
+      "B": "Brazil soybean exports by port 2025 Santos Paranagua Rio Grande northern arc share percent"
+    },
+    "T9": {
+      "A": "preço médio de exportação da soja US$ por tonelada 2025 2024 2023 Comex Stat",
+      "B": "Brazil average soybean export price USD per tonne 2025 2024 2023 FOB unit value"
+    },
+    "T10": {
+      "A": "processamento de soja Brasil 2025 2024 Abiove esmagamento milhões de toneladas",
+      "B": "Brazil soybean crush 2025 2024 ABIOVE million tonnes processing"
+    },
+    "T11": {
+      "A": "exportações de farelo de soja Brasil 2025 2024 milhões de toneladas Abiove Secex",
+      "B": "Brazil soybean meal exports 2025 2024 million tonnes ABIOVE"
+    }
+  },
+  "knownUrls": []
+}

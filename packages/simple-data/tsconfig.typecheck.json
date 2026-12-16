@@ -1,0 +1,10 @@
+{
+  "extends": "@simplesurface/tsconfig/node.json",
+  "compilerOptions": {
+    "noEmit": true,
+    // `node.json` sets rootDir: "src", which resolves relative to the tsconfig
+    // package, not to us. Re-declare it here so `test/` is in scope too.
+    "rootDir": "."
+  },
+  "include": ["src", "test"]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Indian coffee market",
+  "question": "What is the Indian coffee market worth?",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Market Research Co",
+      "url": "https://example.com/market-research-co",
+      "text": "## Market size\n\nThe Indian coffee market was worth $1.1 billion in 2025.\n\nInstant coffee is the fastest-growing type, and cafes are opening in every large city."
+    },
+    {
+      "id": "S2",
+      "title": "Trade Journal",
+      "url": "https://example.com/trade-journal",
+      "text": "## Market size\n\nThe Indian coffee market reached $1.3 billion in 2025.\n\nRetail packs still make up most of the sales, with ready-to-drink cans a small but rising share."
+    }
+  ],
+  "note": "Two sources disagree on the 2025 size: 1.1 and 1.3 billion. A headline that states the range must cite both. The staging bench case range-headline asks for six slides from this."
+}

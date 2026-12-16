@@ -1,0 +1,39 @@
+{
+  "id": "test-3",
+  "title": "India electric two-wheelers",
+  "brief": "A short test report on India's electric two-wheeler market for business readers: how big the market is and how fast it grows, who sells the vehicles, and what government policy does to demand. Three sections, used to test whole-report runs end to end.",
+  "region": "India",
+  "period": "FY2022–FY2026",
+  "currency": "INR",
+  "sections": [
+    {
+      "id": "market-size",
+      "title": "Market size and growth",
+      "covers": "electric two-wheeler sales in units by fiscal year; share of all two-wheeler sales; growth rates",
+      "tables_wanted": ["Electric two-wheeler sales by fiscal year, FY2022 to FY2026"],
+      "must_include": [
+        "Electric two-wheeler sales (units): FY2022, FY2023, FY2024, FY2025",
+        "Electric share of all two-wheeler sales: FY2024, FY2025"
+      ]
+    },
+    {
+      "id": "oem-shares",
+      "title": "Manufacturers and market shares",
+      "covers": "the leading electric two-wheeler makers; their sales and market shares; changes in rank",
+      "tables_wanted": ["Market share by manufacturer, FY2025"],
+      "must_include": [
+        "Market share of Ola Electric, TVS Motor, Bajaj Auto, Ather Energy and Hero MotoCorp (Vida): FY2025"
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "Government policy and subsidies",
+      "covers": "FAME II and the PM E-DRIVE scheme; subsidy per vehicle; the auto PLI scheme; how subsidy cuts moved sales",
+      "tables_wanted": [],
+      "must_include": [
+        "PM E-DRIVE outlay (INR crore) and subsidy per electric two-wheeler (INR)",
+        "FAME II subsidy per kWh for electric two-wheelers, before and after June 2023"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Help page: The canvas (/docs/the-canvas)
+There is no help page called "no-such-page". The pages are: what-simplesurface-is, your-first-simpledoc, asking-moe, sources-and-citations, giving-moe-your-files, past-conversations, the-simpledoc, how-moe-adds-to-the-simpledoc, files-made-from-the-simpledoc, downloading-and-sharing, workspaces, files-and-sources, the-canvas, office-files-and-pdfs, your-settings, paying-and-what-things-cost, styles, your-own-template.
+Working with colleagues isn't available on this account yet, so its help page isn't shown here.

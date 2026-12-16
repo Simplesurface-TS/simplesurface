@@ -1,0 +1,63 @@
+# Mirrors .gitignore for the Docker build context.
+# Keep lean — every file listed here is either an artifact that
+# rebuilds inside the container or something that must never ship.
+
+# Dependencies
+**/node_modules
+.pnpm-store
+
+# Build outputs
+**/dist
+**/.next
+**/out
+.turbo
+**/*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# VCS
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Testing
+coverage
+**/coverage
+
+# Docker compose volumes
+pgdata
+
+# Scratch
+.scratch
+
+# Husky internal
+.husky/_
+
+# GCP creds & binaries
+sa-key.json
+cloud-sql-proxy.exe
+uploads
+gha-creds-*.json
+
+# Docs (not needed at build time)
+docs

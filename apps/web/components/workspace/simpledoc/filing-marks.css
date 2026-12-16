@@ -1,0 +1,57 @@
+/* ── simple.docs — smart update (filing) ───────────────────────────────
+ *
+ * New material Moe filed is marked in the margin until the analyst has
+ * looked: a soft amber wash plus a 3px amber rule on the left. Never a
+ * box. Scoped under `.simpledoc-prose`; design tokens only. Nothing
+ * here applies when no block carries `data-moefiling`.
+ *
+ * Paragraphs, headings, lists and quotes carry the attribute on their
+ * own element. A table's attribute sits on the <table> inside Tiptap's
+ * `.tableWrapper`, and the chart node view puts it on its <figure>. */
+.simpledoc-prose > [data-moefiling],
+.simpledoc-prose > .tableWrapper:has(> table[data-moefiling]) {
+  position: relative;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--color-accent-amber) 16%, transparent);
+  box-shadow:
+    -10px 0 0 color-mix(in srgb, var(--color-accent-amber) 16%, transparent),
+    10px 0 0 color-mix(in srgb, var(--color-accent-amber) 16%, transparent);
+  transition: background 0.3s;
+}
+.simpledoc-prose > [data-moefiling]::before,
+.simpledoc-prose > .tableWrapper:has(> table[data-moefiling])::before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 3px;
+  bottom: 3px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--color-accent-amber);
+}
+
+/* A block Moe edited in place (edit_simpledoc, mark `edit-…`) flashes once as it arrives; it then keeps the mark. */
+.simpledoc-prose > [data-moefiling^="edit-"],
+.simpledoc-prose > .tableWrapper:has(> table[data-moefiling^="edit-"]) {
+  animation: simpledoc-filing-flash 1s ease;
+}
+
+/* "Show" in the chat: the block is scrolled to and flashes once. */
+.simpledoc-prose > .simpledoc-filing-flash {
+  animation: simpledoc-filing-flash 1.2s ease;
+}
+@keyframes simpledoc-filing-flash {
+  0% {
+    background: color-mix(in srgb, var(--color-accent-amber) 45%, transparent);
+  }
+  100% {
+    background: color-mix(in srgb, var(--color-accent-amber) 16%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .simpledoc-prose > .simpledoc-filing-flash,
+  .simpledoc-prose > [data-moefiling^="edit-"],
+  .simpledoc-prose > .tableWrapper:has(> table[data-moefiling^="edit-"]) {
+    animation: none;
+  }
+}

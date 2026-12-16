@@ -1,0 +1,42 @@
+# Files ignored when uploading the source tarball to Cloud Build.
+# By default gcloud imports .gitignore rules; this file pins the
+# exclusion list explicitly so the upload is reproducible.
+
+# Import .gitignore so .env, node_modules, .next, dist etc. stay out.
+#!include:.gitignore
+
+# Version control
+.git
+.gitignore
+
+# Local tool state not already covered by .gitignore
+.husky
+.vscode
+.idea
+.turbo
+.cache
+
+# Test / coverage artefacts (tests still run in the build step)
+coverage
+.nyc_output
+
+# Local exploratory worktrees and prototypes are not deploy inputs.
+worktrees
+prototypes
+
+# Analysis output from bundle-analyzer
+**/.next/analyze
+
+# Docs that aren't needed at build time (keep them in git, skip the upload)
+docs
+
+# Local dev helper binaries
+cloud-sql-proxy.exe
+sa-key.json
+
+# Credentials files written by google-github-actions/auth during
+# the deploy workflow. These sit in $GITHUB_WORKSPACE at submit
+# time; excluding them keeps secrets out of the upload AND keeps
+# Prettier from rejecting their unformatted JSON in the build's
+# quality-gates step.
+gha-creds-*.json

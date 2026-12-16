@@ -1,0 +1,9 @@
+{
+  "absent": "Slide 3: 23% isn't in the cited source (EHPA 2025).",
+  "absent_many": "Slide 3: 23% isn't in the cited sources (EHPA 2025; IEA 2024).",
+  "year": "Slide 4: 22% is for 2024 in the cited source (EHPA 2025), not 2023.",
+  "quoted": "Slide 2: 88% is McKinsey's figure, quoted by AI adoption review; cite McKinsey itself.",
+  "no_text": "Slide 5: 2.31 million couldn't be checked; no text is stored for its source (EHPA 2025).",
+  "more": "Slide 2: 23% isn't in the cited source (EHPA 2025). Slide 3: 23% isn't in the cited source (EHPA 2025). Slide 4: 23% isn't in the cited source (EHPA 2025). 2 more figures to check against their sources.",
+  "more_one": "Slide 2: 23% isn't in the cited source (EHPA 2025). Slide 3: 23% isn't in the cited source (EHPA 2025). Slide 4: 23% isn't in the cited source (EHPA 2025). 1 more figure to check against its source."
+}

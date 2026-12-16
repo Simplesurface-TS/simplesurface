@@ -1,0 +1,356 @@
+{
+  "rows": [
+    {
+      "line": "I'll size the cold chain market in India.",
+      "ack": {
+        "text": "I'll size the cold chain market in India."
+      },
+      "ackWhy": [],
+      "round": "I'll size the cold chain market in India",
+      "roundWhy": [],
+      "sofar": "I'll size the cold chain market in India.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Checking what make_file can do here.",
+      "ack": null,
+      "ackWhy": [
+        "names an internal action"
+      ],
+      "round": null,
+      "roundWhy": [
+        "names an internal action"
+      ],
+      "sofar": null,
+      "sofarWhy": [
+        "names an internal action"
+      ]
+    },
+    {
+      "line": "Filing it with put_in_report next.",
+      "ack": null,
+      "ackWhy": [
+        "names an internal action"
+      ],
+      "round": null,
+      "roundWhy": [
+        "names an internal action"
+      ],
+      "sofar": null,
+      "sofarWhy": [
+        "names an internal action"
+      ]
+    },
+    {
+      "line": "**Sizing** the market now.",
+      "ack": null,
+      "ackWhy": [
+        "markdown in a one-line moment"
+      ],
+      "round": null,
+      "roundWhy": [
+        "markdown in a one-line moment"
+      ],
+      "sofar": null,
+      "sofarWhy": [
+        "markdown in a one-line moment"
+      ]
+    },
+    {
+      "line": "Sizing it: # Heading here",
+      "ack": null,
+      "ackWhy": [
+        "markdown in a one-line moment"
+      ],
+      "round": null,
+      "roundWhy": [
+        "markdown in a one-line moment"
+      ],
+      "sofar": null,
+      "sofarWhy": [
+        "markdown in a one-line moment"
+      ]
+    },
+    {
+      "line": "- a list line",
+      "ack": null,
+      "ackWhy": [
+        "markdown in a one-line moment"
+      ],
+      "round": null,
+      "roundWhy": [
+        "markdown in a one-line moment"
+      ],
+      "sofar": null,
+      "sofarWhy": [
+        "markdown in a one-line moment"
+      ]
+    },
+    {
+      "line": "Looking at Chinese suppliers first.",
+      "ack": {
+        "text": "Looking at Chinese suppliers first."
+      },
+      "ackWhy": [],
+      "round": "Looking at Chinese suppliers first",
+      "roundWhy": [],
+      "sofar": "Looking at Chinese suppliers first.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Checking the BWP numbers.",
+      "ack": null,
+      "ackWhy": [
+        "names \"BWP\", which the material does not"
+      ],
+      "round": null,
+      "roundWhy": [
+        "names \"BWP\", which the actions do not"
+      ],
+      "sofar": "Checking the BWP numbers.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Checking the EU numbers.",
+      "ack": {
+        "text": "Checking the EU numbers."
+      },
+      "ackWhy": [],
+      "round": "Checking the EU numbers",
+      "roundWhy": [],
+      "sofar": "Checking the EU numbers.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Sizing the 45% share of India.",
+      "ack": null,
+      "ackWhy": [
+        "a figure the material does not hold"
+      ],
+      "round": null,
+      "roundWhy": [
+        "a figure the actions do not hold"
+      ],
+      "sofar": null,
+      "sofarWhy": [
+        "a number the cited facts do not hold"
+      ]
+    },
+    {
+      "line": "Sizing the 2024 market in India.",
+      "ack": {
+        "text": "Sizing the 2024 market in India."
+      },
+      "ackWhy": [],
+      "round": "Sizing the 2024 market in India",
+      "roundWhy": [],
+      "sofar": "Sizing the 2024 market in India.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Reading Supplier RFI.docx now.",
+      "ack": {
+        "text": "Reading Supplier RFI.docx now."
+      },
+      "ackWhy": [],
+      "round": null,
+      "roundWhy": [
+        "names the file \"Supplier RFI.docx\", which the round does not"
+      ],
+      "sofar": "Reading Supplier RFI.docx now.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here h."
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here h",
+      "roundWhy": [],
+      "sofar": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h."
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h",
+      "roundWhy": [],
+      "sofar": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here he.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here he."
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+      "roundWhy": [],
+      "sofar": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here he.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h."
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+      "roundWhy": [],
+      "sofar": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here he.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here…"
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+      "roundWhy": [],
+      "sofar": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here he.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here…"
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+      "roundWhy": [],
+      "sofar": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here…"
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+      "roundWhy": [],
+      "sofar": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "sofarWhy": []
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here he.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here…"
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+      "roundWhy": [],
+      "sofar": null,
+      "sofarWhy": [
+        "too long"
+      ]
+    },
+    {
+      "line": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here h.",
+      "ack": {
+        "text": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here…"
+      },
+      "ackWhy": [],
+      "round": "Looking here here here here here here here here here here here here here here here here here here here here here here here here here here here here here here",
+      "roundWhy": [],
+      "sofar": null,
+      "sofarWhy": [
+        "too long"
+      ]
+    },
+    {
+      "line": "\"Looking at this.\"",
+      "ack": {
+        "text": "Looking at this."
+      },
+      "ackWhy": [],
+      "round": "Looking at this",
+      "roundWhy": [],
+      "sofar": "Looking at this.",
+      "sofarWhy": []
+    },
+    {
+      "line": "<think>hidden</think>Looking at the market.",
+      "ack": {
+        "text": "Looking at the market."
+      },
+      "ackWhy": [],
+      "round": "Looking at the market",
+      "roundWhy": [],
+      "sofar": "Looking at the market.",
+      "sofarWhy": []
+    },
+    {
+      "line": "",
+      "ack": null,
+      "ackWhy": [
+        "empty"
+      ],
+      "round": null,
+      "roundWhy": [
+        "empty"
+      ],
+      "sofar": null,
+      "sofarWhy": [
+        "empty"
+      ]
+    }
+  ],
+  "names": [
+    {
+      "line": "Looking at Chinese suppliers.",
+      "given": "China",
+      "stray": null
+    },
+    {
+      "line": "Looking at Chinese suppliers.",
+      "given": "Chin",
+      "stray": null
+    },
+    {
+      "line": "Then Europe and Asia.",
+      "given": "European and asian markets",
+      "stray": null
+    },
+    {
+      "line": "Then Europe and Asia.",
+      "given": "Eur",
+      "stray": "Europe"
+    },
+    {
+      "line": "Checking the BWP numbers.",
+      "given": "",
+      "stray": "BWP"
+    },
+    {
+      "line": "Checking the Rs figures.",
+      "given": "",
+      "stray": null
+    },
+    {
+      "line": "Checking the EU and the UAE.",
+      "given": "",
+      "stray": "UAE"
+    },
+    {
+      "line": "Reading Vaillant and Bosch.",
+      "given": "vaillant only",
+      "stray": "Bosch"
+    },
+    {
+      "line": "Reading Vaillant and Bosch.",
+      "given": "vail bosc",
+      "stray": null
+    },
+    {
+      "line": "Then India. Then Indonesia.",
+      "given": "india",
+      "stray": "Indonesia"
+    }
+  ]
+}

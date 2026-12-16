@@ -1,0 +1,45 @@
+{
+  "name": "@simplesurface/simple-data",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./src/index.ts",
+        "default": "./dist/index.js"
+      },
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.typecheck.json",
+    "test": "vitest run",
+    "migrate": "tsx src/migrate.ts",
+    "db:scratch": "tsx src/cli/db-scratch.ts create",
+    "db:scratch:drop": "tsx src/cli/db-scratch.ts drop",
+    "sync:catalog": "tsx src/cli/sync-catalog.ts",
+    "sync:fred-catalog": "tsx src/cli/sync-fred-catalog.ts",
+    "sync:coverage": "tsx src/cli/warm-coverage.ts",
+    "warm:series": "tsx src/cli/warm-series.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.2",
+    "pg": "^8.13.1",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@simplesurface/tsconfig": "workspace:*",
+    "@types/node": "^22",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4"
+  }
+}

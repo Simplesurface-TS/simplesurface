@@ -1,0 +1,26 @@
+[
+  [
+    "Sales [S1–S5].",
+    "Sales [S1, S2, S3, S4, S5]."
+  ],
+  [
+    "Shares [S3.1-S3.4].",
+    "Shares [S3.1, S3.2, S3.3, S3.4]."
+  ],
+  [
+    "Thirty [S1–S30].",
+    "Thirty [S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30]."
+  ],
+  [
+    "Thirty-one [S1–S31].",
+    "Thirty-one [S1–S31]."
+  ],
+  [
+    "Many [S3.1-S3.31].",
+    "Many [S3.1-S3.31]."
+  ],
+  [
+    "Forty [S1–S40].",
+    "Forty [S1–S40]."
+  ]
+]

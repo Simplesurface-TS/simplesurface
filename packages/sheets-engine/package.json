@@ -1,0 +1,35 @@
+{
+  "name": "@simplesurface/sheets-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./src/index.ts",
+        "default": "./dist/index.js"
+      },
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ironcalc/nodejs": "0.9.1",
+    "fflate": "^0.8.3"
+  },
+  "devDependencies": {
+    "@simplesurface/tsconfig": "workspace:*",
+    "@types/node": "^22",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4"
+  }
+}

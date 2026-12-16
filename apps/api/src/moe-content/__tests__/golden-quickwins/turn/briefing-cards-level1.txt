@@ -1,0 +1,37 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (0)
+None.
+
+FILES MADE IN THIS CHAT (newest first)
+- Slides "Law firms" · job://00000000-0000-4000-8000-000000000030 · document://00000000-0000-4000-8000-000000000041: made (6 slides).
+
+OPEN FILE OFFER
+- Slides "The Indian corporate law firm market" · offer://00000000-0000-4000-8000-000000000001: offered, not started.
+  For: "Procurement teams". 6 slides with the cover, 1 waiting: 2 "Row 1: India's corporate legal market grew 6…" ✓ · 3 "Row 2: India's corporate legal market grew 6…" ✓ · 4 "Row 3: India's corporate legal market grew 6…" ✓ · 5 "Row 4: India's corporate legal market grew 6…" ✓ · 6 "Row 5: India's corporate legal market grew 6…" ✗ Nothing to draw on yet for answer 9: re… When the analyst asks you to write what a waiting slide needs, offer this card again in that same turn, before you write the answer: the slide's row names this answer's part by its heading, and you then write that part under that heading. Writing the answer ends the turn, so a card promised in it never comes. Never say the card is back unless you offered it this turn.
+- Slides "The Indian corporate law firm market" · offer://00000000-0000-4000-8000-000000000002: offered, not started.
+  For: "Procurement teams". 18 slides with the cover, none waiting: 2 "Row 1: India's corporate legal market grew 6…" ✓ · 3 "Row 2: India's corporate legal market grew 6…" ✓ · 4 "Row 3: India's corporate legal market grew 6…" ✓ · 5 "Row 4: India's corporate legal market grew 6…" ✓ · 6 "Row 5: India's corporate legal market grew 6…" ✓ · 7 "Row 6: India's corporate legal market grew 6…" ✓ · 8 "Row 7: India's corporate legal market grew 6…" ✓ · 9 "Row 8: India's corporate legal market grew 6…" ✓ · 10 "Row 9: India's corporate legal market grew 6…" ✓ · 11 "Row 10: India's corporate legal market grew …" ✓ · 12 "Row 11: India's corporate legal market grew …" ✓ · 13 "Row 12: India's corporate legal market grew …" ✓ · 14 "Row 13: India's corporate legal market grew …" ✓ · 15 "Row 14: India's corporate legal market grew …" ✓ · 16 "Row 15: India's corporate legal market grew …" ✓ · and 2 more (offer://00000000-0000-4000-8000-000000000002)
+- Slides "Law firms" · offer://00000000-0000-4000-8000-000000000003 · document://00000000-0000-4000-8000-000000000041: offered, not started.
+  5 changes: change 2: "Shorter headline" · change 3: "Lead with the margin" · add after 6: "Three firms lead the market" · remove 4 · move 5 to 2 · new title "Law firms 2027"
+- Slides "The Indian corporate law firm market" · offer://00000000-0000-4000-8000-000000000004: offered, not started.
+  For: "Procurement teams". 40 slides with the cover, 2 waiting: 2 "Row 1: India's corporate legal market grew 6…" ✓ · 3 "Row 2: India's corporate legal market grew 6…" ✓ · 4 "Row 3: India's corporate legal market grew 6…" ✓ · 5 "Row 4: India's corporate legal market grew 6…" ✓ · 6 "Row 5: India's corporate legal market grew 6…" ✓ · 7 "Row 6: India's corporate legal market grew 6…" ✓ · 8 "Row 7: India's corporate legal market grew 6…" ✗ Nothing to draw on yet for answer 9: re… · 9 "Row 8: India's corporate legal market grew 6…" ✓ · 10 "Row 9: India's corporate legal market grew 6…" ✓ · 11 "Row 10: India's corporate legal market grew …" ✗ Nothing to draw on yet for answer 9: re… · 12 "Row 11: India's corporate legal market grew …" ✓ · 13 "Row 12: India's corporate legal market grew …" ✓ · 14 "Row 13: India's corporate legal market grew …" ✓ · 15 "Row 14: India's corporate legal market grew …" ✓ · 16 "Row 15: India's corporate legal market grew …" ✓ · and 24 more (offer://00000000-0000-4000-8000-000000000004) Make is held back: Your balance is $1.20; these slides need about $3. Make waits for the analyst to sign off a cap of $14.50 for 40 slides. When the analyst asks you to write what a waiting slide needs, offer this card again in that same turn, before you write the answer: the slide's row names this answer's part by its heading, and you then write that part under that heading. Writing the answer ends the turn, so a card promised in it never comes. Never say the card is back unless you offered it this turn.
+- Slides "Retitle" · offer://00000000-0000-4000-8000-000000000005 · document://00000000-0000-4000-8000-000000000042: offered, not started.
+  new title "New name"
+- Slides "Law firms" · offer://00000000-0000-4000-8000-000000000006 · document://00000000-0000-4000-8000-000000000041: offered, not started.
+  4 changes: add after 5: "Three firms lead the market" ✓ · add after 6: "the outlook" ✗ Nothing to draw on yet: Moe writes what… · change 2: "use the 2025 figures" ✓ · change 3: "name the suppliers" ✗ Nothing to draw on yet for simpledoc pa… This card shows no button until you offer the change again with what it needs.
+A file starts only from the "Make slides" button or the "Change the deck" button or the "Change the title" button on its card. Asked for it again or to start it, offer it again this turn, after anything its line asks first: your answer shows the card or a link to it. Never point to a card you did not offer this turn.
+
+REPORT
+None yet.
+
+PLAN
+No simpledoc, so no plan.
+
+ATTENTION
+The app did not say what is open.
+
+CANVAS
+Closed · 0 blocks. You can place blocks on it.
+
+THREAD
+2 answers so far.

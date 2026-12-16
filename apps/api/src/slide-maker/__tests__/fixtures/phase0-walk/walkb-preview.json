@@ -1,0 +1,880 @@
+[
+  {
+    "page": 1,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 0, "y": 0, "w": 960, "h": 540 }, "fill": "#FFFFFF" },
+        { "kind": "rect", "box": { "x": 0, "y": 0, "w": 10, "h": 540 }, "fill": "#14264A" },
+        { "kind": "rect", "box": { "x": 680, "y": 0, "w": 280, "h": 540 }, "fill": "#14264A" },
+        { "kind": "shape", "shape": "diamond", "box": { "x": 755, "y": 170, "w": 150, "h": 150 }, "fill": "#1F9A90" },
+        { "kind": "shape", "shape": "diamond", "box": { "x": 835, "y": 290, "w": 150, "h": 150 }, "fill": "#184F63" },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 50, "w": 300, "h": 16 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 80.71 }]
+        },
+        { "kind": "rect", "box": { "x": 72, "y": 150, "w": 40, "h": 4 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 168, "w": 460, "h": 13.2 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "SLIDES", "bold": true }],
+          "lines": [{ "runs": [{ "text": "SLIDES", "bold": true }], "width": 39.73 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 190, "w": 560, "h": 86.4 },
+          "size": 36,
+          "lineHeight": 43.2,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian cold-chain logistics market", "bold": true }],
+          "lines": [
+            { "runs": [{ "text": "The Indian cold-chain logistics", "bold": true }], "width": 526.06 },
+            { "runs": [{ "text": "market", "bold": true }], "width": 118.07 }
+          ]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 72, "y": 480, "w": 560, "h": 16 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "5 November 2026 · Prepared with Simplesurface", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "5 November 2026 · Prepared with Simplesurface", "bold": false }], "width": 237.84 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": [],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 2,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            { "text": "India's cold-chain market is large and growing fast — size and forecast CAGR", "bold": true }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "India's cold-chain market is large and growing fast — size and forecast CAGR", "bold": true }
+              ],
+              "width": 812.09
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }], "width": 150.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "2", "bold": true }],
+          "lines": [{ "runs": [{ "text": "2", "bold": true }], "width": 5.01 }]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The card is up — five content slides plus a cover, one per angle.", "bold": false }],
+          "lines": [
+            {
+              "runs": [{ "text": "The card is up — five content slides plus a cover, one per angle.", "bold": false }],
+              "width": 313.06
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each",
+                  "bold": false
+                }
+              ],
+              "width": 378.75
+            },
+            { "runs": [{ "text": "slide.", "bold": false }], "width": 25.68 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": [],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 3,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "A handful of players lead Indian cold-chain logistics", "bold": true }],
+          "lines": [
+            {
+              "runs": [{ "text": "A handful of players lead Indian cold-chain logistics", "bold": true }],
+              "width": 543.97
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }], "width": 150.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "3", "bold": true }],
+          "lines": [{ "runs": [{ "text": "3", "bold": true }], "width": 5.01 }]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The card is up — five content slides plus a cover, one per angle.", "bold": false }],
+          "lines": [
+            {
+              "runs": [{ "text": "The card is up — five content slides plus a cover, one per angle.", "bold": false }],
+              "width": 313.06
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each",
+                  "bold": false
+                }
+              ],
+              "width": 378.75
+            },
+            { "runs": [{ "text": "slide.", "bold": false }], "width": 25.68 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": [],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 4,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Government schemes are the main push behind cold-chain infrastructure", "bold": true }],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Government schemes are the main push behind cold-chain infrastructure", "bold": true }
+              ],
+              "width": 767.73
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }], "width": 150.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "4", "bold": true }],
+          "lines": [{ "runs": [{ "text": "4", "bold": true }], "width": 5.01 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 133.2, "w": 864, "h": 18 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Key government schemes and their role", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Key government schemes and their role", "bold": true }], "width": 228.08 }]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 425, "h": 101.4 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "icon",
+          "box": { "x": 60, "y": 173.2, "w": 21.6, "h": 21.6 },
+          "name": "landmark",
+          "color": "#1F9A90"
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 202.79999999999998, "w": 401, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Government schemes", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Government schemes", "bold": true }], "width": 125.38 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 222.2, "w": 401, "h": 26.400000000000034 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "The section names government schemes as the main push behind cold-chain infrastructure.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "The section names government schemes as the main push behind cold-chain", "bold": false }
+              ],
+              "width": 377.27
+            },
+            { "runs": [{ "text": "infrastructure.", "bold": false }], "width": 67.25 }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 487, "y": 159.2, "w": 425, "h": 101.4 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 487, "y": 159.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        { "kind": "icon", "box": { "x": 499, "y": 173.2, "w": 21.6, "h": 21.6 }, "name": "target", "color": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 202.79999999999998, "w": 401, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Infrastructure push", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Infrastructure push", "bold": true }], "width": 110.02 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 222.2, "w": 401, "h": 26.400000000000034 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "The section identifies government schemes as the main driver of cold-chain infrastructure.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "The section identifies government schemes as the main driver of cold-chain", "bold": false }
+              ],
+              "width": 367.46
+            },
+            { "runs": [{ "text": "infrastructure.", "bold": false }], "width": 67.25 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": [],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 5,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Cold-chain capacity falls well short of demand and is unevenly spread across states",
+              "bold": true
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                { "text": "Cold-chain capacity falls well short of demand and is unevenly spread across", "bold": true }
+              ],
+              "width": 810.57
+            },
+            { "runs": [{ "text": "states", "bold": true }], "width": 63.59 }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }], "width": 150.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "5", "bold": true }],
+          "lines": [{ "runs": [{ "text": "5", "bold": true }], "width": 5.01 }]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The card is up — five content slides plus a cover, one per angle.", "bold": false }],
+          "lines": [
+            {
+              "runs": [{ "text": "The card is up — five content slides plus a cover, one per angle.", "bold": false }],
+              "width": 313.06
+            }
+          ]
+        },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 487, "y": 133.2, "w": 425, "h": 2.5 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 147.2, "w": 401, "h": 0 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "", "bold": true }],
+          "lines": []
+        },
+        {
+          "kind": "text",
+          "box": { "x": 499, "y": 152.2, "w": 401, "h": 65 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [
+            {
+              "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each slide.",
+              "bold": false
+            }
+          ],
+          "lines": [
+            {
+              "runs": [
+                {
+                  "text": "Sign it off (or adjust the order/titles) and I'll research the numbers behind each",
+                  "bold": false
+                }
+              ],
+              "width": 378.75
+            },
+            { "runs": [{ "text": "slide.", "bold": false }], "width": 25.68 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": [],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  },
+  {
+    "page": 6,
+    "layout": {
+      "elements": [
+        { "kind": "rect", "box": { "x": 48, "y": 30, "w": 28, "h": 3 }, "fill": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 40, "w": 780, "h": 16 },
+          "size": 10,
+          "lineHeight": 12,
+          "color": "#15766E",
+          "align": "left",
+          "valign": "top",
+          "tracking": 1,
+          "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }],
+          "lines": [{ "runs": [{ "text": "THE INDIAN COLD-CHAIN LOGISTICS MARKET", "bold": true }], "width": 225.55 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 58, "w": 864, "h": 57.6 },
+          "size": 22,
+          "lineHeight": 26.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Pharma, FMCG and e-grocery are the demand engines driving growth", "bold": true }],
+          "lines": [
+            {
+              "runs": [{ "text": "Pharma, FMCG and e-grocery are the demand engines driving growth", "bold": true }],
+              "width": 726.14
+            }
+          ]
+        },
+        { "kind": "line", "x1": 48, "y1": 500, "x2": 912, "y2": 500, "color": "#D5DAE2", "width": 0.75 },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 508, "w": 642, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#7B8494",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }],
+          "lines": [{ "runs": [{ "text": "The Indian cold-chain logistics market", "bold": false }], "width": 150.57 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 700, "y": 508, "w": 170, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#14264A",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "simplesurface", "bold": true }],
+          "lines": [{ "runs": [{ "text": "simplesurface", "bold": true }], "width": 60.53 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 876, "y": 508, "w": 36, "h": 16 },
+          "size": 9,
+          "lineHeight": 10.8,
+          "color": "#1A2233",
+          "align": "right",
+          "valign": "top",
+          "runs": [{ "text": "6", "bold": true }],
+          "lines": [{ "runs": [{ "text": "6", "bold": true }], "width": 5.01 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 48, "y": 133.2, "w": 864, "h": 18 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Demand drivers by segment", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Demand drivers by segment", "bold": true }], "width": 160.72 }]
+        },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 278.6666666666667, "h": 96 }, "fill": "#EDF6F5" },
+        { "kind": "rect", "box": { "x": 48, "y": 159.2, "w": 278.6666666666667, "h": 2.5 }, "fill": "#1F9A90" },
+        { "kind": "icon", "box": { "x": 60, "y": 173.2, "w": 21.6, "h": 21.6 }, "name": "package", "color": "#1F9A90" },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 202.79999999999998, "w": 254.66666666666669, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Pharma", "bold": true }],
+          "lines": [{ "runs": [{ "text": "Pharma", "bold": true }], "width": 44.02 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 60, "y": 222.2, "w": 254.66666666666669, "h": 21 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "Pharma is a demand engine driving growth.", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "Pharma is a demand engine driving growth.", "bold": false }], "width": 212.17 }
+          ]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 340.6666666666667, "y": 159.2, "w": 278.6666666666667, "h": 96 },
+          "fill": "#EDF6F5"
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 340.6666666666667, "y": 159.2, "w": 278.6666666666667, "h": 2.5 },
+          "fill": "#1F9A90"
+        },
+        {
+          "kind": "icon",
+          "box": { "x": 352.6666666666667, "y": 173.2, "w": 21.6, "h": 21.6 },
+          "name": "shopping-cart",
+          "color": "#1F9A90"
+        },
+        {
+          "kind": "text",
+          "box": { "x": 352.6666666666667, "y": 202.79999999999998, "w": 254.66666666666669, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "FMCG", "bold": true }],
+          "lines": [{ "runs": [{ "text": "FMCG", "bold": true }], "width": 35.33 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 352.6666666666667, "y": 222.2, "w": 254.66666666666669, "h": 21 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "FMCG is a demand engine driving growth.", "bold": false }],
+          "lines": [{ "runs": [{ "text": "FMCG is a demand engine driving growth.", "bold": false }], "width": 206.04 }]
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 633.3333333333334, "y": 159.2, "w": 278.6666666666667, "h": 96 },
+          "fill": "#EDF6F5"
+        },
+        {
+          "kind": "rect",
+          "box": { "x": 633.3333333333334, "y": 159.2, "w": 278.6666666666667, "h": 2.5 },
+          "fill": "#1F9A90"
+        },
+        {
+          "kind": "icon",
+          "box": { "x": 645.3333333333334, "y": 173.2, "w": 21.6, "h": 21.6 },
+          "name": "store",
+          "color": "#1F9A90"
+        },
+        {
+          "kind": "text",
+          "box": { "x": 645.3333333333334, "y": 202.79999999999998, "w": 254.66666666666669, "h": 14.4 },
+          "size": 12,
+          "lineHeight": 14.4,
+          "color": "#14264A",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "E-grocery", "bold": true }],
+          "lines": [{ "runs": [{ "text": "E-grocery", "bold": true }], "width": 56.02 }]
+        },
+        {
+          "kind": "text",
+          "box": { "x": 645.3333333333334, "y": 222.2, "w": 254.66666666666669, "h": 21 },
+          "size": 11,
+          "lineHeight": 13.2,
+          "color": "#1A2233",
+          "align": "left",
+          "valign": "top",
+          "runs": [{ "text": "E-grocery is a demand engine driving growth.", "bold": false }],
+          "lines": [
+            { "runs": [{ "text": "E-grocery is a demand engine driving growth.", "bold": false }], "width": 221.34 }
+          ]
+        }
+      ],
+      "overflow": [],
+      "notes": [],
+      "keys": [],
+      "calcs": [],
+      "font": "Arial",
+      "paper": "#FFFFFF"
+    }
+  }
+]

@@ -1,0 +1,24 @@
+WORKSPACE BRIEFING. Facts from the app about the analyst's workspace right now.
+
+FILES (1)
+- "Supplier request for information responses from the northern region warehouses,…" · DOCX · not read yet · document://00000000-0000-4000-8000-000000000002
+
+REPORT "An empty plan" · document://00000000-0000-4000-8000-000000000001
+This is the simpledoc as it stands now; an earlier message in this chat may describe it differently.
+- "1 · Part 1" · 50 words · 2 cites · 1 table
+- "2 · Part 2" · 51 words · 2 cites · 1 table
+
+PLAN
+2 of 2 parts have material, 12 words. No part is empty.
+
+ATTENTION
+No document is open.
+Open tabs: a document.
+Opened since the last question: a document.
+The analyst has had the simpledoc open since answers were last added to it.
+
+CANVAS
+Closed · 1 block. You can place blocks on it.
+
+THREAD
+1 answer so far.

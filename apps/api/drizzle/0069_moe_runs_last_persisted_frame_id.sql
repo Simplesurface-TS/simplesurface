@@ -1,0 +1,24 @@
+-- Migration 0069: moe_runs.last_persisted_frame_id — cold-resume seam cursor
+-- (Inc 8.7-web-2 / PR3a).
+--
+-- The monotonic SSE frame id (sse-writer `eventSeq`, the Inc 8.6a
+-- Last-Event-ID seam) of the FINAL frame emitted for the LAST COMPLETED
+-- agentic round of the run. The orchestrator snapshots it after each
+-- assistant `appendMessage` (one row per round), so it always points at a
+-- persisted round boundary, never a mid-round frame.
+--
+-- Cold-resume (PR3b) opens the read-only /resume route with
+-- `Last-Event-ID = last_persisted_frame_id` so the EXISTING client + route
+-- `id <= cursor` dedup (Inc 8.7-web) skips the frames of completed rounds —
+-- which the transcript hydrate already restored — while the still-in-flight
+-- round's frames (id > cursor) stream fresh. This kills text-doubling at
+-- the seam WITHOUT touching the live send path.
+--
+-- Nullable: NULL (treated as 0 by the client) means "no completed round
+-- yet" → resume from the start of the run (the in-flight round is round 1;
+-- nothing was hydrated as an assistant message, so a from-0 replay can't
+-- double). No RLS change — moe_runs already FORCEs the workspace-member
+-- policy and the new column inherits it. Inert until PR3b reads it (which
+-- is itself /resume-503-gated behind MOE_SSE_RESUME).
+
+ALTER TABLE moe_runs ADD COLUMN IF NOT EXISTS last_persisted_frame_id integer;

@@ -1,0 +1,39 @@
+-- Migration 0043: workspace_sources.body_text — persisted snapshot
+-- text for web_url sources.
+--
+-- Phase 1.5 follow-up (2026-05-20). Pre-fix the SourcePane's
+-- WebUrlSourceRenderer showed only the source's title + domain +
+-- retrieved-at — useful as a chip but not as a verifier. Joshua's
+-- question post-Phase-1: "Can't we also pull the body text of the
+-- page?" The Firecrawl-scraped markdown does flow through the
+-- pipeline (web_search returns up to 2KB per source as
+-- `markdownPreview` for the model), but it never lands in durable
+-- storage — once the skill loop ends, the body disappears. This
+-- column persists the snapshot so the analyst can re-read what the
+-- skill saw, weeks later, without re-paying Firecrawl.
+--
+-- Shape decisions:
+--   - TEXT, not jsonb. The body is plain markdown; no nested
+--     structure to query into. TEXT lets us full-text search later
+--     without a jsonb→text cast.
+--   - Nullable. Pre-Phase-1.5 rows (and non-web_url types) have no
+--     body — null. The renderer treats null as "no snapshot saved"
+--     and falls back to the title-only view.
+--   - No length cap at the DB layer. Firecrawl + our trim already
+--     bound this at ~2KB; PostgreSQL TEXT handles 2KB trivially.
+--     If we later raise the trim or switch to full-document storage,
+--     no migration needed.
+--
+-- Eager-write contract (encoded in web_search tool, NOT here):
+--   The web_search tool (apps/api/src/skills/_shared/web-search.ts)
+--   calls `recordSource(..., bodyText)` for every scraped URL
+--   before returning to the model. Idempotent on contentHash —
+--   re-scrapes share a row. Skill handlers' existing recordSource
+--   calls find the existing row, no-op.
+--
+-- RLS posture:
+--   No change. workspace_sources keeps its existing workspace-
+--   scoped policies; ALTER TABLE inherits them.
+
+ALTER TABLE workspace_sources
+  ADD COLUMN body_text TEXT;

@@ -1,0 +1,27 @@
+https://example.test/fixtures/northbridge-q4fy26-standalone-results.pdf
+                                                  Northbridge Pharmaceuticals Limited
+                                        Registered Office: 1 Example Street, Mumbai - 400 001
+                    CIN: U00000MH2020PTC000000 (synthetic fixture)
+
+STATEMENT OF STANDALONE FINANCIAL RESULTS FOR THE QUARTER AND YEAR ENDED 31ST MARCH, 20 26
+
+Particulars                                                  3 months ended    Preceeding 3   Corresponding 3  Vear ended                               (Rs. in Lakhs)
+                                                                31.03.2026     months ended    months ·ended   31.03.2026
+                                                                                                 31.03.2025                                           Year ended
+                                                                (Unaudited)      3;1.12.2025                    (Audited)                             31.03.2025
+                                                              ( Refer note 2)                    (Unaudited)                                           (Audited)
+                                                                                ( Unaudited)   (Refer note 2)
+
+    Income                                                    98915            102259          96608           379020                                 372349
+1 Revenue from operations                                       3571              3182           3946            14256                                  14256
+2 Other income
+3 Total Income ( 1+2)                                        102486            105441         100554           393276                                 386605
+
+     Expenses                                                  10147              7010          10835            40007                                  47086
+4 Total expenses                                                                                                                                           469
+5 Profit before exceptional items and tax (3-4)                  -                 -              -                                                \  124844
+
+11 Total comprehensive income for the period (9+10)                     (1827)                829                    (512)                            244
+
+                               Statement of Assets and Liabilities  Standalone (Rs. in Lakhs)
+Total current assets                                                                  427491                    400000

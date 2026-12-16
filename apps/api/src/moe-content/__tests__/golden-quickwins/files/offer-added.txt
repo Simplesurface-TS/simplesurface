@@ -1,0 +1,23 @@
+Card shown (offer://00000000-0000-4000-8000-0000000000f2): Slides "Coffee pods, Germany", 24 slides with the cover.
+The 24 include 2 section openers and a summary that the slide maker adds (slides 2, 13, 24): the card and its cost count them, and the rows below are numbered as the deck numbers them.
+3 "Point 1 of the pod market" · From: answer 1
+4 "Point 2 of the pod market" · From: answer 1
+5 "Point 3 of the pod market" · From: answer 1
+6 "Point 4 of the pod market" · From: answer 1
+7 "Point 5 of the pod market" · From: answer 1
+8 "Point 6 of the pod market" · From: answer 1
+9 "Point 7 of the pod market" · From: answer 1
+10 "Point 8 of the pod market" · From: answer 1
+11 "Point 9 of the pod market" · From: answer 1
+12 "Point 10 of the pod market" · From: answer 1
+14 "Point 11 of the pod market" · From: answer 1
+15 "Point 12 of the pod market" · From: answer 1
+16 "Point 13 of the pod market" · From: answer 1
+17 "Point 14 of the pod market" · From: answer 1
+18 "Point 15 of the pod market" · From: answer 1
+19 "Point 16 of the pod market" · From: answer 1
+20 "Point 17 of the pod market" · From: answer 1
+21 "Point 18 of the pod market" · From: answer 1
+22 "Point 19 of the pod market" · From: answer 1
+23 "Point 20 of the pod market" · From: answer 1
+The analyst starts it with the "Make slides" button.

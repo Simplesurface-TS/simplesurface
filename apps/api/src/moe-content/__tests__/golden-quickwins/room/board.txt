@@ -1,0 +1,4 @@
+THE CANVAS (blocks on it: 3). Ids, kinds, titles, who made each, place and size, and the first line. Use an id with change_on_canvas, or as `near` to place a new block beside it.
+B1 · note "Mine" · the analyst's · at 0,0, 320×160
+B2 · note "Q3 risks" · Priya's, shared with the analyst · at 0,0, 320×160
+B3 · note "Old" · a colleague's, shared with the analyst · at 0,0, 320×160

@@ -1,0 +1,37 @@
+{
+  "guards": {
+    "leftOut": "Left out: It may hit [2] $40B by 2030 [2]. (this figure isn't in the sources)",
+    "leftOutLong": "Left out: The global market for electric vehicle batteries grew quickly over the last three years as prices fell and makers in China, Korea and Japan added capacity, while Europe lagged on cells but led on recycling plans for 203… (this figure isn't in the sources)",
+    "lostRow": "Left out: | BYD | 4.3m | [2] | (the rewrite dropped this row)",
+    "headline165": "The global market for electric vehicle batteries grew quickly over the last three years as prices fell and makers in China, Korea and Japan added capacity,…",
+    "headline": "The global market for electric vehicle batteries grew quickly over the last three years as prices fell and makers in China, Korea and Japan added capacity,…",
+    "headlineShort": "Prices fell by a third"
+  },
+  "leaveOut": [
+    [
+      "Sales rose, reaching $5m in 2024.",
+      "sentence",
+      1
+    ],
+    [
+      "Sales rose sharply, reaching $5m in 2024.",
+      "clause",
+      1
+    ],
+    [
+      "Car sales rose sharply, reaching $5m in 2024.",
+      "clause",
+      1
+    ],
+    [
+      "Car sales rose very sharply, reaching $5m in 2024.",
+      "clause",
+      1
+    ],
+    [
+      "Sales rose; prices hit $40 a unit.",
+      "sentence",
+      1
+    ]
+  ]
+}

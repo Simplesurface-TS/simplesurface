@@ -1,0 +1,2174 @@
+{
+  "deck": {
+    "kind": "simpleslides",
+    "v": 2,
+    "theme": "classic",
+    "title": "UK grocery retail 2024",
+    "css": "\n\n\n\n:root{--ground:#FFFFFF;--panel:#F2F5F9;--tint:#E6F4F2;--title:#14264A;--ink:#0F1B33;--body:#2B3547;--muted:#5B6576;--faint:#6E7787;--accent:#1F9A90;--accent-ink:#11766D;--highlight:#F5B83D;--bad:#C8423B;--rule:#D5DAE2;--grid:#E8EBF0;--grey:#B7BFCA;--track:#E8EBF0;--lead:#1F9A90;--series2:#2A5B9A;--series3:#E3A53F;--band:#14264A;--d-ground:#0B1730;--d-ground-to:#14264A;--d-panel:#1A2D52;--d-title:#FFFFFF;--d-body:#C8D2E2;--d-muted:#93A3BF;--d-faint:#8E9CB8;--d-accent:#3FC7B9;--d-rule:#2C4068;--d-lead:#3FC7B9;--d-context:#4A5F86;--d-track:#1A2D52;--paper:var(--ground);--eyebrow:var(--accent-ink);--band-ink:var(--d-title);--ss-font-text:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;--ss-font-mono:\"IBM Plex Mono\", \"Courier New\", monospace;--ss-size-xs:12px;--ss-size-s:14px;--ss-size-m:16px;--ss-size-l:20px;--ss-size-xl:36px;--ss-size-xxl:56px}\n*{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:var(--ground)}\nbody{width:1280px;height:720px;overflow:hidden;font-family:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;font-weight:400;color:var(--body);font-size:16px;line-height:1.45;font-kerning:none;-webkit-font-smoothing:antialiased}\n.ss-slide{position:relative;width:1280px;height:720px;overflow:hidden;padding:36px 64px 60px;display:flex;flex-direction:column;background:var(--ground)}\n.ss-ground-dark{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to))}\n.ss-head{flex:0 0 auto}\n.ss-labelrow{display:flex;justify-content:space-between;align-items:center;gap:24px;height:27px;border-bottom:1px solid var(--grid);font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;line-height:1.4;letter-spacing:0.16em;text-transform:none;white-space:nowrap;overflow:hidden}\n.ss-lab{color:var(--accent-ink);min-width:0;overflow:hidden;text-overflow:ellipsis}\n.ss-n{color:var(--faint);margin-right:1.2em}\n.ss-marker{color:var(--faint);flex:0 0 auto}\n.ss-title{margin:22px 0 0;font-size:38px;line-height:1.12;font-weight:300;letter-spacing:-.022em;color:var(--title);max-width:1152px;text-wrap:balance}\n.ss-title em{font-style:normal;font-weight:600;color:var(--accent)}\n.ss-body{position:relative;contain:paint;margin-top:22px;flex:1 1 auto;min-height:0;width:1152px;max-height:468px;overflow:hidden;display:flex;flex-direction:column;gap:16px}\n.ss-foot{position:absolute;left:64px;right:64px;bottom:0;height:48px;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:32px;border-top:1px solid var(--grid);padding:6px 0;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:1.35;letter-spacing:.02em;color:var(--faint)}\n.ss-source{flex:1 1 auto;min-width:0;max-height:30px;overflow:hidden}\n.ss-page{flex:0 0 auto;white-space:nowrap}\n.ss-fit{display:flex;flex-direction:column;gap:16px;flex:none;transform-origin:0 0}\n.ss-body p,.ss-body blockquote,.ss-body figure,.ss-body figcaption{margin:0}\n:where(.ss-body) h2,:where(.ss-body) h3,:where(.ss-body) h4{margin:0;color:var(--title);font-size:20px;line-height:1.25;font-weight:600}\n.ss-body b,.ss-body strong{font-weight:600;color:var(--ink)}\n.ss-body ul,.ss-body ol{margin:0;padding-left:22px}\n.ss-body li+li{margin-top:6px}\n.ss-row{display:flex;gap:24px;min-height:0}\n.ss-col{display:flex;flex-direction:column;gap:14px;min-width:0}\n.ss-grow{flex:1 1 0;min-width:0}\n.ss-grid-2,.ss-grid-3,.ss-grid-4{display:grid;gap:18px}\n.ss-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}\n.ss-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}\n.ss-grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}\n.ss-mono{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;letter-spacing:.02em}\n.ss-kicker{margin:0;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;line-height:1.4;letter-spacing:.16em;text-transform:none;color:var(--accent-ink)}\n.ss-card{background:var(--panel);border-top:3px solid var(--rule);padding:20px 22px;display:flex;flex-direction:column;gap:8px}\n.ss-card.ss-accent{border-top-color:var(--accent)}\n.ss-panel{border-left:3px solid var(--title);padding:6px 0 6px 18px;display:flex;flex-direction:column;gap:8px}\n.ss-tint{background:var(--tint)}\n.ss-dark{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:var(--band)}\n.ss-ground-dark .ss-dark{background:var(--d-panel)}\n.ss-card.ss-dark{border-top-color:var(--accent)}\n.ss-tile{background:var(--panel);border-top:3px solid var(--grey);padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:6px}\n.ss-tile.ss-accent{border-top-color:var(--accent)}\n.ss-tile-value{font-size:52px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--title)}\n.ss-tile-label{font-size:14px;line-height:1.35;color:var(--muted)}\n.ss-hero{display:flex;flex-direction:column;justify-content:center;gap:12px}\n.ss-hero-value{font-size:104px;line-height:.92;font-weight:600;letter-spacing:-.045em;color:var(--title)}\n.ss-hero-value .fig{white-space:nowrap}\n.ss-hero-value .fig:last-child>.ss-cite,.ss-tile-value .fig:last-child>.ss-cite{display:inline-block;width:0}\n.ss-nb{white-space:nowrap}\n.ss-hero-value .ss-unit{display:inline-block}\n.ss-hero-label{font-size:16px;line-height:1.4;color:var(--body)}\n.ss-hero-value .fig,.ss-tile-value .fig{color:inherit;font-weight:inherit}\n.ss-unit{font-weight:400;margin-left:.12em;letter-spacing:0}\n.ss-hero-value .ss-unit,.ss-hero-value .fig-u{font-size:.34em;color:var(--accent);font-weight:400;letter-spacing:0}\n.ss-tile-value .ss-unit,.ss-tile-value .fig-u{font-size:.4em;color:var(--accent-ink);font-weight:400;letter-spacing:0}\n.ss-lede{font-size:22px;line-height:1.38;color:var(--ink)}\n.ss-follow{color:var(--muted)}\n.ss-lede .ss-follow,.ss-lede b+.ss-follow{font-weight:400}\n.ss-note{font-size:13px;line-height:1.4;color:var(--muted)}\n.ss-muted{color:var(--muted)}\n.ss-key,.ss-accent-text{color:var(--accent-ink);font-weight:600}\n.ss-strip{margin-top:auto;border-top:1px solid var(--grid);padding-top:14px;display:flex;flex-direction:column;gap:6px}\n.ss-body>.ss-row,.ss-body>.ss-grid-2,.ss-body>.ss-grid-3,.ss-body>.ss-grid-4,.ss-body>.ss-card,.ss-body>.ss-tile{flex:1 0 auto}\n.ss-col>.ss-card,.ss-col>.ss-tile{flex:1 0 auto}\n.ss-points{list-style:none;margin:0;padding:0;counter-reset:pt;display:flex;flex-direction:column;gap:14px}\n.ss-points>li{counter-increment:pt;position:relative;padding-left:48px;margin:0}\n.ss-points>li::before{content:counter(pt,decimal-leading-zero);position:absolute;left:0;top:3px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:13px;letter-spacing:.06em;color:var(--accent-ink)}\n.ss-points.ss-points-lg>li{padding-left:72px}\n.ss-points.ss-points-lg>li::before{top:-2px;font-family:\"Geist\", Arial, \"Liberation Sans\", Arimo, Helvetica, sans-serif;font-size:34px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--accent)}\n.ss-chip{display:inline-block;padding:3px 8px;border:1px solid var(--title);border-radius:3px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:1.3;letter-spacing:.1em;text-transform:none;color:var(--title)}\n.ss-chip.ss-good{background:var(--accent);border-color:var(--accent);color:var(--ground)}\n.ss-chip.ss-watch{background:var(--highlight);border-color:var(--highlight);color:var(--ink)}\n.ss-chip.ss-bad{background:var(--bad);border-color:var(--bad);color:var(--d-title)}\n.ss-rule{height:1px;background:var(--grid);border:0;margin:0}\n.ss-sources{margin:0;padding-left:28px;font-size:14px;line-height:1.4;color:var(--body)}\n.ss-body .ss-refs{list-style:none;margin:0;padding:0;padding-left:0;min-width:0}\n.ss-refs>.ss-ref{margin:0;margin-top:0;display:flex;gap:16px;align-items:flex-start;height:54px;padding:8px 0;border-bottom:1px solid var(--grid);overflow:hidden}\n.ss-body .ss-refs-c{list-style:none;margin:0;padding:0;padding-left:0;min-width:0}\n.ss-refs-c>.ss-ref{margin:0;margin-top:0;display:flex;gap:16px;align-items:flex-start;height:29px;padding:4px 0;border-bottom:1px solid var(--grid);overflow:hidden}\n.ss-ref-n{flex:0 0 auto;width:28px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:13px;line-height:20px;letter-spacing:.06em;color:var(--accent-ink)}\n.ss-ref-main{flex:1 1 0;min-width:0}\n.ss-ref-title{font-size:15px;line-height:20px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.ss-ref-meta{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:16px;letter-spacing:.02em;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.ss-ref-link{color:var(--accent-ink);text-decoration:none}\n.ss-refs-2{column-gap:48px}\n.ss-table{width:100%;border-collapse:collapse;font-size:15px}\n.ss-table th{text-align:left;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:none;color:var(--muted);border-bottom:1px solid var(--title);padding:6px 10px}\n.ss-table td{border-bottom:1px solid var(--grid);padding:8px 10px;vertical-align:top;color:var(--body)}\n.ss-table td.ss-num,.ss-table th.ss-num{text-align:right}\n.ss-table tr.ss-focus td{background:var(--tint);font-weight:600;color:var(--ink)}\n.ss-chart{position:relative;min-height:0}\n.ss-chart svg{display:block;width:100%;height:100%}\n.ss-picture{margin:0;position:relative;overflow:hidden;background:var(--tint);border-radius:2px;min-height:0}\n.ss-picture-img{display:block;width:100%;height:100%;object-fit:cover}\n.ss-picture-logo{background:transparent}\n.ss-picture-logo .ss-picture-img{object-fit:contain;object-position:left center}\n.ss-caption{font-size:13px;line-height:1.4;color:var(--muted);margin:0}\n.ss-cover-main.ss-pictured>.ss-picture-cover{position:absolute;inset:0;height:auto;border-radius:0;z-index:0}\n.ss-cover-main.ss-pictured::after{content:\"\";position:absolute;inset:0;background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to));opacity:.8;z-index:1}\n.ss-cover-main.ss-pictured>:not(.ss-picture){position:relative;z-index:2}\n.fig{font-weight:600;color:var(--title)}\n.ss-cite{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;line-height:0;letter-spacing:0;vertical-align:super;margin-left:1px;color:var(--accent-ink)}\n.ss-cover{display:grid;grid-template-columns:7fr 5fr;padding:0}\n.ss-cover-main{--title:var(--d-title);--ink:var(--d-title);--body:var(--d-body);--muted:var(--d-muted);--faint:var(--d-faint);--accent:var(--d-accent);--accent-ink:var(--d-accent);--panel:var(--d-panel);--tint:var(--d-panel);--rule:var(--d-rule);--grid:var(--d-rule);--grey:var(--d-context);--track:var(--d-track);--lead:var(--d-lead);color:var(--body);background:linear-gradient(160deg,var(--d-ground),var(--d-ground-to));padding:64px 56px 48px 64px;display:flex;flex-direction:column;justify-content:center;gap:22px;position:relative}\n.ss-cover-main .ss-title{margin:0;font-size:60px;line-height:1.04;color:var(--d-title)}\n.ss-cover-main .ss-title.ss-long{font-size:44px;line-height:1.08}\n.ss-cover-main .ss-title em{color:var(--d-accent)}\n.ss-cover-main .ss-kicker{color:var(--d-accent)}\n.ss-sub{font-size:20px;line-height:1.4;color:var(--body);max-width:620px}\n.ss-sub .fig{color:var(--d-title)}\n.ss-date{position:absolute;left:64px;bottom:40px;font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:none;color:var(--faint)}\n.ss-cover-side{background:var(--ground);padding:64px 48px 28px;display:flex;flex-direction:column;gap:28px;position:relative}\n.ss-cover-side .ss-hero-value{font-size:88px}\n.ss-cover-side .ss-hero-value.ss-s64{font-size:64px}\n.ss-cover-side .ss-hero-value.ss-s48{font-size:48px}\n.ss-meta{margin:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px;border-top:1px solid var(--grid);padding-top:20px}\n.ss-meta dt{font-family:\"IBM Plex Mono\", \"Courier New\", monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:none;color:var(--faint);padding-top:3px}\n.ss-meta dd{margin:0;font-size:15px;line-height:1.4;color:var(--ink)}\n.ss-cover-side .ss-foot{position:static;margin-top:-12px;padding:10px 0 0;height:auto;flex:none}\n.ss-cover-side .ss-source{max-height:45px}\n.ss-cover-side>.ss-meta:first-child{margin:auto 0}",
+    "slides": [
+      {
+        "id": "s_cover000",
+        "html": "<section class=\"ss-slide ss-cover\"><div class=\"ss-cover-main\"><div class=\"ss-kicker\">For the board</div><h1 class=\"ss-title\">UK grocery retail 2024</h1><div class=\"ss-date\">23 November 2026</div></div><div class=\"ss-cover-side\"><dl class=\"ss-meta\"><dt>For</dt><dd>the board</dd><dt>Scope</dt><dd>4 slides + 1 source page, every figure traced to its source</dd><dt>Made on</dt><dd>23 November 2026</dd><dt>Sources</dt><dd>3 cited</dd></dl></div></section>",
+        "refs": [],
+        "charts": [],
+        "cover": { "sentence": null, "date": "23 November 2026" },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000010",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">02</span>Market share</span><span class=\"ss-marker\">UK grocery retail</span></div><h1 class=\"ss-title\">Tesco holds <em>more than a quarter</em> of the market.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div style=\"height:360px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 255\" width=\"100%\" height=\"100%\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\"><defs><marker id=\"ss-arrow-c1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#5B6576\"/></marker></defs><text x=\"0\" y=\"11.23\" font-size=\"12\" style=\"font-size:calc(var(--ss-size-m,16px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"700\">Grocery market share</tspan></text><text x=\"0\" y=\"29.27\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#5B6576\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">%</tspan></text><path d=\"M103.70,43.60 A103.7,103.7 0 0 1 205.57,166.72 L159.73,157.98 A57.035000000000004,57.035000000000004 0 0 0 103.70,90.27 Z\" fill=\"#1F9A90\" stroke=\"#FFFFFF\" stroke-width=\"1\"/><text x=\"165.62\" y=\"99.6\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A1A1A\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">28.0</tspan></text><path d=\"M205.56,166.73 A103.7,103.7 0 0 1 146.68,241.67 L127.34,199.21 A57.035000000000004,57.035000000000004 0 0 0 159.72,157.99 Z\" fill=\"#CBD1D9\" stroke=\"#FFFFFF\" stroke-width=\"1\"/><text x=\"166.89\" y=\"200.48\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A1A1A\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">15.2</tspan></text><path d=\"M146.67,241.68 A103.7,103.7 0 0 1 66.75,244.19 L83.38,200.59 A57.035000000000004,57.035000000000004 0 0 0 127.33,199.21 Z\" fill=\"#DFE3E8\" stroke=\"#FFFFFF\" stroke-width=\"1\"/><text x=\"106.22\" y=\"231.16\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A1A1A\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">12.6</tspan></text><path d=\"M66.74,244.19 A103.7,103.7 0 0 1 16.15,202.87 L55.55,177.87 A57.035000000000004,57.035000000000004 0 0 0 83.37,200.59 Z\" fill=\"#B7BFCA\" stroke=\"#FFFFFF\" stroke-width=\"1\"/><text x=\"52.86\" y=\"213.07\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A1A1A\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">10.2</tspan></text><path d=\"M16.14,202.87 A103.7,103.7 0 0 1 103.69,43.60 L103.69,90.27 A57.035000000000004,57.035000000000004 0 0 0 55.54,177.86 Z\" fill=\"#CBD1D9\" stroke=\"#FFFFFF\" stroke-width=\"1\"/><text x=\"33.27\" y=\"112.11\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A1A1A\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">34.0</tspan></text><rect x=\"223.4\" y=\"76.3\" width=\"8\" height=\"8\" fill=\"#1F9A90\" stroke=\"none\"/><text x=\"235.4\" y=\"84.13\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"700\">Tesco</tspan></text><rect x=\"223.4\" y=\"105.5\" width=\"8\" height=\"8\" fill=\"#CBD1D9\" stroke=\"none\"/><text x=\"235.4\" y=\"113.33\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">Sainsbury's</tspan></text><rect x=\"223.4\" y=\"134.7\" width=\"8\" height=\"8\" fill=\"#DFE3E8\" stroke=\"none\"/><text x=\"235.4\" y=\"142.53\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">Asda</tspan></text><rect x=\"223.4\" y=\"163.9\" width=\"8\" height=\"8\" fill=\"#B7BFCA\" stroke=\"none\"/><text x=\"235.4\" y=\"171.73\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">Aldi</tspan></text><rect x=\"223.4\" y=\"193.1\" width=\"8\" height=\"8\" fill=\"#CBD1D9\" stroke=\"none\"/><text x=\"235.4\" y=\"200.93\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"start\" xml:space=\"preserve\"><tspan font-weight=\"400\">Other</tspan></text><text x=\"103.7\" y=\"146.34\" font-size=\"15\" style=\"font-size:calc(var(--ss-size-l,20px) * 0.75)\" fill=\"#1A2233\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"700\">28.0</tspan></text><text x=\"103.7\" y=\"163.13\" font-size=\"10.5\" style=\"font-size:calc(var(--ss-size-s,14px) * 0.75)\" fill=\"#5B6576\" text-anchor=\"middle\" xml:space=\"preserve\"><tspan font-weight=\"400\">Tesco</tspan></text></svg></div><figcaption>by retailer, latest quarter</figcaption></div><div class=\"ss-card\"><p class=\"ss-kicker\">Leader</p><p><b>Tesco leads on <span class=\"fig\" data-fig=\"S1:n1\" data-src=\"S1\">28.0%<sup class=\"ss-cite\">1</sup></span>.</b> <span class=\"ss-follow\">The discounters keep gaining.</span></p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 1. Grocery market share, 12 weeks to 1 December 2024 - Kantar.</div><div class=\"ss-page\">02 / 05</div></footer></section>",
+        "refs": ["S1:n1", "S1:n2", "S1:n3", "S1:n4", "S1:n5"],
+        "charts": ["c1"],
+        "env": {
+          "label": "Market share",
+          "title": "Tesco holds <em>more than a quarter</em> of the market.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div data-chart=\"c1\" style=\"height:360px\"></div><figcaption>by retailer, latest quarter</figcaption></div><div class=\"ss-card\"><p class=\"ss-kicker\">Leader</p><p><b>Tesco leads on {S1:n1}.</b> <span class=\"ss-follow\">The discounters keep gaining.</span></p></div></div>",
+          "charts": [
+            {
+              "id": "c1",
+              "w": 720,
+              "h": 340,
+              "type": "donut",
+              "title": "Grocery market share",
+              "parts": [
+                { "label": "Tesco", "value": { "ref": "S1:n1" } },
+                { "label": "Sainsbury's", "value": { "ref": "S1:n2" } },
+                { "label": "Asda", "value": { "ref": "S1:n3" } },
+                { "label": "Aldi", "value": { "ref": "S1:n4" } },
+                { "label": "Other", "value": { "ref": "S1:n5" } }
+              ],
+              "focus": "Tesco"
+            }
+          ]
+        },
+        "row": {
+          "title": "Tesco holds <em>more than a quarter</em> of the market.",
+          "settled": "Tesco holds <em>more than a quarter</em> of the market.",
+          "sources": ["S1"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000011",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">03</span>Prices</span><span class=\"ss-marker\">UK grocery retail</span></div><h1 class=\"ss-title\">Grocery inflation is <em>back below two per cent</em>.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div style=\"height:360px\" data-chart=\"c1\" class=\"ss-chart\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 360\" preserveAspectRatio=\"xMinYMin meet\" role=\"img\" aria-label=\"Grocery price index, 2021 base\"><text x=\"0\" y=\"16\" font-weight=\"600\" font-size=\"16\" style=\"font-size:var(--ss-size-m,16px);fill:var(--ink)\">Grocery price index, 2021 base</text><text x=\"0\" y=\"38\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">2022–2024</text><line x1=\"33.9\" y1=\"334\" x2=\"720\" y2=\"334\" stroke-width=\"1\" style=\"stroke:var(--rule)\"/><text x=\"23.9\" y=\"338.9\" text-anchor=\"end\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">0</text><line x1=\"33.9\" y1=\"246\" x2=\"720\" y2=\"246\" stroke-width=\"0.5\" style=\"stroke:var(--grid)\"/><text x=\"23.9\" y=\"250.9\" text-anchor=\"end\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">50</text><line x1=\"33.9\" y1=\"158\" x2=\"720\" y2=\"158\" stroke-width=\"0.5\" style=\"stroke:var(--grid)\"/><text x=\"23.9\" y=\"162.9\" text-anchor=\"end\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">100</text><line x1=\"33.9\" y1=\"70\" x2=\"720\" y2=\"70\" stroke-width=\"0.5\" style=\"stroke:var(--grid)\"/><text x=\"23.9\" y=\"74.9\" text-anchor=\"end\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">150</text><text x=\"55.6\" y=\"354\" text-anchor=\"middle\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">2022</text><text x=\"377\" y=\"354\" text-anchor=\"middle\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">2023</text><text x=\"698.4\" y=\"354\" text-anchor=\"middle\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--muted)\">2024</text><path d=\"M55.6,136.9 L377,121 L698.4,115.8\" fill=\"none\" stroke-width=\"2.5\" style=\"stroke:var(--lead)\"/><circle cx=\"55.6\" cy=\"136.9\" r=\"3.5\" style=\"fill:var(--lead)\"/><text x=\"55.6\" y=\"127.9\" text-anchor=\"middle\" font-weight=\"600\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--ink)\">112</text><circle cx=\"377\" cy=\"121\" r=\"3.5\" style=\"fill:var(--lead)\"/><text x=\"377\" y=\"112\" text-anchor=\"middle\" font-weight=\"600\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--ink)\">121</text><circle cx=\"698.4\" cy=\"115.8\" r=\"3.5\" style=\"fill:var(--lead)\"/><text x=\"698.4\" y=\"106.8\" text-anchor=\"middle\" font-weight=\"600\" font-size=\"14\" style=\"font-size:var(--ss-size-s,14px);fill:var(--ink)\">124</text></svg></div></div><div class=\"ss-card\"><p class=\"ss-kicker\">Inflation</p><p><b>From <span class=\"fig\" data-fig=\"S2:n1\" data-src=\"S2\">17.5%<sup class=\"ss-cite\">2</sup></span> to <span class=\"fig\" data-fig=\"S2:n2\" data-src=\"S2\">1.9%<sup class=\"ss-cite\">2</sup></span> in a year.</b> <span class=\"ss-follow\">This slide in inflation reflects cheaper commodities.</span></p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 2. Grocery price index 2021-2024 - Office for National Statistics.</div><div class=\"ss-page\">03 / 05</div></footer></section>",
+        "refs": ["S2:n4", "S2:n5", "S2:n6", "S2:n1", "S2:n2"],
+        "charts": ["c1"],
+        "env": {
+          "label": "Prices",
+          "title": "Grocery inflation is <em>back below two per cent</em>.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-grow\" style=\"flex:2\"><div data-chart=\"c1\" style=\"height:360px\"></div></div><div class=\"ss-card\"><p class=\"ss-kicker\">Inflation</p><p><b>From {S2:n1} to {S2:n2} in a year.</b> <span class=\"ss-follow\">This slide in inflation reflects cheaper commodities.</span></p></div></div>",
+          "charts": [
+            {
+              "id": "c1",
+              "w": 720,
+              "h": 360,
+              "type": "line",
+              "title": "Grocery price index, 2021 base",
+              "series": [
+                {
+                  "name": "Index",
+                  "points": [
+                    { "label": "2022", "value": { "ref": "S2:n4" } },
+                    { "label": "2023", "value": { "ref": "S2:n5" } },
+                    { "label": "2024", "value": { "ref": "S2:n6" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "row": {
+          "title": "Grocery inflation is <em>back below two per cent</em>.",
+          "settled": "Grocery inflation is <em>back below two per cent</em>.",
+          "sources": ["S2"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_00000012",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">04</span>Packaging</span><span class=\"ss-marker\">UK grocery retail</span></div><h1 class=\"ss-title\">Stores use <em>less plastic per kilo</em> of food.</h1></header><main class=\"ss-body\"><div data-part=\"b1\" class=\"ss-row\"><div class=\"ss-tile ss-grow ss-accent\"><p class=\"ss-kicker\">Plastic packaging</p><div class=\"ss-tile-value\"><span class=\"fig\" data-fig=\"S3:n1\" data-src=\"S3\">0.031<sup class=\"ss-cite\">3</sup></span><span class=\"ss-unit\">kg</span></div><p class=\"ss-tile-label\">of plastic per kilo of food, 2024</p></div><div class=\"ss-card ss-grow\"><p class=\"ss-kicker\">Intensity</p><p><b>Down from <span class=\"fig\" data-fig=\"S3:n2\" data-src=\"S3\">0.036<sup class=\"ss-cite\">3</sup></span> kg in 2020 to <span class=\"fig\" data-fig=\"S3:n1\" data-src=\"S3\">0.031<sup class=\"ss-cite\">3</sup></span> kg in 2024.</b></p><p></p><p class=\"ss-note\">Plastic intensity is reported in kg/kg of food sold.</p></div></div></main><footer class=\"ss-foot\"><div class=\"ss-source\">Source: 3. Packaging report 2024 - Retail Packaging Council.</div><div class=\"ss-page\">04 / 05</div></footer></section>",
+        "refs": ["S3:n1", "S3:n2"],
+        "charts": [],
+        "env": {
+          "label": "Packaging",
+          "title": "Stores use <em>less plastic per kilo</em> of food.",
+          "html": "<div class=\"ss-row\"><div class=\"ss-tile ss-grow ss-accent\"><p class=\"ss-kicker\">Plastic packaging</p><div class=\"ss-tile-value\">{S3:n1}</div><p class=\"ss-tile-label\">of plastic per kilo of food, 2024</p></div><div class=\"ss-card ss-grow\"><p class=\"ss-kicker\">Intensity</p><p><b>Down from {S3:n2}/kg in 2020 to {S3:n1}/kg in 2024.</b></p><p>Scope 1 (S1) emissions from stores fell {S3:n3}.</p><p class=\"ss-note\">Plastic intensity is reported in kg/kg of food sold.</p></div></div>"
+        },
+        "row": {
+          "title": "Stores use <em>less plastic per kilo</em> of food.",
+          "settled": "Stores use <em>less plastic per kilo</em> of food.",
+          "sources": ["S3"]
+        },
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      },
+      {
+        "id": "s_sources0",
+        "html": "<section class=\"ss-slide\"><header class=\"ss-head\"><div class=\"ss-labelrow\"><span class=\"ss-lab\"><span class=\"ss-n\">05</span>Appendix</span><span class=\"ss-marker\">UK grocery retail</span></div><h1 class=\"ss-title\">Sources</h1></header><main class=\"ss-body\"><ol data-part=\"b1\" class=\"ss-refs\"><li class=\"ss-ref\"><span class=\"ss-ref-n\">01</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Grocery market share, 12 weeks to 1 December 2024 - Kantar</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">02</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Grocery price index 2021-2024 - Office for National Statistics</div></div></li><li class=\"ss-ref\"><span class=\"ss-ref-n\">03</span><div class=\"ss-ref-main\"><div class=\"ss-ref-title\">Packaging report 2024 - Retail Packaging Council</div></div></li></ol></main><footer class=\"ss-foot\"><div class=\"ss-source\"></div><div class=\"ss-page\">05 / 05</div></footer></section>",
+        "refs": [],
+        "charts": [],
+        "end": "sources",
+        "faces": ["Geist|normal|300", "Geist|normal|400", "Geist|normal|600", "IBM Plex Mono|normal|500"]
+      }
+    ],
+    "plan": { "v": 2, "rows": {} },
+    "kit": { "sha": "05f1e2f3ba23c9138f8156efbafcf3f56d2f916fd0a9c45690efeecabd31b614" },
+    "sources": ["s:S1", "s:S2", "s:S3"]
+  },
+  "kit": {
+    "v": 1,
+    "input": {
+      "title": "UK grocery retail 2024",
+      "sources": [
+        {
+          "id": "S1",
+          "title": "Grocery market share, 12 weeks to 1 December 2024 - Kantar",
+          "url": "https://www.kantar.com/uki/inspiration/fmcg/2024-grocery-market-share",
+          "text": "Market share of the main grocers in the 12 weeks to 1 December 2024:\n\n| Retailer | Share (%) |\n| --- | --- |\n| Tesco | 28.0 |\n| Sainsbury's | 15.2 |\n| Asda | 12.6 |\n| Aldi | 10.2 |\n| Other | 34.0 |\n"
+        },
+        {
+          "id": "S2",
+          "title": "Grocery price index 2021-2024 - Office for National Statistics",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/grocery-2024",
+          "text": "Grocery price inflation fell from 17.5% in March 2023 to 1.9% in March 2024. The grocery price index (2021 = 100) stood at 112 in 2022, 121 in 2023 and 124 in 2024."
+        },
+        {
+          "id": "S3",
+          "title": "Packaging report 2024 - Retail Packaging Council",
+          "url": "https://www.example.org/packaging-report-2024.pdf",
+          "text": "Plastic packaging fell to 0.031 kg/kg of food sold in 2024, from 0.036 kg/kg in 2020. Store Scope 1 emissions fell 12% between 2019 and 2024."
+        }
+      ]
+    },
+    "look": "classic",
+    "reader": "the board"
+  },
+  "layouts": [
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": true,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 0, "y": 0, "w": 746.66, "h": 720 },
+          "fill": null,
+          "gradient": { "angle": 160, "stops": ["rgb(11, 23, 48)", "rgb(20, 38, 74)"] },
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-cover-main"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 317.41, "w": 626.66, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 317.41, "w": 118.56, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "For the board",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(63, 199, 185)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 356.2, "w": 626.66, "h": 62.39 },
+          "lines": [{ "x": 64, "y": 348.2, "w": 595.5, "h": 78 }],
+          "align": "left",
+          "lineHeight": 62.4,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "UK grocery retail 2024",
+              "font": {
+                "family": "Geist",
+                "size": 60,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(255, 255, 255)",
+                "letterSpacing": -1.32,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 662.61, "w": 145.92, "h": 17.39 },
+          "lines": [{ "x": 64, "y": 663.61, "w": 145.92, "h": 15 }],
+          "align": "left",
+          "lineHeight": 17.4,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "23 November 2026",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(142, 156, 184)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-date"
+        },
+        {
+          "k": "box",
+          "box": { "x": 746.66, "y": 0, "w": 533.33, "h": 720 },
+          "fill": "rgb(255, 255, 255)",
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-cover-side"
+        },
+        {
+          "k": "box",
+          "box": { "x": 794.66, "y": 297, "w": 437.33, "h": 162 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-meta"
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 321, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 321, "w": 25.09, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "For",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 318, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 319, "w": 67.16, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "the board",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 354, "w": 58.53, "h": 39 },
+          "lines": [{ "x": 794.66, "y": 354, "w": 41.81, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Scope",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 351, "w": 358.8, "h": 42 },
+          "lines": [
+            { "x": 873.19, "y": 352, "w": 342.72, "h": 19 },
+            { "x": 873.19, "y": 373, "w": 47.31, "h": 19 }
+          ],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "4 slides + 1 source page, every figure traced to its source",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 408, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 408, "w": 58.53, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Made on",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 405, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 406, "w": 135.78, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "23 November 2026",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 794.66, "y": 441, "w": 58.53, "h": 18 },
+          "lines": [{ "x": 794.66, "y": 441, "w": 58.53, "h": 14 }],
+          "align": "left",
+          "lineHeight": 15.95,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.76,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 873.19, "y": 438, "w": 358.8, "h": 21 },
+          "lines": [{ "x": 873.19, "y": 439, "w": 48.02, "h": 19 }],
+          "align": "left",
+          "lineHeight": 21,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "3 cited",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 142.09, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 142.09, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Market share",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1060.95, "y": 40.59, "w": 155.05, "h": 16.8 },
+          "lines": [{ "x": 1060.95, "y": 40.59, "w": 155.05, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "UK grocery retail",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 799.39, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Tesco holds ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "more than a quarter",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(31, 154, 144)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " of the market.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        { "k": "chart", "id": "c1", "box": { "x": 64, "y": 149.55, "w": 679.88, "h": 360 } },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 509.55, "w": 679.88, "h": 23.19 },
+          "lines": [{ "x": 64, "y": 510.55, "w": 184.52, "h": 21 }],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "by retailer, latest quarter",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 767.88, "y": 149.55, "w": 448.13, "h": 468 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(213, 218, 226)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card"
+        },
+        {
+          "k": "text",
+          "box": { "x": 789.88, "y": 172.55, "w": 404.13, "h": 16.8 },
+          "lines": [{ "x": 789.88, "y": 172.55, "w": 54.73, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Leader",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 789.88, "y": 197.34, "w": 404.13, "h": 23.19 },
+          "lines": [{ "x": 789.88, "y": 197.02, "w": 404.12, "h": 22.32 }],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Tesco leads on ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "28.0%",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "1",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": ".",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "The discounters keep gaining.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 477.41, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 1. Grocery market share, 12 weeks to 1 December 2024 - Kantar.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02 / 05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 87.38, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 87.37, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Prices",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1060.95, "y": 40.59, "w": 155.05, "h": 16.8 },
+          "lines": [{ "x": 1060.95, "y": 40.59, "w": 155.05, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "UK grocery retail",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 761.36, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Grocery inflation is ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "back below two per cent",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(31, 154, 144)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": ".",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        { "k": "chart", "id": "c1", "box": { "x": 64, "y": 149.55, "w": 467.56, "h": 360 } },
+        {
+          "k": "box",
+          "box": { "x": 555.56, "y": 149.55, "w": 660.44, "h": 468 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(213, 218, 226)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card"
+        },
+        {
+          "k": "text",
+          "box": { "x": 577.56, "y": 172.55, "w": 616.44, "h": 16.8 },
+          "lines": [{ "x": 577.56, "y": 172.55, "w": 82.09, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Inflation",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 577.56, "y": 197.34, "w": 616.44, "h": 23.19 },
+          "lines": [{ "x": 577.56, "y": 197.02, "w": 616.44, "h": 22.32 }],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "From ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "17.5%",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " to ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "1.9%",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "2",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " in a year.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(43, 53, 71)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "This slide in inflation reflects cheaper commodities.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 504.69, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 2. Grocery price index 2021-2024 - Office for National Statistics.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03 / 05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 114.73, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 114.73, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Packaging",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1060.95, "y": 40.59, "w": 155.05, "h": 16.8 },
+          "lines": [{ "x": 1060.95, "y": 40.59, "w": 155.05, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "UK grocery retail",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 662.89, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Stores use ",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "less plastic per kilo",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(31, 154, 144)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": " of food.",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 149.55, "w": 562, "h": 468 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(31, 154, 144)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-tile ss-grow ss-accent"
+        },
+        {
+          "k": "text",
+          "box": { "x": 84, "y": 335.2, "w": 522, "h": 16.8 },
+          "lines": [{ "x": 84, "y": 335.2, "w": 155.05, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Plastic packaging",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 84, "y": 358, "w": 522, "h": 52 },
+          "lines": [{ "x": 84, "y": 350, "w": 164.99, "h": 67 }],
+          "align": "left",
+          "lineHeight": 52,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "0.031",
+              "font": {
+                "family": "Geist",
+                "size": 52,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -1.56,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "3",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " ",
+              "font": {
+                "family": "Geist",
+                "size": 20.8,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "kg",
+              "font": {
+                "family": "Geist",
+                "size": 20.8,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-value"
+        },
+        {
+          "k": "text",
+          "box": { "x": 84, "y": 416, "w": 522, "h": 18.89 },
+          "lines": [{ "x": 84, "y": 416, "w": 204.59, "h": 18 }],
+          "align": "left",
+          "lineHeight": 18.9,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "of plastic per kilo of food, 2024",
+              "font": {
+                "family": "Geist",
+                "size": 14,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-tile-label"
+        },
+        {
+          "k": "box",
+          "box": { "x": 650, "y": 149.55, "w": 566, "h": 468 },
+          "fill": "rgb(242, 245, 249)",
+          "gradient": null,
+          "edges": { "t": { "w": 3, "color": "rgb(213, 218, 226)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-card ss-grow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 672, "y": 172.55, "w": 522, "h": 16.8 },
+          "lines": [{ "x": 672, "y": 172.55, "w": 82.09, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Intensity",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-kicker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 672, "y": 197.34, "w": 522, "h": 23.19 },
+          "lines": [{ "x": 672, "y": 197.02, "w": 394.35, "h": 22.32 }],
+          "align": "left",
+          "lineHeight": 23.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Down from ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "0.036",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "3",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " kg in 2020 to ",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "0.031",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "3",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "super"
+              }
+            },
+            {
+              "text": " kg in 2024.",
+              "font": {
+                "family": "Geist",
+                "size": 16,
+                "weight": 600,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": ""
+        },
+        {
+          "k": "text",
+          "box": { "x": 672, "y": 236.53, "w": 522, "h": 18.19 },
+          "lines": [{ "x": 672, "y": 236.53, "w": 298.41, "h": 17 }],
+          "align": "left",
+          "lineHeight": 18.2,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Plastic intensity is reported in kg/kg of food sold.",
+              "font": {
+                "family": "Geist",
+                "size": 13,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(91, 101, 118)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-note"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 689.08, "w": 1072.25, "h": 14.84 },
+          "lines": [{ "x": 64, "y": 689.08, "w": 409.2, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Source: 3. Packaging report 2024 - Retail Packaging Council.",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "source",
+          "cls": "ss-source"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "04 / 05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    },
+    {
+      "ground": "rgb(255, 255, 255)",
+      "groundGradient": null,
+      "cover": false,
+      "dark": false,
+      "items": [
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 36, "w": 1152, "h": 27 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-labelrow"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 40.59, "w": 105.61, "h": 16.8 },
+          "lines": [{ "x": 64, "y": 40.59, "w": 105.61, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "    ",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            },
+            {
+              "text": "Appendix",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "label",
+          "cls": "ss-lab"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1060.95, "y": 40.59, "w": 155.05, "h": 16.8 },
+          "lines": [{ "x": 1060.95, "y": 40.59, "w": 155.05, "h": 15 }],
+          "align": "left",
+          "lineHeight": 16.8,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "UK grocery retail",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 12,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 1.92,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "marker",
+          "cls": "ss-marker"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 85, "w": 1152, "h": 42.55 },
+          "lines": [{ "x": 64, "y": 81, "w": 136.63, "h": 49 }],
+          "align": "left",
+          "lineHeight": 42.56,
+          "nowrap": false,
+          "balanced": true,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Sources",
+              "font": {
+                "family": "Geist",
+                "size": 38,
+                "weight": 300,
+                "italic": false,
+                "color": "rgb(20, 38, 74)",
+                "letterSpacing": -0.84,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "title",
+          "cls": "ss-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 149.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 157.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 158.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "01",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 157.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 157.55, "w": 427.88, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Grocery market share, 12 weeks to 1 December 2024 - Kantar",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 203.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 211.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 212.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "02",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 211.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 211.55, "w": 430.03, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Grocery price index 2021-2024 - Office for National Statistics",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 257.55, "w": 1152, "h": 54 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": null, "r": null, "b": { "w": 1, "color": "rgb(232, 235, 240)" }, "l": null },
+          "radius": 0,
+          "cls": "ss-ref"
+        },
+        {
+          "k": "text",
+          "box": { "x": 64, "y": 265.55, "w": 28, "h": 20 },
+          "lines": [{ "x": 64, "y": 266.55, "w": 17.17, "h": 17 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": false,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "03",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 13,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(17, 118, 109)",
+                "letterSpacing": 0.78,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-n"
+        },
+        {
+          "k": "text",
+          "box": { "x": 108, "y": 265.55, "w": 1108, "h": 20 },
+          "lines": [{ "x": 108, "y": 265.55, "w": 349.39, "h": 19 }],
+          "align": "left",
+          "lineHeight": 20,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "Packaging report 2024 - Retail Packaging Council",
+              "font": {
+                "family": "Geist",
+                "size": 15,
+                "weight": 400,
+                "italic": false,
+                "color": "rgb(15, 27, 51)",
+                "letterSpacing": 0,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": null,
+          "cls": "ss-ref-title"
+        },
+        {
+          "k": "box",
+          "box": { "x": 64, "y": 672, "w": 1152, "h": 48 },
+          "fill": null,
+          "gradient": null,
+          "edges": { "t": { "w": 1, "color": "rgb(232, 235, 240)" }, "r": null, "b": null, "l": null },
+          "radius": 0,
+          "cls": "ss-foot"
+        },
+        {
+          "k": "text",
+          "box": { "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14.84 },
+          "lines": [{ "x": 1168.25, "y": 689.08, "w": 47.75, "h": 14 }],
+          "align": "left",
+          "lineHeight": 14.85,
+          "nowrap": true,
+          "balanced": false,
+          "clipped": false,
+          "runs": [
+            {
+              "text": "05 / 05",
+              "font": {
+                "family": "IBM Plex Mono",
+                "size": 11,
+                "weight": 500,
+                "italic": false,
+                "color": "rgb(110, 119, 135)",
+                "letterSpacing": 0.22,
+                "transform": "none",
+                "underline": false,
+                "shift": "none"
+              }
+            }
+          ],
+          "role": "page",
+          "cls": "ss-page"
+        }
+      ]
+    }
+  ]
+}

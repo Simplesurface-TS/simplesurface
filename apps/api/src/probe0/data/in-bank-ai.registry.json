@@ -1,0 +1,593 @@
+{
+  "_comment": "in-bank-ai (AI adoption in Indian banking), drafted blind on 2026-09-26 for the probe0 stress test: no search, page or number was looked at; words come from general knowledge of how the RBI, NPCI, banks, consultancies and the Indian business press write about AI in banking. Report type: a commentary / whitepaper section (lenient sources) -- survey percentages, spend estimates and counts, softer than a market report's. 'Lenient sources' has no field in the plan or registry format: it is carried by the plan title, by queries aimed at consultancy surveys and the business press as well as the RBI and NPCI, and by sourceTiers naming that press in tier 3; trust groups stay data/sources.json's (seller numbers still delivered, flagged needsMethod). Read in Indian English (languages ['en-in'], lang.ts: lakh/crore, Indian fiscal years FY26 = 2025-26). Concept keys as sections A-C: a key, or '<key>_<component>' (tech_spend_sbi, use_cases_kotak, chatbot_share_axis, free_ai_sutras); bank_frauds_cases/_amount and upi_volume/_value are families with no components (told apart by unit). Bank names are components of three families (tech_spend, use_cases, chatbot_share), so a sibling bank's name is an 'other' cue; bank subsidiaries (SBI Card, HDFC Life, ICICI Lombard ...) are otherProducts. Generic words (banks, survey, use cases, queries, chatbot) are family words, neutral for every field. Counts (use cases, fraud cases, banks, Sutras, recommendations, UPI transactions) use the 'mass' kind (a factor within one family); the engine has no count kind. Survey shares need measurePatterns.shareInClause ('72% of banks'): the en pack's share rule only knows '% share'. sourceGroups: none here -- the publishers are listed for the CEO to add to data/sources.json.",
+  "languages": ["en-in"],
+  "regions": {
+    "india": ["India", "Indian"]
+  },
+  "otherRegions": [
+    "global",
+    "globally",
+    "worldwide",
+    "Asia Pacific",
+    "Asia-Pacific",
+    "APAC",
+    "Southeast Asia",
+    "United States",
+    "US",
+    "USA",
+    "UK",
+    "United Kingdom",
+    "Europe",
+    "European",
+    "Singapore",
+    "China",
+    "Middle East",
+    "GCC",
+    "UAE"
+  ],
+  "concepts": {
+    "adoption_share": {
+      "cueWords": [
+        "banks",
+        "Indian banks",
+        "lenders",
+        "respondents",
+        "surveyed",
+        "survey",
+        "adoption",
+        "adopted",
+        "deploying",
+        "piloting",
+        "pilots"
+      ],
+      "confusables": [
+        "plan to",
+        "planning to",
+        "intend to",
+        "exploring",
+        "considering",
+        "expect to",
+        "budget",
+        "budgets"
+      ],
+      "otherProducts": ["NBFCs", "NBFC", "insurers", "insurance companies", "fintechs", "fintech companies"],
+      "components": {
+        "ai": {
+          "cueWords": ["AI", "artificial intelligence", "AI/ML", "machine learning", "AI and ML"]
+        },
+        "genai": {
+          "cueWords": [
+            "GenAI",
+            "Gen AI",
+            "generative AI",
+            "generative artificial intelligence",
+            "large language models",
+            "LLMs"
+          ]
+        }
+      }
+    },
+    "ai_policy_share": {
+      "cueWords": [
+        "board-approved AI policy",
+        "board approved AI policy",
+        "AI policy",
+        "AI policies",
+        "AI governance policy",
+        "AI governance framework",
+        "board-approved policy"
+      ],
+      "confusables": ["IT policy", "data policy", "cyber security policy", "cybersecurity policy"]
+    },
+    "it_spend_sector": {
+      "cueWords": [
+        "IT spending",
+        "IT spend",
+        "technology spending",
+        "tech spending",
+        "IT budgets",
+        "spending on IT",
+        "IT investments",
+        "banking and securities"
+      ],
+      "confusables": ["revenue", "market size", "software market", "all industries", "overall IT spending", "BFSI"],
+      "otherProducts": ["insurance", "insurers", "telecom", "manufacturing", "government", "retail", "healthcare"],
+      "ownProduct": ["banking", "banks", "banking sector", "banking and securities"]
+    },
+    "ai_banking_market": {
+      "cueWords": [
+        "AI in banking market",
+        "AI in BFSI market",
+        "AI in banking",
+        "AI in BFSI",
+        "artificial intelligence in banking",
+        "market size",
+        "market was valued",
+        "valued at",
+        "market value",
+        "size of the market"
+      ],
+      "confusables": ["CAGR", "funding", "raised", "investment"],
+      "otherProducts": ["insurance", "insurtech", "fintech lending", "healthcare", "retail", "manufacturing"],
+      "ownProduct": ["AI in banking", "AI in BFSI", "banking AI", "artificial intelligence in banking"]
+    },
+    "tech_spend": {
+      "cueWords": [
+        "technology spend",
+        "technology spending",
+        "tech spend",
+        "tech spending",
+        "IT spend",
+        "IT expenditure",
+        "technology expenditure",
+        "technology expenses",
+        "IT expenses",
+        "spent on technology",
+        "technology investment",
+        "technology investments",
+        "investment in technology"
+      ],
+      "confusables": ["capital expenditure", "operating expenses", "total expenses", "employee expenses", "marketing"],
+      "otherProducts": [
+        "HDFC Life",
+        "HDFC ERGO",
+        "HDFC AMC",
+        "HDFC Securities",
+        "HDFC Mutual Fund",
+        "ICICI Lombard",
+        "ICICI Prudential",
+        "ICICI Securities",
+        "SBI Life",
+        "SBI Card",
+        "SBI Cards",
+        "SBI General",
+        "SBI Mutual Fund",
+        "SBI Funds",
+        "Kotak Securities",
+        "Kotak Life",
+        "Kotak General",
+        "Axis Securities",
+        "Axis Mutual Fund",
+        "Axis Max Life"
+      ],
+      "components": {
+        "sbi": {
+          "cueWords": ["SBI", "State Bank of India", "State Bank"]
+        },
+        "hdfc": {
+          "cueWords": ["HDFC Bank", "HDFC"]
+        },
+        "icici": {
+          "cueWords": ["ICICI Bank", "ICICI"]
+        }
+      }
+    },
+    "use_cases": {
+      "cueWords": [
+        "use cases",
+        "use-cases",
+        "AI use cases",
+        "AI/ML use cases",
+        "AI applications",
+        "deployed",
+        "deployments",
+        "in production",
+        "live"
+      ],
+      "confusables": [
+        "pilots",
+        "proofs of concept",
+        "PoCs",
+        "planned",
+        "pipeline",
+        "in development",
+        "patents",
+        "bots"
+      ],
+      "otherProducts": [
+        "HDFC Life",
+        "HDFC ERGO",
+        "HDFC AMC",
+        "HDFC Securities",
+        "HDFC Mutual Fund",
+        "ICICI Lombard",
+        "ICICI Prudential",
+        "ICICI Securities",
+        "SBI Life",
+        "SBI Card",
+        "SBI Cards",
+        "SBI General",
+        "SBI Mutual Fund",
+        "SBI Funds",
+        "Kotak Securities",
+        "Kotak Life",
+        "Kotak General",
+        "Axis Securities",
+        "Axis Mutual Fund",
+        "Axis Max Life"
+      ],
+      "components": {
+        "sbi": {
+          "cueWords": ["SBI", "State Bank of India", "State Bank"]
+        },
+        "hdfc": {
+          "cueWords": ["HDFC Bank", "HDFC"]
+        },
+        "icici": {
+          "cueWords": ["ICICI Bank", "ICICI"]
+        },
+        "axis": {
+          "cueWords": ["Axis Bank", "Axis"]
+        },
+        "kotak": {
+          "cueWords": ["Kotak Mahindra Bank", "Kotak Bank", "Kotak"]
+        }
+      }
+    },
+    "chatbot_share": {
+      "cueWords": [
+        "queries",
+        "customer queries",
+        "customer interactions",
+        "interactions",
+        "service requests",
+        "handled by",
+        "resolved by",
+        "chatbot",
+        "chatbots",
+        "virtual assistant",
+        "AI assistant",
+        "conversational AI",
+        "digital assistant"
+      ],
+      "confusables": ["accuracy", "satisfaction", "CSAT", "resolution time", "call volumes"],
+      "otherProducts": [
+        "HDFC Life",
+        "HDFC ERGO",
+        "HDFC AMC",
+        "HDFC Securities",
+        "HDFC Mutual Fund",
+        "ICICI Lombard",
+        "ICICI Prudential",
+        "ICICI Securities",
+        "SBI Life",
+        "SBI Card",
+        "SBI Cards",
+        "SBI General",
+        "SBI Mutual Fund",
+        "SBI Funds",
+        "Kotak Securities",
+        "Kotak Life",
+        "Kotak General",
+        "Axis Securities",
+        "Axis Mutual Fund",
+        "Axis Max Life"
+      ],
+      "components": {
+        "hdfc": {
+          "cueWords": ["HDFC Bank", "HDFC", "EVA"]
+        },
+        "icici": {
+          "cueWords": ["ICICI Bank", "ICICI", "iPal"]
+        },
+        "axis": {
+          "cueWords": ["Axis Bank", "Axis", "AXAA", "Aha!"]
+        }
+      }
+    },
+    "bank_frauds": {
+      "cueWords": [
+        "fraud cases",
+        "cases of fraud",
+        "bank frauds",
+        "frauds reported",
+        "frauds in banks",
+        "number of frauds",
+        "amount involved",
+        "frauds involving"
+      ],
+      "confusables": [
+        "cyber fraud complaints",
+        "complaints",
+        "NCRP",
+        "attempted",
+        "prevented",
+        "recovered",
+        "recovery",
+        "written off"
+      ],
+      "otherProducts": ["NBFCs", "NBFC", "non-banking financial companies", "insurers"]
+    },
+    "mulehunter_banks": {
+      "cueWords": ["MuleHunter.AI", "MuleHunter", "Mule Hunter", "mule accounts", "mule account"],
+      "confusables": ["accounts frozen", "accounts flagged", "accounts identified", "accuracy"]
+    },
+    "free_ai": {
+      "cueWords": [
+        "FREE-AI",
+        "FREE AI",
+        "Framework for Responsible and Ethical Enablement of Artificial Intelligence",
+        "FREE-AI Committee",
+        "FREE-AI framework",
+        "RBI committee"
+      ],
+      "confusables": ["pillars", "strategic pillars", "members"],
+      "components": {
+        "sutras": {
+          "cueWords": ["Sutras", "guiding principles", "principles"]
+        },
+        "recommendations": {
+          "cueWords": ["recommendations"]
+        }
+      }
+    },
+    "upi": {
+      "cueWords": ["UPI", "Unified Payments Interface", "UPI transactions", "UPI payments"],
+      "confusables": [
+        "IMPS",
+        "NEFT",
+        "RTGS",
+        "AePS",
+        "all digital payments",
+        "total digital payments",
+        "daily",
+        "per day",
+        "monthly"
+      ],
+      "otherProducts": ["UPI Lite", "UPI 123PAY", "IMPS", "NEFT", "RTGS", "AePS", "debit cards", "credit cards"]
+    }
+  },
+  "conceptPhrases": {
+    "adoption_share_ai": "share of Indian banks using or piloting AI",
+    "adoption_share_genai": "share of Indian banks using or piloting generative AI",
+    "ai_policy_share": "share of Indian banks with a board-approved AI policy",
+    "it_spend_sector": "IT spending by banks in India",
+    "ai_banking_market": "AI in Indian banking market size",
+    "tech_spend_sbi": "SBI's technology spend",
+    "tech_spend_hdfc": "HDFC Bank's technology spend",
+    "tech_spend_icici": "ICICI Bank's technology spend",
+    "use_cases_sbi": "SBI's live AI use cases",
+    "use_cases_hdfc": "HDFC Bank's live AI use cases",
+    "use_cases_icici": "ICICI Bank's live AI use cases",
+    "use_cases_axis": "Axis Bank's live AI use cases",
+    "use_cases_kotak": "Kotak Mahindra Bank's live AI use cases",
+    "chatbot_share_hdfc": "share of HDFC Bank's customer queries handled by its AI assistant",
+    "chatbot_share_icici": "share of ICICI Bank's customer queries handled by its AI assistant",
+    "chatbot_share_axis": "share of Axis Bank's customer queries handled by its AI assistant",
+    "bank_frauds_cases": "fraud cases reported by banks",
+    "bank_frauds_amount": "amount involved in frauds reported by banks",
+    "mulehunter_banks": "banks using RBI's MuleHunter.AI",
+    "free_ai_sutras": "Sutras (guiding principles) in the RBI's FREE-AI framework",
+    "free_ai_recommendations": "recommendations of the RBI's FREE-AI committee",
+    "upi_volume": "UPI transactions (number)",
+    "upi_value": "UPI transaction value"
+  },
+  "units": {
+    "percent": {
+      "kind": "percent",
+      "for": ["%"],
+      "accept": { "%": 1, "per cent": 1, "percent": 1 },
+      "refuse": {
+        "percentage points": "'{token}' is not '%' (percentage points/pp/bps)",
+        "percentage point": "'{token}' is not '%' (percentage points/pp/bps)",
+        "pp": "'{token}' is not '%' (percentage points/pp/bps)",
+        "bps": "'{token}' is not '%' (percentage points/pp/bps)",
+        "basis points": "'{token}' is not '%' (percentage points/pp/bps)"
+      },
+      "otherwise": "'{token}' is not a share unit"
+    },
+    "use_cases": {
+      "kind": "mass",
+      "for": ["use cases"],
+      "accept": {
+        "use cases": 1,
+        "use case": 1,
+        "use-cases": 1,
+        "AI use cases": 1,
+        "AI/ML use cases": 1,
+        "AI use-cases": 1,
+        "GenAI use cases": 1,
+        "AI applications": 1
+      },
+      "refuse": {
+        "models": "'{token}' counts models, not use cases",
+        "AI models": "'{token}' counts models, not use cases",
+        "bots": "'{token}' counts bots, not use cases",
+        "chatbots": "'{token}' counts bots, not use cases",
+        "pilots": "'{token}' counts pilots, not live use cases",
+        "patents": "'{token}' counts patents, not use cases"
+      },
+      "scalable": ["use cases"],
+      "otherwise": "'{token}' is not a count of AI use cases"
+    },
+    "fraud_cases": {
+      "kind": "mass",
+      "for": ["cases"],
+      "accept": { "cases": 1, "fraud cases": 1, "frauds": 1, "thousand cases": 1000, "lakh cases": 100000 },
+      "refuse": { "complaints": "'{token}' counts complaints, not reported fraud cases" },
+      "scalable": ["cases", "fraud cases", "frauds"],
+      "otherwise": "'{token}' is not a count of fraud cases"
+    },
+    "banks": {
+      "kind": "mass",
+      "for": ["banks"],
+      "accept": { "banks": 1, "lenders": 1, "commercial banks": 1 },
+      "refuse": {
+        "mule accounts": "'{token}' counts accounts, not banks",
+        "accounts": "'{token}' counts accounts, not banks"
+      },
+      "otherwise": "'{token}' is not a count of banks"
+    },
+    "sutras": {
+      "kind": "mass",
+      "for": ["sutras"],
+      "accept": { "sutras": 1, "Sutras": 1, "principles": 1, "guiding principles": 1 },
+      "refuse": {
+        "pillars": "'{token}' counts the framework's pillars, not its Sutras",
+        "strategic pillars": "'{token}' counts the framework's pillars, not its Sutras"
+      },
+      "otherwise": "'{token}' is not a count of the FREE-AI Sutras"
+    },
+    "recommendations": {
+      "kind": "mass",
+      "for": ["recommendations"],
+      "accept": { "recommendations": 1 },
+      "refuse": { "pillars": "'{token}' counts the framework's pillars, not its recommendations" },
+      "otherwise": "'{token}' is not a count of recommendations"
+    },
+    "transactions": {
+      "kind": "mass",
+      "for": ["bn transactions"],
+      "accept": {
+        "bn transactions": 1000000000,
+        "billion transactions": 1000000000,
+        "crore transactions": 10000000,
+        "million transactions": 1000000,
+        "mn transactions": 1000000,
+        "lakh transactions": 100000,
+        "transactions": 1,
+        "txns": 1
+      },
+      "scalable": ["transactions", "txns"],
+      "otherwise": "'{token}' is not a count of UPI transactions"
+    },
+    "inr_crore": {
+      "kind": "amount",
+      "for": ["INR crore"],
+      "scale": "crore",
+      "otherwise": "'{token}' is not a scale for a rupee amount (crore, cr, lakh crore, lakh, million, bn)"
+    },
+    "inr_lakh_crore": {
+      "kind": "amount",
+      "for": ["INR lakh crore"],
+      "scale": "lakh crore",
+      "otherwise": "'{token}' is not a scale for a rupee amount (lakh crore, crore, trillion, bn)"
+    },
+    "usd_amount": {
+      "kind": "amount",
+      "for": ["USD bn"],
+      "scale": "bn",
+      "otherwise": "'{token}' is not a scale for a currency amount (bn, billion, million, m)"
+    }
+  },
+  "scaleWords": {
+    "m": 1,
+    "thousand": 0.001,
+    "lakh": 0.1,
+    "lakhs": 0.1,
+    "million": 1,
+    "mn": 1,
+    "crore": 10,
+    "crores": 10,
+    "billion": 1000,
+    "bn": 1000,
+    "trillion": 1000000
+  },
+  "currencies": {
+    "INR": ["INR", "Rs", "Rs.", "₹", "rupees", "rupee"],
+    "USD": ["USD", "US$", "$", "dollars", "dollar"]
+  },
+  "signWords": {
+    "up": ["surged", "jumped", "soared", "climbed"],
+    "down": ["slipped", "dipped", "plunged", "slumped"]
+  },
+  "measurePatterns": {
+    "shareInClause": [
+      "%\\s*of\\s+(?:all\\s+|the\\s+)?(?:Indian\\s+|surveyed\\s+|responding\\s+)?(?:banks|lenders|respondents|regulated entities|REs|institutions)\\b",
+      "%\\s*of\\s+(?:all\\s+|total\\s+|its\\s+)?(?:customer\\s+)?(?:queries|interactions|service requests|requests)\\b"
+    ]
+  },
+  "usPageRule": {
+    "hostSuffixes": [],
+    "textMarkers": []
+  },
+  "sourceTiers": {
+    "1": {
+      "label": "government, the central bank, regulators and parliament",
+      "hostPatterns": [".gov.in", ".nic.in", "sansad.in", "rbi.org.in", "npci.org.in"]
+    },
+    "2": {
+      "label": "industry bodies and banks' own filings and annual reports",
+      "hostPatterns": [
+        "iba.org.in",
+        "nasscom.in",
+        "sbi.co.in",
+        "bank.sbi",
+        "hdfcbank.com",
+        "icicibank.com",
+        "axisbank.com",
+        "kotak.com",
+        "bseindia.com",
+        "nseindia.com"
+      ]
+    },
+    "3": {
+      "label": "business and trade press (lenient: accepted for commentary)",
+      "hostPatterns": [
+        "economictimes.indiatimes.com",
+        "livemint.com",
+        "business-standard.com",
+        "financialexpress.com",
+        "thehindubusinessline.com",
+        "moneycontrol.com",
+        "thehindu.com",
+        "ibsintelligence.com"
+      ]
+    },
+    "4": {
+      "label": "other",
+      "hostPatterns": []
+    }
+  },
+  "queryTemplates": {
+    "T1": {
+      "A": "RBI FREE-AI committee survey regulated entities banks using AI GenAI share % board-approved AI policy 2025",
+      "B": "Indian banks AI adoption survey 2025 percentage of banks using artificial intelligence generative AI pilots AI governance policy"
+    },
+    "T2": {
+      "A": "Indian banks generative AI adoption survey 2024 share of banks piloting GenAI",
+      "B": "GenAI in Indian banking 2024 survey percent of banks using or piloting generative AI IBA FICCI report"
+    },
+    "T3": {
+      "A": "India banking and securities IT spending 2025 2024 USD billion Gartner forecast",
+      "B": "IT spending by banks in India 2025 2024 USD billion technology spend banking sector"
+    },
+    "T4": {
+      "A": "India AI in banking market size 2024 2025 USD billion",
+      "B": "India AI in BFSI market size valued at USD billion 2024 2025 banking artificial intelligence market"
+    },
+    "T5": {
+      "A": "SBI HDFC Bank ICICI Bank technology spend FY25 Rs crore IT expenditure annual report 2024-25",
+      "B": "State Bank of India HDFC Bank ICICI Bank IT spending FY2024-25 crore technology investment"
+    },
+    "T6": {
+      "A": "SBI HDFC Bank ICICI Bank technology spend FY26 Rs crore IT expenditure annual report 2025-26",
+      "B": "State Bank of India HDFC Bank ICICI Bank IT spending FY2025-26 crore technology investment"
+    },
+    "T7": {
+      "A": "SBI HDFC Bank ICICI Bank Axis Bank Kotak AI use cases live FY26 annual report artificial intelligence deployments",
+      "B": "number of AI use cases deployed by Indian banks 2025-26 SBI ICICI HDFC Axis Kotak GenAI in production"
+    },
+    "T8": {
+      "A": "HDFC Bank EVA ICICI Bank iPal Axis Bank AXAA chatbot share of customer queries handled FY26",
+      "B": "Indian banks AI virtual assistant handles % of customer queries without human agent HDFC ICICI Axis 2025-26"
+    },
+    "T9": {
+      "A": "RBI annual report frauds reported by banks FY2025-26 FY2024-25 number of cases amount involved Rs crore",
+      "B": "bank frauds India 2025-26 2024-25 cases amount involved crore RBI date of reporting"
+    },
+    "T10": {
+      "A": "RBI MuleHunter.AI number of banks using mule accounts 2025",
+      "B": "MuleHunter.AI RBI Innovation Hub banks onboarded 2025 mule account detection"
+    },
+    "T11": {
+      "A": "RBI FREE-AI framework 7 Sutras 26 recommendations committee report August 2025",
+      "B": "Framework for Responsible and Ethical Enablement of Artificial Intelligence RBI Sutras pillars recommendations"
+    },
+    "T12": {
+      "A": "UPI transactions FY2025-26 FY2024-25 volume billion value Rs lakh crore NPCI annual",
+      "B": "UPI annual volume value FY26 FY25 billion transactions lakh crore RBI annual report"
+    }
+  },
+  "knownUrls": []
+}

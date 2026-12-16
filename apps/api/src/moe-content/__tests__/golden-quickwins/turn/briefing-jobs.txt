@@ -1,0 +1,196 @@
+{
+  "jobs": [
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "XLSX",
+      "format": "xlsx",
+      "title": "T xlsx",
+      "status": "running",
+      "line": "being made now."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "XLSX",
+      "format": "xlsx",
+      "title": "T xlsx",
+      "status": "done",
+      "line": "made (8 slides)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "XLSX",
+      "format": "xlsx",
+      "title": "T xlsx",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "XLSX",
+      "format": "xlsx",
+      "title": "T xlsx",
+      "status": "stopped",
+      "line": "stopped (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "XLSX",
+      "format": "xlsx",
+      "title": "T xlsx",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "Slides",
+      "format": "pptx",
+      "title": "T pptx",
+      "status": "running",
+      "line": "being made now."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "Slides",
+      "format": "pptx",
+      "title": "T pptx",
+      "status": "done",
+      "line": "made (8 slides)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "Slides",
+      "format": "pptx",
+      "title": "T pptx",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "Slides",
+      "format": "pptx",
+      "title": "T pptx",
+      "status": "stopped",
+      "line": "stopped (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "Slides",
+      "format": "pptx",
+      "title": "T pptx",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "DOCX file",
+      "format": "docx",
+      "title": "T docx",
+      "status": "running",
+      "line": "being made now."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "DOCX file",
+      "format": "docx",
+      "title": "T docx",
+      "status": "done",
+      "line": "made (8 slides)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "DOCX file",
+      "format": "docx",
+      "title": "T docx",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "DOCX file",
+      "format": "docx",
+      "title": "T docx",
+      "status": "stopped",
+      "line": "stopped (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "DOCX file",
+      "format": "docx",
+      "title": "T docx",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "File",
+      "format": "pdf",
+      "title": "T pdf",
+      "status": "running",
+      "line": "being made now."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "File",
+      "format": "pdf",
+      "title": "T pdf",
+      "status": "done",
+      "line": "made (8 slides)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "File",
+      "format": "pdf",
+      "title": "T pdf",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "File",
+      "format": "pdf",
+      "title": "T pdf",
+      "status": "stopped",
+      "line": "stopped (It was stopped.)."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000400",
+      "kind": "File",
+      "format": "pdf",
+      "title": "T pdf",
+      "status": "failed",
+      "line": "not made (It was stopped.)."
+    }
+  ],
+  "offers": [
+    {
+      "id": "00000000-0000-4000-8000-000000000500",
+      "kind": "XLSX",
+      "format": "xlsx",
+      "title": "Doc xlsx"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000500",
+      "kind": "Slides",
+      "format": "pptx",
+      "title": "Doc pptx"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000500",
+      "kind": "DOCX file",
+      "format": "docx",
+      "title": "Doc docx"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000500",
+      "kind": "File",
+      "format": "pdf",
+      "title": "Doc pdf"
+    }
+  ],
+  "untitled": {
+    "id": "00000000-0000-4000-8000-000000000501",
+    "kind": "Slides",
+    "format": "pptx",
+    "title": "Untitled"
+  }
+}

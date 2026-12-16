@@ -1,0 +1,881 @@
+{
+  "asOf": "2026-09-24",
+  "title": "Saudi Arabia data centre market (from scratch, strict)",
+  "section": "market",
+  "definitions": {
+    "dc_market_value:level": {
+      "definition": "The size of the data centre market in Saudi Arabia by value in the calendar year: the market's revenue from data centre services (colocation and hyperscale capacity, with the facility services sold with them), as a market study sizes it, in USD bn.",
+      "notThis": [
+        "data centre investment, capital expenditure or construction spending",
+        "the data centre infrastructure or equipment market (servers, power, cooling, construction)",
+        "the cloud services or wider IT services market",
+        "a sub-market only (colocation, hyperscale, edge or modular data centres)",
+        "the GCC, Middle East or MEA data centre market",
+        "a single city's market (Riyadh, Jeddah, Dammam)",
+        "IT capacity in MW",
+        "a value stated in SAR only",
+        "one company's revenue (e.g. center3's)",
+        "a CAGR",
+        "a forecast value for a later year"
+      ]
+    },
+    "dc_market_value:growth": {
+      "definition": "The % change on the previous calendar year in the value (revenue, USD) of the data centre market in Saudi Arabia.",
+      "notThis": [
+        "a multi-year CAGR",
+        "growth in IT capacity (MW)",
+        "growth of investment or construction spending",
+        "growth of the cloud services market",
+        "growth of the GCC or Middle East market",
+        "one company's revenue growth",
+        "a forecast growth rate"
+      ]
+    },
+    "dc_it_capacity": {
+      "definition": "The IT load capacity of the operational (live) data centres in Saudi Arabia at the end of the calendar year -- the power available to IT equipment, all operators and data centre types together -- in MW.",
+      "notThis": [
+        "total facility power or grid connection (IT load plus cooling and losses)",
+        "power demand or electricity consumption (MWh, GWh, TWh)",
+        "capacity under construction, planned or announced (the pipeline)",
+        "operational and pipeline capacity added together",
+        "one operator's, campus's or city's capacity",
+        "capacity added during the year (not the installed total)",
+        "a government target (e.g. for 2030)",
+        "GCC or Middle East capacity",
+        "white space (square metres) or rack counts"
+      ]
+    },
+    "dc_pipeline_capacity": {
+      "definition": "The IT load capacity of data centres under construction in Saudi Arabia at the end of the calendar year (building started, not yet operational), all operators together, in MW.",
+      "notThis": [
+        "operational (installed) capacity",
+        "planned or announced capacity where construction has not started",
+        "operational and pipeline capacity added together",
+        "one project's or operator's pipeline",
+        "a government target",
+        "GCC or Middle East pipeline",
+        "power demand (MWh)"
+      ]
+    },
+    "dc_type_share_colocation": {
+      "definition": "Colocation data centres' share (retail and wholesale colocation together) of the Saudi Arabian data centre market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "a share of installed IT capacity (MW) rather than of market value",
+        "the colocation segment's growth rate or CAGR",
+        "a share of the GCC, Middle East or MEA data centre market",
+        "one operator's or provider's market share",
+        "a share of a single city's market (Riyadh, Jeddah, Dammam)",
+        "a change in percentage points",
+        "a forecast share for a later year",
+        "retail colocation's share of the colocation segment only"
+      ]
+    },
+    "dc_type_share_hyperscale": {
+      "definition": "Hyperscale data centres' share (facilities built for or by cloud and AI providers) of the Saudi Arabian data centre market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "a share of installed IT capacity (MW) rather than of market value",
+        "the hyperscale segment's growth rate or CAGR",
+        "a share of the GCC, Middle East or MEA data centre market",
+        "one operator's or provider's market share",
+        "a share of a single city's market (Riyadh, Jeddah, Dammam)",
+        "a change in percentage points",
+        "a forecast share for a later year",
+        "a cloud provider's share of the cloud services market (AWS, Microsoft, Google)"
+      ]
+    },
+    "dc_type_share_enterprise": {
+      "definition": "Enterprise (owner-operated, on-premise) data centres' share of the Saudi Arabian data centre market by value in the calendar year, in % of the total market.",
+      "notThis": [
+        "a share of installed IT capacity (MW) rather than of market value",
+        "the enterprise segment's growth rate or CAGR",
+        "a share of the GCC, Middle East or MEA data centre market",
+        "one operator's or provider's market share",
+        "a share of a single city's market (Riyadh, Jeddah, Dammam)",
+        "a change in percentage points",
+        "a forecast share for a later year",
+        "an end-user sector's share (government, banking, telecom)",
+        "edge data centres' share"
+      ]
+    },
+    "operator_capacity_center3": {
+      "definition": "center3's (stc group's data centre company) operational data centre IT capacity in Saudi Arabia at the end of the calendar year, in MW.",
+      "notThis": [
+        "capacity under construction, planned or announced",
+        "center3's capacity outside Saudi Arabia",
+        "the whole Saudi market's capacity",
+        "a single facility's or campus's capacity",
+        "total facility power or grid connection (IT load plus cooling)",
+        "power demand or consumption (MWh, GWh)",
+        "a count of data centres or racks",
+        "stc group's other network capacity (e.g. subsea cable bandwidth)"
+      ]
+    },
+    "operator_capacity_mobily": {
+      "definition": "Mobily's (Etihad Etisalat) operational data centre IT capacity in Saudi Arabia at the end of the calendar year, in MW.",
+      "notThis": [
+        "capacity under construction, planned or announced",
+        "Mobily's capacity outside Saudi Arabia",
+        "the whole Saudi market's capacity",
+        "a single facility's or campus's capacity",
+        "total facility power or grid connection (IT load plus cooling)",
+        "power demand or consumption (MWh, GWh)",
+        "a count of data centres or racks"
+      ]
+    },
+    "operator_capacity_gdh": {
+      "definition": "Gulf Data Hub's operational data centre IT capacity in Saudi Arabia at the end of the calendar year, in MW.",
+      "notThis": [
+        "capacity under construction, planned or announced",
+        "Gulf Data Hub's capacity outside Saudi Arabia",
+        "the whole Saudi market's capacity",
+        "a single facility's or campus's capacity",
+        "total facility power or grid connection (IT load plus cooling)",
+        "power demand or consumption (MWh, GWh)",
+        "a count of data centres or racks",
+        "its capacity in the UAE or across the GCC"
+      ]
+    },
+    "operator_capacity_ezditek": {
+      "definition": "Ezditek's operational data centre IT capacity in Saudi Arabia at the end of the calendar year, in MW.",
+      "notThis": [
+        "capacity under construction, planned or announced",
+        "Ezditek's capacity outside Saudi Arabia",
+        "the whole Saudi market's capacity",
+        "a single facility's or campus's capacity",
+        "total facility power or grid connection (IT load plus cooling)",
+        "power demand or consumption (MWh, GWh)",
+        "a count of data centres or racks"
+      ]
+    },
+    "dc_investment_aws": {
+      "definition": "The amount Amazon Web Services (AWS) announced in 2024 that it would invest in Saudi Arabia to build its cloud infrastructure region there, as stated at the announcement, in USD bn.",
+      "notThis": [
+        "the AWS and HUMAIN 'AI Zone' investment (a separate, later announcement)",
+        "AWS's investment in another country (e.g. the UAE, Bahrain, Qatar)",
+        "the total of several companies' announcements (e.g. a conference or visit total)",
+        "the company's global capital spending",
+        "the economic contribution (GDP, jobs) the investment is said to support",
+        "the capacity in MW the investment will build",
+        "an amount stated in SAR only"
+      ]
+    },
+    "dc_investment_oracle": {
+      "definition": "The amount Oracle announced in 2024 that it would invest in cloud infrastructure in Saudi Arabia, as stated at the announcement, in USD bn.",
+      "notThis": [
+        "Oracle's investment in another country",
+        "an earlier or later Oracle announcement for Saudi Arabia",
+        "a customer's or partner's spending on Oracle services",
+        "the total of several companies' announcements (e.g. a conference or visit total)",
+        "the company's global capital spending",
+        "the economic contribution (GDP, jobs) the investment is said to support",
+        "the capacity in MW the investment will build",
+        "an amount stated in SAR only"
+      ]
+    },
+    "dc_investment_microsoft": {
+      "definition": "The amount Microsoft announced in 2024 that it would invest in its cloud datacenter region (datacenter infrastructure) in Saudi Arabia, as stated at the announcement, in USD bn.",
+      "notThis": [
+        "Microsoft's investment in another country or company (e.g. its stake in the UAE's G42)",
+        "Microsoft's skilling, AI centre or partnership spending that is not datacenter investment",
+        "the total of several companies' announcements (e.g. a conference or visit total)",
+        "the company's global capital spending",
+        "the economic contribution (GDP, jobs) the investment is said to support",
+        "the capacity in MW the investment will build",
+        "an amount stated in SAR only"
+      ]
+    },
+    "dc_investment_google": {
+      "definition": "The amount announced in 2025 for Google Cloud's AI hub partnership with the Public Investment Fund (PIF) in Saudi Arabia, as stated at the announcement, in USD bn.",
+      "notThis": [
+        "the Aramco and Google Cloud joint venture behind the Dammam cloud region (an earlier announcement)",
+        "Google's investment in another country",
+        "PIF's total AI or technology spending",
+        "the total of several companies' announcements (e.g. a conference or visit total)",
+        "the company's global capital spending",
+        "the economic contribution (GDP, jobs) the investment is said to support",
+        "the capacity in MW the investment will build",
+        "an amount stated in SAR only"
+      ]
+    },
+    "dc_investment_humain_aws": {
+      "definition": "The amount AWS and HUMAIN announced in 2025 that they plan to invest in an 'AI Zone' in Saudi Arabia, as stated at the announcement, in USD bn.",
+      "notThis": [
+        "AWS's own 2024 investment in its Saudi cloud region",
+        "HUMAIN's deals with other partners (NVIDIA, AMD, Qualcomm, Cisco)",
+        "HUMAIN's total funding or capacity plans",
+        "the total of several companies' announcements (e.g. a conference or visit total)",
+        "the company's global capital spending",
+        "the economic contribution (GDP, jobs) the investment is said to support",
+        "the capacity in MW the investment will build",
+        "an amount stated in SAR only"
+      ]
+    },
+    "dc_investment_datavolt": {
+      "definition": "The amount DataVolt announced in 2025 that it would invest in a net-zero AI data centre campus at NEOM (Oxagon), as stated at the announcement, in USD bn.",
+      "notThis": [
+        "DataVolt's investments outside Saudi Arabia (e.g. in the United States or Uzbekistan)",
+        "NEOM's total budget",
+        "another investor's commitment at NEOM",
+        "the total of several companies' announcements (e.g. a conference or visit total)",
+        "the company's global capital spending",
+        "the economic contribution (GDP, jobs) the investment is said to support",
+        "the capacity in MW the investment will build",
+        "an amount stated in SAR only"
+      ]
+    }
+  },
+  "fields": [
+    {
+      "id": "market.size:value:2022",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Saudi Arabia data centre market · Market value (USD bn) · 2022",
+      "concept": "dc_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2023",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Saudi Arabia data centre market · Market value (USD bn) · 2023",
+      "concept": "dc_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Saudi Arabia data centre market · Market value (USD bn) · 2024",
+      "concept": "dc_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Saudi Arabia data centre market · Market value (USD bn) · 2025",
+      "concept": "dc_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.size:value_growth:2024",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Saudi Arabia data centre market · Market value change on the previous year · 2024",
+      "concept": "dc_market_value",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:value_growth:2025",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Saudi Arabia data centre market · Market value change on the previous year · 2025",
+      "concept": "dc_market_value",
+      "measure": "growth",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": true
+    },
+    {
+      "id": "market.size:value:2030",
+      "exhibitId": "market.size",
+      "targetId": "T1",
+      "label": "Saudi Arabia data centre market · Market value, forecast (USD bn) · 2030",
+      "concept": "dc_market_value",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2030",
+      "granularity": "year",
+      "forecast": true,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false,
+      "definition": "The size of the data centre market in Saudi Arabia by value (the market's revenue, as a market study sizes it) forecast for calendar year 2030, in USD bn.",
+      "notThis": [
+        "a forecast for another year (2029, 2031, 2032)",
+        "a CAGR",
+        "cumulative investment or capital spending up to 2030",
+        "a government target or ambition",
+        "the GCC, Middle East or MEA data centre market",
+        "the cloud services market",
+        "an actual value for a past year",
+        "IT capacity in MW"
+      ]
+    },
+    {
+      "id": "market.capacity:installed:2022",
+      "exhibitId": "market.capacity",
+      "targetId": "T2",
+      "label": "Data centre capacity · Operational IT load capacity at year end (MW) · 2022",
+      "concept": "dc_it_capacity",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2022",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.capacity:installed:2023",
+      "exhibitId": "market.capacity",
+      "targetId": "T2",
+      "label": "Data centre capacity · Operational IT load capacity at year end (MW) · 2023",
+      "concept": "dc_it_capacity",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2023",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.capacity:installed:2024",
+      "exhibitId": "market.capacity",
+      "targetId": "T2",
+      "label": "Data centre capacity · Operational IT load capacity at year end (MW) · 2024",
+      "concept": "dc_it_capacity",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.capacity:installed:2025",
+      "exhibitId": "market.capacity",
+      "targetId": "T2",
+      "label": "Data centre capacity · Operational IT load capacity at year end (MW) · 2025",
+      "concept": "dc_it_capacity",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.capacity:installed:2030",
+      "exhibitId": "market.capacity",
+      "targetId": "T2",
+      "label": "Data centre capacity · Operational IT load capacity, forecast (MW) · 2030",
+      "concept": "dc_it_capacity",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2030",
+      "granularity": "year",
+      "forecast": true,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false,
+      "definition": "The IT load capacity of Saudi Arabia's operational data centres forecast for the end of 2030, all operators together, in MW.",
+      "notThis": [
+        "a government target or ambition (a goal, not a forecast)",
+        "the pipeline announced to date (planned plus under construction)",
+        "a single company's or project's planned capacity (e.g. HUMAIN's or DataVolt's)",
+        "an actual value for a past year",
+        "a forecast for another year",
+        "GCC or Middle East capacity",
+        "power demand or consumption in MWh or TWh"
+      ]
+    },
+    {
+      "id": "market.capacity:under_construction:2025",
+      "exhibitId": "market.capacity",
+      "targetId": "T3",
+      "label": "Data centre capacity · IT capacity under construction at year end (MW) · 2025",
+      "concept": "dc_pipeline_capacity",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:colocation:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T4",
+      "label": "Market by data centre type · Colocation share of market value · 2024",
+      "concept": "dc_type_share_colocation",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:hyperscale:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T4",
+      "label": "Market by data centre type · Hyperscale share of market value · 2024",
+      "concept": "dc_type_share_hyperscale",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:enterprise:2024",
+      "exhibitId": "market.segments",
+      "targetId": "T4",
+      "label": "Market by data centre type · Enterprise share of market value · 2024",
+      "concept": "dc_type_share_enterprise",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:colocation:2025",
+      "exhibitId": "market.segments",
+      "targetId": "T5",
+      "label": "Market by data centre type · Colocation share of market value · 2025",
+      "concept": "dc_type_share_colocation",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:hyperscale:2025",
+      "exhibitId": "market.segments",
+      "targetId": "T5",
+      "label": "Market by data centre type · Hyperscale share of market value · 2025",
+      "concept": "dc_type_share_hyperscale",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.segments:enterprise:2025",
+      "exhibitId": "market.segments",
+      "targetId": "T5",
+      "label": "Market by data centre type · Enterprise share of market value · 2025",
+      "concept": "dc_type_share_enterprise",
+      "measure": "share",
+      "units": ["%", "per cent", "percent"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.operators:center3:2024",
+      "exhibitId": "market.operators",
+      "targetId": "T6",
+      "label": "Main operators · center3 (stc) operational IT capacity in Saudi Arabia (MW) · 2024",
+      "concept": "operator_capacity_center3",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.operators:center3:2025",
+      "exhibitId": "market.operators",
+      "targetId": "T6",
+      "label": "Main operators · center3 (stc) operational IT capacity in Saudi Arabia (MW) · 2025",
+      "concept": "operator_capacity_center3",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.operators:mobily:2024",
+      "exhibitId": "market.operators",
+      "targetId": "T6",
+      "label": "Main operators · Mobily operational IT capacity in Saudi Arabia (MW) · 2024",
+      "concept": "operator_capacity_mobily",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.operators:mobily:2025",
+      "exhibitId": "market.operators",
+      "targetId": "T6",
+      "label": "Main operators · Mobily operational IT capacity in Saudi Arabia (MW) · 2025",
+      "concept": "operator_capacity_mobily",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.operators:gdh:2025",
+      "exhibitId": "market.operators",
+      "targetId": "T6",
+      "label": "Main operators · Gulf Data Hub operational IT capacity in Saudi Arabia (MW) · 2025",
+      "concept": "operator_capacity_gdh",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.operators:ezditek:2025",
+      "exhibitId": "market.operators",
+      "targetId": "T6",
+      "label": "Main operators · Ezditek operational IT capacity in Saudi Arabia (MW) · 2025",
+      "concept": "operator_capacity_ezditek",
+      "measure": "level",
+      "units": ["MW", "megawatts", "GW"],
+      "currencies": [],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": false,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.investment:aws",
+      "exhibitId": "market.investment",
+      "targetId": "T7",
+      "label": "Investment announcements · AWS cloud region, amount announced (USD bn) · 2024",
+      "concept": "dc_investment_aws",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.investment:oracle",
+      "exhibitId": "market.investment",
+      "targetId": "T7",
+      "label": "Investment announcements · Oracle cloud infrastructure, amount announced (USD bn) · 2024",
+      "concept": "dc_investment_oracle",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.investment:microsoft",
+      "exhibitId": "market.investment",
+      "targetId": "T7",
+      "label": "Investment announcements · Microsoft datacenter region, amount announced (USD bn) · 2024",
+      "concept": "dc_investment_microsoft",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2024",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.investment:google",
+      "exhibitId": "market.investment",
+      "targetId": "T8",
+      "label": "Investment announcements · Google Cloud–PIF AI hub, amount announced (USD bn) · 2025",
+      "concept": "dc_investment_google",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.investment:humain_aws",
+      "exhibitId": "market.investment",
+      "targetId": "T8",
+      "label": "Investment announcements · HUMAIN–AWS AI Zone, amount announced (USD bn) · 2025",
+      "concept": "dc_investment_humain_aws",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    },
+    {
+      "id": "market.investment:datavolt",
+      "exhibitId": "market.investment",
+      "targetId": "T8",
+      "label": "Investment announcements · DataVolt NEOM AI campus, amount announced (USD bn) · 2025",
+      "concept": "dc_investment_datavolt",
+      "measure": "level",
+      "units": ["USD bn", "USD m", "US$ bn", "billion dollars", "million dollars"],
+      "currencies": ["USD"],
+      "region": "saudi_arabia",
+      "period": "2025",
+      "granularity": "year",
+      "forecast": false,
+      "currentPeriod": true,
+      "entity": null,
+      "signed": false
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "fieldIds": [
+        "market.size:value:2022",
+        "market.size:value:2023",
+        "market.size:value:2024",
+        "market.size:value:2025",
+        "market.size:value_growth:2024",
+        "market.size:value_growth:2025",
+        "market.size:value:2030"
+      ],
+      "queries": [
+        "Saudi Arabia data center market size 2022 2023 2024 2025 USD billion revenue forecast 2030",
+        "KSA data centre market value revenue USD bn 2025 2024 year-on-year growth market overview colocation hyperscale"
+      ],
+      "highlightQuery": "Saudi Arabia data center market valued at USD billion 2022 2023 2024 2025 2030 growth %"
+    },
+    {
+      "id": "T2",
+      "fieldIds": [
+        "market.capacity:installed:2022",
+        "market.capacity:installed:2023",
+        "market.capacity:installed:2024",
+        "market.capacity:installed:2025",
+        "market.capacity:installed:2030"
+      ],
+      "queries": [
+        "Saudi Arabia data center installed IT capacity MW 2025 2024 2023 2022 operational live capacity forecast 2030",
+        "KSA data centre capacity megawatts end of 2025 operational IT load MCIT CST JLL Knight Frank"
+      ],
+      "highlightQuery": "Saudi Arabia operational data center IT capacity MW 2022 2023 2024 2025 2030"
+    },
+    {
+      "id": "T3",
+      "fieldIds": ["market.capacity:under_construction:2025"],
+      "queries": [
+        "Saudi Arabia data center capacity under construction MW pipeline end of 2025",
+        "KSA data centre pipeline under construction megawatts 2025 JLL Knight Frank CBRE report"
+      ],
+      "highlightQuery": "Saudi Arabia data center capacity under construction MW 2025"
+    },
+    {
+      "id": "T4",
+      "fieldIds": [
+        "market.segments:colocation:2024",
+        "market.segments:hyperscale:2024",
+        "market.segments:enterprise:2024"
+      ],
+      "queries": [
+        "Saudi Arabia data center market share by type colocation hyperscale enterprise 2024 %",
+        "KSA data centre market segmentation colocation hyperscale enterprise revenue share 2024"
+      ],
+      "highlightQuery": "colocation hyperscale enterprise share of Saudi Arabia data center market % 2024"
+    },
+    {
+      "id": "T5",
+      "fieldIds": [
+        "market.segments:colocation:2025",
+        "market.segments:hyperscale:2025",
+        "market.segments:enterprise:2025"
+      ],
+      "queries": [
+        "Saudi Arabia data center market share by type colocation hyperscale enterprise 2025 %",
+        "KSA data centre market segmentation colocation hyperscale enterprise revenue share 2025"
+      ],
+      "highlightQuery": "colocation hyperscale enterprise share of Saudi Arabia data center market % 2025"
+    },
+    {
+      "id": "T6",
+      "fieldIds": [
+        "market.operators:center3:2024",
+        "market.operators:center3:2025",
+        "market.operators:mobily:2024",
+        "market.operators:mobily:2025",
+        "market.operators:gdh:2025",
+        "market.operators:ezditek:2025"
+      ],
+      "queries": [
+        "center3 stc data center capacity MW Saudi Arabia 2025 2024 Mobily Gulf Data Hub Ezditek",
+        "Saudi Arabia data center operators IT capacity MW center3 Mobily Gulf Data Hub Ezditek annual report 2025"
+      ],
+      "highlightQuery": "center3 Mobily Gulf Data Hub Ezditek data center capacity MW 2024 2025"
+    },
+    {
+      "id": "T7",
+      "fieldIds": ["market.investment:aws", "market.investment:oracle", "market.investment:microsoft"],
+      "queries": [
+        "AWS investment Saudi Arabia cloud infrastructure region 2024 announcement billion Oracle Saudi Arabia cloud investment 2024 Microsoft Saudi Arabia datacenter region investment",
+        "hyperscaler data center investment Saudi Arabia 2024 AWS Oracle Microsoft billion LEAP 2024 MCIT announcement"
+      ],
+      "highlightQuery": "invest billion Saudi Arabia cloud region AWS Oracle Microsoft 2024"
+    },
+    {
+      "id": "T8",
+      "fieldIds": ["market.investment:google", "market.investment:humain_aws", "market.investment:datavolt"],
+      "queries": [
+        "Google Cloud PIF AI hub Saudi Arabia investment billion 2025 HUMAIN AWS AI Zone investment DataVolt NEOM AI data center investment",
+        "Saudi Arabia AI data center investment announcements 2025 HUMAIN AWS Google Cloud PIF DataVolt NEOM Oxagon billion"
+      ],
+      "highlightQuery": "invest billion Saudi Arabia 2025 HUMAIN AWS AI Zone Google Cloud PIF DataVolt NEOM"
+    }
+  ],
+  "exhibits": ["market.size", "market.capacity", "market.segments", "market.operators", "market.investment"]
+}

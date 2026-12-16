@@ -1,0 +1,44 @@
+{
+  "bad": {
+    "calls": [
+      {
+        "maxTokens": 3000,
+        "timeoutMs": 90000,
+        "effort": "low"
+      },
+      {
+        "maxTokens": 3000,
+        "timeoutMs": 90000,
+        "effort": "low"
+      }
+    ],
+    "error": "UpdatePlanError (2 calls)"
+  },
+  "many": {
+    "calls": [
+      {
+        "maxTokens": 3000,
+        "timeoutMs": 90000,
+        "effort": "low"
+      }
+    ],
+    "kept": [
+      "Add part 1",
+      "Add part 2",
+      "Add part 3",
+      "Add part 4",
+      "Add part 5",
+      "Add part 6",
+      "Add part 7",
+      "Add part 8",
+      "Add part 9",
+      "Add part 10",
+      "Add part 11",
+      "Add part 12"
+    ]
+  },
+  "retried": {
+    "calls": 2,
+    "kept": 1
+  }
+}

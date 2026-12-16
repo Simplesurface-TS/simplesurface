@@ -1,0 +1,47 @@
+{
+  "_comment": "Sprint 39B Phase 1 — example output structure (synthetic fixtures only). Real DB-backed survey output is gitignored and never committed. See apps/api/scripts/survey-captions.ts header for details. Note: the 'Email follow-up at joshua@example.com' sample lands in 'fileish' because '.com' matches the file-extension regex — this is a legitimate signal the survey is designed to surface, and Phase 2 may need a stricter known-extension allowlist.",
+  "generatedAtIso": "2026-05-08T00:00:00.000Z",
+  "source": "dry-run-fixtures",
+  "totalRows": 24,
+  "histogram": {
+    "exact_match": {
+      "count": 7,
+      "samples": [
+        "Page 1 · acme-10k.pdf",
+        "Page 3 · acme-10k.pdf",
+        "Page 12 · annual-report.docx",
+        "Page 7 · q1-deck.pptx",
+        "Page 1 · onboarding.pdf"
+      ]
+    },
+    "pageish": {
+      "count": 3,
+      "samples": ["Page 3", "Page 12 — see appendix", "Page 7 (highlighted)"]
+    },
+    "fileish": {
+      "count": 4,
+      "samples": ["snapshot.png", "diagram.svg", "exported-chart.pdf", "Email follow-up at joshua@example.com"]
+    },
+    "free_text": {
+      "count": 6,
+      "samples": [
+        "Quarterly revenue trend",
+        "Investigate this lead",
+        "TODO: ask Joshua Soans about Q1 numbers",
+        "Phone +1 (555) 123-4567",
+        "ACME meeting prep"
+      ]
+    },
+    "empty": {
+      "count": 4,
+      "samples": []
+    }
+  },
+  "percentages": {
+    "exact_match": "29.17%",
+    "pageish": "12.50%",
+    "fileish": "16.67%",
+    "free_text": "25.00%",
+    "empty": "16.67%"
+  }
+}

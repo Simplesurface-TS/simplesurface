@@ -1,0 +1,14 @@
+{
+  "extends": "@simplesurface/tsconfig/node.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    // `./client` re-exports view-plugin Tiptap extensions whose type
+    // surface references DOM lib types (Element/Node/HTMLElement). The
+    // core entry (`./`) stays DOM-free at runtime regardless — see
+    // src/schema.ts. skipLibCheck (from the base config) keeps this
+    // from checking Tiptap's own .d.ts files.
+    "lib": ["ES2022", "DOM"]
+  },
+  "include": ["src"]
+}

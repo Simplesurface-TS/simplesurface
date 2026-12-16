@@ -1,0 +1,1 @@
+Nothing was changed: B2 is Priya's block, shared with the analyst, and only Priya changes what it says. If the analyst wants it changed, put your own version beside it with place_on_canvas (near B2), then say so in one line, in these words: "That's Priya's block, so I've put my version next to it." From the block itself they can also make a copy of it, or leave Priya a note.
