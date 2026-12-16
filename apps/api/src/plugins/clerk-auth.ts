@@ -42,7 +42,7 @@
 
 import fp from "fastify-plugin";
 import { verifyToken, createClerkClient } from "@clerk/backend";
-import { and, eq, gt, isNull } from "drizzle-orm";
+import { and, eq, gt, isNull, like, not } from "drizzle-orm";
 import type { FastifyInstance, FastifyRequest, FastifyReply } from "fastify";
 import { adminImpersonationSessions, orgs, users } from "../db/schema.js";
 import type { Database } from "../db/index.js";
@@ -259,7 +259,9 @@ export async function upsertUserFromClerk(
     const relinked = await db
       .update(users)
       .set({ clerkUserId: input.clerkUserId, name: nameValue })
-      .where(eq(users.email, input.email))
+      // Never re-link a seeded system row (clerk_user_id "system..."): those
+      // are admins nobody signs in as, and their emails are in the migrations.
+      .where(and(eq(users.email, input.email), not(like(users.clerkUserId, "system%"))))
       .returning({
         id: users.id,
         clerkUserId: users.clerkUserId,

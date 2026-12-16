@@ -757,9 +757,9 @@ export function createSimpledocHocuspocus(fastify: FastifyInstance): Hocuspocus 
 }
 
 /**
- * Verify a Clerk session token → the Clerk `sub`. In non-production a
- * `test:<clerkUserId>` token skips Clerk entirely, mirroring the
- * `x-test-user-id` bypass in the clerk-auth plugin.
+ * Verify a Clerk session token → the Clerk `sub`. In non-production with
+ * ENABLE_TEST_AUTH=1 a `test:<clerkUserId>` token skips Clerk entirely,
+ * mirroring the `x-test-user-id` bypass in the clerk-auth plugin (same two gates).
  */
 async function resolveClerkUserId(token: string): Promise<string> {
   if (
